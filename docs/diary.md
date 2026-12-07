@@ -83,3 +83,97 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - Place-of-issue coordinates are marked `unreviewed` in `place`, not in `text_flag`.
 - A review screen showing the scan next to each flag would make this practical.
 
+## 2026-12-07 (later) - Maps, charts and charter pages
+
+**Done**
+- Built the local site on the populus map approach (SVG, no map library), with a core and a
+  Europe view, year slider, filters, charts, search with CSV export and a page per charter.
+- Checked 7 doubtful dates on the scans (no. 272 is 1313, not 1318). 375 of 474 charters mapped.
+- Used Engel: map layer and notes on places of issue. Coordinates borrowed from populus by
+  modern name (434 by name, 199 "near").
+- Checked in Chrome: both views, slider, filters, charter pages 10, 18, 475, dark and light,
+  420 px width. Tile totals match database queries. The public build holds no Engel data.
+
+**Decided**
+- Translations on hold. Other visualisation ideas are kept in `roadmap.md`.
+- Engel is used locally; publishing it still needs BTK permission.
+
+**Open**
+- Issuer is unclassified for 219 charters and action for 242; none of the categories is reviewed.
+- Place coordinates are unreviewed; 99 charters have no mapped place.
+- Engel layer covers mainly the Križevci and Zagreb area (where populus has coordinates).
+- No. 80 has no summary or text (lost in splitting). No. 152 is still missing.
+- Compared no. 475 with the scan: the highlights caught real misreadings ("2d." for 24, "617" for
+  647), but words split in two ("fer e" for fere, "ali qua" for aliqua) are not marked. The OCR
+  flagging needs a check for split words.
+- Not published, not committed.
+
+## 2026-12-07 - Volume gaps logged
+
+**Done**
+- Logged nos. 80 and 152 under "Known gaps to fix" in `review.md`.
+
+**Decided**
+- To be fixed later.
+
+**Open**
+- Vol. VIII: no. 80 has no summary or text; no. 152 is missing.
+
+## 2026-12-07 - Engel taken off the website
+
+**Done**
+- Removed the Engel map layer, the Engel notes on places of issue, the local-build warning and
+  the `--public` flag. `pipeline/engel.py` still loads the data into the local database.
+
+**Decided**
+- Engel will be used, but not for these visualisations.
+
+**Open**
+- What Engel will be used for.
+
+## 2026-12-07 - Places mentioned, comparison maps, boundary walk
+
+**Done**
+- Read all 474 summaries and listed 249 place mentions in 172 charters; 134 are placed.
+- Map switch (written at / property / origin), Compare page (by period or issuer), walk
+  diagram for no. 10, places named on charter pages.
+- Checked three misread names on the scans.
+
+**Decided**
+- Mentions have two roles, property and origin. Titles, towns acting as parties, travel
+  destinations and indulgences are not counted.
+
+**Open**
+- 115 mentions are not identified; no position or identification is reviewed.
+- Only the summaries are used, not the Latin texts.
+- Walks exist for one charter only.
+
+## 2026-12-07 - Croatian and English, theme choice
+
+**Done**
+- Header switches for theme and language, remembered in the browser; `?lang=` overrides.
+- Translated the interface, categories, place names and boundary walk into both languages.
+- Machine-translated 467 editor's summaries into English; 39 carry a doubt.
+- Checked unclear summaries on the scans; sampled 30 translations.
+
+**Decided**
+- Summaries are translated; Latin texts, date lines, source notes and names as printed are not.
+
+**Open**
+- No translation or Croatian interface text has been reviewed by a person.
+- Seven charters have no summary; some summaries break off (see `review.md`).
+- Translation of the Latin texts is still on hold.
+
+## 2026-12-07 - Five more boundary walks
+
+**Done**
+- Walks for nos. 106, 135, 210, 267, 327, in both languages; six charters have one now.
+
+**Decided**
+- Charters whose description returns to its starting mark were chosen.
+
+**Open**
+- All headings not stated in the Latin, the line lengths and the tree readings are unreviewed.
+- No. 314 describes two separate boundaries; the diagram cannot show that yet.
+- No. 210 has a footnote inside its Latin text.
+

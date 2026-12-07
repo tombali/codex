@@ -1,0 +1,95 @@
+document_id,step,latin,landmark_latin,landmark_en,heading,stated,length,note,landmark_hr,note_hr
+cdc-08-0010,1,incipit a uinea Merk contermina terris abbatis supradicti,vinea Merk,Merk's vineyard (start),,,0,,Merkov vinograd (početak),
+cdc-08-0010,2,"et uadit uersus orientem per uiam ad arborem tulfa, sub qua est meta terrea",arbor tulfa,oak with an earth boundary mound,E,yes,1,tulfa read as Hungarian tölgyfa,hrast sa zemljanim međašem,tulfa čitano kao mađarsko tölgyfa
+cdc-08-0010,3,"inde per eandem uiam vadit ad biuium ad aliam arborem tulfa, ubi est meta terrea","bivium, alia arbor tulfa","fork in the road, second oak, mound",E,no,1,,"raskrižje, drugi hrast, međaš",
+cdc-08-0010,4,"inde per eandem uiam vadit1 ad arborem iula(!), ubi est meta terrea",arbor iula,"tree 'iula', mound",E,no,1,kind of tree uncertain; the editor marks it (!),"stablo »iula«, međaš",vrsta stabla nesigurna; priređivač je označio s (!)
+cdc-08-0010,5,"inde per eandem viam adhuc versus orientem vadit ad sex arbores hasfa, inter quas est arbor sorbelli, ubi eciam est meta terrea",sex arbores hasfa,"six limes with a service tree, mound",E,yes,1,hasfa read as Hungarian hársfa,"šest lipa s oskorušom među njima, međaš",hasfa čitano kao mađarsko hársfa
+cdc-08-0010,6,"inde uersus meridiem diuertens a dicta uia descendit in uallem, ubi est quidam riuulus",rivulus in valle,stream in a valley,S,yes,1,,potok u dolini,
+cdc-08-0010,7,quem transiens venit ad arborem tilie cruce signatam,arbor tilie cruce signata,lime marked with a cross,S,no,1,,lipa obilježena križem,
+cdc-08-0010,8,"inde exiens de ualle ad planiciem uersus meridiem peruenit ad uiam, que ducit in Zuynnicham",via in Zuynnicham,road to Zuynnicha,S,yes,1,,put u Zuynnichu,
+cdc-08-0010,9,postea transiens ipsam uiam vadit ad quendam lacum,lacus,pool,S,no,1,,jezerce,
+cdc-08-0010,10,quem transiens uenit ad riuum in Zuynnicham cadens in eundem infra quendam fundum molendini,rivus Zuynnicha,stream Zuynnicha below a mill site,S,no,1,the Latin of this passage is awkward,potok Zuynnicha ispod mliništa,latinski je na ovom mjestu nespretan
+cdc-08-0010,11,inde iens sursum per eundem riuum versus occidentem venit ad alteram fundum molendini,alter fundus molendini,"second mill site, upstream",W,yes,4,,"drugo mlinište, uzvodno",
+cdc-08-0010,12,inde adherens cuidam modico riuulo vadit per eundem uersus aquilonem et peruenit ad predictam viam ducentem in Zuynnicham,via in Zuynnicham,up a small stream to the same road,N,yes,1.4,,uz potočić do istog puta,
+cdc-08-0010,13,inde per eandem viam uersus eandem partem peruenit ad locum qui dicitur tumulus caninus,tumulus caninus,place called Dog's Mound,N,yes,1.2,,mjesto zvano Pasji humak,
+cdc-08-0010,14,inde adhuc procedens per eandem viam transit vallem et riuum et peruenit ad pontem terreum,pons terreus,earth bridge beyond valley and stream,N,no,1.2,,zemljani most iza doline i potoka,
+cdc-08-0010,15,"inde diuertens de dicta via in dextram partem vadit per semitam iuxta vineam Martini et peruenit ad collem, ubi sunt arbores tilie",collis cum tiliis,path past Martin's vineyard to a hill with limes,E,no,1,"'to the right' read as east, from walking north",stazom uz Martinov vinograd do brijega s lipama,"»udesno« čitano kao istok, jer se hoda prema sjeveru"
+cdc-08-0010,16,"inde per quandam semitam remanente terra abbatis a sinistris peruenit ad priorem metam, videlicet vineam Merk supradictam",vinea Merk,"back to Merk's vineyard, abbot's land on the left",,no,0,,"natrag do Merkova vinograda, opatova zemlja slijeva",
+cdc-08-0106,1,Prima meta incipit in vicinitate terre Jacob! filii Jacobi iuxta fluuium Toplica vbi est meta terrea,meta iuxta Toplica,mound by the river Toplica (start),,,0,,međaš uz rijeku Toplicu (početak),
+cdc-08-0106,2,inde ascendit versus meridiem in montem ad metam terream,meta in monte,uphill to a mound,S,yes,0.91,,uzbrdo do međaša,
+cdc-08-0106,3,inde descendit directe ad fluuium Bobouch ad arborem piri cruce signatam meta terrea circumfusam,pirus ad fluvium Bobouch,pear marked with a cross at the river Bobouch,S,no,0.91,,kruška s križem uz rijeku Bobouch,
+cdc-08-0106,4,quem fluuium pertransiens ascendit in montem ad arborem gertan cruce signatam meta terrea circumfusam,arbor gertan,"across the river, up to a hornbeam with a cross",S,no,0.91,gertan read as Hungarian gyertyán (hornbeam),"preko rijeke, uzbrdo do graba s križem",gertan čitano kao mađarsko gyertyán (grab)
+cdc-08-0106,5,inde in vallem ad arborem byk meta terrea circumfusam,arbor byk,beech in a valley,S,no,0.91,byk read as beech,bukva u dolini,byk čitano kao bukva
+cdc-08-0106,6,inde ascendit in montem ad arborem gertan cruce signatam,arbor gertan,hornbeam with a cross on a hill,S,no,0.91,,grab s križem na brdu,
+cdc-08-0106,7,inde per montem iuxta siluam versus meridiem ad arborem haas cruce signatam vbi vicinatur terre Tybona filii Tyboldi,arbor haas,lime beside Tibon's land,S,yes,0.91,haas read as Hungarian hárs (lime),lipa uz Tibonovu zemlju,haas čitano kao mađarsko hárs (lipa)
+cdc-08-0106,8,"inde directe ad arborem tul cruce signatam, vbi vicinatur terre filiorum Stephani de gen ere Tolyneg",arbor tul,oak beside the land of Stephen's sons,W,no,0.8,tul read as Hungarian tölgy (oak),hrast uz zemlju Stjepanovih sinova,tul čitano kao mađarsko tölgy (hrast)
+cdc-08-0106,9,inde ad arborem gertan cruce signatam et descendit ad caput fluuii Podesnyk,caput fluvii Podesnyk,past a hornbeam to the source of the Podesnyk,W,no,0.8,,pokraj graba do izvora Podesnyka,
+cdc-08-0106,10,inde per alium ramum ipsius fluuii ascendit ad arborem piri cruce signatam,pirus,up another branch of the stream to a pear,W,no,0.8,,drugim krakom potoka do kruške,
+cdc-08-0106,11,inde exiens venit per planiciem ad vnum fluuium vbi est meta terrea,fluvius,across level ground to a stream and mound,N,no,1.09,,ravnicom do potoka i međaša,
+cdc-08-0106,12,inde versus septemtrionem ad metam terream,meta terrea,earth mound,N,yes,1.09,,zemljani međaš,
+cdc-08-0106,13,inde transiens venit ad vnam kalystam vbi conterminatur terre Karachini filii Valentini,kalysta,pool beside Karachin's land,N,no,1.09,kalysta read as a muddy pool,kaljuža uz Karačinovu zemlju,kalysta čitano kao kaljuža
+cdc-08-0106,14,inde ad arborem cruce signatam,arbor cruce signata,tree with a cross,N,no,1.09,,stablo s križem,
+cdc-08-0106,15,inde descendit per vallem in fluuium Bobouch,fluvius Bobouch,down a valley into the Bobouch,N,no,1.09,,dolinom do Bobouch,
+cdc-08-0106,16,per quem descendit in fluuium Toplica,fluvius Toplica,down the Bobouch to the Toplica,E,no,1.2,,niz Bobouch do Toplice,
+cdc-08-0106,17,et per Toplica iuxta terras Andree filii Jvachini,meta prior,along the Toplica back to the start,E,no,0,,uz Toplicu natrag na početak,
+cdc-08-0135,1,Prima scilicet meta incipit in arbore ilicis de parte orientis cruce signata et meta terrea circumfusa,arbor ilicis,"oak with a cross and mound, on the east (start)",,,0,"ilex taken as oak, as usual in these charters","hrast s križem i međašem, na istoku (početak)","ilex uzet kao hrast, uobičajeno u ovim poveljama"
+cdc-08-0135,2,"et intrat in uiam Zalanta Uta uocatam, per quam itur in Moruchel et peruenit ad arborem cerasi meta terrea circumfusam",cerasus,along the Zalanta road to a cherry,W,no,0.7,,putem Zalanta do trešnje,
+cdc-08-0135,3,et per eandem viam directe iuxta cursus metarum magistri Nicolai filii comitis Omodei meando peruenit ad duas arbores iliceas cruce signatas,duae arbores iliceae,two oaks beside Master Nicholas's boundary,W,no,0.7,,dva hrasta uz među meštra Nikole,
+cdc-08-0135,4,deinde in eadem via vadit ad arborem piri siluestri,pirus silvestris,wild pear,W,no,0.7,,divlja kruška,
+cdc-08-0135,5,ubi diuertit et descendit in vallem et per metas terre Pauli Alas dicti peruenit ad arborem iliceam,arbor ilicea,turns down into a valley to an oak,S,no,1.0,,skreće u dolinu do hrasta,
+cdc-08-0135,6,descenditque usque villam Kuzyn,villa Kuzyn,village of Kuzyn,S,no,1.0,,selo Kuzyn,
+cdc-08-0135,7,et ibi intrat in riuulum similiter Kuzyn uocatum vbi est meta in arbore salicea,salix ad rivulum Kuzyn,willow on the stream Kuzyn,W,no,0.7,,vrba na potoku Kuzyn,
+cdc-08-0135,8,et inde egreditur Uersus aquilonem pemenitque ad arborem piri ubi est meta,pirus,pear,N,yes,1.0,,kruška,
+cdc-08-0135,9,de qua paululum eundo peruenit ad arborem iliceam,arbor ilicea,"a little further, an oak",W,no,0.7,,"malo dalje, hrast",
+cdc-08-0135,10,et transit unum riuulum egrediturque uersus meridiem et intrat in vnam viam,via,across a stream to a road,S,yes,1.0,,preko potoka do puta,
+cdc-08-0135,11,inde uadit ad arborem ilicis,arbor ilicis,oak,S,no,1.0,,hrast,
+cdc-08-0135,12,deinde ascendit uersus orientem et per continuas metäs terre Verueu currendo peruenit ad magna'm uiam,magna via,uphill beside Verueu's land to the great road,E,yes,3.5,,uzbrdo uz zemlju Verueu do velikog puta,
+cdc-08-0135,13,et per ipsam viam vadit usque priorem arborem ilicis et ibi terminatur,arbor prior,along the road back to the first oak,N,no,0,,putem natrag do prvog hrasta,
+cdc-08-0210,1,Incipit prima meta de parte occidental! ad fluuium Peklen ab arbore boz meta terrea circumfusa,arbor boz ad Peklen,"elder with a mound at the Peklen, on the west (start)",,,0,boz read as Hungarian bodza (elder),"bazga s međašem uz Peklen, na zapadu (početak)",boz čitano kao mađarsko bodza (bazga)
+cdc-08-0210,2,inde in valle uersus orientem uenit ad metam terream,meta terrea,mound in a valley,E,yes,0.7,,međaš u dolini,
+cdc-08-0210,3,inde transit quoddam fenetum in sica(!) ualle et peruenit ad arborem harath(!) meta terrea circumfusam,arbor harath,across a meadow in a dry valley to an oak,E,no,0.7,harazth / hrast read as oak,preko sjenokoše u suhoj dolini do hrasta,harazth / hrast čitano kao hrast
+cdc-08-0210,4,"inde ad montem, quem transiens uenit ad arborem haas crucesignatam et meta terrea circumfusam",arbor haas,over a hill to a lime with a cross,E,no,0.7,haas read as Hungarian hárs (lime),preko brda do lipe s križem,haas čitano kao mađarsko hárs (lipa)
+cdc-08-0210,5,inde pertransiens viam uenit ad aliam arborem haas crucesignatam,alia arbor haas,across a road to another lime,E,no,0.7,,preko puta do druge lipe,
+cdc-08-0210,6,"inde in siccam uallem, per quam uenit in fluuium Globuk",fluvius Globuk,down a dry valley to the Globuk,E,no,0.7,,suhom dolinom do Globuka,
+cdc-08-0210,7,"de quo exit ad viam, iuxta quam est meta",meta iuxta viam,out to a road with a mound,E,no,0.7,a footnote has slipped into the Latin text here,do puta s međašem,ovdje je u latinski tekst upala bilješka s dna stranice
+cdc-08-0210,8,"inde in eadem via uersus meridiem ueniendo peruenit ad unum berch ad metam terream, ubi est distinccio duarum viarum","berch, bivium",ridge where two roads part,S,yes,0.7,berch read as a hill or ridge,brijeg gdje se razdvajaju dva puta,berch čitano kao brijeg
+cdc-08-0210,9,inde in eadem via procedit per eundem berch uersus ecclesiam sancti Nicolay usque ad metam,meta versus ecclesiam,along the ridge towards St Nicholas' church,S,no,0.7,,brijegom prema crkvi sv. Nikole,
+cdc-08-0210,10,inde descendit ad fluuium Globuk,fluvius Globuk,down to the Globuk,S,no,0.7,,silazi do Globuka,
+cdc-08-0210,11,et exiens ascendit ad arborem haas cruce signatam,arbor haas,up to a lime with a cross,S,no,0.7,,uzbrdo do lipe s križem,
+cdc-08-0210,12,"inde ascendit inter vineas ad summitatem ipsius berch et uenit ad arborem haas, sub qua est meta terrea",arbor haas in summitate,between vineyards to a lime on the ridge top,S,no,0.7,,među vinogradima do lipe na vrhu brijega,
+cdc-08-0210,13,et in eodem berch in quadam via circa vineam ecclesie sancti Nicolay uenit ad metam terream,meta iuxta vineam ecclesiae,mound by the church's vineyard,S,no,0.7,,međaš uz crkveni vinograd,
+cdc-08-0210,14,ab hinc tendit uersus occidentem per siccam uallem,sicca vallis,through a dry valley,W,yes,1.4,,suhom dolinom,
+cdc-08-0210,15,cadit in Pubul,Pubul,into the Pubul,W,no,1.4,,do Pubula,
+cdc-08-0210,16,et in eodem descendit in fluuium Peklen,fluvius Peklen,down the Pubul to the Peklen,W,no,1.4,,niz Pubul do Peklena,
+cdc-08-0210,17,in quo ascendit ad priorem metam et sic terminatur,meta prior,up the Peklen back to the start,N,no,0,,uz Peklen natrag na početak,
+cdc-08-0267,1,Incipit prima meta a parte orientali,prima meta,"first mark, on the east (start)",,,0,,"prvi međaš, na istoku (početak)",
+cdc-08-0267,2,tenditque ad montem Lupoglau vocatam(!) in commetacione comitis Olup,mons Lupoglau,"hill Lupoglau, bordering count Olup",S,no,1.0,,"brdo Lupoglau, na međi župana Olupa",
+cdc-08-0267,3,et venit ad vnum puteum,puteus,well,S,no,1.0,,zdenac,
+cdc-08-0267,4,inde ad fluuium Chano,fluvius Chano,river Chano,S,no,1.0,,rijeka Chano,
+cdc-08-0267,5,"deinde ascendit ad montem, vbi est meta terrea",meta in monte,hill with a mound,S,no,1.0,,brdo s međašem,
+cdc-08-0267,6,"inde procedens cadit in vnam vallem, vbi est arbor hrast cruce signata",arbor hrast,oak with a cross in a valley,S,no,1.0,harazth / hrast read as oak,hrast s križem u dolini,harazth / hrast čitano kao hrast
+cdc-08-0267,7,inde procedens versus meridiem ad montem in vicinitate Andree et Moydrug venit ad viam vbi est meta terrea sub arbore hrast,"via, arbor hrast","road, mound under an oak",S,yes,1.0,,"put, međaš pod hrastom",
+cdc-08-0267,8,et per eandem viam procedens venit ad arborem kastanee cruce signatam,castanea,chestnut with a cross,S,no,1.0,,kesten s križem,
+cdc-08-0267,9,inde uersus occidentem procedens transit viam et iuxta terram que dicitur Pakay venit ad aliam arborem kastanee cruce signatam meta terrea circumfusam,alia castanea,past the land Pakay to another chestnut,W,yes,2.1,,pokraj zemlje Pakay do drugog kestena,
+cdc-08-0267,10,inde versus septemtrionem ascendit montem ad arborem cheer cruce signatam meta terrea circumfusam,arbor cheer,uphill to a Turkey oak,N,yes,1.0,cheer read as Hungarian cser (Turkey oak),uzbrdo do cera,cheer čitano kao cer
+cdc-08-0267,11,inde ad aquam albam,aqua alba,the White Water,N,no,1.0,,Bijela voda,
+cdc-08-0267,12,inde ascendit montem ad arborem berekynhe cruce signatam,arbor berekynhe,service tree on a hill,N,no,1.0,berekynhe read as service tree,brekinja na brdu,berekynhe čitano kao brekinja
+cdc-08-0267,13,inde per montem procedens venit ad vnum puteum,puteus,along the hill to a well,N,no,1.0,,brdom do zdenca,
+cdc-08-0267,14,"de quo ad vnum fluuium, vbi est arbor byk cruce signata meta terrea circumfusa",arbor byk ad fluvium,stream with a marked beech,N,no,1.0,byk read as beech,potok s obilježenom bukvom,byk čitano kao bukva
+cdc-08-0267,15,"inde per vnam vallem ascendit ad montem et venit ad priorem viam, vbi est arbor gertan cruce signata","prior via, arbor gertan","back to the road, a hornbeam",N,no,1.0,gertan read as Hungarian gyertyán (hornbeam),"opet do puta, grab",gertan čitano kao mađarsko gyertyán (grab)
+cdc-08-0267,16,inde transeundo viam venit ad arborem kastanee cruce signatam,castanea,across the road to a chestnut,N,no,1.0,,preko puta do kestena,
+cdc-08-0267,17,"deinde ad vnum puteum, vbi est arbor pomi cruce signata","puteus, pomus",well with a marked apple tree,E,no,0.7,,zdenac s obilježenom jabukom,
+cdc-08-0267,18,inde per unum fluuium procedens ascendit iterum ad montem Lupoglau vbi est arbor byk cruce signata,mons Lupoglau,"along a stream up Lupoglau again, a beech",E,no,0.7,,"potokom opet na Lupoglau, bukva",
+cdc-08-0267,19,"inde ad priorem metam, ibique terminatur",meta prior,back to the first mark,E,no,0,,natrag do prvog međaša,
+cdc-08-0327,1,"Prima meta incipit a parte occidentis de terra Domchyn, vbi est arbor piri meta terrea circumfusa",pirus,"pear with a mound by Domchyn's land, on the west (start)",,,0,,"kruška s međašem uz Domchynovu zemlju, na zapadu (početak)",
+cdc-08-0327,2,inde ad metam terream que est in mege,meta in mege,mound on the boundary strip,E,no,1.0,mege read as Hungarian mezsgye (boundary strip),međaš na međi,mege čitano kao međa
+cdc-08-0327,3,"inde tendit versus orien/ tern et asscendit(!) ad montem ad arborem harast, sub qua est meta terrea",arbor harast,uphill to an oak with a mound,E,yes,1.0,harazth / hrast read as oak,uzbrdo do hrasta s međašem,harazth / hrast čitano kao hrast
+cdc-08-0327,4,"que stat iuxta vnam semitam, quam quidem semitam pertransit et cadit ad magnam viam Tysk vtha uocatam",magna via Tysk,across a path to the great road Tysk,E,no,1.0,,preko staze do velikog puta Tysk,
+cdc-08-0327,5,"Inde versus meridiem peruenit ad viam, per quam itur ad vineas",via ad vineas,road to the vineyards,S,yes,1.0,,put u vinograde,
+cdc-08-0327,6,inde ad paruam vallem,parva vallis,small valley,S,no,1.0,,mala dolina,
+cdc-08-0327,7,de qua exit versus orientem ad arborem cerasi sub qua est meta terrea,cerasus,cherry with a mound,E,yes,2.0,,trešnja s međašem,
+cdc-08-0327,8,"inde per ipsam viam Tysk tendit versus meridiem et cadit ad aliam magnam viam, que currit iuxta terram Lukach",alia magna via,another great road beside Lukach's land,S,yes,1.0,,drugi veliki put uz Lukačevu zemlju,
+cdc-08-0327,9,inde declinat per berch nemorosum versus aquilonem ad arborem byk,arbor byk,over a wooded ridge to a beech,NW,yes,1.0,the text says north; drawn north-west so the line does not run back over itself,šumovitim brijegom do bukve,tekst kaže sjever; nacrtano sjeverozapadno da se crta ne vraća po sebi
+cdc-08-0327,10,"inde descendit ad campum, ad truncum cerasi, subtus quem est meta terrea",truncus cerasi,"down to a field, a cherry stump",W,no,3.8,,niz polje do panja trešnje,
+cdc-08-0327,11,"Inde adhuc asscendendo, venit ad arborem cerasi iuxta Elya Telky stantem",cerasus iuxta Elya Telky,uphill to a cherry by Elya Telky,N,no,1.8,,uzbrdo do trešnje uz Elya Telky,
+cdc-08-0327,12,parum eundo venit ad priorem metam et ibi terminatur,meta prior,a short way back to the start,NW,no,0,,"malo dalje, natrag na početak",

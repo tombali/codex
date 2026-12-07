@@ -2,8 +2,10 @@
 
 Usage: python pipeline/validate.py
 """
+import csv
 import json
 import re
+import sqlite3
 import sys
 from pathlib import Path
 
@@ -25,6 +27,30 @@ def summarium(pdf_path):
                 for n, year in re.findall(r"(?m)^(\d{1,3})[.\-] ?(1[23]\d\d)\b", text):
                     entries.setdefault(int(n), int(year))
     return entries
+
+
+def check_quotes():
+    """Hand-made lists quote the text: every quotation must still be found in it."""
+    db = ROOT / "db" / "codex.sqlite"
+    if not db.exists():
+        return
+    con = sqlite3.connect(db)
+    for label, kind, sql in (
+            ("place mentions", "regest_hr", "SELECT document_id, as_printed FROM place_mention"),
+            ("boundary steps", "original", "SELECT document_id, latin FROM boundary_step")):
+        bodies = {k: " ".join(v.split()) for k, v in con.execute(
+            "SELECT document_id, body FROM text WHERE kind=?", (kind,))}
+        rows = con.execute(sql).fetchall()
+        lost = [(k, quote) for k, quote in rows if quote not in bodies.get(k, "")]
+        print(f"{label}: {len(rows)} quotations, not found in the text: {lost}")
+    summaries = dict(con.execute("SELECT document_id, body FROM text WHERE kind='regest_hr'"))
+    made = {}
+    for path in sorted((ROOT / "data" / "manual").glob("summaries_en_*.csv")):
+        with path.open(encoding="utf-8", newline="") as f:
+            made.update({r["document_id"]: r["source_hr"] for r in csv.DictReader(f)})
+    print(f"English summaries: {len(made)}; missing: {sorted(set(summaries) - set(made))}; "
+          f"Croatian changed since: {sorted(k for k, v in made.items() if summaries.get(k) != v)}")
+    con.close()
 
 
 def main():
@@ -53,6 +79,7 @@ def main():
             print(f"  summarium: {len(listed)} entries read, {len(both)} matched by number, "
                   f"{len(both) - len(differ)} with the same year; differ: {differ}")
         print("  longest:", [(d["number"], d["pdf_page"], len(d["text"])) for d in longest])
+    check_quotes()
 
 
 if __name__ == "__main__":

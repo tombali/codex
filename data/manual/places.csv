@@ -1,0 +1,52 @@
+place_id,name,name_hr,lat,lon,precision,coord_source
+pl-1001,Pašman (island),Pašman (otok),43.955,15.360,area,entered by assistant
+pl-1002,Dobropoljana,Dobropoljana,43.944,15.350,point,entered by assistant
+pl-1003,Iž (island),Iž (otok),44.045,15.110,area,entered by assistant
+pl-1004,Dugi Otok (Tilagus),Dugi otok (Tilagus),43.990,15.050,area,entered by assistant
+pl-1005,Maun (island),Maun (otok),44.430,14.920,area,entered by assistant
+pl-1006,Žirje (island),Žirje (otok),43.655,15.660,area,entered by assistant
+pl-1007,Pag (island),Pag (otok),44.480,15.000,area,entered by assistant
+pl-1008,Rab,Rab,44.757,14.760,point,entered by assistant
+pl-1009,Brač (island),Brač (otok),43.310,16.650,area,entered by assistant
+pl-1010,Dobrinj,Dobrinj,45.131,14.607,point,entered by assistant
+pl-1011,Baška,Baška,44.970,14.753,point,entered by assistant
+pl-1012,Košljun,Košljun,45.027,14.620,point,entered by assistant
+pl-1013,Jablanac,Jablanac,44.707,14.899,point,entered by assistant
+pl-1014,Našice,Našice,45.489,18.088,point,entered by assistant
+pl-1015,Kutjevo,Kutjevo,45.426,17.883,point,entered by assistant
+pl-1016,Švarča,Švarča,45.475,15.555,point,entered by assistant
+pl-1017,Komogovina,Komogovina,45.320,16.430,point,entered by assistant
+pl-1018,Garić,Garić,45.630,16.740,point,entered by assistant
+pl-1019,Kalnik,Kalnik,46.133,16.487,point,populus place_authority
+pl-1020,Krapina,Krapina,46.164,15.870,point,populus place_authority
+pl-1021,Bogačevo,Bogačevo,46.086,16.433,point,populus place_authority
+pl-1022,Cirkvena,Cirkvena,45.935,16.658,point,populus place_authority
+pl-1023,Vaška,Vaška,45.815,17.666,point,populus place_authority
+pl-1024,Virovitica,Virovitica,45.833,17.385,point,populus place_authority
+pl-1025,Čanjevo,Čanjevo,46.106,16.339,point,populus place_authority
+pl-1026,Gostović,Gostović,45.928,16.445,point,populus place_authority
+pl-1027,Kašina,Kašina,45.908,16.126,point,populus place_authority
+pl-1028,Blaguša,Blaguša,45.896,16.137,point,populus place_authority
+pl-1029,Medvedgrad,Medvedgrad,45.870,15.941,point,populus place_authority
+pl-1030,Garešnica,Garešnica,45.575,16.942,point,populus place_authority
+pl-1031,Glogovnica,Glogovnica,45.967,16.527,point,populus place_authority
+pl-1032,Rakovec,Rakovec,45.933,16.317,point,populus place_authority
+pl-1033,Ludbreg,Ludbreg,46.250,16.618,point,populus place_authority
+pl-1034,Gorjani,Gorjani,45.400,18.370,point,entered by assistant
+pl-1035,Sopron,Šopron,47.685,16.590,point,entered by assistant
+pl-1036,Szeged,Segedin,46.253,20.147,point,entered by assistant
+pl-1037,Siklós,Šikloš,45.855,18.298,point,entered by assistant
+pl-1038,Sana (river area),porječje Sane,44.900,16.400,area,entered by assistant
+pl-1039,Lonja and Zelina rivers,rijeke Lonja i Zelina,45.850,16.350,area,entered by assistant
+pl-1040,Vrbas (area),Vrbas (područje),44.850,17.200,area,entered by assistant
+pl-1041,Gora county,Gorska županija,45.370,16.220,area,entered by assistant
+pl-1042,Ivanić county,Ivanićka županija,45.740,16.400,area,entered by assistant
+pl-1043,Vukovar county,Vukovska županija,45.350,18.900,area,entered by assistant
+pl-1044,Baranya county,Baranjska županija,45.850,18.550,area,entered by assistant
+pl-1045,Požega county,Požeška županija,45.340,17.700,area,entered by assistant
+pl-1046,Čazma county,Čazmanska županija,45.760,16.600,area,entered by assistant
+pl-1047,Križevci county,Križevačka županija,46.030,16.560,area,entered by assistant
+pl-1048,Syrmia county,Srijemska županija,45.150,19.500,area,entered by assistant
+pl-1049,Dubrava county,Dubravska županija,45.830,16.520,area,entered by assistant
+pl-1050,Gacka county,Gacka županija,44.860,15.300,area,entered by assistant
+pl-1051,Carinthia,Koruška,46.750,14.200,area,entered by assistant

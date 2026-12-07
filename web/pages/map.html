@@ -1,0 +1,23 @@
+<div class="filters" id="filters">
+  <span><button id="f-core" aria-pressed="true" data-i18n="frame_core"></button>
+  <button id="f-europe" aria-pressed="false" data-i18n="frame_europe"></button></span>
+</div>
+<div class="filters">
+  <label><span data-i18n="places"></span> <select id="layer"><option value="written" data-i18n="layer_written"></option><option value="property" data-i18n="layer_property"></option><option value="origin" data-i18n="layer_origin"></option><option value="mentioned" data-i18n="layer_mentioned"></option></select></label>
+  <label><input type="checkbox" id="t-relief" checked> <span data-i18n="relief"></span></label>
+  <label><input type="checkbox" id="t-borders"> <span data-i18n="borders"></span></label>
+  <label><input type="checkbox" id="t-labels" checked> <span data-i18n="names"></span></label>
+</div>
+<div class="mapwrap">
+  <div>
+    <div class="mapbox">
+      <svg id="map" role="img" data-i18n-aria="map_label"></svg>
+      <div class="zoom"><button id="z-in" data-i18n-aria="zoom_in">+</button><button id="z-out" data-i18n-aria="zoom_out">&minus;</button><button id="z-reset" data-i18n-aria="zoom_reset">&#8634;</button></div>
+      <div class="scale" id="scale"></div>
+      <div class="credit">Natural Earth &middot; <span data-i18n="credit_relief"></span>: AWS Terrain Tiles</div>
+    </div>
+    <div class="timeline"><button id="play" data-i18n="play"></button><input type="range" id="year" data-i18n-aria="year"><output id="year-out"></output></div>
+    <p class="note"><span id="explain"></span> <span data-i18n="map_note"></span></p>
+  </div>
+  <aside class="panel side" id="side"></aside>
+</div>

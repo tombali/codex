@@ -226,3 +226,4 @@ __marimo__/
 sources/
 db/*.sqlite
 tools/tessdata/
+web/site/

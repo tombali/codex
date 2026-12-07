@@ -12,11 +12,13 @@ CREATE TABLE volume (
 
 CREATE TABLE place (
     place_id    TEXT PRIMARY KEY,          -- persistent, never renumbered
-    name        TEXT NOT NULL,
+    name        TEXT NOT NULL,             -- English
     lat         REAL,
     lon         REAL,
     certainty   TEXT NOT NULL,             -- reviewed | unreviewed | unlocated
-    coord_source TEXT
+    coord_source TEXT,
+    precision   TEXT NOT NULL DEFAULT 'point' CHECK (precision IN ('point', 'area')),
+    name_hr     TEXT NOT NULL
 );
 
 CREATE TABLE document (
@@ -76,3 +78,52 @@ SELECT d.document_id,
 FROM document d LEFT JOIN text_flag f USING (document_id)
 GROUP BY d.document_id;
 
+-- Rule-based guesses until a person confirms them (pipeline/classify.py).
+CREATE TABLE classification (
+    document_id TEXT NOT NULL REFERENCES document,
+    kind        TEXT NOT NULL,   -- issuer | action | tradition | archive | edition
+    value       TEXT NOT NULL,
+    method      TEXT NOT NULL CHECK (method IN ('rule', 'human')),
+    status      TEXT NOT NULL CHECK (status IN ('open', 'confirmed'))
+);
+
+-- LOCAL ONLY: Engel2021, not for publication without BTK permission.
+CREATE TABLE engel_settlement (
+    engel_id    INTEGER PRIMARY KEY,
+    kod         TEXT,
+    medieval_name TEXT,
+    modern_name TEXT,
+    county      TEXT,
+    kind        TEXT,
+    parish      TEXT,
+    owner_1498  TEXT,
+    lat         REAL,
+    lon         REAL,
+    precision   TEXT             -- name | near, NULL if unlocated
+);
+
+-- Places named in the editor's summaries, listed by hand (data/manual/place_mentions.csv).
+CREATE TABLE place_mention (
+    document_id TEXT NOT NULL REFERENCES document,
+    as_printed  TEXT NOT NULL,
+    role        TEXT NOT NULL CHECK (role IN ('property', 'origin')),
+    place_id    TEXT REFERENCES place,     -- NULL: not identified
+    certainty   TEXT NOT NULL CHECK (certainty IN ('unreviewed', 'doubtful', 'confirmed')),
+    note        TEXT
+);
+
+-- Perambulations. heading and length only steer the schematic drawing.
+CREATE TABLE boundary_step (
+    document_id TEXT NOT NULL REFERENCES document,
+    step        INTEGER NOT NULL,
+    latin       TEXT NOT NULL,
+    landmark_latin TEXT NOT NULL,
+    landmark_en TEXT NOT NULL,             -- machine, unreviewed
+    heading     TEXT,
+    stated      TEXT,                      -- yes: the text gives this direction
+    length      REAL,
+    note        TEXT,
+    landmark_hr TEXT NOT NULL,             -- machine, unreviewed
+    note_hr     TEXT,
+    PRIMARY KEY (document_id, step)
+);

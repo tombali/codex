@@ -1,1 +1,28 @@
 id,field,position,reason,decision,new,note
+cdc-08-0004,document,,parser:no_date_line,fixed,,date checked on scan; see document_overrides.csv
+cdc-08-0004,document,,parser:no_year,fixed,,date checked on scan; see document_overrides.csv
+cdc-08-0004,document,,year_differs_from_summarium:1301,fixed,,date checked on scan; see document_overrides.csv
+cdc-08-0080,document,,parser:no_date_line,fixed,,date checked on scan; see document_overrides.csv
+cdc-08-0080,document,,parser:no_year,fixed,,date checked on scan; see document_overrides.csv
+cdc-08-0080,document,,year_differs_from_summarium:1304,fixed,,date checked on scan; see document_overrides.csv
+cdc-08-0272,document,,year_differs_from_summarium:1313,fixed,,date checked on scan; see document_overrides.csv
+cdc-08-0274,document,,parser:no_date_line,fixed,,date checked on scan; see document_overrides.csv
+cdc-08-0274,document,,parser:no_year,fixed,,date checked on scan; see document_overrides.csv
+cdc-08-0274,document,,year_differs_from_summarium:1313,fixed,,date checked on scan; see document_overrides.csv
+cdc-08-0292,document,,parser:no_date_line,fixed,,date checked on scan; see document_overrides.csv
+cdc-08-0292,document,,parser:no_year,fixed,,date checked on scan; see document_overrides.csv
+cdc-08-0292,document,,year_differs_from_summarium:1314,fixed,,date checked on scan; see document_overrides.csv
+cdc-08-0366,document,,year_differs_from_summarium:1316,confirmed,,date checked on scan; see document_overrides.csv
+cdc-08-0469,document,,parser:no_date_line,fixed,,date checked on scan; see document_overrides.csv
+cdc-08-0469,document,,parser:no_year,fixed,,date checked on scan; see document_overrides.csv
+cdc-08-0469,document,,year_differs_from_summarium:1308,fixed,,date checked on scan; see document_overrides.csv
+cdc-08-0106,regest_hr,16,,fixed,Topuskog,checked on the scan (PDF page 128)
+cdc-08-0287,regest_hr,11,,fixed,Dubovici,checked on the scan (PDF page 356)
+cdc-08-0364,regest_hr,15,,fixed,Tukličanu.,checked on the scan (PDF page 454); č could be ć
+cdc-08-0002,regest_hr,4,,fixed,žita,checked on the scan
+cdc-08-0028,regest_hr,9,,fixed,u Zadru.,last word had gone into the text; checked on the scan
+cdc-08-0098,regest_hr,5,,fixed,Merdeši,checked on the scan
+cdc-08-0130,regest_hr,0,,fixed,Černe,checked on the scan
+cdc-08-0264,regest_hr,23,,fixed,1000,checked on the scan
+cdc-08-0463,regest_hr,15,,fixed,Kastelan.,checked on the scan
+cdc-08-0475,regest_hr,12,,fixed,24.,checked on the scan
