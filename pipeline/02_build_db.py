@@ -8,6 +8,9 @@ import re
 import sqlite3
 from pathlib import Path
 
+import engel
+from classify import classify
+
 ROOT = Path(__file__).resolve().parent.parent
 DB = ROOT / "db" / "codex.sqlite"
 VOLUMES = {
@@ -16,7 +19,7 @@ VOLUMES = {
                "https://dizbi.hazu.hr/?pr=i&id=197004"),
 }
 # "M. O. D. L. no. 1971" = Hungarian National Archives, Diplomatic Archive (DL)
-DL_NUMBER = re.compile(r"D\.?\s?[LI]\.?,?\s*(?:no|br)?\.?\s*(\d{1,3}\.\d{3}|\d{3,6})")
+DL_NUMBER = re.compile(r"[DĐ]\s?[.,]?\s?[LI]\s?[.,*]{0,2}\s*(?:no|br)?\s?\.?\s*(\d{1,3}\.\d{3}|\d{3,6})")
 
 
 def corrections():
@@ -37,8 +40,15 @@ def decisions():
         return {(r["id"], r["field"], r["position"] or r["reason"]): r for r in csv.DictReader(f)}
 
 
-def load_flags(con, decided):
+def load_flags(con, decided, moved, where):
     used = set()
+
+    def place(r):
+        """Where a flagged word stands once earlier corrections have split or joined words."""
+        if not r["position"]:
+            return None
+        position = int(r["position"])
+        return position + sum(extra for at, extra in moved.get((r["id"], r["field"]), ()) if at < position)
     for path in sorted((ROOT / "data" / "review").glob("uncertain_*.csv")):
         with path.open(encoding="utf-8", newline="") as f:
             for r in csv.DictReader(f):
@@ -46,13 +56,82 @@ def load_flags(con, decided):
                 d = decided.get(key)
                 if d:
                     used.add(key)
+                field, position = r["field"], place(r)
+                if position is not None and (r["id"], field, position) in where:
+                    if where[r["id"], field, position] is None:
+                        continue                    # the word was dropped or re-read
+                    field, position = where[r["id"], field, position]
                 con.execute("INSERT INTO text_flag VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
-                            (r["id"], r["field"], r["position"] or None, r["pdf_page"] or None,
+                            (r["id"], field, position, r["pdf_page"] or None,
                              r["word"], r["raw_word"], r["reading_general"], r["reading_latin"],
                              r["reason"], r["level"], d["decision"] if d else "open",
                              d["note"] if d else None))
     # decisions about words that were never flagged are applied, but worth knowing
     return len(used), len(decided) - len(used)
+
+
+FIELD_ORDER = ("date_text", "regest_hr", "text", "source_note", "footnotes")
+
+
+def rearrange(d, moves, texts, where):
+    """Put passages the splitter filed wrongly where they belong (data/manual/field_moves.csv),
+    and replace fields transcribed from the page (field_text.csv).
+    `where` records, for flags: (id, field, word position) -> new (field, position) or None."""
+    if not moves and not texts:
+        return
+    words = {f: [((f, i), w) for i, w in enumerate(d[f].split())] for f in FIELD_ORDER}
+    before, after = {f: [] for f in FIELD_ORDER}, {f: [] for f in FIELD_ORDER}
+    for source in dict.fromkeys(r["from"] for r in moves):
+        present, cuts, at = words[source], [], 0
+        for r in (r for r in moves if r["from"] == source):
+            sought = r["start"].split()
+            at = next((i for i in range(at, len(present))
+                       if all(i + k < len(present) and (present[i + k][1].startswith(s) if k == len(sought) - 1
+                                                        else present[i + k][1] == s)
+                              for k, s in enumerate(sought))), None)
+            if at is None:
+                raise SystemExit(f"field_moves.csv: {d['id']} {source}: {r['start']!r} not found")
+            cuts.append((at, r))
+            at += 1
+        words[source] = present[:cuts[0][0]]
+        for (start, r), end in zip(cuts, [c[0] for c in cuts[1:]] + [len(present)]):
+            piece, to = present[start:end], r["to"]
+            if to == source:
+                if r["at"] == "join":       # a word split by a page break, with notes in between
+                    (origin, left), (gone, right) = words[source][-1], piece[0]
+                    words[source][-1] = (origin, left.rstrip("-1¹*") + right.lstrip("-"))
+                    where[(d["id"], *gone)] = None
+                    piece = piece[1:]
+                words[source] += piece
+            elif to == "drop":
+                where.update({(d["id"], *origin): None for origin, _ in piece})
+            else:                   # a passage moved forward goes to the start, moved back to the end
+                forward = FIELD_ORDER.index(source) < FIELD_ORDER.index(to)
+                (before if forward or r["at"] == "start" else after)[to].extend(piece)
+    for f in FIELD_ORDER:
+        words[f] = before[f] + words[f] + after[f]
+        for i, (origin, _) in enumerate(words[f]):
+            if origin != (f, i):
+                where[(d["id"], *origin)] = (f, i)
+        d[f] = " ".join(w for _, w in words[f])
+    for r in texts:                 # read on the page: the old word flags no longer apply
+        old = {(d["id"], *origin): None for origin, _ in words[r["field"]]}
+        where.update(old)
+        d[r["field"]] = r["body"]
+
+
+def table(name):
+    path = ROOT / "data" / "manual" / name
+    if not path.exists():
+        return []
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def issue_place(date_text):
+    """The place after the date, allowing for brackets and a misread "U"."""
+    found = re.search(r"[.,]\)?\s*\(?\s*(?:U|Ü|ü|II|TJ|tt)\s+\(?([^.()]+?)\)?\s*[.)]*\s*$", date_text)
+    return f"U {found.group(1).strip(' ;,/*')}" if found else None
 
 
 def correct(text, changes):
@@ -62,7 +141,7 @@ def correct(text, changes):
         if position * 2 >= len(parts) or parts[position * 2] != old:
             raise SystemExit(f"correction no longer fits: {old!r} -> {new!r}; rerun ocr_correct.py")
         parts[position * 2] = new
-    return "".join(parts)
+    return re.sub(r"  +", " ", "".join(parts)).strip()      # a word joined to its neighbour leaves a gap
 
 
 def main():
@@ -75,13 +154,23 @@ def main():
     place_of = {}
     with (ROOT / "data" / "manual" / "issue_places.csv").open(encoding="utf-8", newline="") as f:
         for row in csv.DictReader(f):
-            con.execute("INSERT INTO place VALUES (?,?,?,?,'unreviewed','entered by assistant')",
-                        (row["place_id"], row["name"], row["lat"], row["lon"]))
+            con.execute("INSERT INTO place VALUES (?,?,?,?,'unreviewed','entered by assistant','point',?)",
+                        (row["place_id"], row["name"], row["lat"], row["lon"], row["name_hr"]))
             for form in row["printed_forms"].split("|"):
                 place_of[form] = row["place_id"]
 
+    for r in table("places.csv"):
+        con.execute("INSERT INTO place VALUES (?,?,?,?,'unreviewed',?,?,?)",
+                    (r["place_id"], r["name"], r["lat"], r["lon"], r["coord_source"], r["precision"], r["name_hr"]))
+
     fixes, applied = corrections(), 0
+    dates = {r["id"]: r for r in table("document_overrides.csv")}
+    human = {(r["id"], r["kind"]): r["value"] for r in table("classification_overrides.csv")}
     decided = decisions()
+    moves, texts, where = {}, {}, {}
+    for name, found in (("field_moves.csv", moves), ("field_text.csv", texts)):
+        for r in table(name):
+            found.setdefault(r["id"], []).append(r)
     for path in sorted((ROOT / "data" / "documents").glob("*.jsonl")):
         for line in path.open(encoding="utf-8"):
             d = json.loads(line)
@@ -94,7 +183,14 @@ def main():
                 if changes:
                     d[field] = correct(d[field], changes)
                     applied += len(changes)
+            rearrange(d, moves.get(d["id"], []), texts.get(d["id"], []), where)
+            checked = dates.get(d["id"])
+            if checked:
+                d["date_text"] = checked["date_text"]
+                for part in ("year", "month", "day"):
+                    d[part] = int(checked[part]) if checked[part] else None
             # only a single, plain "U <place>" is linked; lists and doubts stay unlinked
+            d["place_as_printed"] = issue_place(d["date_text"]) or d["place_as_printed"]
             printed = (d["place_as_printed"] or "").strip(" ;,/")
             place_id = place_of.get(printed[2:]) if printed.startswith("U ") else None
             dl = DL_NUMBER.search(d["source_note"])
@@ -105,20 +201,78 @@ def main():
                  d["place_as_printed"], place_id,
                  dl.group(1).replace(".", "") if dl else None,
                  d["source_note"], d["footnotes"], " ".join(d["flags"])))
+            for kind, value in classify(d["regest_hr"], d["source_note"]):
+                chosen = human.get((d["id"], kind))
+                con.execute("INSERT INTO classification VALUES (?,?,?,?,?)",
+                            (d["id"], kind, chosen or value,
+                             "human" if chosen else "rule", "confirmed" if chosen else "open"))
             for kind, key in (("original", "text"), ("regest_hr", "regest_hr")):
                 if d[key]:
                     # the printed Croatian summary is the editor's, read by OCR
                     con.execute("INSERT INTO text VALUES (?,?,?,'ocr',0)", (d["id"], kind, d[key]))
-    matched, unmatched = load_flags(con, decided)
+    for r in table("place_mentions.csv"):
+        con.execute("INSERT INTO place_mention VALUES (?,?,?,?,?,?)",
+                    (r["document_id"], r["as_printed"], r["role"], r["place_id"] or None,
+                     r["certainty"], r["note"] or None))
+    for r in table("charter_images.csv"):
+        con.execute("INSERT INTO charter_image VALUES (?,?,?,?,?,?,?)",
+                    (r["document_id"], r["dl_number"], r["url"], r["record_date"], r["form"] or None,
+                     r["match"], r["note"] or None))
+    for r in table("literature.csv"):
+        con.execute("INSERT INTO literature VALUES (?,?,?)", (r["key"], r["citation"], r["url"] or None))
+    for r in table("charter_literature.csv"):
+        con.execute("INSERT INTO charter_literature VALUES (?,?,?,?,?)",
+                    (r["document_id"], r["key"], r["pages"] or None, r["used_en"], r["used_hr"]))
+    for r in table("walk_points.csv"):
+        con.execute("INSERT INTO walk_point VALUES (?,?,?,?,?,?,?,?,?)",
+                    (r["document_id"], r["steps"] or None, r["name_en"], r["name_hr"], float(r["lat"]),
+                     float(r["lon"]), r["certainty"], r["note_en"], r["note_hr"]))
+    for r in table("boundary_walks.csv"):
+        con.execute("INSERT INTO boundary_step VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                    (r["document_id"], r["step"], r["latin"], r["landmark_latin"], r["landmark_en"],
+                     r["heading"] or None, r["stated"] or None, r["length"] or None, r["note"] or None,
+                     r["landmark_hr"], r["note_hr"] or None))
+    checked_dates = set()
+    for r in table("date_checks.csv"):
+        con.execute("INSERT INTO date_check VALUES (?,?,?,?)",
+                    (r["id"], r["status"], r["note_en"], r["note_hr"] or None))
+        checked_dates.add(r["id"])
+        if r["status"] == "doubtful":
+            con.execute("INSERT INTO text_flag (document_id, field, reason, level, status, note) "
+                        "VALUES (?,'document','date_doubtful','high','open',?)", (r["id"], r["note_en"]))
+    # differences found by check_dates.py (on the previous build) that nobody has looked at yet
+    for path in sorted((ROOT / "data" / "review").glob("dates_*.csv")):
+        with path.open(encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                if r["verdict"] == "differs" and r["id"] not in checked_dates:
+                    con.execute("INSERT INTO text_flag (document_id, field, reason, level, status, note) "
+                                "VALUES (?,'document','date_differs_from_text','high','open',?)",
+                                (r["id"], r["from_text"]))
+    moved = {at: [(position, len(new.split()) - 1) for position, (_, new) in changes.items()]
+             for at, changes in fixes.items()}
+    matched, unmatched = load_flags(con, decided, moved, where)
+    for path in sorted((ROOT / "data" / "manual").glob("summaries_en_*.csv")):
+        for r in table(path.name):
+            con.execute("INSERT INTO text VALUES (?,'translation_en',?,'machine',0)",
+                        (r["document_id"], r["translation_en"]))
+            if r["doubt"]:
+                con.execute("INSERT INTO text_flag (document_id, field, reason, level, status, note) "
+                            "VALUES (?,'translation_en','translation_doubt','low','open',?)",
+                            (r["document_id"], r["doubt"]))
     print(f"review decisions: {matched} matched a flag, {unmatched} did not")
     con.execute("INSERT INTO text_search SELECT document_id, kind, body FROM text")
+    loaded = engel.load(con)
     con.commit()
+    if loaded:
+        print(f"Engel (local only): {loaded[0]} Slavonian settlements, {loaded[1]} with coordinates")
     print("OCR corrections applied:", applied)
     for label, sql in (
             ("documents", "SELECT count(*) FROM document"),
             ("texts", "SELECT count(*) FROM text"),
             ("with linked place of issue", "SELECT count(issue_place_id) FROM document"),
             ("with printed place of issue", "SELECT count(issue_place_printed) FROM document"),
+            ("place mentions", "SELECT count(*) FROM place_mention"),
+            ("place mentions located", "SELECT count(place_id) FROM place_mention"),
             ("with DL number", "SELECT count(dl_number) FROM document"),
             ("open flags, high", "SELECT count(*) FROM text_flag WHERE status='open' AND level='high'"),
             ("open flags, low", "SELECT count(*) FROM text_flag WHERE status='open' AND level='low'"),

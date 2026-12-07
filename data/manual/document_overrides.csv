@@ -1,0 +1,20 @@
+id,year,month,day,date_text,note
+cdc-08-0004,1301,2,2,"1301, 2. februara. U Skradinu.",checked on scan
+cdc-08-0080,1304,6,2,"1304, 2. juna. (U Napulju).",checked on scan; summary and text of this notice are missing
+cdc-08-0272,1313,4,4,"1313, 4. aprila. U Zagrebu.",checked on scan; OCR had 1318
+cdc-08-0274,1313,4,30,"13[13], 30. aprila. U Zadru.",checked on scan; year supplied by the editor with a doubt
+cdc-08-0292,1314,2,15,"1314, 15. februara.",checked on scan; OCR had 1814
+cdc-08-0366,1317,2,16,"1317, 16. februara. U Krku.",checked on scan; the Summarium has 1316
+cdc-08-0469,1320,10,,"1320, prije 27. oktobra.",checked on scan; before 27 October
+cdc-08-0073,1304,2,13,"1304, 13. februara. U Zadru.",checked on scan; OCR split gave no day
+cdc-08-0142,1308,4,1,"1308, 1. aprila. U Poitiersu.",checked on scan; OCR split gave no day
+cdc-08-0179,1308,8,12,"1308, 12. augusta — 1309, 6. februara. U Zadru, Senju i Budimu.",checked on scan; a range: the starting date is used (day and month had been taken from the end date)
+cdc-08-0197,1308,11,4,"1308, 4. novembra — 1309, 20. aprila. U Budimu.",checked on scan; a range: the starting date is used (day and month had been taken from the end date)
+cdc-08-0242,1311,8,13,"1311, 13. augusta. — 1316, 4. juna. U Požunu.",checked on scan; a range: the starting date is used (day and month had been taken from the end date)
+cdc-08-0268,1312,12,15,"1312, 15. decembra — 1315, 14. jula. U Dubrovniku.",checked on scan; a range: the starting date is used (day and month had been taken from the end date)
+cdc-08-0121,1307,4,22,"1307, 23. aprila. U Faventii.","edition date wrong, see date_checks.csv"
+cdc-08-0155,1309,6,4,"1308, 4. juna. U Tetenu.","edition date wrong, see date_checks.csv"
+cdc-08-0163,1309,6,24,"1308, 24. juna. U Budimu.","edition date wrong, see date_checks.csv"
+cdc-08-0374,1318,8,20,"1317, 20. augusta. U Avignonu.","edition date wrong, see date_checks.csv"
+cdc-08-0411,1319,7,18,"1318, 18. jula. U Avignonu.","edition date wrong, see date_checks.csv"
+cdc-08-0418,1317,11,19,"1318, 19. novembra. U Avignonu.","edition date wrong, see date_checks.csv"

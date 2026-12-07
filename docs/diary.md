@@ -83,3 +83,196 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - Place-of-issue coordinates are marked `unreviewed` in `place`, not in `text_flag`.
 - A review screen showing the scan next to each flag would make this practical.
 
+## 2026-12-07 (later) - Maps, charts and charter pages
+
+**Done**
+- Built the local site on the populus map approach (SVG, no map library), with a core and a
+  Europe view, year slider, filters, charts, search with CSV export and a page per charter.
+- Checked 7 doubtful dates on the scans (no. 272 is 1313, not 1318). 375 of 474 charters mapped.
+- Used Engel: map layer and notes on places of issue. Coordinates borrowed from populus by
+  modern name (434 by name, 199 "near").
+- Checked in Chrome: both views, slider, filters, charter pages 10, 18, 475, dark and light,
+  420 px width. Tile totals match database queries. The public build holds no Engel data.
+
+**Decided**
+- Translations on hold. Other visualisation ideas are kept in `roadmap.md`.
+- Engel is used locally; publishing it still needs BTK permission.
+
+**Open**
+- Issuer is unclassified for 219 charters and action for 242; none of the categories is reviewed.
+- Place coordinates are unreviewed; 99 charters have no mapped place.
+- Engel layer covers mainly the Križevci and Zagreb area (where populus has coordinates).
+- No. 80 has no summary or text (lost in splitting). No. 152 is still missing.
+- Compared no. 475 with the scan: the highlights caught real misreadings ("2d." for 24, "617" for
+  647), but words split in two ("fer e" for fere, "ali qua" for aliqua) are not marked. The OCR
+  flagging needs a check for split words.
+- Not published, not committed.
+
+## 2026-12-07 - Volume gaps logged
+
+**Done**
+- Logged nos. 80 and 152 under "Known gaps to fix" in `review.md`.
+
+**Decided**
+- To be fixed later.
+
+**Open**
+- Vol. VIII: no. 80 has no summary or text; no. 152 is missing.
+
+## 2026-12-07 - Engel taken off the website
+
+**Done**
+- Removed the Engel map layer, the Engel notes on places of issue, the local-build warning and
+  the `--public` flag. `pipeline/engel.py` still loads the data into the local database.
+
+**Decided**
+- Engel will be used, but not for these visualisations.
+
+**Open**
+- What Engel will be used for.
+
+## 2026-12-07 - Places mentioned, comparison maps, boundary walk
+
+**Done**
+- Read all 474 summaries and listed 249 place mentions in 172 charters; 134 are placed.
+- Map switch (written at / property / origin), Compare page (by period or issuer), walk
+  diagram for no. 10, places named on charter pages.
+- Checked three misread names on the scans.
+
+**Decided**
+- Mentions have two roles, property and origin. Titles, towns acting as parties, travel
+  destinations and indulgences are not counted.
+
+**Open**
+- 115 mentions are not identified; no position or identification is reviewed.
+- Only the summaries are used, not the Latin texts.
+- Walks exist for one charter only.
+
+## 2026-12-07 - Croatian and English, theme choice
+
+**Done**
+- Header switches for theme and language, remembered in the browser; `?lang=` overrides.
+- Translated the interface, categories, place names and boundary walk into both languages.
+- Machine-translated 467 editor's summaries into English; 39 carry a doubt.
+- Checked unclear summaries on the scans; sampled 30 translations.
+
+**Decided**
+- Summaries are translated; Latin texts, date lines, source notes and names as printed are not.
+
+**Open**
+- No translation or Croatian interface text has been reviewed by a person.
+- Seven charters have no summary; some summaries break off (see `review.md`).
+- Translation of the Latin texts is still on hold.
+
+## 2026-12-07 - Five more boundary walks
+
+**Done**
+- Walks for nos. 106, 135, 210, 267, 327, in both languages; six charters have one now.
+
+**Decided**
+- Charters whose description returns to its starting mark were chosen.
+
+**Open**
+- All headings not stated in the Latin, the line lengths and the tree readings are unreviewed.
+- No. 314 describes two separate boundaries; the diagram cannot show that yet.
+- No. 210 has a footnote inside its Latin text.
+
+## 2026-12-07 - First push, tabs on the charter page
+
+**Done**
+- Committed and pushed the website to branch `vol08-website` (the GitHub repository is public).
+- Charter page now has tabs; the boundary walk tab shows the boundary Latin under the diagram.
+
+**Decided**
+- The side column is gone: map and places are in Places, the facts and editions in Details.
+
+**Open**
+- The tab change is not committed. No pull request or merge into `main` yet.
+
+## 2026-12-07 - Literature for the boundary walks, no. 267 on the map
+
+**Done**
+- Saved ten articles and Bartal's glossary to `sources/secondary/boundaries/` (local only).
+- Checked walk words in Kostrenčić's Lexicon and Pisk; corrected no. 135 and no. 10.
+- No. 267: Čanjevo, Paka and a possible Lupoglau shown on today's streams and roads.
+
+**Decided**
+- Everything taken from literature is cited on the page; our own inferences are labelled as ours.
+- No boundary line is drawn on the real map, only marks that can be placed.
+
+**Open**
+- Vopoglav = Lupoglau needs a check by someone who knows the ground.
+- Not committed.
+- Later: the user supplied Dobronić 1952; filed with the literature. Nothing in it changes the six walks.
+
+## 2026-12-07 - Boundary walks stay schematic
+
+**Decided**
+- No modern maps for boundary walks. All border data is saved for later processing.
+
+**Done**
+- Removed the no. 267 map, its fetch script and map files; kept the located points and literature.
+
+## 2026-12-07 - Charter text checked against the page images
+
+**Done**
+- Cut doubtful words out of the scan (`pipeline/scan_check.py`) and read them: charter texts,
+  Croatian summaries, date lines and source notes. About 5,000 words checked, about 3,000 corrected.
+- Corrected summaries changed some names (e.g. nos. 103, 135, 221, 255, 257); the English summaries
+  were revised to match, and quotations for places and boundary walks updated.
+- `ocr_check.py`: 6.0% of 182,482 words disputed between the two raw readings (a measure of the
+  scan, unchanged by corrections). `validate.py`: all quotations and English summaries match.
+
+**Decided**
+- The edition's own spelling stays (ç, "(!)", printed oddities). Footnote marks are kept as superscripts.
+
+**Open**
+- The readings are the assistant's, from images; nobody has proofread them.
+- Not checked: high-level flags on common words, low-level flags, the nine Cyrillic charters.
+- A few words could not be read or located and stay flagged.
+- Not committed.
+
+## 2026-12-07 - Common words checked, six dates fixed
+
+**Done**
+- Read the remaining strong flags on common words outside the Cyrillic charters: 1,862 words,
+  533 changed, 9 unreadable. Typical: decern/decem, Nicoiao/Nicolao, hie/hic, and italic digits
+  in source notes (archive and page numbers).
+- Fixed the dates of nos. 73, 142, 179, 197, 242 and 268, found by comparing each date line with
+  the stored year, month and day; all six lines were checked on the scan.
+- `ocr_check.py`: 6.0% of 182,482 words disputed (raw readings, unchanged). `validate.py`: all
+  quotations and English summaries match. Website rebuilt.
+
+**Decided**
+- A date range is stored by its starting date.
+
+**Open**
+- Strong flags left: 1,665 = 1,577 in the nine Cyrillic charters and 105 others, mostly problems
+  of the whole document (no source note found, year differs from the Summarium, no. 152 missing).
+- Low-level flags (about 4,500) not checked. Readings not proofread by a person.
+- Not committed.
+
+## 2026-12-07 - Whole-document problems, dates, Hungaricana
+
+**Done**
+- Fixed the problems of whole documents: no. 152 recovered, text of nos. 80 and 470 restored from the
+  scan, source notes and footnotes moved to their fields, cut notices rejoined.
+- Checked dates against the Latin dating clauses: 203 agree in year and day, 147 in year or day only,
+  115 could not be read by rule. All 10 differences were looked at. Six edition dates corrected:
+  121 (22 April), 155 and 163 (1309), 374 (1318), 411 (1319), 418 (1317).
+- Hungaricana: records looked up by DL number; 51 charters linked (37 the charter itself, 17 a later
+  document carrying the text, 10 probable; some have more than one kind).
+- Where Hungaricana's catalogue date differs (nos. 33, 232, 357, 375), the dating clause supports
+  the edition.
+
+**Decided**
+- The edition's date line stays as printed; the corrected date is used for sorting, maps and charts.
+- Cyrillic charters are left for later; they stay flagged (nos. 18, 22, 66, 78, 79, 90, 284, 439, 469).
+- Hungaricana refused a scripted lookup (403). The script was removed; no workaround.
+
+**Open**
+- Dates marked doubtful: nos. 18, 193, 211, 426, 446. The 115 unread dates are unchecked.
+- Hungaricana search for charters without a DL number is not done (needs lookups by hand).
+- No text has yet been compared with the charter images themselves.
+- Footnotes inside texts were found by phrase search; others may remain.
+- Corrections and readings not reviewed by a person.

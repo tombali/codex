@@ -24,7 +24,7 @@ MONTHS = {
     "decemb": 12, "prosin": 12,
 }
 HEADING = re.compile(
-    r"^\W*1[23]\d\d[,.] ?\d{1,2}\. ?(?:januara|februara|marta|aprila|maja|juna|jula|"
+    r"^\W*1[23]\d\d[,.] ?\(?\d{1,2}\. ?(?:januara|februara|marta|aprila|maja|juna|jula|"
     r"augusta|septembra|oktobra|novembra|decembra)")
 
 

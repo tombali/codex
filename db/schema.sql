@@ -12,11 +12,13 @@ CREATE TABLE volume (
 
 CREATE TABLE place (
     place_id    TEXT PRIMARY KEY,          -- persistent, never renumbered
-    name        TEXT NOT NULL,
+    name        TEXT NOT NULL,             -- English
     lat         REAL,
     lon         REAL,
     certainty   TEXT NOT NULL,             -- reviewed | unreviewed | unlocated
-    coord_source TEXT
+    coord_source TEXT,
+    precision   TEXT NOT NULL DEFAULT 'point' CHECK (precision IN ('point', 'area')),
+    name_hr     TEXT NOT NULL
 );
 
 CREATE TABLE document (
@@ -76,3 +78,99 @@ SELECT d.document_id,
 FROM document d LEFT JOIN text_flag f USING (document_id)
 GROUP BY d.document_id;
 
+-- Rule-based guesses until a person confirms them (pipeline/classify.py).
+CREATE TABLE classification (
+    document_id TEXT NOT NULL REFERENCES document,
+    kind        TEXT NOT NULL,   -- issuer | action | tradition | archive | edition
+    value       TEXT NOT NULL,
+    method      TEXT NOT NULL CHECK (method IN ('rule', 'human')),
+    status      TEXT NOT NULL CHECK (status IN ('open', 'confirmed'))
+);
+
+-- LOCAL ONLY: Engel2021, not for publication without BTK permission.
+CREATE TABLE engel_settlement (
+    engel_id    INTEGER PRIMARY KEY,
+    kod         TEXT,
+    medieval_name TEXT,
+    modern_name TEXT,
+    county      TEXT,
+    kind        TEXT,
+    parish      TEXT,
+    owner_1498  TEXT,
+    lat         REAL,
+    lon         REAL,
+    precision   TEXT             -- name | near, NULL if unlocated
+);
+
+-- Places named in the editor's summaries, listed by hand (data/manual/place_mentions.csv).
+CREATE TABLE place_mention (
+    document_id TEXT NOT NULL REFERENCES document,
+    as_printed  TEXT NOT NULL,
+    role        TEXT NOT NULL CHECK (role IN ('property', 'origin')),
+    place_id    TEXT REFERENCES place,     -- NULL: not identified
+    certainty   TEXT NOT NULL CHECK (certainty IN ('unreviewed', 'doubtful', 'confirmed')),
+    note        TEXT
+);
+
+-- Secondary literature, and what each charter page took from it.
+CREATE TABLE literature (
+    key         TEXT PRIMARY KEY,
+    citation    TEXT NOT NULL,
+    url         TEXT
+);
+CREATE TABLE charter_literature (
+    document_id TEXT NOT NULL REFERENCES document,
+    key         TEXT NOT NULL REFERENCES literature,
+    pages       TEXT,
+    used_en     TEXT NOT NULL,
+    used_hr     TEXT NOT NULL
+);
+
+-- Located boundary marks, kept for later processing. The website does not show them.
+CREATE TABLE walk_point (
+    document_id TEXT NOT NULL REFERENCES document,
+    steps       TEXT,                      -- walk steps it stands for; NULL: orientation
+    name_en     TEXT NOT NULL,
+    name_hr     TEXT NOT NULL,
+    lat         REAL NOT NULL,
+    lon         REAL NOT NULL,
+    certainty   TEXT NOT NULL CHECK (certainty IN ('identified', 'probable', 'doubtful', 'context')),
+    note_en     TEXT NOT NULL,
+    note_hr     TEXT NOT NULL
+);
+
+-- Perambulations. heading and length only steer the schematic drawing.
+CREATE TABLE boundary_step (
+    document_id TEXT NOT NULL REFERENCES document,
+    step        INTEGER NOT NULL,
+    latin       TEXT NOT NULL,
+    landmark_latin TEXT NOT NULL,
+    landmark_en TEXT NOT NULL,             -- machine, unreviewed
+    heading     TEXT,
+    stated      TEXT,                      -- yes: the text gives this direction
+    length      REAL,
+    note        TEXT,
+    landmark_hr TEXT NOT NULL,             -- machine, unreviewed
+    note_hr     TEXT,
+    PRIMARY KEY (document_id, step)
+);
+
+-- dates checked against the charter or outside sources (data/manual/date_checks.csv)
+CREATE TABLE date_check (
+    document_id TEXT PRIMARY KEY REFERENCES document,
+    status      TEXT NOT NULL CHECK (status IN ('corrected','doubtful','confirmed')),
+    note_en     TEXT NOT NULL,
+    note_hr     TEXT
+);
+
+-- links to images on Hungaricana; links only, the images may not be republished
+CREATE TABLE charter_image (
+    document_id TEXT NOT NULL REFERENCES document,
+    dl_number   TEXT NOT NULL,           -- the archive's number
+    url         TEXT NOT NULL,
+    record_date TEXT,
+    form        TEXT,                    -- Eredeti = original, Átírás = transcript
+    match       TEXT NOT NULL CHECK (match IN ('charter','source','probable','checked')),
+    note        TEXT,
+    PRIMARY KEY (document_id, url)
+);

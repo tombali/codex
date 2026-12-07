@@ -3,6 +3,49 @@
 Newest first.
 
 ## 2026-12-07
+- Dates checked against the charters' own dating clauses (new `pipeline/check_dates.py`). Six dates
+  printed wrongly in the edition are corrected (nos. 121, 155, 163, 374, 411, 418); five are marked
+  doubtful. New `data/manual/date_checks.csv`, table `date_check`; shown on the charter page.
+- Links to Hungaricana images for 51 charters (new `data/manual/charter_images.csv`, table
+  `charter_image`), shown on the charter page. Links only.
+- No. 152 recovered (the splitter missed a bracketed date line); 475 charters.
+- Footnotes, sheet marks, source notes and summaries filed in the wrong field are moved
+  (`field_moves.csv`); lost passages of nos. 80, 452, 469, 470 transcribed (`field_text.csv`).
+  Every charter now has a source note. English summaries now cover all 475.
+- `validate.py` reads the edition's Summarium only in sequence. `DL` numbers parsed more widely (50).
+- `CLAUDE.md`: rules on Hungaricana and on dates, and the problems to check in each new volume.
+- Second pass over the page images: the strong doubts on common words (1,862 words, 533 changed).
+  Strong flags fell from 3,518 to 1,665, nearly all in the Cyrillic charters.
+- Place name in nos. 273, 367, 393, 462 is printed "Rači" (was read "Raci"); English "Rača".
+- Dates fixed (`document_overrides.csv`): nos. 73 and 142 had no day; nos. 179, 197, 242, 268
+  (date ranges) mixed the first year with the last day and month.
+- Doubtful and broken-looking words of Vol. VIII read against the page images: about 5,000 checked,
+  about 3,000 differ from the raw OCR (`ocr_corrections_vol08.csv`, rule `checked_on_scan`).
+- New `pipeline/scan_check.py` (word cut-outs from the scan, and recording of readings).
+- `02_build_db.py` keeps flag positions right when a correction splits or joins words.
+- English summaries, place quotations and boundary-walk quotations updated to the corrected text.
+- Boundary walks: readings revised from the literature (no. 135 *ilex* = Turkey oak, no. 10 *iula* = walnut).
+- Literature cited on charter pages (`literature.csv`, `charter_literature.csv`).
+- Tried no. 267 on a modern map, then removed it: walks stay as schemas. Points kept in `walk_points.csv`.
+- Charter page split into tabs: Charter, Boundary walk (where there is one), Places, Details. Full page width.
+- Added boundary walks for nos. 106, 135, 210, 267 and 327 (diagonal legs now supported).
+- Website in Croatian and English (`web/js/i18n.js`) with a theme choice (auto, light, dark).
+- Added 467 machine English summaries (`data/manual/summaries_en_vol08.csv`), Croatian place and
+  landmark names; schema: `place.name_hr`, `boundary_step.landmark_hr`, `note_hr`.
+- Fixed seven summary misreadings after checking the scans (nos. 2, 28, 98, 130, 264, 463, 475).
+- Script and style links carry a version tag, so browsers load rebuilt files.
+- Added places mentioned in the summaries (`data/manual/place_mentions.csv`, `places.csv`), a
+  "Places" switch on the map, a Compare page and a boundary walk diagram for no. 10.
+- Schema: `place_mention`, `boundary_step`, `place.precision`. `validate.py` checks quotations.
+- Fixed three place names in summaries after checking the scans (nos. 106, 287, 364).
+- Removed Engel data from the website (map layer, place notes, `--public` flag); it stays in the database.
+- Added the website (`web/`): map, charts, charter search and charter pages, built into `web/site/`.
+- Added base map scripts (Natural Earth, AWS Terrain Tiles), `web/geo.json`, `web/img/`.
+- Added `pipeline/classify.py` (issuer, action, original/copy, archive, editions; all unreviewed).
+- Added `pipeline/engel.py`: 4,431 Slavonian Engel settlements, 633 placed (local only).
+- Added `data/manual/document_overrides.csv` (7 dates checked on the scans) and 22 more places.
+- Schema: `classification` and `engel_settlement` tables.
+- Added `docs/roadmap.md`.
 - Added `pipeline/flag_uncertain.py`, `data/review/uncertain_vol08.csv` and `docs/review.md`.
 - Schema: `text_flag` table and `v_document_quality` view.
 - Added `data/manual/review_decisions.csv` for confirmed, fixed or unreadable items.

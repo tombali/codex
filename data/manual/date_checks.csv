@@ -1,0 +1,23 @@
+id,status,note_en,note_hr
+cdc-08-0121,corrected,"The edition prints 23 April, but the letter is dated X. kalendas maii, which is 22 April","U izdanju stoji 23. travnja, no pismo je datirano X. kalendas maii, što je 22. travnja"
+cdc-08-0155,corrected,"The edition prints 1308. Its own note to no. 208, the same oath, says this was a mistake: it belongs to 1309","U izdanju stoji 1308. Samo izdanje u bilješci uz br. 208, istu prisegu, kaže da je to pomutnja: isprava je iz 1309."
+cdc-08-0163,corrected,"The edition prints 1308. The letter is dated in the fourth year of Clement V (1309) and is the same letter as no. 209, which the edition puts in 1309 (project conclusion)","U izdanju stoji 1308. Pismo je datirano četvrtom godinom pontifikata Klementa V. (1309.) i isto je kao br. 209, koje izdanje stavlja u 1309. (zaključak projekta)"
+cdc-08-0374,corrected,"The edition prints 1317. The text is an excerpt of the letter printed as no. 412, dated in the second year of John XXII (1318); the edition’s summary also does not fit the text (project conclusion)","U izdanju stoji 1317. Tekst je izvadak pisma tiskanog kao br. 412, datiranog drugom godinom pontifikata Ivana XXII. (1318.); ni regest izdanja ne odgovara tekstu (zaključak projekta)"
+cdc-08-0411,corrected,"The edition prints 1318. The letter is dated in the third year of John XXII, and the register cited is that of year III: July 1319 (project conclusion)","U izdanju stoji 1318. Pismo je datirano trećom godinom pontifikata Ivana XXII., a navedeni je registar III. godine: srpanj 1319. (zaključak projekta)"
+cdc-08-0418,corrected,"The edition prints 1318. The letter is dated in the second year of John XXII, and the register cited is that of year II: November 1317 (project conclusion)","U izdanju stoji 1318. Pismo je datirano drugom godinom pontifikata Ivana XXII., a navedeni je registar II. godine: studeni 1317. (zaključak projekta)"
+cdc-08-0018,doubtful,The year was assigned by the editor from a related council record,Godinu je odredio urednik prema srodnom zapisu vijeća
+cdc-08-0193,doubtful,"The charter gives the year 1308 but also the fourth year of Clement V, which fits September 1309","Isprava navodi godinu 1308., ali i četvrtu godinu pontifikata Klementa V., što odgovara rujnu 1309."
+cdc-08-0211,doubtful,The year was assigned by the editor from the order of related charters,Godinu je odredio urednik prema redoslijedu srodnih isprava
+cdc-08-0426,doubtful,"The editor doubts the date: the letter is dated at Rome, while the pope lived in Avignon","Urednik sumnja u datum: pismo je datirano u Rimu, a papa je boravio u Avignonu"
+cdc-08-0446,doubtful,The day of this entry could not be confirmed from its text,Dan ovoga upisa ne može se potvrditi iz teksta
+cdc-08-0048,confirmed,Own date III. kalendas augusti; the other date is the inserted bull,
+cdc-08-0057,confirmed,First letter V. idus decembris; the other date belongs to a following letter,
+cdc-08-0086,confirmed,1304 is the grant itself; the other years are later transcripts,
+cdc-08-0087,confirmed,Will of 10 January 1305; the other date is the copy of 1371,
+cdc-08-0346,confirmed,Council of 23 March; the other date is the inserted letter,
+cdc-08-0355,confirmed,kalendas octobris XII. = 20 September,
+cdc-08-0370,confirmed,V. nonas iulii = 3 July (misplaced comma),
+cdc-08-0033,confirmed,Hungaricana has 16 November; the clause (Saturday before St Martin) gives 10 November,
+cdc-08-0232,confirmed,Hungaricana has 11 May; the clause (Monday after St John at the Latin Gate) gives 10 May,
+cdc-08-0357,confirmed,Hungaricana has 19 October; the clause (Friday after St Luke) gives 22 October,
+cdc-08-0375,confirmed,Hungaricana has 13 September; the clause (Saturday after the Nativity of the Virgin) gives 10 September,
