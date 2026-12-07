@@ -3,7 +3,7 @@
   const id = new URLSearchParams(location.search).get("id");
   const at = Math.max(0, DOCS.findIndex(d => d.id === id));
   const d = DOCS[at], v = volumeOf(d.vol)[d.id], volume = INDEX.volumes[d.vol];
-  document.title = `${t("number_short")} ${d.n}, ${dateLabel(d)} - Codex diplomaticus`;
+  document.title = `${t("number_short")} ${numberOf(d)}, ${dateLabel(d)} - Codex diplomaticus`;
   [["prev", DOCS[at - 1]], ["next", DOCS[at + 1]]].forEach(([button, other]) => {
     if (other) $(button).href = charterLink(other); else $(button).hidden = true;
   });
@@ -22,7 +22,7 @@
   const DOUBTS = [
     [/^parser:no_text/, "d_no_text"], [/^parser:no_regest/, "d_no_regest"], [/^parser:no_source_note/, "d_no_source"],
     [/^parser:no_date_line/, "d_no_date"], [/^cyrillic/, "d_cyrillic"], [/^year_differs_from_summarium:(\d+)/, "d_year"],
-    [/^date_doubtful/, "d_date_doubt"], [/^date_differs/, "d_date_differs"], [/^possible_second/, "d_second"], [/^number_(\d+)_missing/, "d_missing"],
+    [/^date_doubtful/, "d_date_doubt"], [/^date_differs/, "d_date_differs"], [/^possible_second/, "d_second"], [/^scan_page_cut_off/, "d_cut"], [/^number_(\d+)_missing/, "d_missing"],
   ];
   const doubt = r => {
     const hit = DOUBTS.find(x => x[0].test(r));
@@ -36,7 +36,7 @@
   const p = d.place && INDEX.places[d.place];
   const rule = key => `${t(key)} ${t("by_rule")}`;
   const facts = [
-    [t("cite"), t("citation", {n: d.n, p: d.page})],
+    [t("cite"), t("citation", {v: volumeNo(d), n: d.n, p: d.page})],
     [t("place_of_issue"), p ? pname(p) : `${d.printed || t("none_given")}. ${t("not_mapped")}`],
     [rule("f_issuer"), tv(d.issuer)], [rule("f_action"), tv(d.action)],
     [rule("f_tradition"), tv(d.tradition)], [rule("f_archive"), tv(d.archive)],
@@ -74,7 +74,7 @@
     + (v.foot ? `<h2>${t("footnotes")}</h2><p class="note">${esc(v.foot)}</p>` : "") + images + literature
     + `<p class="note"><a href="${esc(volume.url)}" target="_blank" rel="noopener">${t("scan")}</a>${t("scan_page", {n: d.pdf})}<br>${t("rights")}. &copy; Hrvatska akademija znanosti i umjetnosti, DiZbi.HAZU.</p>`]);
 
-  $("main").innerHTML = `<h2 style="font-size:20px">${t("col_no")} ${d.n} &middot; ${esc(dateLabel(d))} &middot; ${esc(placeName(d))}</h2>`
+  $("main").innerHTML = `<h2 style="font-size:20px">${t("col_no")} ${numberOf(d)} &middot; ${esc(dateLabel(d))} &middot; ${esc(placeName(d))}</h2>`
     + `<p class="note">${t("as_printed")} ${esc(d.date || t("not_recognised"))}</p>`
     + (v.dateCheck ? `<p class="local">${t("date_" + v.dateCheck[0])} ${esc(HR ? v.dateCheck[2] : v.dateCheck[1])}.</p>` : "")
     + (d.doubts.length ? `<p class="local">${t("open_doubts")} ${d.doubts.map(r => esc(doubt(r))).join("; ")}.</p>` : "")

@@ -276,3 +276,50 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - No text has yet been compared with the charter images themselves.
 - Footnotes inside texts were found by phrase search; others may remain.
 - Corrections and readings not reviewed by a person.
+
+## 2026-12-07 - Volume IX (1321-1332), year styles
+
+**Done**
+- Vol. IX split into 474 charters, none missing (four numbers the OCR lost were recovered).
+- OCR check: 182,740 words compared, 7,978 disputed (4.4%; Vol. VIII had 6.0%). Date lines 2.7%,
+  text 3.0%, summaries 19.8%, source notes 16.4%. No Cyrillic or Greek. 1,456 rule corrections.
+- Croatian summaries and date lines: doubtful words read on the scan (243 summary words and 16 date
+  words changed; 14 summary words still doubtful).
+- Source notes, footnotes and sheet marks left inside texts moved out. Page 350 of the scan is cut
+  off at the left (nos. 280, 281): flagged, summary of 281 supplied in brackets.
+- English machine summaries for all 474, unreviewed (`summaries_en_vol09.csv`).
+- Dates: 15 corrected, 10 doubtful. Vol. VIII: one more corrected (no. 361) and five more doubtful.
+- Date check extended: papal regnal years without "pontificatus", indictions.
+- Year styles added to CLAUDE.md from the user's links and Stipišić (1991), 185-198. The edition's
+  Zadar winter documents are consistently converted from the 25 March year.
+- Hungaricana: 61 Vol. IX charters linked (49 the charter itself, 8 probable, 4 a related document).
+  DL number of no. 31 was misread (2001 for 2061).
+- 18 new places of issue (positions unreviewed). Site rebuilt: 949 charters, 1300-1332.
+
+**Decided**
+- A date that depends on an unknown year style is marked doubtful, not changed. No. IX/133 was
+  changed (30 December 1322) because both the style given by Stipišić and the indiction agree.
+- Dates that fall outside a volume's years after correction (IX/454, 1332) are kept.
+
+**Open**
+- Doubtful words in the Latin texts and source notes of Vol. IX are not yet read on the scan
+  (about 2,300 and 1,500 candidates). They are flagged and highlighted.
+- DL numbers of IX/28 and IX/99 are as printed but the archive's records under them do not fit.
+- Hungaricana search for charters without a DL number is not done.
+- Find A. Matijević, "O nekim poveljama pogrešno datiranim u Smičiklasovu zborniku", Vjesnik Kr.
+  državnog arhiva 7 (1937), 11-26.
+- No place mentions or boundary walks yet for Vol. IX.
+
+## 2026-12-07 - Matijević's article; VIII/426
+
+**Done**
+- Read Matijević (1937): redates IV/198 and IV/259 and doubts V/640. Nothing on Vols. VIII or IX.
+- Applied the method (pope against place of issue) to the papal letters of VIII and IX that give a
+  place: VIII/426 fails. Redated to 29 March 1413, as Popić and Bećir (2023), 82, already do.
+
+**Decided**
+- The editor's summary ("John XXII") stays as printed; the date note says the pope is John XXIII.
+
+**Open**
+- Pages 21-26 of Matijević are missing from the copy.
+- The English summary of VIII/426 follows the editor ("John XXII"); recorded in its date note.

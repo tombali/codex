@@ -27,6 +27,32 @@ Croatian translations. Design: `docs/architecture.md`.
   date against the charter's own dating clause (`pipeline/check_dates.py`) or an outside source
   (Hungaricana, literature). A corrected date goes in `document_overrides.csv` with the reason; the
   edition's date line stays as printed. A doubtful one is flagged, not silently changed.
+- **The year did not start on 1 January everywhere.** Before calling a date wrong or changing a year,
+  ask which style the writer used. Store the modern year (from 1 January), keep the date as written,
+  and note the style in `date_checks.csv`. Main source: J. Stipišić, *Pomoćne povijesne znanosti u
+  teoriji i praksi* (1991), 185–198, in `sources/secondary/STIPIŠIĆ (1991), VII, 275/` (`stipisic1991`
+  in `literature.csv`). According to it:
+  - Zadar: from 25 March (incarnation, Florentine reckoning, *usus Iadertinus*). 1 January–24 March
+    carry the previous year's number. The Pisan reckoning (one year ahead) was probably not used here.
+    Venetian and Christmas styles also occur in Zadar.
+  - Other Dalmatian towns, and Nin: from 25 December. 25–31 December carry the next year's number.
+  - Dubrovnik (some notaries, from the 13th century) and the chapters of northern Croatia: 1 January.
+  - Venice, and documents of Venetian governors, counts and captains: from 1 March (*more veneto*).
+  - Byzantine style (southern Italy, Orthodox lands): from 1 September.
+  - Indiction changes: Zadar 24 September; other Dalmatian towns 25 December (or 1 January);
+    Greek 1 September. Cycle number = (year + 3) mod 15, with 0 read as 15.
+  - Popes and the Hungarian-Croatian kings count regnal years from the coronation.
+  - Days: Roman calendar, or *mos Bononiensis* in Dalmatian notarial acts to the early 14th century
+    (*intrante* counts forwards, *exeunte* back from the month's end). Dating by feasts and *feria* is
+    northern Croatian; St George is 24 April in Zagreb and Hungary; *quindene* is the 15th day.
+
+  The book does not say what the royal chancery, bans or magnates did at Christmas: flag those.
+  Also useful: https://en.wikipedia.org/wiki/More_veneto , .../Florentine_calendar , .../Pisan_calendar.
+- **Papal letters give no ordinal number.** Check that a pope of that name could have been at the
+  place of issue in that regnal year (VIII/426: John XXIII, 1413, not John XXII, 1319).
+- For Vols. IV and V: Matijević (1937, `matijevic1937`, in `sources/secondary/`) redates IV/198 to
+  25 March 1276 (Innocent V), IV/259 to 4 July 1356 (Innocent VI), and holds V/640 (25 June 1259)
+  to be a misdated copy of V/675 (1260). Our copy stops at p. 20; pp. 21–26 are missing.
 - Hungaricana images may not be republished without the National Archives' permission:
   store and show links only.
 - `sources/` is local only (`primary/` editions, `secondary/` literature and dictionaries). Never commit it.
@@ -80,6 +106,15 @@ Check each of these before the text is used. Corrections go in `data/manual/`, n
   the rows of `ocr_corrections` to their new places before rerunning `ocr_correct.py`.
 - Run `validate.py`; update quotations and English summaries it reports.
 
+## Problems added by Vol. IX
+- The Summarium heading can be misread so badly that the splitter does not find it.
+- Several numbers can be lost in a row; check that the highest number and the count agree.
+- A scanned page can be cut off at the margin (page 350): look for pages narrower than the rest.
+- Footnotes of one charter can continue inside the text of the next (nos. 106/107).
+- Search texts for words of the editor's apparatus ("Original u", "Na hrptu", "Farlat", "Mjesto:").
+- A DL number can be misread or misprinted: the archive record's date must fit.
+- On Hungaricana the reference-code search takes several bare numbers at once: `JELZ=(2061 OR 309)`.
+
 ## Build
 ```
 python pipeline/01_split.py 8 sources/primary/cdc_vol08_1301-1320.pdf
@@ -92,5 +127,7 @@ python pipeline/ocr_check.py 8 sources/primary/cdc_vol08_1301-1320.pdf
 python web/build_web.py
 python -m http.server 8765 --bind 127.0.0.1 --directory web/site
 ```
+For Vol. IX use `9 sources/primary/cdc_vol09_1321-1331.pdf` in the same steps. Run
+`check_dates.py` and then `02_build_db.py` again, so that new date differences are flagged.
 `web/fetch_geo.py` and `web/fetch_terrain.py` rebuild the base map (only when its extent changes).
 Needs Python 3, PyMuPDF, and Tesseract with hrv, eng and lat models in `tools/tessdata`.

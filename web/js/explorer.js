@@ -20,7 +20,7 @@
     const pages = Math.max(1, Math.ceil(found.length / 100));
     page = Math.min(Math.max(to, 0), pages - 1);
     $("rows").innerHTML = found.slice(page * 100, page * 100 + 100).map(d =>
-      `<tr><td class="num"><a href="${charterLink(d)}">${d.n}</a></td><td>${esc(dateLabel(d))}</td><td>${esc(placeName(d))}</td>`
+      `<tr><td class="num"><a href="${charterLink(d)}">${numberOf(d)}</a></td><td>${esc(dateLabel(d))}</td><td>${esc(placeName(d))}</td>`
       + `<td><a href="${charterLink(d)}">${esc(summary(d))}</a></td><td>${esc(tv(d.issuer))}</td><td>${esc(tv(d.action))}</td></tr>`).join("");
     $("count").textContent = t("count_of", {n: found.length, all: DOCS.length})
       + (place ? " · " + t("in_place", {x: pname(INDEX.places[place])}) : "") + (edition ? " · " + t("in_edition", {x: edition}) : "");
@@ -33,7 +33,7 @@
   $("clear").onclick = () => { location.hash = ""; location.reload(); };
   $("csv").onclick = () => {
     const cell = v => `"${String(v ?? "").replace(/^([=+\-@])/, "'$1").replace(/"/g, '""')}"`;
-    const lines = [t("csv_head"), ...found.map(d => [d.id, d.n, d.y, d.m, d.d, placeName(d), tv(d.issuer), tv(d.action),
+    const lines = [t("csv_head"), ...found.map(d => [d.id, numberOf(d), d.y, d.m, d.d, placeName(d), tv(d.issuer), tv(d.action),
       tv(d.tradition), tv(d.archive), HR ? d.regest : d.en].map(cell).join(","))];
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob(["﻿" + lines.join("\r\n")], {type: "text/csv"}));
