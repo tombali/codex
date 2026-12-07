@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Source scans and third-party data (local only)
+sources/
+db/*.sqlite
+tools/tessdata/

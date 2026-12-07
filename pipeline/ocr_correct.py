@@ -1,0 +1,148 @@
+"""Propose corrections to the PDF text layer where the OCR evidence is clear.
+
+Usage: python pipeline/ocr_correct.py 8 sources/primary/cdc_vol08_1301-1320.pdf
+Writes data/manual/ocr_corrections_volNN.csv. data/documents/ is not touched;
+02_build_db.py applies the rows with accept=1. Reruns keep rows set to accept=0
+and rows added by hand with rule "checked_on_scan".
+
+Rules
+  two_readings    Latin text: the Latin and the hrv+eng model both read the same
+                  other word, well attested in the volume, while the PDF's word is
+                  not. Capitalised words (names) are left alone.
+  foreign_letter  An isolated word with Cyrillic or Greek letters, where both
+                  models agree. Real Cyrillic passages are left alone.
+  sic_mark        The editor's "(!)" read as "(l)" or "(f)".
+"""
+import csv
+import difflib
+import json
+import os
+import re
+import sys
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+from ocr_check import ROOT, mixed_script, run_tesseract, words
+
+MIN_ATTESTED = 3
+COLUMNS = ["id", "field", "position", "old", "new", "rule", "accept"]
+
+
+def aligned(layer, other):
+    """layer index -> word at the same place in another reading (1:1 only)."""
+    result = {}
+    matcher = difflib.SequenceMatcher(
+        None, [w["key"] for w in layer], [k for k, _ in other], autojunk=False)
+    for tag, a1, a2, b1, b2 in matcher.get_opcodes():
+        if tag in ("equal", "replace") and a2 - a1 == b2 - b1:
+            for offset in range(a2 - a1):
+                result[a1 + offset] = other[b1 + offset]
+    return result
+
+
+def keep_punctuation(old, new):
+    """The new letters inside the old word's surrounding punctuation."""
+    head = re.match(r"^[\W_]*", old).group(0)
+    tail = re.search(r"[\W_]*$", old).group(0)
+    core = re.sub(r"^[\W_]+|[\W_]+$", "", new)
+    return head + core + tail
+
+
+def similar(a, b):
+    return difflib.SequenceMatcher(None, a, b).ratio()
+
+
+def decide(word, latin, general, lexicon, cyrillic_nearby):
+    old_key, old = word["key"], word["token"]
+    # The editor's "(!)" (sic) is regularly read as "(l)" or "(f)".
+    marked = re.fullmatch(r"(.*[^\W\d_])\([lfI1]\)([.,;:]?)", old)
+    if marked:
+        return f"{marked.group(1)}(!){marked.group(2)}", "sic_mark"
+    if not (latin and general) or latin[0] != general[0]:
+        return None
+    new_key = latin[0]
+    if new_key == old_key or not new_key.isalpha() or re.search(r"\w[()\[\]]|[()\[\]]\w\W*\w", old[1:-1]):
+        return None
+    if mixed_script(old):
+        # Some charters really are in Cyrillic: only repair isolated words.
+        if cyrillic_nearby or abs(len(new_key) - len(old_key)) > 1:
+            return None
+        if word["field"] == "text" and lexicon[new_key] < MIN_ATTESTED:
+            return None
+        return keep_punctuation(old, latin[1]), "foreign_letter"
+    if word["field"] != "text" or not old_key.isalpha():
+        return None
+    if old.lstrip("([»\"'")[:1].isupper():
+        return None
+    # A big change of length means the two readings divided the words differently.
+    if similar(old_key, new_key) < 0.5 or abs(len(new_key) - len(old_key)) > 2:
+        return None
+    if lexicon[new_key] < MIN_ATTESTED or lexicon[old_key] * 20 > lexicon[new_key]:
+        return None
+    return keep_punctuation(old, latin[1]), "two_readings"
+
+
+def main():
+    sys.stdout.reconfigure(encoding="utf-8")
+    volume, pdf_path = int(sys.argv[1]), Path(sys.argv[2])
+    path = ROOT / "data" / "documents" / f"cdc_vol{volume:02d}.jsonl"
+    docs = [json.loads(line) for line in path.open(encoding="utf-8")]
+    pages = range(docs[0]["pdf_page"], max(d["pdf_page"] for d in docs) + 2)
+
+    readings = {}
+    for name, languages, folder in (("latin", "lat", f"vol{volume:02d}_lat"),
+                                    ("general", "hrv+eng", f"vol{volume:02d}")):
+        cache = ROOT / "sources" / "ocr" / folder
+        cache.mkdir(parents=True, exist_ok=True)
+        with ThreadPoolExecutor(max_workers=os.cpu_count()) as pool:
+            texts = pool.map(lambda n: run_tesseract(pdf_path, n, cache, languages), pages)
+            readings[name] = [w for text in texts for w in words(text)]
+
+    layer = []
+    for d in docs:
+        for field in ("date_text", "regest_hr", "text", "source_note"):
+            for position, token in enumerate(d[field].split()):
+                for key, _ in words(token):
+                    layer.append({"id": d["id"], "field": field, "position": position,
+                                  "token": token, "key": key})
+    latin = aligned(layer, readings["latin"])
+    general = aligned(layer, readings["general"])
+
+    # Words the PDF and the Latin model read alike form the volume's own lexicon.
+    lexicon = Counter(w["key"] for i, w in enumerate(layer)
+                      if w["field"] == "text" and i in latin and latin[i][0] == w["key"])
+
+    rows = []
+    for i, word in enumerate(layer):
+        around = layer[max(0, i - 4):i] + layer[i + 1:i + 5]
+        cyrillic_nearby = sum(mixed_script(w["token"]) for w in around) > 1
+        found = decide(word, latin.get(i), general.get(i), lexicon, cyrillic_nearby)
+        if found and found[0] != word["token"]:
+            rows.append({"id": word["id"], "field": word["field"], "position": word["position"],
+                         "old": word["token"], "new": found[0], "rule": found[1], "accept": 1})
+
+    out = ROOT / "data" / "manual" / f"ocr_corrections_vol{volume:02d}.csv"
+    if out.exists():
+        with out.open(encoding="utf-8", newline="") as f:
+            previous = list(csv.DictReader(f))
+        rejected = {(r["id"], r["field"], r["position"], r["old"])
+                    for r in previous if r["accept"] == "0"}
+        by_hand = [r for r in previous if r["rule"] == "checked_on_scan"]
+        taken = {(r["id"], r["field"], r["position"]) for r in by_hand}
+        rows = [r for r in rows if (r["id"], r["field"], str(r["position"])) not in taken] + by_hand
+        for row in rows:
+            if (row["id"], row["field"], str(row["position"]), row["old"]) in rejected:
+                row["accept"] = 0
+    with out.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=COLUMNS, lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+
+    print(f"{len(rows)} corrections proposed in {len({r['id'] for r in rows})} documents")
+    print(Counter(r["rule"] for r in rows), Counter(r["field"] for r in rows))
+    print(Counter(f"{r['old']} -> {r['new']}" for r in rows).most_common(40))
+
+
+if __name__ == "__main__":
+    main()
