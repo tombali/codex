@@ -3,7 +3,7 @@ pl-0001,Zadar,Zadar,Zadru|Zadra,44.115,15.227
 pl-0002,Čazma,Čazma,Čazmi,45.749,16.614
 pl-0003,Trogir,Trogir,Trogiru,43.517,16.251
 pl-0004,Zagreb,Zagreb,Zagrebu|Zagrehu,45.815,15.977
-pl-0005,Avignon,Avignon,Avignonu|Avigfnonu|Avig-nonu,43.949,4.806
+pl-0005,Avignon,Avignon,Avignonu|Avigfnonu|Avig-nonu|Avignon u|Aviguonu,43.949,4.806
 pl-0006,Split,Split,Spljetu,43.508,16.440
 pl-0007,Naples,Napulj,Napulju,40.852,14.268
 pl-0008,Dubrovnik,Dubrovnik,Dubrovniku|D u b r o v n i k u,42.641,18.108
@@ -38,16 +38,34 @@ pl-0036,Ortona,Ortona,Ortoni,42.355,14.403
 pl-0037,Trani,Trani,Trani,41.278,16.416
 pl-0038,Maribor,Maribor,Mariboru,46.555,15.646
 pl-0039,Vis,Vis,Visu,43.062,16.183
-pl-0040,Székesfehérvár,Stolni Biograd,Stolnom Biogradu,47.19,18.41
+pl-0040,Székesfehérvár,Stolni Biograd,Stolnom Biogradu|Stolom Biogradu|Stol. Biogradu,47.19,18.41
 pl-0041,Solin,Solin,Solinu,43.54,16.49
 pl-0042,Ozalj,Ozalj,Ozlju,45.613,15.476
 pl-0043,Dubica,Dubica,Dubici,45.186,16.806
-pl-0044,Zelina,Zelina,Zelinu,45.96,16.243
-pl-0045,Visegrád,Višegrad,Višegradu,47.785,18.972
+pl-0044,Zelina,Zelina,Zelinu|Zelini,45.96,16.243
+pl-0045,Visegrád,Višegrad,Višegradu|ViŠegradu,47.785,18.972
 pl-0046,Ilok,Ilok,Iloku,45.222,19.373
 pl-0047,Kalocsa,Kaloča,Koloči,46.528,18.973
 pl-0048,Otočac,Otočac,Otočcu,44.869,15.238
-pl-0049,Steničnjak,Steničnjak,Stjeničnjaku,45.405,15.79
+pl-0049,Steničnjak,Steničnjak,Stjeničnjaku|Stenišnjaku,45.405,15.79
 pl-0050,Zrin,Zrin,Zrinu,45.193,16.378
 pl-0051,Brskovo,Brskovo,Brskovu,42.968,19.62
 pl-0052,Le Groseau (Malaucène),Le Groseau (Malaucène),Grausellu,44.172,5.139
+pl-0053,Bribir,Bribir,Bribiru,43.92,15.85
+pl-0054,Aversa,Aversa,Aversi,40.973,14.207
+pl-0055,Barletta,Barletta,Barolu,41.318,16.281
+pl-0056,Shkodër,Skadar,Skadru,42.068,19.512
+pl-0057,Kalnik,Kalnik,Kalniku,46.14,16.46
+pl-0058,Murano,Murano,Muranu,45.458,12.353
+pl-0059,Stari Grad (Hvar),Stari Grad (Hvar),Starom gradu na Hvaru,43.184,16.595
+pl-0060,Petrovaradin,Petrovaradin,Petrovaradinu,45.252,19.865
+pl-0061,Zalavár,Zalavár,Zali,46.67,17.16
+pl-0062,Cikádor (Bátaszék),Cikador (Bátaszék),Cykadoru,46.18,18.72
+pl-0063,Esztergom,Ostrogon,Ostrogonu,47.796,18.74
+pl-0064,Parma,Parma,Parmi,44.801,10.328
+pl-0065,Florence,Firenca,Florenciji,43.771,11.254
+pl-0066,Banoštor,Banoštor,Banoštoru,45.22,19.61
+pl-0067,Garešnica,Garešnica,Garešnici,45.576,16.94
+pl-0068,Heves,Heveš,Hevešu,47.60,20.28
+pl-0069,Rovišće,Rovišće,Rovištu,45.954,16.727
+pl-0070,Trieste,Trst,Trstu,45.649,13.777

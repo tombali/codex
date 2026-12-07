@@ -20,10 +20,11 @@ MONTH = r"(?:%s)\w*" % "|".join(MONTHS)
 UNITS = {"prim": 1, "secund": 2, "terti": 3, "terci": 3, "quart": 4, "quint": 5, "sext": 6,
          "septim": 7, "octau": 8, "octav": 8, "non": 9, "decim": 10, "undecim": 11, "vndecim": 11,
          "duodecim": 12, "tredecim": 13, "quartodecim": 14, "quintodecim": 15, "quindecim": 15, "sextodecim": 16,
-         "septimodecim": 17, "vigesim": 20, "vigessim": 20, "vicesim": 20, "tricesim": 30, "trigesim": 30}
+         "septimodecim": 17, "vigesim": 20, "vigessim": 20, "uigesim": 20, "vigesm": 20, "trigessim": 30, "tricešism": 30, "vicesim": 20, "tricesim": 30, "trigesim": 30}
 WORD = r"(?:%s)(?:o|a|um|am)(?!s)" % "|".join(sorted(UNITS, key=len, reverse=True))
 ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50}
 FIXED = {   # feast days, as "month, day"; the more particular name comes first
+    r"appari[ct]ionis (?:beati|sancti) m[iy]chaelis": (5, 8),
     r"epi?phani|epyphani": (1, 6), r"pur[ie]ficacion|purification": (2, 2), r"annuncia|annuntia": (3, 25),
     r"(?:beati|sancti) georg": (4, 24), r"philippi et iacobi|philippi et jacobi": (5, 1), r"inven[ct]ionis sancte crucis": (5, 3),
     r"ante portam latinam": (5, 6), r"(?:nativitatis|natiuitatis) beati (?:iohannis|johannis)|(?:iohannis|johannis) baptiste": (6, 24),
@@ -34,6 +35,9 @@ FIXED = {   # feast days, as "month, day"; the more particular name comes first
     r"luce (?:ewang|evang)": (10, 18), r"s[iy]monis et iude": (10, 28), r"omnium sanctorum": (11, 1),
     r"(?:beati|sancti) em[e]?rici": (11, 5), r"(?:beati|sancti) martini": (11, 11), r"elisabeth|elyzabeth": (11, 19), r"cather|kather": (11, 25),
     r"andree apostoli": (11, 30), r"nicola[iy] (?:confessoris|episcopi)": (12, 6), r"(?:beate|sancte) lucie": (12, 13), r"(?:beati|sancti) valentini": (2, 14),
+    r"appari[ct]ionis (?:beati|sancti) m[iy]chaelis": (5, 8), r"johannis et pauli|iohannis et pauli": (6, 26),
+    r"brictii|briccii": (11, 13), r"(?:beati|sancti) dion[iy]s": (10, 9), r"(?:beati|sancti) egidii": (9, 1),
+    r"urbani pape": (5, 25), r"el[iy]e prophete": (7, 20),
     r"thome apostoli": (12, 21),
 }
 MOVABLE = {  # days from Easter Sunday
@@ -93,17 +97,26 @@ def month_of(word):
 
 
 def year_of(clause):
-    clean = re.sub(r"[⁰°º\"*'\[\]]+", " ", clause)
-    clean = re.sub(r"(?<=I)L\b", "I", clean)                      # OCR: "VIIL" for "VIII"
-    mille = r"(?:\bM\s?[0.,]?\s?CCC|millesimo\W+(?:trecentesimo|CCC)|\bM\.?\s+trecentesimo)"
-    found = re.search(mille + r"[\s.,0]*([XVIL]+(?![a-z]))?[\s.,0]*((?:" + WORD + r"[\s,]*){0,3})", clean)
+    clean = re.sub(r"\(!\)", "", clause)
+    clean = re.sub(r"(?<=[CX])[0-9⁰°º^()]+", " ", clean)           # superscript o read as a figure
+    clean = re.sub(r"[⁰°º\"*'\[\]|^]+", " ", clean).replace("-", "").replace("G", "C")
+    clean = re.sub(r"(?<=[XVI])L\b", "I", clean)                 # OCR: "VIIL" for "VIII"
+    found = re.search(r"(?:\bM[\s.,]?\s?CCC|millesimo\W+(?:trecentesimo|tricentesimo|CCC)|\bM\.?\s+trecentesimo)", clean)
     if found:
-        figure, words = found.group(1), found.group(2).strip(" ,.")
-        # "MCCCX nono" is 1319, but after "MCCCXIII" a following ordinal counts days
-        if figure and figure not in ("X", "XX"):
-            words = ""
-        parts = [number(p) for p in (figure, words) if p]
-        return None if None in parts else 1300 + sum(parts)
+        rest, total, words = clean[found.end():], 0, False
+        while True:
+            piece = re.match(r"[\s.,0]*(?:([XVI]+)(?![a-z])|((?:%s)))" % WORD.replace("(?!s)", ""), rest)
+            if not piece:
+                break
+            value = number(piece.group(1) or piece.group(2))
+            # tens may be followed by units ("XX. V.", "MCCCX nono"); after units the date is over
+            if total and "," in piece.group(0):               # "tricesimo, quinto idus": the day
+                break
+            teen = words and (piece.group(2) or "").startswith("decim")        # "quarto decimo"
+            if value is None or (total % 10 and not teen):
+                break
+            total, words, rest = total + value, bool(piece.group(2)), rest[piece.end():]
+        return 1300 + total
     found = re.search(r"\banno(?: domini| dominice incarnationis)?\W+(1[23]\d\d)\b|\b(13\d\d)\.?$", clean)
     return int(found.group(1) or found.group(2)) if found else None
 
@@ -111,7 +124,11 @@ def year_of(clause):
 def day_of(clause, year):
     """(month, day) from the clause, or None."""
     low = re.sub(r"[⁰°º\[\]]", "", clause).lower()
-    low = re.sub(r"(?<=i)l\b(?=\.? (?:kal|id|non))", "i", low)
+    low = low.replace("villi", "viiii").replace("viil", "viii").replace("antefest", "ante fest")
+    low = re.sub(r"\bcalend", "kalend", low)
+    low = low.replace("idibus", "idus").replace("kalendis", "kalendas").replace("nonis ", "nonas ")
+    low = re.sub(r"(?<=[xvi])l\b(?=[.,]? (?:kal|id|non))", "i", low)
+    low = re.sub(r"(?<=[ivx\d]), (?=kal|idus|nonas)", " ", low)
     n = r"([ivxl]+(?![a-z])\.?|\d{1,2}\.?|(?:%s\s?){1,2})" % WORD
     figure = lambda s: number(s.upper() if re.fullmatch(r"[ivxl]+\.?", s) else s)
 
@@ -161,11 +178,11 @@ def day_of(clause, year):
                 break
     if not base:
         return None
-    if re.search(r"\boct[ao][uv](?:is|as|a)\b", low):
+    if re.search(r"\boct[ao][uv](?:is|as|a|arum)\b", low):
         base += datetime.timedelta(days=7)
-    elif re.search(r"\bquinden[ai]s?\b", low):
+    elif re.search(r"\bquinden", low):
         base += datetime.timedelta(days=14)
-    later = re.search(r"\b(%s) die festi" % WORD, low)
+    later = re.search(r"\b(%s) die (?:festi|quinden|octav|octau)" % WORD, low)
     if later:
         base += datetime.timedelta(days=number(later.group(1)) - 1)
     near = re.search(r"(?:feria\s+(\w+)|(\w+)\s+feria|(sabbato)|(dominic[ao]))[\w\s]*?\b(ante|post)\b", low)
@@ -203,10 +220,14 @@ def clause_of(text):
 def judge(text, year, month, day, ranged=False):
     clause = clause_of(text)
     read = year_of(clause)
-    pope = re.search(r"pontificatus(?: domini)?(?: (\w+) pape\s*\S*)? (?:nostri )?anno (\w+\.?(?: \w+o)?)", clause)
+    # "pontificatus nostri anno nono"; a letter dated at the curia may say only "anno sexto"
+    pope = re.search(r"pontificatus[^,]{0,45}? anno (\w+)", clause)
+    if not pope and re.match(r"Dat\w* (?:Av|Au|Later|Anagn|Pictav)", clause):
+        pope = re.search(r"\banno (?!domini|nativ|natiu|incarn|ab )(\w+)", clause[:160])
     if read is None and pope and year:
         # a papal letter: the regnal year fixes the calendar year once the pope is known
-        count = number(pope.group(2).upper() if re.fullmatch(r"[ivx]+\.?", pope.group(2)) else pope.group(2))
+        figure = pope.group(1)
+        count = number(figure.upper() if re.fullmatch(r"[ivx]+", figure) else figure.replace("L", "I"))
         when = day_of(clause, year)
         if count and when:
             stored = datetime.date(year, *when)
@@ -228,6 +249,32 @@ def judge(text, year, month, day, ranged=False):
     return ("agrees" if when and day and read else "year_agrees" if read else "day_agrees"), found, clause
 
 
+INDICTIONS = {"prima": 1, "secunda": 2, "tertia": 3, "tercia": 3, "quarta": 4, "quinta": 5, "sexta": 6,
+              "septima": 7, "octava": 8, "octaua": 8, "nona": 9, "decima": 10, "undecima": 11, "duodecima": 12,
+              "tertiadecima": 13, "terciadecima": 13, "quartadecima": 14, "quintadecima": 15,
+              "i": 1, "ii": 2, "iii": 3, "iv": 4, "iiii": 4, "v": 5, "vi": 6, "vii": 7, "viii": 8, "ix": 9,
+              "x": 10, "xi": 11, "xii": 12, "xiii": 13, "xiv": 14, "xiiii": 14, "xv": 15}
+
+
+def indiction_misfit(text, year, month):
+    """The stated indiction, if it does not fit the stored year: a sign of another year style or a slip.
+
+    Only the opening and the end are read, so that indictions of documents quoted inside are left out.
+    """
+    for part in (text[:350], text[-300:]):
+        hit = re.search(r"\bin?di[ct]\w*\.?[ ,]+(\w+(?: ?decim\w)?)", part.lower())
+        if hit:
+            word = hit.group(1).replace(" ", "")
+            stated = INDICTIONS.get(word) or (int(word) if word.isdigit() else None)
+            if stated and stated <= 15:
+                from_january = (year + 2) % 15 + 1
+                allowed = {from_january}
+                if month is None or month >= 9:
+                    allowed.add(from_january % 15 + 1)
+                return None if stated in allowed else stated
+    return None
+
+
 def main():
     con = sqlite3.connect(ROOT / "db" / "codex.sqlite")
     rows = con.execute("""SELECT d.document_id, d.year, d.month, d.day, d.date_text, t.body
@@ -243,6 +290,9 @@ def main():
                 verdict, found, clause = judge(text, year, month, day, "—" in date_text)
             except ValueError:
                 verdict, found, clause = "not_read", "impossible date in the clause", clause_of(text)
+        wrong = indiction_misfit(text, year, month) if text and year and doc not in cyrillic else None
+        if wrong:
+            verdict, found = "differs", f"{found}; indiction {wrong} does not fit {year}".strip("; ")
         stored = f"{year}-{month or 0:02d}-{day or 0:02d}"
         out.setdefault(doc[4:6], []).append(
             {"id": doc, "stored": stored, "date_line": date_text, "from_text": found,

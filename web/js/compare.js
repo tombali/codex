@@ -2,10 +2,23 @@
 (function () {
   drawBase($("base")).borders.style.display = "none";   // drawn once, reused by every panel
   let frame = "core";
-  const years = [[1300, 1305], [1306, 1310], [1311, 1315], [1316, 1320]];
+  // equal periods over each run of years held; a short remainder joins the last one.
+  // A redated document far from the rest (1413) gets its own panel, not a century of empty ones.
+  const runs = [];
+  [...new Set(DOCS.map(d => d.y).filter(Boolean))].sort((a, b) => a - b).forEach(y => {
+    const run = runs[runs.length - 1];
+    if (run && y - run[1] <= 10) run[1] = y; else runs.push([y, y]);
+  });
+  const years = runs.flatMap(([first, last]) => {
+    const step = last - first > 24 ? 10 : 5, out = [];
+    for (let a = first; a <= last; a += step) out.push([a, a + step - 1]);
+    if (out.length > 1 && last - out[out.length - 1][0] < step / 2) out.pop();
+    out[out.length - 1][1] = last;
+    return out;
+  });
 
   function panels(split) {
-    if (split === "period") return years.map(([a, b]) => [`${a}–${b}`, DOCS.filter(d => d.y >= a && d.y <= b)]);
+    if (split === "period") return years.map(([a, b]) => [a === b ? `${a}` : `${a}–${b}`, DOCS.filter(d => d.y >= a && d.y <= b)]);
     const groups = new Map();
     DOCS.forEach(d => groups.set(d.issuer, [...(groups.get(d.issuer) || []), d]));
     return [...groups].sort((a, b) => (a[0] === "unclassified") - (b[0] === "unclassified") || b[1].length - a[1].length);

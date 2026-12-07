@@ -75,3 +75,54 @@ cdc-08-0469,document,,parser:no_regest,fixed,,checked on scan; see field_moves.c
 cdc-08-0469,document,,year_differs_from_summarium:1320,confirmed,,the list agrees with the date read on the scan
 cdc-08-0470,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
 cdc-08-0473,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-09-0001,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0014,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0025,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0041,document,,parser:no_date_line,fixed,,moved to the right field or read on the scan
+cdc-09-0041,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0041,document,,parser:no_year,fixed,,moved to the right field or read on the scan
+cdc-09-0041,document,,year_differs_from_summarium:1322,fixed,,see date_checks.csv
+cdc-09-0041,document,,possible_second_document_inside,fixed,,the date was the heading of this notice
+cdc-09-0085,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0107,document,,year_differs_from_summarium:1323,fixed,,see date_checks.csv
+cdc-09-0110,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0121,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0125,document,,parser:no_date_line,fixed,,moved to the right field or read on the scan
+cdc-09-0125,document,,parser:no_regest,fixed,,moved to the right field or read on the scan
+cdc-09-0125,document,,parser:no_year,fixed,,moved to the right field or read on the scan
+cdc-09-0125,document,,year_differs_from_summarium:1323,fixed,,see date_checks.csv
+cdc-09-0131,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0151,document,,year_differs_from_summarium:1324,confirmed,,see date_checks.csv
+cdc-09-0204,document,,parser:no_date_line,fixed,,moved to the right field or read on the scan
+cdc-09-0204,document,,parser:no_regest,fixed,,moved to the right field or read on the scan
+cdc-09-0204,document,,parser:no_year,fixed,,moved to the right field or read on the scan
+cdc-09-0204,document,,year_differs_from_summarium:1325,fixed,,see date_checks.csv
+cdc-09-0210,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0214,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0221,document,,year_differs_from_summarium:1325,confirmed,,see date_checks.csv
+cdc-09-0223,document,,year_differs_from_summarium:1325,confirmed,,see date_checks.csv
+cdc-09-0252,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0256,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0259,document,,year_differs_from_summarium:1328,confirmed,,see date_checks.csv
+cdc-09-0281,document,,parser:no_date_line,fixed,,moved to the right field or read on the scan
+cdc-09-0281,document,,parser:no_regest,fixed,,moved to the right field or read on the scan
+cdc-09-0281,document,,parser:no_year,fixed,,moved to the right field or read on the scan
+cdc-09-0281,document,,year_differs_from_summarium:1327,fixed,,see date_checks.csv
+cdc-09-0282,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0301,document,,parser:no_date_line,fixed,,moved to the right field or read on the scan
+cdc-09-0301,document,,parser:no_regest,fixed,,moved to the right field or read on the scan
+cdc-09-0301,document,,parser:no_year,fixed,,moved to the right field or read on the scan
+cdc-09-0301,document,,year_differs_from_summarium:1327,fixed,,see date_checks.csv
+cdc-09-0305,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0349,document,,parser:no_regest,fixed,,moved to the right field or read on the scan
+cdc-09-0359,document,,parser:no_source_note,fixed,,the source note was inside the text and has been moved
+cdc-09-0364,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0365,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0370,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0397,document,,year_differs_from_summarium:1329,fixed,,see date_checks.csv
+cdc-09-0405,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0430,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0432,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0451,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0462,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan
+cdc-09-0470,document,,parser:no_source_note,fixed,,moved to the right field or read on the scan

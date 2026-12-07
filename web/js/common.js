@@ -31,6 +31,10 @@ const placeName = d => d.place ? pname(INDEX.places[d.place]) : (d.printed || t(
 const summary = d => (HR ? d.regest : d.en || d.regest) || t("no_summary");
 const charterLink = d => `charter.html?id=${encodeURIComponent(d.id)}`;
 const volumeOf = id => window["VOLUME_" + id.replace("-", "_")];
+// numbers start again in every volume, so they are always shown with it: "VIII/163"
+const roman = n => ["X", "IX", "V", "IV", "I"].reduce((out, r, i) => { const v = [10, 9, 5, 4, 1][i]; while (n >= v) { out += r; n -= v; } return out; }, "");
+const volumeNo = d => roman(+d.vol.slice(4));
+const numberOf = d => `${volumeNo(d)}/${d.n}`;
 
 // ---- places of a charter: where written, or named in its summary ----------
 // layer: "written" | "property" | "origin" | "mentioned" (either role)

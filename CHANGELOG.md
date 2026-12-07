@@ -3,6 +3,15 @@
 Newest first.
 
 ## 2026-12-07
+- VIII/426 redated from 29 March 1319 to 29 March 1413 (John XXIII; Popić and Bećir 2023). The
+  comparison page gives a far-off year its own panel.
+- Matijević (1937) added to the literature; its redatings concern Vols. IV and V.
+- Volume IX added: 474 charters (1321-1332) with checked summaries, English machine summaries,
+  15 corrected and 10 doubtful dates, 61 Hungaricana links, 18 places of issue.
+- Vol. VIII: no. 361 redated to 1317; nos. 20, 124, 217, 339, 388 marked doubtful.
+- `check_dates.py` checks indictions and more papal regnal years. Year styles from Stipišić (1991).
+- Splitter handles a misread Summarium heading and several lost numbers in a row; new document flag
+  `scan_page_cut_off`. Site shows volume and number and periods over the whole range.
 - Dates checked against the charters' own dating clauses (new `pipeline/check_dates.py`). Six dates
   printed wrongly in the edition are corrected (nos. 121, 155, 163, 374, 411, 418); five are marked
   doubtful. New `data/manual/date_checks.csv`, table `date_check`; shown on the charter page.

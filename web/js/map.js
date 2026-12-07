@@ -110,7 +110,7 @@
   function list(docs) {
     return `<ul class="charters">` + docs.map(d => {
       const named = layer === "written" ? "" : mentionsOf(d, layer).map(m => m[0] + (m[3] === "doubtful" ? " (?)" : "")).join(", ");
-      return `<li><a href="${charterLink(d)}"><b>${esc(dateLabel(d))}</b> &middot; ${t("number_short")} ${d.n}</a><br>${esc(summary(d))}`
+      return `<li><a href="${charterLink(d)}"><b>${esc(dateLabel(d))}</b> &middot; ${t("number_short")} ${numberOf(d)}</a><br>${esc(summary(d))}`
         + (named ? `<br><span class="note">${t("named")} ${esc(named)}</span>` : "") + "</li>";
     }).join("") + "</ul>";
   }
@@ -140,7 +140,7 @@
       const unknown = naming.flatMap(d => mentionsOf(d, layer).filter(m => !m[2]).map(m => [m[0], d]));
       head = `<h2>${t("naming_title", {n: naming.length})}</h2><p class="note">${t("naming_summary", {all: docs.length, mapped, unknown: unknown.length})}${away}</p>`;
       rest = `<details><summary>${t("unidentified", {n: unknown.length})}</summary><ul class="charters">`
-        + unknown.map(([name, d]) => `<li><a href="${charterLink(d)}">${t("number_short")} ${d.n}</a>: ${esc(name)}</li>`).join("") + "</ul></details>";
+        + unknown.map(([name, d]) => `<li><a href="${charterLink(d)}">${t("number_short")} ${numberOf(d)}</a>: ${esc(name)}</li>`).join("") + "</ul></details>";
     }
     host.innerHTML = head + `<table><tr><th>${t("place")}</th><th class="num">${t("charters")}</th></tr>`
       + groups.map(([id, g]) => `<tr><td><a href="#" data-id="${id}">${esc(pname(INDEX.places[id]))}</a></td><td class="num">${g.length}</td></tr>`).join("")

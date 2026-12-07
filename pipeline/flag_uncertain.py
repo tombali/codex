@@ -21,6 +21,8 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from ocr_check import ROOT, mixed_script, run_tesseract, words
+import fitz
+
 from validate import HEADING_INSIDE, summarium
 
 FIELDS = ("date_text", "regest_hr", "text", "source_note")
@@ -58,6 +60,10 @@ def document_flags(docs, volume, pdf_path):
                 sum(map(mixed_script, d["text"].split())) > 0.3 * len(d["text"].split())}
     listed = summarium(pdf_path)
     numbers = {d["number"] for d in docs}
+    with fitz.open(pdf_path) as pdf:                    # a page much narrower than the rest lost its margin
+        widths = [page.rect.width for page in pdf]
+    narrow = {i + 1 for i, w in enumerate(widths) if w < 0.9 * sorted(widths)[len(widths) // 2]}
+    ends = {d["id"]: following["pdf_page"] for d, following in zip(docs, docs[1:])}
     for d in docs:
         reasons = [f"parser:{flag}" for flag in d["flags"] if flag != "number_ocr_mismatch"]
         if d["id"] in cyrillic:
@@ -68,6 +74,8 @@ def document_flags(docs, volume, pdf_path):
             reasons.append("possible_second_document_inside")
         if d["number"] + 1 not in numbers and d["number"] < max(numbers):
             reasons.append(f"number_{d['number'] + 1}_missing_may_be_inside")
+        if narrow & set(range(d["pdf_page"], ends.get(d["id"], d["pdf_page"]) + 1)):
+            reasons.append("scan_page_cut_off")
         for reason in reasons:
             yield {"id": d["id"], "field": "document", "position": "", "pdf_page": d["pdf_page"],
                    "word": "", "raw_word": "", "reading_general": "", "reading_latin": "",

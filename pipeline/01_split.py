@@ -60,8 +60,8 @@ def visual_lines(page):
 def is_number_line(line, width):
     centre = (line["x0"] + line["x1"]) / 2
     # Bold is lost on about half the pages, so rely on size, position and shape.
-    return (bool(re.fullmatch(r"(?=.*\d)[\dlIiOoSBß ]{1,5}\s?[.,]?", line["text"].strip()))
-            and line["size"] > 11.5 and abs(centre - width / 2) < width * 0.12)
+    return (bool(re.fullmatch(r"[•·. ]*(?=.*\d)[\dlIiOoSBß ]{1,5}\s?[.,]?", line["text"].strip()))
+            and line["size"] > 11.5 and abs(centre - width / 2) < width * 0.14)
 
 
 def join(lines):
@@ -99,7 +99,8 @@ def read_documents(pdf):
         width, height = page.rect.width, page.rect.height
         for line in visual_lines(page):
             text = line["text"].strip()
-            if line["size"] > 18 and re.match(r"SU\w{4,}", text):  # SUMMARIUM (OCR varies)
+            line["page"] = index + 1
+            if line["size"] > 18 and re.match(r"(?i)su[\w/]{4,}", text):  # SUMMARIUM (OCR varies)
                 return docs, offsets
             if line["y"] < 65 or (line["y"] < 90 and re.fullmatch(r"[—-]\s*\S{1,4}\s*[—-]", text)):
                 digits = re.sub(r"\D", "", text)  # running head
@@ -113,7 +114,7 @@ def read_documents(pdf):
             if current is None:
                 continue
             if re.match(r"^(INDEX|KAZALO|DODATAK)\b", text) and line["size"] > 11.5:
-                return docs
+                return docs, offsets
             if line["size"] < 9.5 and line["y"] > height * 0.6:
                 current["footnotes"].append(line)
             else:
@@ -122,22 +123,25 @@ def read_documents(pdf):
 
 
 def split_at_lost_numbers(docs):
-    """Where the printed sequence skips one number, its figure was garbled by
-    OCR: split the preceding document at the date heading found inside it."""
+    """Where the printed sequence skips a few numbers, their figures were garbled
+    by OCR: split the preceding document at the date headings found inside it."""
     values = [int(re.sub(r"\D", "", d["ocr_number"]) or 0) for d in docs]
     out = []
     for i, doc in enumerate(docs):
         out.append(doc)
-        if i + 1 >= len(docs) or values[i + 1] - values[i] != 2:
+        if i + 1 >= len(docs) or not 2 <= values[i + 1] - values[i] <= 4:
             continue
-        lines = doc["lines"]
+        lines, cuts = doc["lines"], []
         for k in range(1, len(lines)):
-            if len(lines[k]["text"]) < 80 and HEADING.search(lines[k]["text"]):
-                cut = k - 1 if not re.search(r"[^\W\d_]{3}", lines[k - 1]["text"])                     or str(values[i] + 1) in lines[k - 1]["text"] else k
-                doc["lines"] = lines[:cut]
-                out.append({"ocr_number": "", "pdf_page": doc["pdf_page"],
-                            "lines": lines[k:], "footnotes": []})
-                break
+            if len(cuts) < values[i + 1] - values[i] - 1 and len(lines[k]["text"]) < 80                     and HEADING.search(lines[k]["text"]):
+                number = values[i] + len(cuts) + 1
+                cut = k - 1 if not re.search(r"[^\W\d_]{3}", lines[k - 1]["text"])                     or str(number) in lines[k - 1]["text"] else k
+                cuts.append((cut, k))
+        if cuts:
+            doc["lines"] = lines[:cuts[0][0]]
+            ends = [c for c, _ in cuts[1:]] + [len(lines)]
+            out.extend({"ocr_number": "", "pdf_page": lines[k]["page"], "lines": lines[k:end], "footnotes": []}
+                       for (_, k), end in zip(cuts, ends))
     return out
 
 

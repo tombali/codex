@@ -8,7 +8,7 @@ cdc-08-0418,corrected,"The edition prints 1318. The letter is dated in the secon
 cdc-08-0018,doubtful,The year was assigned by the editor from a related council record,Godinu je odredio urednik prema srodnom zapisu vijeća
 cdc-08-0193,doubtful,"The charter gives the year 1308 but also the fourth year of Clement V, which fits September 1309","Isprava navodi godinu 1308., ali i četvrtu godinu pontifikata Klementa V., što odgovara rujnu 1309."
 cdc-08-0211,doubtful,The year was assigned by the editor from the order of related charters,Godinu je odredio urednik prema redoslijedu srodnih isprava
-cdc-08-0426,doubtful,"The editor doubts the date: the letter is dated at Rome, while the pope lived in Avignon","Urednik sumnja u datum: pismo je datirano u Rimu, a papa je boravio u Avignonu"
+cdc-08-0426,corrected,"Not 1319: the count it names, Paskvalin de Restis, held Trogir in 1412–1413, so the pope is John XXIII, not John XXII as in the summary (Popić and Bećir 2023)","Nije 1319.: knez kojega spominje, Paskvalin de Restis, upravljao je Trogirom 1412.–1413., pa je papa Ivan XXIII., a ne Ivan XXII. kako stoji u sažetku (Popić i Bećir 2023)"
 cdc-08-0446,doubtful,The day of this entry could not be confirmed from its text,Dan ovoga upisa ne može se potvrditi iz teksta
 cdc-08-0048,confirmed,Own date III. kalendas augusti; the other date is the inserted bull,
 cdc-08-0057,confirmed,First letter V. idus decembris; the other date belongs to a following letter,
@@ -21,3 +21,58 @@ cdc-08-0033,confirmed,Hungaricana has 16 November; the clause (Saturday before S
 cdc-08-0232,confirmed,Hungaricana has 11 May; the clause (Monday after St John at the Latin Gate) gives 10 May,
 cdc-08-0357,confirmed,Hungaricana has 19 October; the clause (Friday after St Luke) gives 22 October,
 cdc-08-0375,confirmed,Hungaricana has 13 September; the clause (Saturday after the Nativity of the Virgin) gives 10 September,
+cdc-09-0107,corrected,The edition heads it 1322; the charter and the volume’s own summary list give 1323,U naslovu izdanja stoji 1322.; isprava i popis regesta istoga sveska daju 1323.
+cdc-09-0209,corrected,The edition prints 2 August; the octave of St James is 1 August,U izdanju stoji 2. kolovoza; osmina sv. Jakova je 1. kolovoza
+cdc-09-0260,corrected,"The edition prints 26 December; the letter is dated V. kalendas ianuarii, which is 28 December","U izdanju stoji 26. prosinca; pismo je datirano V. kalendas ianuarii, što je 28. prosinca"
+cdc-09-0307,corrected,The edition prints 15 December; Monday after the octave of St Nicholas is 14 December,U izdanju stoji 15. prosinca; ponedjeljak nakon osmine sv. Nikole je 14. prosinca
+cdc-09-0315,corrected,The edition prints 1328; the letter and the register cited give the 13th year of John XXII: March 1329 (project conclusion),U izdanju stoji 1328.; pismo i navedeni registar daju 13. godinu pontifikata Ivana XXII.: ožujak 1329. (zaključak projekta)
+cdc-09-0363,corrected,The edition prints 14 December; the record itself is dated 14 September,U izdanju stoji 14. prosinca; sam zapis datiran je 14. rujna
+cdc-09-0366,corrected,The edition prints 9 January; Monday after the octave of Epiphany is 16 January,U izdanju stoji 9. siječnja; ponedjeljak nakon osmine Bogojavljenja je 16. siječnja
+cdc-09-0397,corrected,The edition heads it 1328; the charter and the volume’s own summary list give 1329,U naslovu izdanja stoji 1328.; isprava i popis regesta istoga sveska daju 1329.
+cdc-09-0454,corrected,The edition prints 1331; the letter and the register cited give the 16th year of John XXII: June 1332 (project conclusion),U izdanju stoji 1331.; pismo i navedeni registar daju 16. godinu pontifikata Ivana XXII.: lipanj 1332. (zaključak projekta)
+cdc-09-0151,doubtful,"The heading gives 1322, but the volume’s summary list and the place of the notice give 1324","U naslovu stoji 1322., a popis regesta i mjesto bilješke u svesku upućuju na 1324."
+cdc-09-0364,doubtful,The editor assigned the year; he argues only that it is not later than 1334,Godinu je odredio urednik; obrazlaže samo da nije kasnija od 1334.
+cdc-09-0468,doubtful,"The record is dated 1301 in its own words, but the edition puts it in 1331; the indiction fits both","Sam zapis datiran je 1301., a izdanje ga stavlja u 1331.; indikcija odgovara objema godinama"
+cdc-09-0025,confirmed,Editor's footnote: the month should be October,
+cdc-09-0042,confirmed,Misread year in the OCR,
+cdc-09-0192,confirmed,"The notary's own error, noted by the editor",
+cdc-09-0200,confirmed,X octavo kalendas iulii = XVIII. kal. = 14 June,
+cdc-09-0201,confirmed,A range of dates; other years belong to the matter,
+cdc-09-0214,confirmed,Saturday after St Dionysius 1325 = 12 October,
+cdc-09-0221,confirmed,Charter gives 1326; the Summarium has 1325,
+cdc-09-0223,confirmed,Charter gives January of John XXII's 10th year = 1326; the Summarium has 1325,
+cdc-09-0255,confirmed,Saturday within the octave of St Michael 1326 = 4 October,
+cdc-09-0259,confirmed,Charter gives 1326; the Summarium has 1328,
+cdc-09-0288,confirmed,St John and St Paul = 26 June; the other date is on the back,
+cdc-09-0303,confirmed,"Scribe wrote 1317, marked (!) by the editor; the weekday fits 1327",
+cdc-09-0340,confirmed,Misread word in the OCR,
+cdc-09-0353,confirmed,Misread word in the OCR,
+cdc-09-0376,confirmed,The year is misprinted; indiction and papal year give 1329,
+cdc-09-0387,confirmed,1327 is an earlier event told in the charter,
+cdc-09-0427,confirmed,XVIII. kalendas iulii = 14 June,
+cdc-09-0447,confirmed,Misread word in the OCR,
+cdc-09-0082,corrected,The edition prints 1322; the letter is dated in the sixth year of John XXII: December 1321 (project conclusion),U izdanju stoji 1322.; pismo je datirano šestom godinom pontifikata Ivana XXII.: prosinac 1321. (zaključak projekta)
+cdc-09-0085,corrected,"The edition prints 1322; this is the bull printed as no. 29, dated in the sixth year of John XXII: December 1321 (project conclusion)","U izdanju stoji 1322.; to je bula tiskana kao br. 29, datirana šestom godinom pontifikata Ivana XXII.: prosinac 1321. (zaključak projekta)"
+cdc-09-0158,corrected,The edition prints 1324; the letter is dated in the ninth year of John XXII: June 1325 (project conclusion),U izdanju stoji 1324.; pismo je datirano devetom godinom pontifikata Ivana XXII.: lipanj 1325. (zaključak projekta)
+cdc-09-0173,corrected,The edition prints 1324; the letter and the register cited give the eighth year of John XXII: December 1323 (project conclusion),U izdanju stoji 1324.; pismo i navedeni registar daju osmu godinu pontifikata Ivana XXII.: prosinac 1323. (zaključak projekta)
+cdc-09-0279,corrected,"The edition prints 16 April 1327; this is the letter printed as no. 410, dated XVII. kalendas aprilis in the 14th year of John XXII: 16 March 1330 (project conclusion)","U izdanju stoji 16. travnja 1327.; to je pismo tiskano kao br. 410, datirano XVII. kalendas aprilis u 14. godini pontifikata Ivana XXII.: 16. ožujka 1330. (zaključak projekta)"
+cdc-08-0361,corrected,The edition prints 1316; the charter gives the year 1317 and the 17th regnal year of Charles,U izdanju stoji 1316.; isprava navodi godinu 1317. i 17. godinu Karlova kraljevanja
+cdc-08-0020,doubtful,"A Venetian letter of February: by the Venetian year (from 1 March), a written 1302 would mean 1303; the indiction printed fits neither (the editor takes it for a misprint)",Mletačko pismo iz veljače: po mletačkom računanju (godina od 1. ožujka) zapisana 1302. značila bi 1303.; tiskana indikcija ne odgovara nijednoj (urednik je smatra tiskarskom pogreškom)
+cdc-08-0124,doubtful,"The indiction (4) fits 1306, not 1307; the writer may have begun the year differently","Indikcija (4) odgovara 1306., a ne 1307.; pisar je možda drukčije računao početak godine"
+cdc-08-0217,doubtful,"The indiction (7) fits 1309, not 1310","Indikcija (7) odgovara 1309., a ne 1310."
+cdc-08-0339,doubtful,"Dated 31 December: if the writer began the year at Christmas, this is 31 December 1314","Datirano 31. prosinca: ako je pisar godinu počinjao Božićem, riječ je o 31. prosinca 1314."
+cdc-08-0388,doubtful,"Dated 27 December: if the writer began the year at Christmas, this is 27 December 1316","Datirano 27. prosinca: ako je pisar godinu počinjao Božićem, riječ je o 27. prosinca 1316."
+cdc-09-0049,doubtful,"The indiction (4) fits April 1321, not 1322; the writer may have begun the year differently","Indikcija (4) odgovara travnju 1321., a ne 1322.; pisar je možda drukčije računao početak godine"
+cdc-09-0105,doubtful,The indiction printed (8) does not fit 1323,Tiskana indikcija (8) ne odgovara 1323.
+cdc-09-0134,doubtful,"Dated 31 December: if the writer began the year at Christmas, this is 31 December 1322","Datirano 31. prosinca: ako je pisar godinu počinjao Božićem, riječ je o 31. prosinca 1322."
+cdc-09-0319,doubtful,"The indiction (10) fits March 1327, not 1328; the writer may have begun the year differently","Indikcija (10) odgovara ožujku 1327., a ne 1328.; pisar je možda drukčije računao početak godine"
+cdc-09-0337,doubtful,"The indiction (10) fits August 1327, not 1328; the writer may have begun the year differently","Indikcija (10) odgovara kolovozu 1327., a ne 1328.; pisar je možda drukčije računao početak godine"
+cdc-09-0079,confirmed,The editor notes that the indiction is wrong (3 for 6),
+cdc-09-0228,confirmed,"Venetian year: MCCCXXV in February is 1326, as the edition has it",
+cdc-09-0261,confirmed,Editor: indiction 10 places it after 24 September 1326,
+cdc-08-0392,confirmed,Indiction 9 belongs to the notarial copy of 1341,
+cdc-09-0032,confirmed,Zagreb chapter: the northern chapters began the year on 1 January (Stipišić),
+cdc-09-0086,doubtful,"Dated 28 December: Dalmatian towns generally began the year at Christmas (Stipišić), which would make this 28 December 1321","Datirano 28. prosinca: dalmatinski su gradovi većinom počinjali godinu Božićem (Stipišić), pa bi to bio 28. prosinca 1321."
+cdc-09-0133,corrected,"The record is written under 1323, indiction 6. With the year beginning at Christmas, as in Dalmatian towns (Stipišić), this is 30 December 1322, which the indiction confirms (project conclusion)","Zapis nosi godinu 1323. i indikciju 6. Uz početak godine na Božić, kao u dalmatinskim gradovima (Stipišić), to je 30. prosinca 1322., što potvrđuje i indikcija (zaključak projekta)"
+cdc-09-0407,doubtful,"Written 1330 in Zadar, where the year began on 25 March, so February would belong to 1331; the indiction (13) fits 1330","Zapisano 1330. u Zadru, gdje je godina počinjala 25. ožujka, pa bi veljača pripadala 1331.; indikcija (13) odgovara 1330."
+cdc-09-0066,confirmed,"The editor's footnote: “octavo nonas” is the scribe's slip for the ides, 8 October",
