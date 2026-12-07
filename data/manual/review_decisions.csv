@@ -26,3 +26,52 @@ cdc-08-0130,regest_hr,0,,fixed,Černe,checked on the scan
 cdc-08-0264,regest_hr,23,,fixed,1000,checked on the scan
 cdc-08-0463,regest_hr,15,,fixed,Kastelan.,checked on the scan
 cdc-08-0475,regest_hr,12,,fixed,24.,checked on the scan
+cdc-08-0002,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0004,document,,parser:no_regest,fixed,,checked on scan; see field_moves.csv / field_text.csv
+cdc-08-0016,document,,parser:no_text,confirmed,,checked on scan: a notice with no text printed
+cdc-08-0016,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0020,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0075,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0080,document,,parser:no_regest,fixed,,checked on scan; see field_moves.csv / field_text.csv
+cdc-08-0080,document,,parser:no_text,fixed,,checked on scan; see field_moves.csv / field_text.csv
+cdc-08-0080,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0097,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0113,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0138,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0139,document,,possible_second_document_inside,confirmed,,false alarm: the date is the editor citing another charter
+cdc-08-0144,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0160,document,,parser:no_regest,fixed,,checked on scan; see field_moves.csv / field_text.csv
+cdc-08-0160,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0161,document,,parser:no_regest,fixed,,checked on scan; see field_moves.csv / field_text.csv
+cdc-08-0180,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0182,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0190,document,,possible_second_document_inside,confirmed,,false alarm: the date is the editor citing another charter
+cdc-08-0191,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0194,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0216,document,,possible_second_document_inside,confirmed,,false alarm: the date is the editor citing another charter
+cdc-08-0232,document,,possible_second_document_inside,confirmed,,false alarm: the date is the editor citing another charter
+cdc-08-0264,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0274,document,,parser:no_regest,fixed,,checked on scan; see field_moves.csv / field_text.csv
+cdc-08-0282,document,,possible_second_document_inside,confirmed,,false alarm: the date is the editor citing another charter
+cdc-08-0292,document,,parser:no_regest,fixed,,checked on scan; see field_moves.csv / field_text.csv
+cdc-08-0294,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0297,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0326,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0336,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0342,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0360,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0368,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0383,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0384,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0389,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0390,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0410,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0425,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0430,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0453,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0459,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0468,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0469,document,,parser:no_regest,fixed,,checked on scan; see field_moves.csv / field_text.csv
+cdc-08-0469,document,,year_differs_from_summarium:1320,confirmed,,the list agrees with the date read on the scan
+cdc-08-0470,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv
+cdc-08-0473,document,,parser:no_source_note,fixed,,source note restored; see field_moves.csv / field_text.csv

@@ -18,14 +18,16 @@ HEADING_INSIDE = re.compile(
 def summarium(pdf_path):
     """number -> year from the volume's own Latin SUMMARIUM (an independent list)."""
     import fitz
-    entries, inside = {}, False
+    entries, inside, last = {}, False, 0
     with fitz.open(pdf_path) as pdf:
         for page in pdf:
             text = page.get_text()
             inside = inside or bool(re.search(r"(?m)^SU\w{4,}\W*$", text))
             if inside:
                 for n, year in re.findall(r"(?m)^(\d{1,3})[.\-] ?(1[23]\d\d)\b", text):
-                    entries.setdefault(int(n), int(year))
+                    # the list runs in order, so a jump is a misread figure (164 read as 464)
+                    if last < int(n) <= last + 20:
+                        entries[int(n)], last = int(year), int(n)
     return entries
 
 

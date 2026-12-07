@@ -1,0 +1,263 @@
+"""Compare each charter's stored date with its own Latin dating clause.
+
+Usage: python pipeline/check_dates.py
+Reads db/codex.sqlite (run 02_build_db.py first) and writes data/review/dates_volNN.csv.
+Verdicts: agrees (year and day), year_agrees (no day could be worked out), differs, not_read.
+A difference is a question to be settled by a person, not proof that the edition is wrong:
+the OCR may be at fault, or the rule here. 02_build_db.py flags every `differs`.
+"""
+import csv
+import datetime
+import re
+import sqlite3
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+# full stems: "septimo", "octavo" and "decimo" are numbers, not months
+MONTHS = ("ian|jan", "febr", "mar[ctz]", "apr", "ma[iy]|mad", "iun|jun", "iul|jul", "aug", "septemb", "octob|octub", "nov[e]mb|nou[e]r?n?b", "decemb")
+MONTH = r"(?:%s)\w*" % "|".join(MONTHS)
+UNITS = {"prim": 1, "secund": 2, "terti": 3, "terci": 3, "quart": 4, "quint": 5, "sext": 6,
+         "septim": 7, "octau": 8, "octav": 8, "non": 9, "decim": 10, "undecim": 11, "vndecim": 11,
+         "duodecim": 12, "tredecim": 13, "quartodecim": 14, "quintodecim": 15, "quindecim": 15, "sextodecim": 16,
+         "septimodecim": 17, "vigesim": 20, "vigessim": 20, "vicesim": 20, "tricesim": 30, "trigesim": 30}
+WORD = r"(?:%s)(?:o|a|um|am)(?!s)" % "|".join(sorted(UNITS, key=len, reverse=True))
+ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50}
+FIXED = {   # feast days, as "month, day"; the more particular name comes first
+    r"epi?phani|epyphani": (1, 6), r"pur[ie]ficacion|purification": (2, 2), r"annuncia|annuntia": (3, 25),
+    r"(?:beati|sancti) georg": (4, 24), r"philippi et iacobi|philippi et jacobi": (5, 1), r"inven[ct]ionis sancte crucis": (5, 3),
+    r"ante portam latinam": (5, 6), r"(?:nativitatis|natiuitatis) beati (?:iohannis|johannis)|(?:iohannis|johannis) baptiste": (6, 24),
+    r"petri et pauli": (6, 29), r"(?:beate|sancte) margar": (7, 13), r"magdalen": (7, 22), r"(?:iacobi|jacobi) apostoli": (7, 25),
+    r"ad vincula": (8, 1), r"(?:beati|sancti) lauren[ct]i[iy]?\b": (8, 10), r"assum[p]?[ct]ion": (8, 15), r"stephani regis": (8, 20),
+    r"bartholome|bartolome": (8, 24), r"(?:nativitatis|natiuitatis) (?:beate |)(?:virginis|uirginis|marie)": (9, 8),
+    r"exaltacionis|exaltationis": (9, 14), r"(?:beati|sancti) mat+hei": (9, 21), r"(?:beati|sancti) m[iy]cha?haelis|(?:beati|sancti) michaelis": (9, 29),
+    r"luce (?:ewang|evang)": (10, 18), r"s[iy]monis et iude": (10, 28), r"omnium sanctorum": (11, 1),
+    r"(?:beati|sancti) em[e]?rici": (11, 5), r"(?:beati|sancti) martini": (11, 11), r"elisabeth|elyzabeth": (11, 19), r"cather|kather": (11, 25),
+    r"andree apostoli": (11, 30), r"nicola[iy] (?:confessoris|episcopi)": (12, 6), r"(?:beate|sancte) lucie": (12, 13), r"(?:beati|sancti) valentini": (2, 14),
+    r"thome apostoli": (12, 21),
+}
+MOVABLE = {  # days from Easter Sunday
+    r"reminiscere": -35, r"oculi": -28, r"l[ae]?etare": -21, r"iudica|judica": -14, r"ramis ?palmarum": -7,
+    r"ascensionis": 39, r"pentecost": 49, r"corporis christi": 60, r"trinitatis": 56,
+    r"resurr?ec[ct]ion|pas[cs]h?[ae]\b|passce": 0, r"quasi modo": 7,
+}
+FERIA = {"secunda": 0, "tercia": 1, "tertia": 1, "quarta": 2, "quinta": 3, "sexta": 4}   # Monday = 0
+POPES = {"Bonifaci": datetime.date(1295, 1, 23), "Benedict": datetime.date(1303, 10, 27),
+         "Clemen": datetime.date(1305, 11, 14), "Ioann|Johann": datetime.date(1316, 9, 5)}
+
+
+def easter(year):
+    """Julian calendar, as used then."""
+    a, b, c = year % 4, year % 7, year % 19
+    d = (19 * c + 15) % 30
+    e = (2 * a + 4 * b - d + 34) % 7
+    month, day = divmod(d + e + 114, 31)
+    return datetime.date(year, month, day + 1)
+
+
+def weekday(date):
+    """Day of the week of a Julian date (Monday = 0)."""
+    gap = date.year // 100 - date.year // 400 - 2
+    return (date + datetime.timedelta(days=gap)).weekday()
+
+
+def roman(text):
+    total = 0
+    for i, letter in enumerate(text):
+        value = ROMAN[letter]
+        total += -value if any(ROMAN[n] > value for n in text[i + 1:i + 2]) else value
+    return total
+
+
+def number(text):
+    """"decimo nono", "XIIII.", "23" -> int."""
+    text = text.strip(" .⁰°")
+    if text.isdigit():
+        return int(text)
+    if re.fullmatch(r"[IVXL]+", text):
+        return roman(text)
+    total, rest = 0, text.lower().replace(" ", "")
+    while rest:
+        for stem in sorted(UNITS, key=len, reverse=True):
+            found = re.match(stem + r"(?:o|a|um|am)", rest)
+            if found:
+                total, rest = total + UNITS[stem], rest[found.end():]
+                break
+        else:
+            return None
+    return total or None
+
+
+def month_of(word):
+    return next((i for i, pattern in enumerate(MONTHS, 1) if re.match(pattern, word.lower())), None)
+
+
+def year_of(clause):
+    clean = re.sub(r"[⁰°º\"*'\[\]]+", " ", clause)
+    clean = re.sub(r"(?<=I)L\b", "I", clean)                      # OCR: "VIIL" for "VIII"
+    mille = r"(?:\bM\s?[0.,]?\s?CCC|millesimo\W+(?:trecentesimo|CCC)|\bM\.?\s+trecentesimo)"
+    found = re.search(mille + r"[\s.,0]*([XVIL]+(?![a-z]))?[\s.,0]*((?:" + WORD + r"[\s,]*){0,3})", clean)
+    if found:
+        figure, words = found.group(1), found.group(2).strip(" ,.")
+        # "MCCCX nono" is 1319, but after "MCCCXIII" a following ordinal counts days
+        if figure and figure not in ("X", "XX"):
+            words = ""
+        parts = [number(p) for p in (figure, words) if p]
+        return None if None in parts else 1300 + sum(parts)
+    found = re.search(r"\banno(?: domini| dominice incarnationis)?\W+(1[23]\d\d)\b|\b(13\d\d)\.?$", clean)
+    return int(found.group(1) or found.group(2)) if found else None
+
+
+def day_of(clause, year):
+    """(month, day) from the clause, or None."""
+    low = re.sub(r"[⁰°º\[\]]", "", clause).lower()
+    low = re.sub(r"(?<=i)l\b(?=\.? (?:kal|id|non))", "i", low)
+    n = r"([ivxl]+(?![a-z])\.?|\d{1,2}\.?|(?:%s\s?){1,2})" % WORD
+    figure = lambda s: number(s.upper() if re.fullmatch(r"[ivxl]+\.?", s) else s)
+
+    found = re.search(r"\b(?:%s\s+)?(?:die\s+)?(kalendas|kal\.|nonas|idus|ydus)\s+(%s)" % (n, MONTH), low)
+    if found:
+        count = figure(found.group(1)) if found.group(1) else 2 if re.search(r"pridie " + found.group(2), low) else 1
+        month = month_of(found.group(3))
+        late = month in (3, 5, 7, 10)
+        if count and month:
+            if found.group(2).startswith("kal"):
+                if count == 1:
+                    return month, 1
+                # in a leap year the added day doubles VI kal. Martii, so earlier days do not move
+                base_year = year - 1 if month == 3 and year % 4 == 0 and count >= 6 else year
+                day = datetime.date(base_year, month, 1) - datetime.timedelta(days=count - 1)
+                return day.month, day.day
+            anchor = (7 if late else 5) if found.group(2) == "nonas" else (15 if late else 13)
+            return month, anchor - count + 1
+    found = (re.search(r"die\s+%s\s*(intrante|exeunte)?\s*(?:mens[ei]s?\s+)?(%s)\s*(intrante|exeunte)?" % (n, MONTH), low)
+             or re.search(r"mens[ei]s?\s+(%s),?\s+die\s+%s\s*(intrante|exeunte)?" % (MONTH, n), low))
+    if found:
+        if found.re.pattern.startswith("die"):
+            count, month, way = figure(found.group(1)), month_of(found.group(3)), found.group(2) or found.group(4)
+        else:
+            count, month, way = figure(found.group(2)), month_of(found.group(1)), found.group(3)
+        if count and month:
+            if way == "exeunte":
+                last = (datetime.date(year, month % 12 + 1, 1) - datetime.timedelta(days=1)).day
+                return month, last - count + 1
+            return month, count
+    found = re.search(r"die\s+(?:ultimo|vltimo)\b|\b(?:ultimo|vltimo)\s+(?:die\s+)?mensis", low)
+    month = re.search(r"\b(%s)" % MONTH, low)
+    if found and month:
+        m = month_of(month.group(1))
+        return m, (datetime.date(year, m % 12 + 1, 1) - datetime.timedelta(days=1)).day
+    if not re.search(r"fest|oct[ao][uv]|dominic|feria|crastino|vigilia|quinden|sabbato|passce|pas[cs]he", low):
+        return None
+    base = None
+    for pattern, (month, day) in FIXED.items():
+        if re.search(pattern, low):
+            base = datetime.date(year, month, day)
+            break
+    if not base:
+        for pattern, offset in MOVABLE.items():
+            if re.search(pattern, low):
+                base = easter(year) + datetime.timedelta(days=offset)
+                break
+    if not base:
+        return None
+    if re.search(r"\boct[ao][uv](?:is|as|a)\b", low):
+        base += datetime.timedelta(days=7)
+    elif re.search(r"\bquinden[ai]s?\b", low):
+        base += datetime.timedelta(days=14)
+    later = re.search(r"\b(%s) die festi" % WORD, low)
+    if later:
+        base += datetime.timedelta(days=number(later.group(1)) - 1)
+    near = re.search(r"(?:feria\s+(\w+)|(\w+)\s+feria|(sabbato)|(dominic[ao]))[\w\s]*?\b(ante|post)\b", low)
+    if near:
+        named = near.group(1) or near.group(2)
+        target = 5 if near.group(3) else 6 if near.group(4) else FERIA.get(named)
+        if target is None:
+            return None
+        step = 1 if near.group(5) == "post" else -1
+        base += datetime.timedelta(days=step)
+        while weekday(base) != target:
+            base += datetime.timedelta(days=step)
+    elif re.search(r"\b(?:in crastino|sequenti die)\b", low):
+        base += datetime.timedelta(days=1)
+    elif re.search(r"\bin (?:vigilia|profesto)\b", low):
+        base -= datetime.timedelta(days=1)
+    elif re.search(r"\b(?:ante|post)\b(?! portam)", low):
+        return None
+    return base.month, base.day
+
+
+def clause_of(text):
+    """The charter's own date: the opening protocol, else the last Datum / Actum."""
+    opening = re.search(r"(?i)\banno\W+(?:ab? )?(?:incarna|domini|nativitat|natiuitat)", text[:260])
+    if opening:
+        return text[opening.start():opening.start() + 220].split("Temporibus")[0].split("regnante")[0]
+    ends = [m.start() for m in re.finditer(r"\b(?:Datum|Data|Dat\.|Actum)\b", text)]
+    for at in reversed(ends):
+        clause = text[at:at + 260]
+        if re.search(r"(?i)anno|kal|idus|nonas|die|festo|feria", clause) and not clause.startswith("Actum est hoc"):
+            return clause
+    return text[-220:]
+
+
+def judge(text, year, month, day, ranged=False):
+    clause = clause_of(text)
+    read = year_of(clause)
+    pope = re.search(r"pontificatus(?: domini)?(?: (\w+) pape\s*\S*)? (?:nostri )?anno (\w+\.?(?: \w+o)?)", clause)
+    if read is None and pope and year:
+        # a papal letter: the regnal year fixes the calendar year once the pope is known
+        count = number(pope.group(2).upper() if re.fullmatch(r"[ivx]+\.?", pope.group(2)) else pope.group(2))
+        when = day_of(clause, year)
+        if count and when:
+            stored = datetime.date(year, *when)
+            starts = [start for start in POPES.values()
+                      if start.replace(year=start.year + count - 1) <= stored < start.replace(year=start.year + count)]
+            if not starts:
+                return "differs", f"regnal year {count} does not fit {year}", clause
+            read = year
+    when = day_of(clause, read or year) if (read or year) else None
+    found = " ".join(x for x in (f"year {read}" if read else "", f"day {when[1]}.{when[0]}." if when else "") if x)
+    if read is None and when is None:
+        return "not_read", found, clause
+    # years beginning on 25 March (or at Christmas) put some dates in another year
+    early = month is not None and (month, day or 1) <= (3, 25)
+    year_ok = read is None or read == year or (early and read == year - 1) or (month == 12 and day and day >= 25 and read == year + 1)
+    day_ok = when is None or when == (month, day) or ranged
+    if not year_ok or (when and month and day and not day_ok):
+        return "differs", found, clause
+    return ("agrees" if when and day and read else "year_agrees" if read else "day_agrees"), found, clause
+
+
+def main():
+    con = sqlite3.connect(ROOT / "db" / "codex.sqlite")
+    rows = con.execute("""SELECT d.document_id, d.year, d.month, d.day, d.date_text, t.body
+                          FROM document d LEFT JOIN text t ON t.document_id = d.document_id AND t.kind = 'original'
+                          ORDER BY d.document_id""").fetchall()
+    cyrillic = {r[0] for r in con.execute("SELECT document_id FROM text_flag WHERE reason='cyrillic_text_unreliable'")}
+    out = {}
+    for doc, year, month, day, date_text, text in rows:
+        if not text or doc in cyrillic:
+            verdict, found, clause = "not_read", "", ""
+        else:
+            try:
+                verdict, found, clause = judge(text, year, month, day, "—" in date_text)
+            except ValueError:
+                verdict, found, clause = "not_read", "impossible date in the clause", clause_of(text)
+        stored = f"{year}-{month or 0:02d}-{day or 0:02d}"
+        out.setdefault(doc[4:6], []).append(
+            {"id": doc, "stored": stored, "date_line": date_text, "from_text": found,
+             "verdict": verdict, "clause": clause.strip()[:220]})
+    for volume, lines in out.items():
+        path = ROOT / "data" / "review" / f"dates_vol{volume}.csv"
+        with path.open("w", encoding="utf-8", newline="") as f:
+            writer = csv.DictWriter(f, fieldnames=list(lines[0]), lineterminator="\n")
+            writer.writeheader()
+            writer.writerows(lines)
+        counts = {}
+        for line in lines:
+            counts[line["verdict"]] = counts.get(line["verdict"], 0) + 1
+        print(f"volume {volume}: {counts}")
+
+
+if __name__ == "__main__":
+    main()

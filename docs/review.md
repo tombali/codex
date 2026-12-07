@@ -29,16 +29,10 @@ SELECT * FROM v_document_quality ORDER BY open_high DESC;
 SELECT * FROM text_flag WHERE document_id = 'cdc-08-0010' AND status = 'open';
 ```
 
-## Known gaps to fix
-Logged 2026-12-07, not yet fixed. Fix in the splitter or in `data/manual/`, not in `data/documents/`.
-
-| Charter | Problem | Where to look |
-|---|---|---|
-| Vol. VIII no. 80 (`cdc-08-0080`) | No summary, text or source note. The splitter put the date line and summary (and possibly the rest, 420 characters in all) into the footnotes. | PDF page 94 (printed p. 84). Open flags on the charter. |
-| Vol. VIII no. 152 | No record at all. It may be inside no. 151. | PDF pages 169-171 (nos. 151 to 153). Open flag `number_152_missing_may_be_inside` on `cdc-08-0151`. |
-| Vol. VIII nos. 4, 160, 161, 274, 292, 469 | No summary recognised, so no translation either. No. 160's summary is at the start of its text. | The scan. |
-| Vol. VIII no. 28 | "Zadru." from the summary is still at the start of the Latin text (the summary is fixed). | PDF page of the charter. |
-| Several summaries (nos. 1, 12, 40, 44, 49, 129, 428, 453) | Break off in mid-sentence. | The scan. |
+## Passages filed wrongly
+The gaps logged earlier on 2026-12-07 (nos. 4, 28, 80, 152, 160, 161, 210, 274, 292, 469 and the
+broken summaries) are fixed in `data/manual/field_moves.csv` (move or drop a passage) and
+`field_text.csv` (transcribed from the page).
 
 ## Places mentioned and boundary walks
 - `data/manual/place_mentions.csv`: listed by hand from the Croatian summaries. `certainty` is
@@ -48,7 +42,6 @@ Logged 2026-12-07, not yet fixed. Fix in the splitter or in `data/manual/`, not 
 - `data/manual/boundary_walks.csv`: nos. 10, 106, 135, 210, 267, 327. English landmark names are machine-made; several
   tree names are readings of mine (`note` column).
 - `pipeline/validate.py` reports any quotation no longer found in the text.
-| Vol. VIII no. 210 | A footnote ("1 U rukopisu pogrešno: oppressi.") sits inside the Latin text, in the boundary description. | PDF page 261 onwards. |
 
 ## English summaries
 `data/manual/summaries_en_vol08.csv`: machine translations of the editor's Croatian summaries,
@@ -64,3 +57,44 @@ popes and monarchs.
 ## Not covered yet
 - Footnotes are not compared with a second reading.
 - Place coordinates carry their own mark (`place.certainty`).
+
+## Boundary walks: literature and places
+- No. 267, hill *Lupoglau* = field name Vopoglav: **doubtful**, our own inference from the map in
+  Tkalčec 2002, 19. Its position is read from that print, scale estimated. Check on a current 1:5000 sheet.
+- No. 267, land *Pakay* = Paka: probable (name only). Stream *Chano* and the other marks: not located.
+- No. 327, *mege* read as boundary strip: no dictionary entry found.
+- Readings not covered by a cited source remain unreviewed.
+- Dobronić 1952 (now in `sources/secondary/boundaries/`): the places of the six walks were not found in it
+  (searched by name in its text layer), so it is not cited. It covers the Zagreb Chapter's estates; use it for those.
+- Possible leads not yet followed: no. 10 Svinica (two villages of that name); no. 210 Peklen/Paklenica.
+
+## Words checked on the page images (2026-12-07)
+
+`pipeline/scan_check.py` cuts each doubtful word out of the scan and records the reading in
+`ocr_corrections_vol08.csv` with rule `checked_on_scan`. Such a word is no longer flagged.
+It was read by the assistant, not proofread by a person.
+
+Checked: visibly broken words and all high-level word flags outside the Cyrillic charters
+(`--all-high` adds the common words).
+
+Still open:
+- A few dozen strong flags outside the Cyrillic charters.
+- All low-level flags (about 4,500), which include the automatic corrections.
+- The nine Cyrillic charters (about 1,580 flags).
+- Words that could not be read or placed, e.g. no. 100 "Htusovu" (damaged print),
+  no. 52 "odlučuje" (print looks like "adlučuje"), nos. 197 and 286.
+
+Some review decisions now report "did not match a flag": the word was since checked on the scan.
+
+## Dates
+`pipeline/check_dates.py` writes `data/review/dates_volNN.csv`. Every `differs` is flagged until a row
+in `data/manual/date_checks.csv` settles it (`corrected`, `confirmed` or `doubtful`). A corrected
+value goes in `document_overrides.csv`. Verdict `not_read` means the date is unchecked.
+
+## Charter images
+`data/manual/charter_images.csv`: `charter` = record of the cited DL number with the same date;
+`source` = later document carrying the text; `probable` = not certain. Set `checked` after comparing
+the image. Not yet searched: charters without a DL number.
+
+## For later: Cyrillic charters
+Nos. 18, 22, 66, 78, 79, 90, 284, 439, 469. Need Cyrillic OCR or a person who reads them.

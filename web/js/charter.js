@@ -9,20 +9,20 @@
   });
 
   const REASONS = {readings_disagree: "r_readings", one_reading_disagrees: "r_one", foreign_letters: "r_foreign"};
-  // positions in the flags are word numbers within the field
-  function words(text, field) {
+  // positions in the flags are word numbers within the field; `walked` numbers the words for the boundary walk
+  function words(text, field, walked, from = 0, to = Infinity) {
     const flags = v.flags[field] || {};
-    const walked = field === "text" && v.walk;
     return text.trim().split(/\s+/).map((w, i) => {
+      if (i < from || i > to) return null;
       const at = walked ? ` data-w="${i}"` : "";
       return flags[i] ? `<span class="w-${flags[i][0]}" tabindex="0" data-f="${field}" data-i="${i}"${at}>${esc(w)}</span>`
         : walked ? `<span${at}>${esc(w)}</span>` : esc(w);
-    }).join(" ");
+    }).filter(w => w !== null).join(" ");
   }
   const DOUBTS = [
     [/^parser:no_text/, "d_no_text"], [/^parser:no_regest/, "d_no_regest"], [/^parser:no_source_note/, "d_no_source"],
     [/^parser:no_date_line/, "d_no_date"], [/^cyrillic/, "d_cyrillic"], [/^year_differs_from_summarium:(\d+)/, "d_year"],
-    [/^possible_second/, "d_second"], [/^number_(\d+)_missing/, "d_missing"],
+    [/^date_doubtful/, "d_date_doubt"], [/^date_differs/, "d_date_differs"], [/^possible_second/, "d_second"], [/^number_(\d+)_missing/, "d_missing"],
   ];
   const doubt = r => {
     const hit = DOUBTS.find(x => x[0].test(r));
@@ -33,22 +33,58 @@
   const summaryHtml = HR || !d.en ? `<p>${original}</p>`
     : `<p>${esc(d.en)}</p><p class="note">${t("machine")}${d.enDoubt ? ` ${t("translation_doubt")} ${esc(d.enDoubt)}.` : ""}</p>`
       + `<details><summary>${t("show_original")}</summary><p lang="hr">${original}</p></details>`;
+  const p = d.place && INDEX.places[d.place];
+  const rule = key => `${t(key)} ${t("by_rule")}`;
+  const facts = [
+    [t("cite"), t("citation", {n: d.n, p: d.page})],
+    [t("place_of_issue"), p ? pname(p) : `${d.printed || t("none_given")}. ${t("not_mapped")}`],
+    [rule("f_issuer"), tv(d.issuer)], [rule("f_action"), tv(d.action)],
+    [rule("f_tradition"), tv(d.tradition)], [rule("f_archive"), tv(d.archive)],
+    [t("also_in"), d.editions.join(", ") || t("none_recognised")],
+  ];
+  if (d.dl) facts.push([t("hna"), t("dl", {n: d.dl})]);
+  const named = [...new Set(d.mentions.map(m => m[2]).filter(Boolean))];
+  const dots = [...new Set([d.place, ...named].filter(Boolean))].map(key => INDEX.places[key]);
+  const toggles = `<div class="filters"><label><input type="checkbox" class="hi" checked> <span class="key" style="background:var(--hi)"></span> ${t("doubtful_words")}</label>`
+    + `<label><input type="checkbox" class="lo"> <span class="key" style="background:var(--lo)"></span> ${t("less_doubtful")}</label></div>`;
+
+  const literature = v.lit ? `<h2>${t("literature")}</h2><ul class="lit-list">` + v.lit.map(([citation, url, pages, en, hr]) =>
+    `<li>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(citation)}</a>` : esc(citation)}${pages ? ", " + esc(pages) : ""}.`
+    + ` <span class="note">${t("used_for")} ${esc(HR ? hr : en)}.</span></li>`).join("") + "</ul>" : "";
+  const FORMS = {Eredeti: "img_original", "Átírás": "img_copy"};
+  const images = v.images ? `<h2>${t("images_title")}</h2><ul class="lit-list">` + v.images.map(([url, dl, date, form, match]) =>
+    `<li><a href="${esc(url)}" target="_blank" rel="noopener">DL ${esc(dl)}, ${esc(date)}</a>${FORMS[form] ? ", " + t(FORMS[form]) : ""}`
+    + ` <span class="note">${t("img_" + (match === "checked" ? "charter" : match))}</span></li>`).join("")
+    + `</ul><p class="note">${t("images_note")}</p>` : "";
+  const tabs = [["charter", t("tab_charter"), `<h2>${t("summary_title")}</h2>${summaryHtml}`
+    + `<h2>${t("text_title")}</h2>${toggles}<p class="latin">${v.text ? words(v.text, "text") : t("no_text")}</p>`
+    + `<p class="note">${t("ocr_note")}</p>`]];
+  if (v.walk) tabs.push(["walk", t("walk_title"), `<p class="note">${t("walk_note")}</p>`
+    + `<div class="walk"><div class="walk-side"><svg id="walk" role="img" aria-label="${t("walk_label")}"></svg>`
+    + `<h2>${t("walk_latin")}</h2><p class="latin">${words(v.text, "text", true, v.walk[0].from, v.walk[v.walk.length - 1].to)}</p></div>`
+    + `<ol id="steps"></ol></div>` + literature]);
+  if (dots.length || d.mentions.length) tabs.push(["places", t("tab_places"),
+    (dots.length ? `<svg id="mini" class="mini" role="img" aria-label="${t("locator")}"></svg><p class="note">${t("mini_note")}</p>` : "")
+    + `<dl><dt>${esc(t("place_of_issue"))}</dt><dd>${esc(p ? pname(p) : d.printed || t("none_given"))}</dd>`
+    + (d.mentions.length ? `<dt>${esc(t("mentions"))}</dt>` + d.mentions.map(m =>
+      `<dd>${esc(`${m[0]} (${t("role_" + m[1])}: ${m[2] ? pname(INDEX.places[m[2]]) : t("not_identified")}${m[3] === "doubtful" ? ", " + t("doubtful") : ""})`)}</dd>`).join("") : "")
+    + "</dl>"]);
+  tabs.push(["details", t("tab_details"), "<dl>" + facts.map(([k, val]) => `<dt>${esc(k)}</dt><dd>${esc(val)}</dd>`).join("") + "</dl>"
+    + `<h2>${t("sources_title")}</h2><p>${v.note ? words(v.note, "source_note") : t("none_recognised")}</p>`
+    + (v.foot ? `<h2>${t("footnotes")}</h2><p class="note">${esc(v.foot)}</p>` : "") + images + literature
+    + `<p class="note"><a href="${esc(volume.url)}" target="_blank" rel="noopener">${t("scan")}</a>${t("scan_page", {n: d.pdf})}<br>${t("rights")}. &copy; Hrvatska akademija znanosti i umjetnosti, DiZbi.HAZU.</p>`]);
+
   $("main").innerHTML = `<h2 style="font-size:20px">${t("col_no")} ${d.n} &middot; ${esc(dateLabel(d))} &middot; ${esc(placeName(d))}</h2>`
     + `<p class="note">${t("as_printed")} ${esc(d.date || t("not_recognised"))}</p>`
+    + (v.dateCheck ? `<p class="local">${t("date_" + v.dateCheck[0])} ${esc(HR ? v.dateCheck[2] : v.dateCheck[1])}.</p>` : "")
     + (d.doubts.length ? `<p class="local">${t("open_doubts")} ${d.doubts.map(r => esc(doubt(r))).join("; ")}.</p>` : "")
-    + `<h2>${t("summary_title")}</h2>${summaryHtml}`
-    + (v.walk ? `<h2>${t("walk_title")}</h2><p class="note" style="margin:0 0 6px">${t("walk_note")}</p><div class="walk"><svg id="walk" role="img" aria-label="${t("walk_label")}"></svg><ol id="steps"></ol></div>` : "")
-    + `<h2>${t("text_title")}</h2><div class="filters"><label><input type="checkbox" id="hi" checked> <span class="key" style="background:var(--hi)"></span> ${t("doubtful_words")}</label>`
-    + `<label><input type="checkbox" id="lo"> <span class="key" style="background:var(--lo)"></span> ${t("less_doubtful")}</label></div>`
-    + `<p class="latin">${v.text ? words(v.text, "text") : t("no_text")}</p>`
-    + `<p class="note">${t("ocr_note")}</p>`
-    + `<h2>${t("sources_title")}</h2><p>${v.note ? words(v.note, "source_note") : t("none_recognised")}</p>`
-    + (v.foot ? `<h2>${t("footnotes")}</h2><p class="note">${esc(v.foot)}</p>` : "");
+    + `<div class="tabs" role="tablist">${tabs.map(([k, label]) => `<button role="tab" id="tab-${k}" aria-controls="sec-${k}">${esc(label)}</button>`).join("")}</div>`
+    + tabs.map(([k, , html]) => `<section role="tabpanel" id="sec-${k}" aria-labelledby="tab-${k}" hidden>${html}</section>`).join("");
 
   const main = $("main");
   main.classList.add("show-hi");
-  $("hi").onchange = ev => main.classList.toggle("show-hi", ev.target.checked);
-  $("lo").onchange = ev => main.classList.toggle("show-lo", ev.target.checked);
+  main.querySelector(".hi").onchange = ev => main.classList.toggle("show-hi", ev.target.checked);
+  main.querySelector(".lo").onchange = ev => main.classList.toggle("show-lo", ev.target.checked);
   main.querySelectorAll("[data-f]").forEach(span => {
     const [, raw, general, latin, reason] = v.flags[span.dataset.f][span.dataset.i];
     const tip = ev => showTip(
@@ -82,6 +118,8 @@
     const light = (i, on) => {
       const s = steps[i];
       for (let w = s.from; w <= s.to; w++) main.querySelector(`[data-w="${w}"]`).classList.toggle("lit", on);
+      const first = main.querySelector(`[data-w="${s.from}"]`), box = first.parentElement.closest(".latin");
+      if (on) box.scrollTop = first.offsetTop - box.clientHeight / 3;   // bring the passage into view
       document.querySelectorAll(`[data-s="${i}"]`).forEach(n => n.classList.toggle("on", on));
     };
     const bind = (node, i) => {
@@ -105,34 +143,35 @@
     });
   }
 
-  const p = d.place && INDEX.places[d.place];
-  const rule = key => `${t(key)} ${t("by_rule")}`;
-  const facts = [
-    [t("cite"), t("citation", {n: d.n, p: d.page})],
-    [rule("f_issuer"), tv(d.issuer)], [rule("f_action"), tv(d.action)],
-    [rule("f_tradition"), tv(d.tradition)], [rule("f_archive"), tv(d.archive)],
-    [t("also_in"), d.editions.join(", ") || t("none_recognised")],
-  ];
-  if (d.mentions.length) facts.push([t("mentions"), d.mentions.map(m =>
-    `${m[0]} (${t("role_" + m[1])}: ${m[2] ? pname(INDEX.places[m[2]]) : t("not_identified")}${m[3] === "doubtful" ? ", " + t("doubtful") : ""})`).join("; ")]);
-  if (d.dl) facts.push([t("hna"), t("dl", {n: d.dl})]);
-  const named = [...new Set(d.mentions.map(m => m[2]).filter(Boolean))];
-  const dots = [...new Set([d.place, ...named].filter(Boolean))].map(key => INDEX.places[key]);
-  const mini = dots.length ? `<svg id="mini" class="mini" role="img" aria-label="${t("locator")}"></svg><p class="note">${t("mini_note")}</p>` : "";
-  $("aside").innerHTML = (p ? `<h2>${t("place_of_issue")}: ${esc(pname(p))}</h2>`
-    : `<h2>${t("place_of_issue")}</h2><p class="note">${esc(d.printed || t("none_given"))}. ${t("not_mapped")}</p>`) + mini
-    + "<dl>" + facts.map(([k, val]) => `<dt>${esc(k)}</dt><dd>${esc(val)}</dd>`).join("") + "</dl>"
-    + `<p class="note"><a href="${esc(volume.url)}" target="_blank" rel="noopener">${t("scan")}</a>${t("scan_page", {n: d.pdf})}<br>${t("rights")}. &copy; Hrvatska akademija znanosti i umjetnosti, DiZbi.HAZU.</p>`;
-  if (dots.length) {
+  function drawMini() {
     const svg = $("mini"), r = svg.getBoundingClientRect();
     // fit all dots, at least about 4 degrees of latitude
     const xs = dots.map(q => px(q.lon)), ys = dots.map(q => py(q.lat));
     const mid = a => (Math.min(...a) + Math.max(...a)) / 2, span = a => Math.max(...a) - Math.min(...a);
-    const h = Math.max(400, span(ys) * 1.3, span(xs) * 1.3 * r.height / r.width), w = h * r.width / r.height;
-    svg.setAttribute("viewBox", `${mid(xs) - w / 2} ${mid(ys) - h / 2} ${w} ${h}`);
+    let h = Math.max(400, span(ys) * 1.3, span(xs) * 1.3 * r.height / r.width), w = h * r.width / r.height;
+    // stay inside the base map, so no blank strip shows at its edge
+    const all = box(WORLD), fit = Math.min(1, all.w / w, all.h / h);
+    w *= fit; h *= fit;
+    const inside = (c, lo, hi) => Math.min(Math.max(c, lo), hi);
+    svg.setAttribute("viewBox", `${inside(mid(xs) - w / 2, all.x, all.x + all.w - w)} ${inside(mid(ys) - h / 2, all.y, all.y + all.h - h)} ${w} ${h}`);
     drawBase(svg).borders.style.display = "none";
     named.map(key => INDEX.places[key]).forEach(q => svg.appendChild(el("circle",
       {class: "mention", cx: px(q.lon), cy: py(q.lat), r: 8 * h / r.height})));
     if (p) svg.appendChild(el("circle", {class: "mark sel", cx: px(p.lon), cy: py(p.lat), r: 5 * h / r.height}));
   }
+
+  // the tab is kept in the address (#walk), so a link can open it
+  let mapped = false;
+  function show(key) {
+    if (!tabs.some(x => x[0] === key)) key = "charter";
+    tabs.forEach(([k]) => {
+      $("sec-" + k).hidden = k !== key;
+      $("tab-" + k).setAttribute("aria-selected", k === key);
+    });
+    if (key === "places" && dots.length && !mapped) { mapped = true; drawMini(); }  // needs a visible size
+    hideTip();
+  }
+  tabs.forEach(([k]) => { $("tab-" + k).onclick = () => { history.replaceState(null, "", "#" + k); show(k); }; });
+  window.addEventListener("hashchange", () => show(location.hash.slice(1)));
+  show(location.hash.slice(1));
 })();

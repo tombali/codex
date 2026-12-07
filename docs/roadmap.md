@@ -18,10 +18,16 @@ Nothing here is rejected. It is waiting.
 - Remaining CDC volumes and other editions; same charter in several editions.
 - Engel2021: not used on the website (decided 2026-12-07); to be used for other work.
   Needs geometry and permission from BTK; compare 14th-century with 1498 owners.
-- Charter images linked through DL/DF numbers.
+- Charter images: DL numbers linked; DF numbers and charters without a number still to search.
 - Cyrillic / Church Slavonic OCR for the charters in Cyrillic.
 - Fresh check of footnotes.
 
 ## Tools
 - Review screen: scanned line beside each flagged word, with confirm and fix buttons.
 - Publish the site (needs a decision, and a commit first).
+
+## Boundary descriptions: later processing
+Kept for this: `data/manual/boundary_walks.csv` (Latin passage, landmark, direction, notes),
+`walk_points.csv` (located marks with certainty), `charter_literature.csv`, and the articles in
+`sources/secondary/boundaries/`. Maps are deliberately not drawn for now.
+

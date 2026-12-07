@@ -112,6 +112,33 @@ CREATE TABLE place_mention (
     note        TEXT
 );
 
+-- Secondary literature, and what each charter page took from it.
+CREATE TABLE literature (
+    key         TEXT PRIMARY KEY,
+    citation    TEXT NOT NULL,
+    url         TEXT
+);
+CREATE TABLE charter_literature (
+    document_id TEXT NOT NULL REFERENCES document,
+    key         TEXT NOT NULL REFERENCES literature,
+    pages       TEXT,
+    used_en     TEXT NOT NULL,
+    used_hr     TEXT NOT NULL
+);
+
+-- Located boundary marks, kept for later processing. The website does not show them.
+CREATE TABLE walk_point (
+    document_id TEXT NOT NULL REFERENCES document,
+    steps       TEXT,                      -- walk steps it stands for; NULL: orientation
+    name_en     TEXT NOT NULL,
+    name_hr     TEXT NOT NULL,
+    lat         REAL NOT NULL,
+    lon         REAL NOT NULL,
+    certainty   TEXT NOT NULL CHECK (certainty IN ('identified', 'probable', 'doubtful', 'context')),
+    note_en     TEXT NOT NULL,
+    note_hr     TEXT NOT NULL
+);
+
 -- Perambulations. heading and length only steer the schematic drawing.
 CREATE TABLE boundary_step (
     document_id TEXT NOT NULL REFERENCES document,
@@ -126,4 +153,24 @@ CREATE TABLE boundary_step (
     landmark_hr TEXT NOT NULL,             -- machine, unreviewed
     note_hr     TEXT,
     PRIMARY KEY (document_id, step)
+);
+
+-- dates checked against the charter or outside sources (data/manual/date_checks.csv)
+CREATE TABLE date_check (
+    document_id TEXT PRIMARY KEY REFERENCES document,
+    status      TEXT NOT NULL CHECK (status IN ('corrected','doubtful','confirmed')),
+    note_en     TEXT NOT NULL,
+    note_hr     TEXT
+);
+
+-- links to images on Hungaricana; links only, the images may not be republished
+CREATE TABLE charter_image (
+    document_id TEXT NOT NULL REFERENCES document,
+    dl_number   TEXT NOT NULL,           -- the archive's number
+    url         TEXT NOT NULL,
+    record_date TEXT,
+    form        TEXT,                    -- Eredeti = original, Átírás = transcript
+    match       TEXT NOT NULL CHECK (match IN ('charter','source','probable','checked')),
+    note        TEXT,
+    PRIMARY KEY (document_id, url)
 );

@@ -89,6 +89,16 @@ def main():
             "en": r["landmark_en"], "hr": r["landmark_hr"], "note_hr": r["note_hr"], "heading": r["heading"], "stated": r["stated"] == "yes",
             "length": r["length"] or 0, "note": r["note"]})
 
+    literature = {}
+    for r in con.execute("SELECT * FROM charter_literature JOIN literature USING (key)"):
+        literature.setdefault(r["document_id"], []).append(
+            [r["citation"], r["url"], r["pages"], r["used_en"], r["used_hr"]])
+    dated = {r["document_id"]: [r["status"], r["note_en"], r["note_hr"]]
+             for r in con.execute("SELECT * FROM date_check WHERE status<>'confirmed'")}
+    images = {}
+    for r in con.execute("SELECT * FROM charter_image ORDER BY record_date"):
+        images.setdefault(r["document_id"], []).append(
+            [r["url"], r["dl_number"], r["record_date"], r["form"], r["match"]])
     documents, volumes = [], {}
     for r in con.execute("SELECT * FROM document ORDER BY volume_id, number"):
         key = r["document_id"]
@@ -105,7 +115,9 @@ def main():
         })
         volumes.setdefault(r["volume_id"], {})[key] = {
             "text": texts.get(key, {}).get("original", ""), "note": r["source_note"],
-            "foot": r["footnotes"], "flags": flags.get(key, {}), "walk": walks.get(key)}
+            "foot": r["footnotes"], "flags": flags.get(key, {}), "walk": walks.get(key),
+            "lit": literature.get(key), "dateCheck": dated.get(key),
+            "images": images.get(key)}
 
     places = {r["place_id"]: {"name": r["name"], "name_hr": r["name_hr"], "lat": r["lat"], "lon": r["lon"],
                               "certainty": r["certainty"], "precision": r["precision"]}
