@@ -360,3 +360,33 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - The Latin parts of IX/217, 236, 249 and 363 are not checked, nor are the low-level flags.
 - The readings are the assistant's, not proofread by a person.
 - Committed with the README on branch vol09-scan-check; not merged into main.
+
+## 2026-12-08 - Publishing and hosting
+
+**Done**
+- Pull request #3 merged.
+
+**Decided**
+- The site is not published yet.
+- There must be an option to use an actual server and database.
+
+**Open**
+- What the server is for (search, corrections by users, size) and where it would run.
+
+## 2026-12-08 - Recheck of Vol. VIII and the unread dates (branch vol08-recheck)
+
+**Done**
+- Vol. VIII: footnotes moved out of about 25 texts. The same search found eight Vol. IX texts still
+  holding notes, although I had reported them moved out, and Cyrillic in IX/248.
+- 175 dates read by hand. One wrong date found: IX/97 is dated 20 June 1323, not 20 February.
+  IX/217 doubtful (31 or 28 October). Five date ranges moved to their first day.
+- Build and validate clean. OCR check: Vol. VIII 6.0% of words disputed, Vol. IX 4.4%.
+- Lessons written into CLAUDE.md.
+
+**Decided**
+- A date with nothing in the text to check it against is listed as unchecked, not confirmed.
+
+**Open**
+- 71 dates rest on the edition alone, 9 are in Cyrillic (docs/review.md).
+- No new hidden Cyrillic or Glagolitic found in Vol. VIII by searching; pages were not all looked at.
+- IX/97 not checked against an outside source.

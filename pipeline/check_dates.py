@@ -2,7 +2,8 @@
 
 Usage: python pipeline/check_dates.py
 Reads db/codex.sqlite (run 02_build_db.py first) and writes data/review/dates_volNN.csv.
-Verdicts: agrees (year and day), year_agrees (no day could be worked out), differs, not_read.
+Verdicts: agrees (year and day), year_agrees (no day could be worked out), differs, not_read,
+and by_hand_* for those the program cannot read, taken from data/manual/dates_read.csv.
 A difference is a question to be settled by a person, not proof that the edition is wrong:
 the OCR may be at fault, or the rule here. 02_build_db.py flags every `differs`.
 """
@@ -281,6 +282,8 @@ def main():
                           FROM document d LEFT JOIN text t ON t.document_id = d.document_id AND t.kind = 'original'
                           ORDER BY d.document_id""").fetchall()
     cyrillic = {r[0] for r in con.execute("SELECT document_id FROM text_flag WHERE reason='cyrillic_text_unreliable'")}
+    with (ROOT / "data" / "manual" / "dates_read.csv").open(encoding="utf-8", newline="") as f:
+        by_hand = {r["id"]: r for r in csv.DictReader(f)}
     out = {}
     for doc, year, month, day, date_text, text in rows:
         if not text or doc in cyrillic:
@@ -294,6 +297,8 @@ def main():
         if wrong:
             verdict, found = "differs", f"{found}; indiction {wrong} does not fit {year}".strip("; ")
         stored = f"{year}-{month or 0:02d}-{day or 0:02d}"
+        if verdict == "not_read" and doc in by_hand:      # what a reading of the whole text found
+            verdict, found = "by_hand_" + by_hand[doc]["result"], by_hand[doc]["note"]
         out.setdefault(doc[4:6], []).append(
             {"id": doc, "stored": stored, "date_line": date_text, "from_text": found,
              "verdict": verdict, "clause": clause.strip()[:220]})

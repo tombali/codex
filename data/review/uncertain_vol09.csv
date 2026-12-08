@@ -325,7 +325,6 @@ cdc-09-0039,text,128,61,meritoriis,meritoriis,,,one_reading_disagrees,low
 cdc-09-0039,text,192,61,plura,pluta,,,corrected_by_rule:two_readings,low
 cdc-09-0039,text,214,61,"asseruit,","asseruit,","assetuit,",,one_reading_disagrees,low
 cdc-09-0039,text,254,61,"ineultis,","ineultis,",,"incultis,",one_reading_disagrees,low
-cdc-09-0040,text,10,61,šerie,šerie,,serie,one_reading_disagrees,low
 cdc-09-0040,text,77,62,(Slijedi,(Slijedi,,(Sizjedi istina,one_reading_disagrees,low
 cdc-09-0040,text,78,62,listina,listina,,(Sizjedi istina,one_reading_disagrees,low
 cdc-09-0040,text,82,62,22.,22.,,"923,",one_reading_disagrees,low
@@ -703,7 +702,6 @@ cdc-09-0097,text,54,124,"claresscit(!),","claresscit(l),",,"claresscit(l),",corr
 cdc-09-0097,text,65,124,sibi,šibi,,,corrected_by_rule:two_readings,low
 cdc-09-0097,text,115,124,posjedi,posjedi,,(sede $osjedi w,one_reading_disagrees,low
 cdc-09-0097,text,116,124,u,u,,(sede $osjedi w,one_reading_disagrees,low
-cdc-09-0097,text,253,124,Lodovićum,Lodovićum,,Lodovicum,one_reading_disagrees,low
 cdc-09-0097,text,257,124,(Slijede,(Slijede,,(SZede,one_reading_disagrees,low
 cdc-09-0097,text,259,124,u,u,,,one_reading_disagrees,low
 cdc-09-0097,text,279,124,Bozezlao(!),Bozezlao(!),,Bozezlao(l,one_reading_disagrees,low
@@ -2455,7 +2453,6 @@ cdc-09-0237,text,61,301,Viti,Viti,,Vii,one_reading_disagrees,low
 cdc-09-0237,text,131,301,hinc,hine,,,corrected_by_rule:two_readings,low
 cdc-09-0237,text,202,301,rukopis).,rukopis).,,ru&opis). 1,one_reading_disagrees,low
 cdc-09-0238,text,3,302,viris,viriš,,,corrected_by_rule:two_readings,low
-cdc-09-0238,text,12,302,conšilio,conšilio,,consilio,one_reading_disagrees,low
 cdc-09-0238,text,14,302,comuni,comuni,,comüni Tráguriensi,one_reading_disagrees,low
 cdc-09-0238,text,15,302,Traguriensi,Traguriensi,,comüni Tráguriensi,one_reading_disagrees,low
 cdc-09-0238,text,30,302,nostros,nostros,nostres,,one_reading_disagrees,low
@@ -3525,8 +3522,7 @@ cdc-09-0376,text,148,472,duratura,duratura,,àrchiepiscopi duratürd:,one_readin
 cdc-09-0376,text,160,472,Privosius,Privosius,,l'rivosius,one_reading_disagrees,low
 cdc-09-0376,text,164,472,communis,communis,,comimunis,one_reading_disagrees,low
 cdc-09-0376,text,167,472,ac,ac,,ác,one_reading_disagrees,low
-cdc-09-0376,text,173,472,principales,principales,pnnmpales,,one_reading_disagrees,low
-cdc-09-0376,text,174,472,čonstiterunt,čonstiterunt,,Constiterunt,one_reading_disagrees,low
+cdc-09-0376,text,173,472,principales,principales,pnnmpales čonstiterunt,,one_reading_disagrees,low
 cdc-09-0376,text,192,472,principales,principales,,ptincipales,one_reading_disagrees,low
 cdc-09-0376,text,264,472,expensarum,expensarum,,expensarumi,one_reading_disagrees,low
 cdc-09-0376,text,293,472,Ova,Ova,3? Ova-godina,,one_reading_disagrees,low
@@ -4397,6 +4393,7 @@ cdc-09-0221,document,,283,,,,,year_differs_from_summarium:1325,high
 cdc-09-0223,document,,285,,,,,year_differs_from_summarium:1325,high
 cdc-09-0231,document,,295,,,,,cyrillic_text_unreliable,high
 cdc-09-0236,document,,300,,,,,cyrillic_text_unreliable,high
+cdc-09-0248,document,,312,,,,,cyrillic_text_unreliable,high
 cdc-09-0249,document,,314,,,,,cyrillic_text_unreliable,high
 cdc-09-0252,document,,317,,,,,parser:no_source_note,high
 cdc-09-0256,document,,322,,,,,parser:no_source_note,high

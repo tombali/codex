@@ -24,7 +24,8 @@ Nothing here is rejected. It is waiting.
 
 ## Tools
 - Review screen: scanned line beside each flagged word, with confirm and fix buttons.
-- Publish the site (needs a decision, and a commit first).
+- Publish the site: not yet (decided 2026-12-08).
+- Option to run with a real server and database (wanted, 2026-12-08), beside the static build.
 
 ## Boundary descriptions: later processing
 Kept for this: `data/manual/boundary_walks.csv` (Latin passage, landmark, direction, notes),

@@ -3569,7 +3569,6 @@ cdc-08-0257,text,255,321,tam,tarn,,,corrected_by_rule:two_readings,low
 cdc-08-0257,text,361,321,"concepta,","coneepta,",,,corrected_by_rule:two_readings,low
 cdc-08-0257,text,444,321,ac,ас,,,corrected_by_rule:foreign_letter,low
 cdc-08-0258,text,29,322,ut,üt,,,corrected_by_rule:two_readings,low
-cdc-08-0258,text,63,322,ćonsideratis,ćonsideratis,,consideratis,one_reading_disagrees,low
 cdc-08-0258,text,91,322,infidelis,infideUs,,,corrected_by_rule:two_readings,low
 cdc-08-0258,text,100,322,nostrorüm,nostrorüm,nostrorum,,one_reading_disagrees,low
 cdc-08-0258,text,108,322,corone,ćorone,,,corrected_by_rule:two_readings,low
@@ -3630,7 +3629,6 @@ cdc-08-0262,text,209,327,dicti,dieti,,,corrected_by_rule:two_readings,low
 cdc-08-0262,text,216,327,"Moluna(!),","Moluna(l),",,"Moluna(l),",corrected_by_rule:sic_mark,low
 cdc-08-0262,text,227,327,Iza,Iza,,Ea,one_reading_disagrees,low
 cdc-08-0262,text,229,327,riječi,riječi,,rijeci,one_reading_disagrees,low
-cdc-08-0262,text,249,328,houecž,houecž,,tocke. 818 houecz,one_reading_disagrees,low
 cdc-08-0262,text,286,328,iuxta,inxta,,,corrected_by_rule:two_readings,low
 cdc-08-0262,text,320,328,sic,sie,,,corrected_by_rule:two_readings,low
 cdc-08-0262,text,383,328,octauas,oetauas,,,corrected_by_rule:two_readings,low
@@ -4627,7 +4625,6 @@ cdc-08-0357,text,125,444,pro,pro,,Stephanus:et Elex.pro see(l).et.pro,one_readin
 cdc-08-0357,text,126,444,see,see,,Stephanus:et Elex.pro see(l).et.pro,one_reading_disagrees,low
 cdc-08-0357,text,128,444,et.,et.,,Stephanus:et Elex.pro see(l).et.pro,one_reading_disagrees,low
 cdc-08-0357,text,129,444,pro,pro,,Stephanus:et Elex.pro see(l).et.pro,one_reading_disagrees,low
-cdc-08-0357,text,135,444,presenčiam,presenčiam,,ad:nostram presentiam.,one_reading_disagrees,low
 cdc-08-0357,text,142,444,dixerunt,dixerunt,dixe-. 435 runt,dixe-. 48b runt,readings_disagree,high
 cdc-08-0357,text,263,445,contulimus,contuiimus,,,corrected_by_rule:two_readings,low
 cdc-08-0357,text,272,445,tamen,tarnen,,,corrected_by_rule:two_readings,low
@@ -6057,7 +6054,7 @@ cdc-08-0018,document,,30,,,,,cyrillic_text_unreliable,high
 cdc-08-0020,document,,32,,,,,parser:no_source_note,high
 cdc-08-0022,document,,35,,,,,cyrillic_text_unreliable,high
 cdc-08-0066,document,,80,,,,,cyrillic_text_unreliable,high
-cdc-08-0075,document,,88,,,,,parser:no_source_note,high
+cdc-08-0075,document,,90,,,,,parser:no_source_note,high
 cdc-08-0078,document,,93,,,,,cyrillic_text_unreliable,high
 cdc-08-0079,document,,93,,,,,cyrillic_text_unreliable,high
 cdc-08-0080,document,,94,,,,,parser:no_date_line,high
