@@ -281,3 +281,10 @@ VIII/447, IX/87, IX/102 and IX/333.
 - Capital Q perhaps for Ç: VIII/179, VIII/335, IX/78, IX/176.
 - 19 texts ending without a full stop (`--show unfinished`); 20 with Croatian letters, partly summaries
   standing where there is no Latin (`--show diacritics`).
+
+## VIII/27 and VIII/28, Niccolò of Ostia (2026-12-08)
+- "Datum Vienne" = Vienna for both: Skorka 2013, note 26, has the legate dating from Vienna from July 1302
+  (Anjou-kori oklevéltár I, no. 250). Applying it to these two is the project's conclusion.
+- Read: Miloš Marek, Slovak Studies 1–2/2016, p. 20, has VIII/27's grant made in Vienna on 18 July 1302
+  (Anjou-kori oklevéltár I, p. 150, no. 250). VIII/28 is not mentioned there.
+- VIII/27 prints "Bonifacii pape VIIII" (checked on the scan); Boniface VIII is meant, as in VIII/28.

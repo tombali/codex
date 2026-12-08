@@ -670,3 +670,27 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 **Open**
 - The splitter, the IDs (`cdc-VV-NNNN`) and several file names assume CDC. Generalise them when the first
   other book is at hand, after its survey.
+
+## 2026-12-08: Vienne or Vienna (VIII/27)
+**Done**
+- User noticed Zadar linked to both. VIII/27 moved to Vienna; VIII/28, dated the same way, was already there.
+
+- Searched Google (user). Skorka 2013 puts the legate in Vienna from July 1302; cited on both charters.
+
+**Decided**
+- No longer marked doubtful.
+
+**Open**
+- Marek 2016 on the legation, not read (download needs the user's OK).
+
+## 2026-12-08: Looking every charter up outside
+**Done**
+- Marek 2016 downloaded (user's Academia.edu account) and read: VIII/27 was written in Vienna.
+- Skill `volume-search`, `pipeline/searches.py`, stage 6 in the book files.
+
+**Decided**
+- Every charter is checked on Google, Google Books, Academia.edu, Hrčak and Hungaricana (user).
+- Articles are downloaded from the user's Academia.edu account (user); free downloads only.
+
+**Open**
+- No volume searched yet.

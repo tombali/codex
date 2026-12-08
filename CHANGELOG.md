@@ -3,6 +3,10 @@
 Newest first.
 
 ## 2026-12-08
+- Skill `volume-search` and `pipeline/searches.py`: every charter checked on five sites, logged.
+  VIII/27 and /28 cite Marek 2016 (VIII/27 named there as written in Vienna).
+- VIII/27 place of writing: Vienna, not Vienne, as for its twin VIII/28. Both now cite Skorka 2013
+  (`skorka2013`) and are no longer marked doubtful.
 - `/new-volume` takes a PDF file name; books other than CDC are surveyed before anything is run.
 - Tools `build`, `show`, `manual`, `page`, `text_checks`, `gazetteer`, `reading`, `batches` in `pipeline/`.
   Volume instructions moved from `CLAUDE.md` into six skills; `charter-reader` agent (Sonnet). No data changed.

@@ -19,3 +19,6 @@ Status: not started
 
 ## 5. Publication
 Status: not started
+
+## 6. Literature search
+Status: not started
