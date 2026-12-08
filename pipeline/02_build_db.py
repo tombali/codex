@@ -43,7 +43,7 @@ def decisions():
         return {(r["id"], r["field"], r["position"] or r["reason"]): r for r in csv.DictReader(f)}
 
 
-def load_flags(con, decided, moved, where):
+def load_flags(con, decided, moved, where, replaced):
     used = set()
 
     def place(r):
@@ -64,6 +64,8 @@ def load_flags(con, decided, moved, where):
                     if where[r["id"], field, position] is None:
                         continue                    # the word was dropped or re-read
                     field, position = where[r["id"], field, position]
+                if r["id"] in replaced and field in ("text", "footnotes"):
+                    continue                        # the word is no longer shown: a newer edition's text
                 con.execute("INSERT INTO text_flag VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
                             (r["id"], field, position, r["pdf_page"] or None,
                              r["word"], r["raw_word"], r["reading_general"], r["reading_latin"],
@@ -84,6 +86,7 @@ def rearrange(d, moves, texts, where):
         return
     words = {f: [((f, i), w) for i, w in enumerate(d[f].split())] for f in FIELD_ORDER}
     before, after = {f: [] for f in FIELD_ORDER}, {f: [] for f in FIELD_ORDER}
+    joins = []                      # first words of moved pieces that finish the word before them
     for source in dict.fromkeys(r["from"] for r in moves):
         present, cuts, at = words[source], [], 0
         for r in (r for r in moves if r["from"] == source):
@@ -111,8 +114,15 @@ def rearrange(d, moves, texts, where):
             else:                   # a passage moved forward goes to the start, moved back to the end
                 forward = FIELD_ORDER.index(source) < FIELD_ORDER.index(to)
                 (before if forward or r["at"] == "start" else after)[to].extend(piece)
+                if r["at"] == "join":
+                    joins.append((to, piece[0][0]))
     for f in FIELD_ORDER:
         words[f] = before[f] + words[f] + after[f]
+        for origin in [o for to, o in joins if to == f]:
+            i = next(i for i, (o, _) in enumerate(words[f]) if o == origin)
+            words[f][i - 1] = (words[f][i - 1][0], words[f][i - 1][1].rstrip("-") + words[f][i][1])
+            del words[f][i]
+            where[(d["id"], *origin)] = None
         for i, (origin, _) in enumerate(words[f]):
             if origin != (f, i):
                 where[(d["id"], *origin)] = (f, i)
@@ -132,8 +142,9 @@ def table(name):
 
 
 def issue_place(date_text):
-    """The place after the date, allowing for brackets and a misread "U"."""
-    found = re.search(r"[.,]\)?\s*\(?\s*(?:U|Ü|ü|II|TJ|tt)\s+\(?([^.()]+?)\)?\s*[.)]*\s*$", date_text)
+    """The place after the date, allowing for brackets, a misread "U" and stray marks around it."""
+    date_text = re.sub(r"[\s;/\-.*»¹]+$", "", date_text)
+    found = re.search(r"(?:[.,»*]\)?|(?<=[a-z]{3}))\s*\(?\s*(?:U|Ü|ü|II|TJ|tt)\s+\(?((?:(?:Sv|Stol)\.\s*)?[^.()]+?)\)?\s*[.)]*\s*$", date_text)
     return f"U {found.group(1).strip(' ;,/*')}" if found else None
 
 
@@ -171,6 +182,8 @@ def main():
     readings = {(r["id"], r["kind"]): r for r in table("classification_overrides.csv")}
     decided = decisions()
     moves, texts, where = {}, {}, {}
+    written_at = {r["document_id"]: r for r in table("issue_place_ids.csv")}
+    newer = {r["document_id"]: r for r in table("editions.csv")}
     for name, found in (("field_moves.csv", moves), ("field_text.csv", texts)):
         for r in table(name):
             found.setdefault(r["id"], []).append(r)
@@ -187,6 +200,11 @@ def main():
                     d[field] = correct(d[field], changes)
                     applied += len(changes)
             rearrange(d, moves.get(d["id"], []), texts.get(d["id"], []), where)
+            edition, cdc_text = newer.get(d["id"]), None
+            if edition:                             # a newer edition replaces the text and its apparatus
+                cdc_text, d["footnotes"] = d["text"], edition["notes"]
+                path_of = ROOT / "data" / "manual" / "edition_texts" / f"{d['id']}.txt"
+                d["text"] = path_of.read_text(encoding="utf-8").strip()
             checked = dates.get(d["id"])
             if checked:
                 d["date_text"] = checked["date_text"]
@@ -196,6 +214,9 @@ def main():
             d["place_as_printed"] = issue_place(d["date_text"]) or d["place_as_printed"]
             printed = (d["place_as_printed"] or "").strip(" ;,/")
             place_id = place_of.get(printed[2:]) if printed.startswith("U ") else None
+            by_hand = written_at.get(d["id"])           # places the printed form does not settle
+            if by_hand:
+                place_id = by_hand["place_id"]
             dl = DL_NUMBER.search(d["source_note"])
             con.execute(
                 "INSERT INTO document VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
@@ -214,11 +235,24 @@ def main():
             for kind, key in (("original", "text"), ("regest_hr", "regest_hr")):
                 if d[key]:
                     # the printed Croatian summary is the editor's, read by OCR
-                    con.execute("INSERT INTO text VALUES (?,?,?,'ocr',0)", (d["id"], kind, d[key]))
+                    con.execute("INSERT INTO text VALUES (?,?,?,?,0)",
+                                (d["id"], kind, d[key], "edition" if edition and kind == "original" else "ocr"))
+            if cdc_text:
+                con.execute("INSERT INTO text VALUES (?,'original_cdc',?,'ocr',0)", (d["id"], cdc_text))
+    for r in written_at.values():
+        if r["certainty"] == "doubtful":
+            con.execute("INSERT INTO text_flag (document_id, field, reason, level, status, note) "
+                        "VALUES (?,'document','place_doubtful','low','open',?)", (r["document_id"], r["note"]))
+    for r in table("persons.csv"):
+        con.execute("INSERT INTO person VALUES (?,?)", (r["person_id"], r["name"]))
+    for r in table("person_mentions.csv"):
+        con.execute("INSERT INTO person_mention VALUES (?,?,?,?,?,?,?)",
+                    (r["document_id"], r["person_id"], r["quote"], r["role"], r["office"] or None,
+                     r["kinship"] or None, r["certainty"]))
     for r in table("place_mentions.csv"):
-        con.execute("INSERT INTO place_mention VALUES (?,?,?,?,?,?)",
+        con.execute("INSERT INTO place_mention VALUES (?,?,?,?,?,?,?)",
                     (r["document_id"], r["as_printed"], r["role"], r["place_id"] or None,
-                     r["certainty"], r["note"] or None))
+                     r["certainty"], r["note"] or None, r.get("source") or "regest"))
     for r in table("charter_images.csv"):
         con.execute("INSERT INTO charter_image VALUES (?,?,?,?,?,?,?)",
                     (r["document_id"], r["dl_number"], r["url"], r["record_date"], r["form"] or None,
@@ -245,6 +279,9 @@ def main():
                     (r["document_id"], r["step"], r["latin"], r["landmark_latin"], r["landmark_en"],
                      r["heading"] or None, r["stated"] or None, r["length"] or None, r["note"] or None,
                      r["landmark_hr"], r["note_hr"] or None))
+    for r in newer.values():
+        con.execute("INSERT INTO edition_text VALUES (?,?,?,?)",
+                    (r["document_id"], r["key"], r["where_en"], r["where_hr"]))
     checked_dates = set()
     for r in table("date_checks.csv"):
         con.execute("INSERT INTO date_check VALUES (?,?,?,?)",
@@ -263,21 +300,23 @@ def main():
                                 (r["id"], r["from_text"]))
     moved = {at: [(position, len(new.split()) - 1) for position, (_, new) in changes.items()]
              for at, changes in fixes.items()}
-    matched, unmatched = load_flags(con, decided, moved, where)
-    for path in sorted((ROOT / "data" / "manual").glob("summaries_en_*.csv")):
+    matched, unmatched = load_flags(con, decided, moved, where, newer)
+    for path in sorted((ROOT / "data" / "manual").glob("summaries_vol*.csv")):
         for r in table(path.name):
-            con.execute("INSERT INTO text VALUES (?,'translation_en',?,'machine',0)",
-                        (r["document_id"], r["translation_en"]))
-            if r["doubt"]:
-                con.execute("INSERT INTO text_flag (document_id, field, reason, level, status, note) "
-                            "VALUES (?,'translation_en','translation_doubt','low','open',?)",
-                            (r["document_id"], r["doubt"]))
+            method = "machine" if r["source"] == "charter" else "edition"
+            for language in ("en", "hr"):
+                con.execute("INSERT INTO text VALUES (?,?,?,?,0)",
+                            (r["document_id"], f"summary_{language}", r[f"summary_{language}"], method))
+                if r[f"doubt_{language}"]:
+                    con.execute("INSERT INTO text_flag (document_id, field, reason, level, status, note) "
+                                "VALUES (?,?,'summary_doubt','low','open',?)",
+                                (r["document_id"], f"summary_{language}", r[f"doubt_{language}"]))
     print(f"review decisions: {matched} matched a flag, {unmatched} did not")
-    con.execute("INSERT INTO text_search SELECT document_id, kind, body FROM text")
+    con.execute("INSERT INTO text_search SELECT document_id, kind, body FROM text WHERE kind <> 'original_cdc'")
     loaded = engel.load(con)
     con.commit()
     if loaded:
-        print(f"Engel (local only): {loaded[0]} Slavonian settlements, {loaded[1]} with coordinates")
+        print(f"Engel: {loaded[0]} Slavonian settlements, {loaded[1]} with coordinates")
     print("OCR corrections applied:", applied)
     for label, sql in (
             ("documents", "SELECT count(*) FROM document"),

@@ -1,10 +1,10 @@
 "use strict";
 (function () {
   const params = new URLSearchParams(location.hash.slice(1));
-  const filters = buildFilters($("filters"), ["issuer", "action", "tradition", "archive"], () => show(0), params);
+  const filters = buildFilters($("filters"), ["issuer", "action", "form", "tradition", "archive"], () => show(0), params);
   const fold = s => s.toLowerCase().replace(/đ/g, "d").normalize("NFD").replace(/[̀-ͯ]/g, "");
   const haystack = new Map(DOCS.map(d => [d.id,
-    fold(`${d.regest} ${d.en} ${placeName(d)} ${volumeOf(d.vol)[d.id].text}`)]));
+    fold(`${d.regest} ${d.en} ${d.hr} ${placeName(d)} ${volumeOf(d.vol)[d.id].text}`)]));
   const years = [...new Set(DOCS.map(d => d.y).filter(Boolean))].sort((a, b) => a - b);
   $("year").insertAdjacentHTML("beforeend", years.map(y => `<option>${y}</option>`).join(""));
   $("year").value = params.get("year") || "";
@@ -34,7 +34,7 @@
   $("csv").onclick = () => {
     const cell = v => `"${String(v ?? "").replace(/^([=+\-@])/, "'$1").replace(/"/g, '""')}"`;
     const lines = [t("csv_head"), ...found.map(d => [d.id, numberOf(d), d.y, d.m, d.d, placeName(d), tv(d.issuer), tv(d.action),
-      tv(d.tradition), tv(d.archive), HR ? d.regest : d.en].map(cell).join(","))];
+      tv(d.tradition), tv(d.archive), HR ? d.hr : d.en].map(cell).join(","))];
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob(["﻿" + lines.join("\r\n")], {type: "text/csv"}));
     a.download = "charters.csv"; a.click(); URL.revokeObjectURL(a.href);

@@ -3,6 +3,42 @@
 Newest first.
 
 ## 2026-12-08
+- Engel used (permission confirmed): 37 more names mapped, 20 places added; `engel2021` cited on 47
+  charters. Rules updated; original CSV files stay uncommitted.
+- 100 places added; 1,260 of 2,034 named places mapped. IX/99 moved to Ruma.
+- The three texts from newer editions are in the repository, with their references (permission
+  confirmed by the user).
+- Places named now come from the charter texts: 2034 names (1077 mapped), up from 545. New
+  `pipeline/mentions.py` and `docs/place_mentions.md`; `place_mention` has a `source` column; page
+  wording updated in both languages. IX/449 reading corrected.
+- Issuer (18) and type of act (62) corrected after reading all charters against the new summaries.
+- Splitting faults fixed: text ends recovered from source notes (12 charters), footnotes moved (3),
+  Q for Ç corrected (4); affected summaries updated. `at=join` now works across fields.
+- Summaries of all 949 charters rewritten from the charter texts, in English and Croatian (new
+  `summaries_vol08/09.csv`, `pipeline/summaries.py`, `docs/summaries.md`; old `summaries_en_*` removed).
+  The site shows them, with the editor's printed summary underneath.
+- VIII/266 redated to 6 November 1312; VIII/320 and IX/435 marked doubtful.
+- New `pipeline/second_reading.py` and `docs/second_reading.md`; the blind second reading is now a
+  rule in CLAUDE.md.
+- Blind second reading of the 50 sample charters: 14 English summaries, 11 categories, one pledge, two
+  places of writing corrected; VIII/239 marked doubtful. Wider faults fixed: 12 date lines whose place
+  was not read; 14 sources wrongly labelled "from a printed work".
+- Places: 31 more places of writing and 39 more named places mapped (39 new places);
+  new `issue_place_ids.csv`.
+- New `pipeline/sample.py` and `data/review/sample_01.csv` (accuracy sample of 50 charters).
+- People pilot: `persons.csv`, `person_mentions.csv`, tables `person`, `person_mention`; quotations
+  checked by `validate.py`. Not shown on the website.
+- Newer editions replace the CDC text: IX/421 (Halász–Miljan 2014), VIII/448 and VIII/324 (Popić–Bećir
+  2023); VIII/448 redated to 1 June 1315. New `editions.csv`, `edition_texts/`, table `edition_text`;
+  charter pages and charts list the editions used. IX/421's year flagged (archive says 1321).
+- Categories: new "form" (new act, confirmation, transcript); 99 confirmations and transcripts given
+  their underlying act; "original or copy" became what the printed text rests on (unknown 394 to 2);
+  more archives recognised (unknown 409 to 175); six double printings counted once in maps and charts.
+- IX/256 redated to 1 October 1324 (original DL 38712). Eight English summaries checked against
+  published translations; doubt notes on VIII/72, IX/206, IX/421; Klaić (1972) cited.
+- Website: connections map (place of writing to places concerned), chart of how far back
+  confirmations and transcripts reach, grids of issuer, action and year, and the chain of linked
+  charters on charter pages.
 - Lost text restored from the page: VIII/285 (most of the charter, with its price of 50 marks),
   IX/164 (end of the act) and the end of the source note of VIII/277. `validate.py` now looks for
   Latin caught in footnotes.

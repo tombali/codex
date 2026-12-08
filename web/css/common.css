@@ -66,8 +66,13 @@ button:hover,.btn:hover{border-color:var(--accent)}
 .border{fill:none;stroke:var(--border-line);stroke-width:1;stroke-dasharray:4 3}
 .coast,.river,.border,.mark,.mention{vector-effect:non-scaling-stroke}
 .relief{opacity:.5}
+.link{fill:none;stroke:var(--accent);stroke-opacity:.75;vector-effect:non-scaling-stroke;pointer-events:none}
+.link.doubt{stroke-dasharray:5 4}
+.link-hit{fill:none;stroke:transparent;stroke-width:10;vector-effect:non-scaling-stroke}
 .mark{fill:var(--accent);fill-opacity:.72;stroke:var(--surface);stroke-width:1.5;cursor:pointer}
 .mark.sel{fill-opacity:1;stroke:var(--ink)}
+.mark.end{fill:var(--surface);fill-opacity:1;stroke:var(--accent);stroke-width:2}
+.mark.end.sel{stroke:var(--ink)}
 .mark.area{fill-opacity:.28;stroke:var(--accent);stroke-dasharray:4 3}
 .mark.area.sel{fill-opacity:.55;stroke:var(--ink)}
 .mention{fill:none;stroke:var(--accent);stroke-width:2}
@@ -94,6 +99,17 @@ svg.chart{width:100%;display:block;overflow:visible}
 .chart .dot{fill:var(--series);stroke:var(--surface);stroke-width:1.5;cursor:pointer}
 .chart .dot.ring{fill:var(--surface);stroke:var(--series);stroke-width:2}
 .chart .median{stroke:var(--ink);stroke-width:2}
+.chart .same-year{stroke:var(--axis);stroke-dasharray:4 4}
+.scroll{overflow-x:auto}
+table.heat{width:auto;font-size:12px;border-collapse:separate;border-spacing:2px}
+.heat th,.heat td{border:0;padding:0;font-weight:400;color:var(--ink2)}
+.heat th{text-align:right;padding-right:6px;white-space:nowrap}
+.heat tr:first-child th{vertical-align:bottom;padding:0 0 4px}
+.heat tr:first-child th span{writing-mode:vertical-rl;transform:rotate(180deg)}
+.heat td{min-width:26px;height:22px;text-align:center;vertical-align:middle;font-variant-numeric:tabular-nums;border-radius:3px}
+.heat td[style]{background:color-mix(in srgb,var(--series) var(--v),var(--surface))}
+.heat a{display:block;color:var(--ink);text-decoration:none;line-height:22px;padding:0 3px}
+.heat td.sum{color:var(--ink2);padding:0 4px}
 .dotkey{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--series);box-sizing:border-box}
 .dotkey.ring{background:var(--surface);border:2px solid var(--series)}
 details{margin-top:6px;font-size:13px;color:var(--ink2)}
@@ -133,5 +149,16 @@ dl{margin:0;font-size:13.5px} dt{color:var(--ink2);margin-top:8px} dd{margin:0}
 .north{fill:var(--ink2);font-size:13px}
 .latin .lit{background:var(--hi);outline:1px solid var(--accent)}
 
+.dossier{display:flex;font-size:13.5px;margin:6px 0}
+.dossier svg{flex:none}
+.dossier ol{list-style:none;margin:0;padding:0;min-width:0;flex:1}
+.dossier li{height:46px;display:flex;flex-direction:column;justify-content:center;padding-left:8px;white-space:nowrap;overflow:hidden}
+.dossier li *{overflow:hidden;text-overflow:ellipsis}
+.dossier small{color:var(--ink2)}
+.dossier li.here{background:var(--lo);border-radius:6px}
+.dossier li.away b{font-weight:400;color:var(--ink2)}
+.arc{fill:none;stroke:var(--series);stroke-width:1.5}
+.arc.doubt{stroke-dasharray:4 3}
+.dossier marker path{fill:var(--series)}
 .lit-list{padding-left:18px;font-size:13.5px}
 .lit-list li{margin:3px 0}

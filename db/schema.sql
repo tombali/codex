@@ -41,11 +41,34 @@ CREATE TABLE document (
 
 CREATE TABLE text (
     document_id TEXT NOT NULL REFERENCES document,
-    kind        TEXT NOT NULL CHECK (kind IN ('original', 'regest_hr', 'translation_en', 'translation_hr')),
+    kind        TEXT NOT NULL CHECK (kind IN ('original', 'original_cdc', 'regest_hr', 'summary_en', 'summary_hr', 'translation_en', 'translation_hr')),
     body        TEXT NOT NULL,
-    method      TEXT NOT NULL CHECK (method IN ('ocr', 'machine', 'human')),
+    method      TEXT NOT NULL CHECK (method IN ('ocr', 'machine', 'human', 'edition')),
     reviewed    INTEGER NOT NULL DEFAULT 0,
     PRIMARY KEY (document_id, kind)
+);
+
+-- charters whose text is taken from a newer edition (the CDC text is kept as 'original_cdc')
+CREATE TABLE edition_text (
+    document_id TEXT PRIMARY KEY REFERENCES document,
+    key         TEXT NOT NULL,          -- literature key of the edition
+    where_en    TEXT NOT NULL,
+    where_hr    TEXT NOT NULL
+);
+
+-- people (pilot: the 50 charters of the accuracy sample); one name is not assumed to be one person
+CREATE TABLE person (
+    person_id TEXT PRIMARY KEY,
+    name      TEXT NOT NULL           -- Latin form, nominative
+);
+CREATE TABLE person_mention (
+    document_id TEXT NOT NULL REFERENCES document,
+    person_id   TEXT NOT NULL REFERENCES person,
+    quote       TEXT NOT NULL,        -- the words of the text
+    role        TEXT NOT NULL CHECK (role IN ('issuer','party','witness','notary','official','dating','mentioned')),
+    office      TEXT,
+    kinship     TEXT,
+    certainty   TEXT NOT NULL CHECK (certainty IN ('unreviewed','doubtful','confirmed'))
 );
 
 CREATE VIRTUAL TABLE text_search USING fts5 (
@@ -87,7 +110,7 @@ CREATE TABLE classification (
     status      TEXT NOT NULL CHECK (status IN ('open', 'confirmed'))
 );
 
--- LOCAL ONLY: Engel2021, not for publication without BTK permission.
+-- Engel2021: may be used with a reference; the original CSV files are never committed.
 CREATE TABLE engel_settlement (
     engel_id    INTEGER PRIMARY KEY,
     kod         TEXT,
@@ -102,14 +125,16 @@ CREATE TABLE engel_settlement (
     precision   TEXT             -- name | near, NULL if unlocated
 );
 
--- Places named in the editor's summaries, listed by hand (data/manual/place_mentions.csv).
+-- Places named in the charters (data/manual/place_mentions.csv, pipeline/mentions.py). as_printed quotes
+-- the charter text (source 'text') or, where the text does not show the name, the editor's summary.
 CREATE TABLE place_mention (
     document_id TEXT NOT NULL REFERENCES document,
     as_printed  TEXT NOT NULL,
     role        TEXT NOT NULL CHECK (role IN ('property', 'origin')),
     place_id    TEXT REFERENCES place,     -- NULL: not identified
     certainty   TEXT NOT NULL CHECK (certainty IN ('unreviewed', 'doubtful', 'confirmed')),
-    note        TEXT
+    note        TEXT,
+    source      TEXT NOT NULL CHECK (source IN ('text', 'regest'))
 );
 
 -- Secondary literature, and what each charter page took from it.

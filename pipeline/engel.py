@@ -1,8 +1,7 @@
 """Load the local Engel export into the database.
 
-LOCAL USE ONLY. Engel data may not be published without permission from BTK
-(see docs/architecture.md). It lives in sources/secondary/ and in the built
-database, never in git.
+Engel data may be used with a reference (permission confirmed by the user, 2026-12-08). The original
+CSV files stay in sources/secondary/ and are never committed.
 
 The settlement table has no coordinates. They are borrowed by modern place name from the
 sibling populus project (OSM / hand-placed): precision 'name' = same modern

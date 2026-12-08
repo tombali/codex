@@ -99,7 +99,8 @@ The [user guide](https://www.abtk.hu/images/2021/Hirek/Tortenettudomanyi-Intezet
 - Foreign-key and date-range checks pass; site opens locally with map points traceable to a volume and page
 
 ## Decisions (2026-12-07)
-- The site will be **public**, so Engel data stays out of it until BTK gives permission.
+- The site will be **public**. Engel data may be used with a reference (permission confirmed by the user,
+  2026-12-08); the original CSV files are not committed.
 - Translations in **English and Croatian**, after the dictionaries are in `sources/secondary`.
 - Pilot: **Vol. VIII (1301-1320)**.
 

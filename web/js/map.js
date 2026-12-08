@@ -7,7 +7,7 @@
   svg.append(markLayer);
 
   const years = [...new Set(DOCS.map(d => d.y).filter(Boolean))].sort((a, b) => a - b);
-  const filters = buildFilters($("filters"), ["issuer", "action"], render);
+  const filters = buildFilters($("filters"), ["issuer", "action"], render, null, COUNTED);
   let year = null, layer = "written", selected = null, frame = "core", home, view, timer = null;
 
   // ---- view box -----------------------------------------------------------
@@ -53,7 +53,7 @@
   }, {passive: false});
   let drag = null;
   svg.addEventListener("pointerdown", ev => {
-    if (ev.button !== 0 || ev.target.classList.contains("mark")) return;
+    if (ev.button !== 0 || ev.target.classList.contains("mark") || ev.target.classList.contains("link-hit")) return;
     drag = {x: ev.clientX, y: ev.clientY, view: {...view}};
     svg.setPointerCapture(ev.pointerId);
   });
@@ -72,18 +72,93 @@
   addEventListener("resize", () => setFrame(frame));
 
   // ---- markers --------------------------------------------------------------
-  const shown = () => DOCS.filter(d => filters.match(d) && (year === null || d.y === year));
+  const shown = () => COUNTED.filter(d => filters.match(d) && (year === null || d.y === year));
   // fixed scale across years, so circles can be compared while playing
   let largest;
   const radius = n => 3 + 17 * Math.sqrt(n / largest);
   function setLayer(value) {
     layer = value; selected = null;
-    largest = Math.max(1, ...byPlace(DOCS, layer).map(g => g[1].length));
-    $("explain").textContent = t(layer === "written" ? "explain_written" : "explain_mentioned");
+    largest = Math.max(1, ...(layer === "links" ? connections(COUNTED).map(c => c.docs.length) : byPlace(COUNTED, layer).map(g => g[1].length)));
+    $("explain").textContent = t(layer === "written" ? "explain_written" : layer === "links" ? "explain_links" : "explain_mentioned");
+  }
+
+  // ---- connections: from where a charter was written to the places it concerns ----
+  const concerns = d => placesOf(d, "mentioned").filter(id => id !== d.place);
+  function connections(docs) {
+    const pairs = new Map();
+    docs.filter(d => d.place).forEach(d => concerns(d).forEach(to => {
+      const key = d.place + " " + to, c = pairs.get(key) || {from: d.place, to, docs: [], sure: false};
+      c.docs.push(d);
+      c.sure ||= d.mentions.some(m => m[2] === to && m[3] !== "doubtful");
+      pairs.set(key, c);
+    }));
+    return [...pairs.values()].sort((a, b) => b.docs.length - a.docs.length);
+  }
+  function drawLinks() {
+    const u = unit(), all = connections(shown());
+    const lines = selected ? all.filter(c => c.from === selected || c.to === selected) : all;
+    const xy = id => [px(INDEX.places[id].lon), py(INDEX.places[id].lat)];
+    const places = new Map();                       // place -> [charters written there, charters concerning it]
+    lines.forEach(c => {
+      const [x1, y1] = xy(c.from), [x2, y2] = xy(c.to);
+      // bent a little, so the two directions between a pair of places stay apart
+      const d = `M${x1} ${y1}Q${(x1 + x2) / 2 - (y2 - y1) * .15} ${(y1 + y2) / 2 + (x2 - x1) * .15} ${x2} ${y2}`;
+      const line = el("path", {class: "link" + (c.sure ? "" : " doubt"), d, "stroke-width": 1 + 5 * Math.sqrt((c.docs.length - 1) / largest)});
+      const hit = el("path", {class: "link-hit", d});
+      hit.addEventListener("pointermove", ev => showTip(`<b>${esc(pname(INDEX.places[c.from]))} → ${esc(pname(INDEX.places[c.to]))}</b><br>`
+        + `${count(c.docs.length, "charter")}${c.sure ? "" : " (" + t("doubtful") + ")"}`, ev));
+      hit.addEventListener("pointerleave", hideTip);
+      markLayer.append(line, hit);
+      [c.from, c.to].forEach((id, end) => {
+        if (!places.has(id)) places.set(id, [new Set(), new Set()]);
+        c.docs.forEach(doc => places.get(id)[end].add(doc));
+      });
+    });
+    const placed = [], names = [];
+    [...places].sort((a, b) => b[1][0].size + b[1][1].size - a[1][0].size - a[1][1].size).forEach(([id, [from, to]]) => {
+      const p = INDEX.places[id], [x, y] = xy(id), writes = from.size > 0;
+      const r = (writes ? 4 + 8 * Math.sqrt(from.size / DOCS.length * 5) : 3.5) * u;
+      const c = el("circle", {class: (writes ? "mark" : "mark end") + (id === selected ? " sel" : ""), cx: x, cy: y, r,
+        tabindex: 0, role: "button", "aria-label": pname(p)});
+      c.addEventListener("pointermove", ev => showTip(`<b>${esc(pname(p))}</b><br>${t("links_here", {from: from.size, to: to.size})}`, ev));
+      c.addEventListener("pointerleave", hideTip);
+      const pick = () => { selected = selected === id ? null : id; hideTip(); drawMarks(); side(); };
+      c.addEventListener("click", pick);
+      c.addEventListener("keydown", ev => { if (ev.key === "Enter") pick(); });
+      markLayer.appendChild(c);
+      const size = 12 * u, left = x + r + 2 * u, width = pname(p).length * size * .55;
+      if ($("t-labels").checked && !placed.some(q => left < q.x + q.w && left + width > q.x && Math.abs(y - q.y) < size)) {
+        placed.push({x: left, y, w: width});
+        names.push(el("text", {class: "label", x: left, y: y + size * .35, "font-size": size, "stroke-width": 3 * u}, pname(p)));
+      }
+    });
+    markLayer.append(...names);
+  }
+  function linksSide() {
+    const docs = shown(), host = $("side"), all = connections(docs);
+    const pair = c => `${esc(pname(INDEX.places[c.from]))} → ${esc(pname(INDEX.places[c.to]))}${c.sure ? "" : " (?)"}`;
+    if (selected) {
+      const here = [...new Set(all.filter(c => c.from === selected || c.to === selected).flatMap(c => c.docs))];
+      host.innerHTML = `<button id="back">&larr; ${t("all_places")}</button><h2 style="margin-top:10px">${esc(pname(INDEX.places[selected]))}</h2>`
+        + `<p class="note">${count(here.length, "charter")}</p>` + list(here);
+      $("back").onclick = () => { selected = null; drawMarks(); side(); };
+      return;
+    }
+    const drawn = new Set(all.flatMap(c => c.docs)).size;
+    const noPlace = docs.filter(d => !d.place).length;
+    const none = docs.filter(d => d.place && !placesOf(d, "mentioned").length).length;
+    const same = docs.length - drawn - noPlace - none;
+    host.innerHTML = `<h2>${t("links_title", {n: drawn})}</h2><p class="note">${t("links_summary", {all: docs.length, noPlace, none, same})}</p>`
+      + `<table><tr><th>${t("connection")}</th><th class="num">${t("charters")}</th></tr>`
+      + all.map(c => `<tr><td><a href="#" data-id="${c.from}">${pair(c)}</a></td><td class="num">${c.docs.length}</td></tr>`).join("") + "</table>";
+    host.querySelectorAll("a[data-id]").forEach(a => a.onclick = ev => {
+      ev.preventDefault(); selected = a.dataset.id; drawMarks(); side();
+    });
   }
 
   function drawMarks() {
     markLayer.replaceChildren();
+    if (layer === "links") return drawLinks();
     const u = unit(), labels = $("t-labels").checked, placed = [], names = [];
     byPlace(shown(), layer).forEach(([id, docs]) => {
       const p = INDEX.places[id], x = px(p.lon), y = py(p.lat), r = radius(docs.length) * u;
@@ -109,12 +184,13 @@
   // ---- side panel -------------------------------------------------------------
   function list(docs) {
     return `<ul class="charters">` + docs.map(d => {
-      const named = layer === "written" ? "" : mentionsOf(d, layer).map(m => m[0] + (m[3] === "doubtful" ? " (?)" : "")).join(", ");
+      const named = layer === "written" ? "" : layer === "links" ? concerns(d).map(id => pname(INDEX.places[id])).join(", ") : mentionsOf(d, layer).map(m => m[0] + (m[3] === "doubtful" ? " (?)" : "")).join(", ");
       return `<li><a href="${charterLink(d)}"><b>${esc(dateLabel(d))}</b> &middot; ${t("number_short")} ${numberOf(d)}</a><br>${esc(summary(d))}`
         + (named ? `<br><span class="note">${t("named")} ${esc(named)}</span>` : "") + "</li>";
     }).join("") + "</ul>";
   }
   function side() {
+    if (layer === "links") return linksSide();
     const docs = shown(), host = $("side"), groups = byPlace(docs, layer);
     if (selected) {
       const p = INDEX.places[selected], here = (groups.find(g => g[0] === selected) || [null, []])[1];

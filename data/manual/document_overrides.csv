@@ -62,3 +62,6 @@ cdc-09-0205,1325,7,4,"1325, 4, jula.",day lost by the splitter (punctuation in t
 cdc-09-0290,1327,7,1,"1327, 1..jula. U Avignonu.",day lost by the splitter (punctuation in the date line)
 cdc-09-0421,1330,5,21,"1330, 21- maja. U Križevcima.",day lost by the splitter (punctuation in the date line)
 cdc-08-0285,1313,10,31,"1313, 31. oktobra. U Budimu.",month and day lost: the date line is letter-spaced in the OCR layer
+cdc-09-0256,1324,10,1,"1326, 6. oktobra. (U Križevcima).","year and day from the original, see date_checks.csv"
+cdc-08-0448,1315,6,1,"1319, (?). U Trogiru.","Popić and Bećir 2023, appendix 1: Lučić copied the act from the notarial register, dated 1 June 1315; Farlati did not date it"
+cdc-08-0266,1312,11,6,"1312, 16. novembra. U Zadru.",the charter reads die sexto intrante mense novembri (checked on scan)

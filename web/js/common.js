@@ -19,6 +19,7 @@ function showTip(html, ev) {
 const hideTip = () => { $("tip").style.opacity = 0; };
 
 const DOCS = INDEX.documents;
+const COUNTED = DOCS.filter(d => !d.dup);   // for maps and charts: a double printing once
 function dateLabel(d) {
   if (!d.y) return t("undated");
   if (!HR) return [d.d, d.m ? MONTHS[d.m - 1] : null, d.y].filter(Boolean).join(" ");
@@ -28,7 +29,7 @@ function dateLabel(d) {
 const pname = p => HR ? p.name_hr : p.name;
 // the printed form of an unmapped place is part of the charter entry and stays as it is
 const placeName = d => d.place ? pname(INDEX.places[d.place]) : (d.printed || t("no_place"));
-const summary = d => (HR ? d.regest : d.en || d.regest) || t("no_summary");
+const summary = d => (HR ? d.hr : d.en) || d.regest || t("no_summary");
 const charterLink = d => `charter.html?id=${encodeURIComponent(d.id)}`;
 const volumeOf = id => window["VOLUME_" + id.replace("-", "_")];
 // numbers start again in every volume, so they are always shown with it: "VIII/163"
@@ -48,11 +49,11 @@ function byPlace(docs, layer) {
 }
 
 // ---- filters shared by the pages ---------------------------------------
-function buildFilters(host, kinds, onChange, initial) {
+function buildFilters(host, kinds, onChange, initial, docs = DOCS) {
   const state = {};
   kinds.forEach(kind => {
     const counts = new Map();
-    DOCS.forEach(d => counts.set(d[kind], (counts.get(d[kind]) || 0) + 1));
+    docs.forEach(d => counts.set(d[kind], (counts.get(d[kind]) || 0) + 1));
     const label = document.createElement("label");
     label.innerHTML = `${t("f_" + kind)} <select><option value="">${t("all")}</option>`
       + [...counts].sort((a, b) => b[1] - a[1])

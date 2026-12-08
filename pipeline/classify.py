@@ -27,12 +27,33 @@ ACTIONS = [
     ("Dispute or settlement", r"\b(?:parni[cč]|presu[dđ]|nagod|nagadj|izmir|tužb|tuži|prosvje[dđ]|spor\b|spora|sporu)"),
     ("Order or mandate", r"\b(?:nalaž|nalog|zapovijed|nare[dđ])"),
 ]
+# Where the manuscript is. The editor names the source used first, so the earliest mention wins.
+# "Monum. Vaticana" is a printed edition and must not count as the Vatican archive.
 ARCHIVES = [
-    ("Zadar", r"u Zadr"), ("Zagreb", r"u -?Zagreb|Zagrebu"), ("Budapest", r"Budim ?pe"),
-    ("Dubrovnik", r"dubrova[čc]k"), ("Trogir", r"u Trogiru|trogirsk"), ("Split", r"Splje|spljetsk"),
-    ("Vatican or Rome", r"vatikan|Vatican|u Rimu"), ("Venice", r"u Mlecima|u Veneciji"),
-    ("Vienna", r"u Be[čc]u"), ("Naples (Angevin registers)", r"Reg\. Ang"),
+    ("Zadar", r"u Za[dä]r|ti Zadru|zadarsk\w+ ark"),
+    ("Zagreb", r"u -?Zagreb|Zagrebu|eppatus\.? ?Zagr|kaptola zagreba|jugoslavensk\w+ akademij|zem\w*\.? arkiv|grada Zagreba|ark\.? Zagreb|arkivi*u? zagr|arkivu kaptola zagr|ark\. nadb"),
+    ("Budapest", r"Budim ?[pb]e|u Budi\b|ugar\w*\.? (?:narod\w*\.? |dr.avn\w+ )(?:muzej|arkiv)"),
+    ("Dubrovnik", r"dubrova[čc]k|Reformationes|Diversa cancellariae"), ("Trogir", r"u Trogiru|trogirsk"),
+    ("Split", r"Splje|spljetsk"),
+    ("Vatican or Rome", r"Bibl\w*\.? ?Vatic|Biblioteka [Vv]atik|Arch(?:iv|ivum)?\.? ?Vatic|[Cc]od(?:ex|ice)?\.? (?:[Vv]atic|[Vv]atik|no\. ?[34]\d{3})"
+                        r"|vatikansk|u Rimu|Reg(?:istr)?\.? ?Vat|Papi Avignonesi|arhiv\w* apost|archiva apost|[Ii]z [Rr]eg\.|reg\. orig|[Ii]z [Aa]rm|Collectoria"),
+    ("Venice", r"u Mlecima|u Veneciji|mleta[čc]k\w+ dr.avn"), ("Vienna", r"arkiv\w* u Be[čc]u"),
+    ("Naples (Angevin registers)", r"Reg\.? ?Ang|Regist?ri Angioini|reg\. Siclae|magnae curiae regiae Neapol|napuljsk\w+ ark"),
+    ("Posedarje (Begna family)", r"Posedarj"), ("Körmend (Batthyány family)", r"K[öo]rmend"),
+    ("Eisenstadt (Esterházy family)", r"[ŽZ]eljeznom"), ("Hvar", r"u Hvaru"), ("Šibenik", r"u [ŠS]ibeniku"),
+    ("Varaždin", r"Vara.dinu|grada Vara"), ("Other", r"Trsatu|grada[čc]kom|po.unsk|arkivu grof|arkivu knez|obitelji|ljubljansk|[Tt]uropolj|Feri[ćc]a|Festeti|trako[šs]"),
 ]
+# What the printed text rests on. Statements about a manuscript come first; a printed work only if none.
+TRADITIONS = [
+    ("Copy or transcript", r"\b[Pp]rijepis|I[zs] (?:originaln\w+ )?(?:potvrd|listin)|[Kk]opi[jay]|prepisu|E transumpto"),
+    ("Original", r"\bOri[gq]i?nal(?!\w* (?:not\. |ovjerovljenog |\w+\. )?(?:prijepis|potvrde ))|\boriginala u\b"),
+    ("From a register", r"Reg\.? ?Ang|Regist?ri Angioini|[Ii]z [Rr]eg\b|[Rr]eg\. (?:orig|an\.)|reg\. Siclae|Registr\. bullarum"
+                        r"|Papi Avignonesi|[Ee]x [Rr]egistro|Reformationes|Libri reformationum|Diversa cancellariae"),
+    ("From a manuscript book", r"Liber priv|[Ii]z kodeksa|Privileg\.?,? monaster|Liber acclavatus|[Cc]od(?:ex|ice|\.)? (?:[Vv]atic|[Vv]atik|no\. ?\d{4})"
+                               r"|rukopis|Notae Joannis Lucii|Zbornik Bar ?toli|Bibl\w*\.? ?Vatic"),
+]
+PRINTED = (r"Luci|Farlati|Fej|Theiner|Wenzel|Tkal[čc]|Thall|Miklosich|Koller|Eubel|G[ée]res|Kukulj|Monum?\.|Monn?um|"
+           r"Nagy|Laszowski|Ljubi|Raynald|Sbaralea|Batthy|Kerc?selich|Muratori|Statuta|Wadding|Pray|Katona|Pu[čc]i|Starine|Smi[čc]iklas")
 EDITIONS = [
     ("Fejér", r"Fej"), ("Wenzel", r"Wenzel"), ("Tkalčić", r"Tkal[čc]"),
     ("Lučić (Lucius)", r"Luci"), ("Farlati", r"Farlati"), ("Theiner", r"Theiner"),
@@ -47,17 +68,26 @@ def first(rules, text, at_start=False):
     return None
 
 
+def earliest(rules, text, flags=0):
+    """The label whose pattern matches nearest the start of the text."""
+    hits = [(m.start(), i, label) for i, (label, pattern) in enumerate(rules) if (m := re.search(pattern, text, flags))]
+    return min(hits)[2] if hits else None
+
+
 def classify(regest, source_note):
     """Yield (kind, value) pairs."""
     yield "issuer", first(ISSUERS, regest.strip(" »\"'.,"), at_start=True) or "unclassified"
     yield "action", first(ACTIONS, regest) or "unclassified"
-    if re.search(r"\b[Pp]rijepis|[Ii]z potvrd|[Ii]z originalnog prijepisa|[Kk]opij|prepisu", source_note):
-        yield "tradition", "Copy or transcript"
-    elif re.search(r"\bOri[gq]i?nal", source_note):
-        yield "tradition", "Original"
+    # a receipt ("potvrdjuje da je primio") is not a confirmation of an older act
+    if re.search(r"\b[Pp]r(?:e|ije)pis", regest):
+        yield "form", "Transcript"
+    elif re.search(r"\bpoto?r?v?r?[dđ]ju", regest) and not re.search(r"\bda (?:je|su) ", regest):
+        yield "form", "Confirmation"
     else:
-        yield "tradition", "unknown"
-    yield "archive", first(ARCHIVES, source_note) or "unknown"
+        yield "form", "New act"
+    yield "tradition", (earliest(TRADITIONS, source_note)
+                        or ("From a printed work" if re.search(PRINTED, source_note) else "unknown"))
+    yield "archive", earliest(ARCHIVES, source_note, re.I) or "unknown"
     for label, pattern in EDITIONS:
         if re.search(pattern, source_note):
             yield "edition", label
