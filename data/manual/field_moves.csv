@@ -202,23 +202,21 @@ cdc-09-0041,text,"1322, 2.",drop,,
 cdc-09-0041,text,Karolus Roberti,text,,
 cdc-09-0041,text,Arc ha,source_note,,
 cdc-09-0069,text,1 Buttouan.,footnotes,,
-cdc-09-0069,text,iudice curie,text,,
+cdc-09-0069,text,iudice curię,text,,
 cdc-09-0110,text,1 Lucius dodaje,footnotes,,
 cdc-09-0110,text,Romano etc.,text,,
 cdc-09-0110,text,Original u gubernijalnom,source_note,,
 cdc-09-0110,text,COD.,drop,,
-cdc-09-0121,text,Original M,source_note,,
+cdc-09-0121,text,Original u,source_note,,
 cdc-09-0121,text,1 Dva puta,footnotes,,
 cdc-09-0124,text,Original u kr.,source_note,,
 cdc-09-0131,text,Iz originalnog,source_note,,
 cdc-09-0131,text,1 Mjesto,footnotes,,
 cdc-09-0183,text,1 K.,footnotes,,
 cdc-09-0183,text,congregacione domini,text,,
-cdc-09-0210,text,Original ti.,source_note,,
+cdc-09-0210,text,Original u,source_note,,
 cdc-09-0211,text,1 Ime biskupa,footnotes,,
 cdc-09-0211,text,precio vnius,text,,
-cdc-09-0214,text,Original na papiru,source_note,,
-cdc-09-0214,text,1 Iznad,footnotes,,
 cdc-09-0219,text,1 Dva puta,footnotes,,
 cdc-09-0219,text,preteriti in,text,,
 cdc-09-0219,text,1 U listini,footnotes,,
@@ -251,19 +249,19 @@ cdc-09-0085,footnotes,Wadding Annales.,source_note,,
 cdc-09-0085,footnotes,1 Iza toga,footnotes,,
 cdc-09-0364,footnotes,Original u kr.,source_note,,
 cdc-09-0364,footnotes,* Wenzel,footnotes,,
-cdc-09-0125,text,"4.3253,",drop,,
+cdc-09-0125,text,"1323,",drop,,
 cdc-09-0125,text,Vladislav srpski,regest_hr,,
 cdc-09-0125,text,Die XXV.,text,,
-cdc-09-0204,text,"132^,",drop,,
+cdc-09-0204,text,"1325,",drop,,
 cdc-09-0204,text,Papa Ivan,regest_hr,,
 cdc-09-0204,text,Johannes episcopus,text,,
-cdc-09-0301,text,"3.327,",drop,,
+cdc-09-0301,text,"1327,",drop,,
 cdc-09-0301,text,Karlo kralj,regest_hr,,
 cdc-09-0301,text,Karolus dei,text,,
 cdc-09-0349,text,Spljeta,drop,,
 cdc-09-0349,text,Knez Gjuro,regest_hr,,
 cdc-09-0349,text,In Christi,text,,
-cdc-09-0281,text,>.,drop,,
+cdc-09-0281,text,.,drop,,
 cdc-09-0281,text,nnes episcopus,text,,
 cdc-09-0024,text,1 Dva puta,footnotes,,
 cdc-09-0024,text,COD. DIPL.,drop,,
@@ -272,7 +270,7 @@ cdc-09-0066,text,Biti će,footnotes,,
 cdc-09-0066,text,tina kralja,text,join,
 cdc-09-0066,text,Na hrbtu savremena,source_note,,
 cdc-09-0106,text,1 U Farlatu:,footnotes,,
-cdc-09-0106,text,dicto7 monasterio7,text,,
+cdc-09-0106,text,dicto⁷ monasterio⁷,text,,
 cdc-09-0107,text,7 Farlat:,drop,,
 cdc-09-0107,text,magister Johannes filius,text,,
 cdc-09-0133,text,1 Kod Farlata,footnotes,,
@@ -283,5 +281,76 @@ cdc-09-0188,text,Original u gubernijalnom,source_note,,
 cdc-09-0192,text,Listina je pogriješno,footnotes,,
 cdc-09-0192,text,trante mense,text,join,
 cdc-09-0359,text,Originalni prijepis,source_note,,
-cdc-09-0458,text,Original na papiru,source_note,,
 cdc-09-0471,text,Original ti kr.,source_note,,
+cdc-09-0011,text,1 Pisano dva,footnotes,,editor’s note inside the text
+cdc-09-0011,text,"denarium dabis,",text,,
+cdc-09-0021,text,1 Makušev krivo,footnotes,,editor’s note inside the text
+cdc-09-0021,text,dicti Martinussii,text,,
+cdc-09-0027,text,1 Labonegh u,footnotes,,editor’s note inside the text
+cdc-09-0027,text,"devotionis sinceritas,",text,,
+cdc-09-0031,text,Mjesto eius,footnotes,,editor’s note inside the text
+cdc-09-0031,text,"quondam decanis,",text,,
+cdc-09-0044,text,1 Calc.,footnotes,,editor’s note inside the text
+cdc-09-0044,text,"marcii,",text,,
+cdc-09-0067,text,1 Oba originala,footnotes,,editor’s note inside the text
+cdc-09-0067,text,presencium noticiam,text,,
+cdc-09-0099,text,1 Napisano u,footnotes,,editor’s note inside the text
+cdc-09-0099,text,aut ipsarum,text,,
+cdc-09-0114,text,Početno slovo,footnotes,,editor’s note inside the text
+cdc-09-0114,text,sissimos,text,join,
+cdc-09-0116,text,1 Ima biti,footnotes,,editor’s note inside the text
+cdc-09-0116,text,Mikch magistro,text,,
+cdc-09-0118,text,"2 Prekriženo,",footnotes,,editor’s note inside the text
+cdc-09-0118,text,"firmitatis,",text,,
+cdc-09-0132,text,1 Što ovdje,footnotes,,editor’s note inside the text
+cdc-09-0132,text,et instrumentis,text,,
+cdc-09-0139,text,Pisano dva,footnotes,,editor’s note inside the text
+cdc-09-0139,text,tore(!).,text,join,
+cdc-09-0140,text,Dva puta,footnotes,,editor’s note inside the text
+cdc-09-0140,text,ac montis,text,,
+cdc-09-0141,text,Nije u,footnotes,,editor’s note inside the text
+cdc-09-0141,text,poribus oportunis,text,join,
+cdc-09-0157,text,1 Pisano pogrešno,footnotes,,editor’s note inside the text
+cdc-09-0157,text,"consignatis,",text,,
+cdc-09-0176,text,1 Očito ispušteno:,footnotes,,editor’s note inside the text
+cdc-09-0176,text,dominus dux,text,,
+cdc-09-0179,text,1 Interesantni,footnotes,,editor’s note inside the text
+cdc-09-0214,text,Na hrptu:,source_note,,editor’s note inside the text
+cdc-09-0214,text,Original na papiru,source_note,,
+cdc-09-0214,text,1 Iznad,footnotes,,
+cdc-09-0222,text,* Dva puta,footnotes,,editor’s note inside the text
+cdc-09-0222,text,omnibus presentibus,text,,
+cdc-09-0228,text,Na hrptu:,source_note,,editor’s note inside the text
+cdc-09-0253,text,1 Očevidno,footnotes,,editor’s note inside the text
+cdc-09-0253,text,"Gregorius, nec",text,,
+cdc-09-0264,text,Na rubu:,source_note,,editor’s note inside the text
+cdc-09-0276,text,Dva puta,footnotes,,editor’s note inside the text
+cdc-09-0276,text,"ćuje,",text,join,
+cdc-09-0288,text,Na hrptu:,source_note,,editor’s note inside the text
+cdc-09-0308,text,1 Slijedi precrtano,footnotes,,editor’s note inside the text
+cdc-09-0308,text,XII°. Cum,text,,
+cdc-09-0336,text,1 Ochina?,footnotes,,editor’s note inside the text
+cdc-09-0336,text,Chasme et,text,,
+cdc-09-0389,text,1 Pisano:,footnotes,,editor’s note inside the text
+cdc-09-0389,text,uero ipsis,text,,
+cdc-09-0389,text,1 Umetnuto,footnotes,,editor’s note inside the text
+cdc-09-0393,text,Dva puta,footnotes,,editor’s note inside the text
+cdc-09-0393,text,diante,text,join,
+cdc-09-0415,text,1 Valja,footnotes,,editor’s note inside the text
+cdc-09-0415,text,"commetaneis suis,",text,,
+cdc-09-0420,text,1 Dulcis?,footnotes,,editor’s note inside the text
+cdc-09-0420,text,accesit,text,,
+cdc-09-0423,text,1 Pisano istom,footnotes,,editor’s note inside the text
+cdc-09-0423,text,"ecclesie, cum vacaret,",text,,
+cdc-09-0429,text,1 Slijedi potvrda,footnotes,,editor’s note inside the text
+cdc-09-0429,text,Danieli de,text,,
+cdc-09-0458,text,Na hrptu:,source_note,,editor’s note inside the text
+cdc-09-0458,text,Original na papiru,source_note,,
+cdc-09-0467,text,1 Slijedi praznina.,footnotes,,editor’s note inside the text
+cdc-09-0467,text,Radoanus,text,,
+cdc-09-0155,text,194 —,drop,,page number inside the text
+cdc-09-0155,text,hominum,text,,
+cdc-09-0209,text,- - 258,drop,,page number inside the text
+cdc-09-0209,text,listina,text,,
+cdc-09-0380,text,466 —,drop,,page number inside the text
+cdc-09-0380,text,uestro,text,,

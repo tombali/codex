@@ -86,6 +86,12 @@ Still open:
 
 Some review decisions now report "did not match a flag": the word was since checked on the scan.
 
+### Vol. IX (2026-12-08)
+Visibly broken words and high-level word flags outside the non-Latin charters were read the same
+way (`ocr_corrections_vol09.csv`). Still open: about 50 words in Latin texts and 1 in a source note;
+all low-level flags; the eight charters in `data/manual/non_latin.csv` (nos. 124, 177, 217, 231,
+236, 249, 363, 471). The Latin parts of nos. 217, 236, 249 and 363 are not checked.
+
 ## Dates
 `pipeline/check_dates.py` writes `data/review/dates_volNN.csv`. Every `differs` is flagged until a row
 in `data/manual/date_checks.csv` settles it (`corrected`, `confirmed` or `doubtful`). A corrected

@@ -113,6 +113,10 @@ Check each of these before the text is used. Corrections go in `data/manual/`, n
 - Footnotes of one charter can continue inside the text of the next (nos. 106/107).
 - Search texts for words of the editor's apparatus ("Original u", "Na hrptu", "Farlat", "Mjesto:").
 - A DL number can be misread or misprinted: the archive record's date must fit.
+- The OCR layer can render Cyrillic or Glagolitic as Latin letters, so it is not detected. Look for
+  it on the word sheets and list those charters in `data/manual/non_latin.csv`.
+- `scan_check.py` skips common words and bare numbers (years, DL and page numbers) unless run with
+  `--all-high`. After corrections, `field_moves.csv` start phrases may no longer match.
 - On Hungaricana the reference-code search takes several bare numbers at once: `JELZ=(2061 OR 309)`.
 
 ## Build

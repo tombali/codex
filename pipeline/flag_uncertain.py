@@ -58,6 +58,9 @@ def compare(layer, reading):
 def document_flags(docs, volume, pdf_path):
     cyrillic = {d["id"] for d in docs if d["text"] and
                 sum(map(mixed_script, d["text"].split())) > 0.3 * len(d["text"].split())}
+    # Cyrillic that the OCR layer read as Latin letters cannot be told by its characters
+    with (ROOT / "data" / "manual" / "non_latin.csv").open(encoding="utf-8", newline="") as f:
+        cyrillic |= {r["id"] for r in csv.DictReader(f)}
     listed = summarium(pdf_path)
     numbers = {d["number"] for d in docs}
     with fitz.open(pdf_path) as pdf:                    # a page much narrower than the rest lost its margin
