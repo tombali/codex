@@ -20,14 +20,6 @@ cdc-08-0160,text,¹ Ovako Farlat,footnotes,,footnote caught in the text at a pag
 cdc-08-0160,text,examinatione testium,text,,
 cdc-08-0160,text,Biblioteka Vatikanska.,source_note,,source note was left at the end of the text
 cdc-08-0160,text,¹ Danas Bevagna,footnotes,,footnote
-cdc-08-0180,text,U kodeksu jamačno,footnotes,,footnote caught in the text at a page break
-cdc-08-0180,text,runt.,text,join,
-cdc-08-0180,text,1 Pisano najprije,footnotes,,footnote caught in the text at a page break
-cdc-08-0180,text,quidam ex eis,text,,
-cdc-08-0180,text,¹ Pisano dva,footnotes,,footnote caught in the text at a page break
-cdc-08-0180,text,in nostris meditacionibus,text,,
-cdc-08-0180,text,Iz prijepisa nadbiskupa,source_note,,source note was left at the end of the text
-cdc-08-0180,text,¹ Ovo pismo papinsko,footnotes,,footnote
 cdc-08-0182,text,Mon. Vaticana. Acta,source_note,,source note was left at the end of the text
 cdc-08-0182,text,1 Mon. Vaticana ne ima.,footnotes,,footnote
 cdc-08-0191,text,Iz kodeksa: Liber,source_note,,source note was left at the end of the text
@@ -97,8 +89,6 @@ cdc-08-0031,text,1 Umetnuto iznad,footnotes,,footnote caught in the text at a pa
 cdc-08-0031,text,ad manus nostras,text,,
 cdc-08-0033,text,¹ Jamačno: Pribina.,footnotes,,footnote caught in the text at a page break
 cdc-08-0033,text,terram Brestowch,text,,
-cdc-08-0034,text,1 Slijedi precrtano:,footnotes,,footnote caught in the text at a page break
-cdc-08-0034,text,unam arborem piri,text,,
 cdc-08-0065,text,¹ Sa strane,footnotes,,footnote caught in the text at a page break
 cdc-08-0065,text,remuneracionis beneficio,text,,
 cdc-08-0072,text,* Lucius krivo,footnotes,,footnote caught in the text at a page break
@@ -123,8 +113,6 @@ cdc-08-0161,text,¹ Jamačno labebatur.,footnotes,,footnote caught in the text a
 cdc-08-0161,text,"domini archiepiscopi,",text,,
 cdc-08-0174,text,1 Mjesto Grisogoni.,footnotes,,footnote caught in the text at a page break
 cdc-08-0174,text,Actum in dicta,text,,
-cdc-08-0179,text,"¹ Tako Farlati,",footnotes,,footnote caught in the text at a page break
-cdc-08-0179,text,data dicto nuncio,text,,
 cdc-08-0210,text,¹ U rukopisu,footnotes,,footnote caught in the text at a page break
 cdc-08-0210,text,"terrea, inde",text,,
 cdc-08-0225,text,¹ Jamačno: Begna.,footnotes,,footnote caught in the text at a page break
@@ -167,8 +155,6 @@ cdc-08-0472,text,COD. DIPL.,drop,,printer's sheet mark
 cdc-08-0472,text,(Drugi rukopis).,text,,
 cdc-08-0286,text,Original u kr.,source_note,,source note was left at the end of the text
 cdc-08-0002,footnotes,3. 7.,source_note,,end of the source note read as a footnote
-cdc-08-0325,text,¹ Slijedi isto,footnotes,,footnote caught in the text at a page break
-cdc-08-0325,text,per predictum Grisogonum.,text,,
 cdc-08-0035,text,Vidi listinu br.,footnotes,,footnote caught in the text at a page break
 cdc-08-0035,text,guerre,text,join,
 cdc-08-0274,text,* Ovdje može,footnotes,,footnote caught in the text at a page break
@@ -201,8 +187,6 @@ cdc-09-0034,text,"providere,",text,,
 cdc-09-0041,text,"1322, 2.",drop,,
 cdc-09-0041,text,Karolus Roberti,text,,
 cdc-09-0041,text,Arc ha,source_note,,
-cdc-09-0069,text,1 Buttouan.,footnotes,,
-cdc-09-0069,text,iudice curię,text,,
 cdc-09-0110,text,1 Lucius dodaje,footnotes,,
 cdc-09-0110,text,Romano etc.,text,,
 cdc-09-0110,text,Original u gubernijalnom,source_note,,
@@ -300,7 +284,7 @@ cdc-09-0114,text,Početno slovo,footnotes,,editor’s note inside the text
 cdc-09-0114,text,sissimos,text,join,
 cdc-09-0116,text,1 Ima biti,footnotes,,editor’s note inside the text
 cdc-09-0116,text,Mikch magistro,text,,
-cdc-09-0118,text,"2 Prekriženo,",footnotes,,editor’s note inside the text
+cdc-09-0118,text,' Od god.,footnotes,,editor’s note inside the text
 cdc-09-0118,text,"firmitatis,",text,,
 cdc-09-0132,text,1 Što ovdje,footnotes,,editor’s note inside the text
 cdc-09-0132,text,et instrumentis,text,,
@@ -354,3 +338,89 @@ cdc-09-0209,text,- - 258,drop,,page number inside the text
 cdc-09-0209,text,listina,text,,
 cdc-09-0380,text,466 —,drop,,page number inside the text
 cdc-09-0380,text,uestro,text,,
+cdc-08-0011,text,Ova god.,footnotes,,editor’s note inside the text
+cdc-08-0011,text,nomine ipsius,text,,
+cdc-08-0034,text,"¹ U list,",footnotes,,editor’s note inside the text
+cdc-08-0034,text,Chazmensi,text,,
+cdc-08-0034,text,1 Slijedi precrtano:,footnotes,,footnote caught in the text at a page break
+cdc-08-0034,text,unam arborem piri,text,,
+cdc-08-0087,text,Dalje slijedi,footnotes,,editor’s note inside the text
+cdc-08-0087,text,"derent,",text,join,
+cdc-08-0128,text,1 Na mjesto,footnotes,,editor’s note inside the text
+cdc-08-0128,text,sancti Nicolai,text,,
+cdc-08-0172,text,Mon. Vat. Grisocanum;,footnotes,,editor’s note inside the text
+cdc-08-0172,text,"minus iniungentes,",text,join,
+cdc-08-0172,text,1 Mon. Vat.,footnotes,,editor’s note inside the text
+cdc-08-0172,text,"procedemus,",text,,
+cdc-08-0179,text,"¹ Tako Farlati,",footnotes,,footnote caught in the text at a page break
+cdc-08-0179,text,data dicto nuncio,text,,
+cdc-08-0179,text,Mjesto Buttuano,footnotes,,editor’s note inside the text
+cdc-08-0179,text,sterii,text,join,
+cdc-08-0180,text,1 Premješteno,footnotes,,editor’s note inside the text
+cdc-08-0180,text,per suos,text,,
+cdc-08-0180,text,U kodeksu jamačno,footnotes,,footnote caught in the text at a page break
+cdc-08-0180,text,runt.,text,join,
+cdc-08-0180,text,1 Pisano najprije,footnotes,,footnote caught in the text at a page break
+cdc-08-0180,text,quidam ex eis,text,,
+cdc-08-0180,text,¹ Pisano dva,footnotes,,footnote caught in the text at a page break
+cdc-08-0180,text,in nostris meditacionibus,text,,
+cdc-08-0180,text,Iz prijepisa nadbiskupa,source_note,,source note was left at the end of the text
+cdc-08-0180,text,¹ Ovo pismo papinsko,footnotes,,footnote
+cdc-08-0190,text,Ova listina,footnotes,,editor’s note inside the text
+cdc-08-0190,text,dimus,text,join,
+cdc-08-0196,text,¹ U mjesto,footnotes,,editor’s note inside the text
+cdc-08-0196,text,vel per,text,,
+cdc-08-0197,text,Nema Farlat,footnotes,,editor’s note inside the text
+cdc-08-0197,text,silium,text,join,
+cdc-08-0197,text,Vidi razlaganje,footnotes,,editor’s note inside the text
+cdc-08-0197,text,"linguerre,",text,join,
+cdc-08-0198,text,Theiner: iucunditate.,footnotes,,editor’s note inside the text
+cdc-08-0198,text,sione,text,join,
+cdc-08-0198,text,Theiner: munificentie.,footnotes,,editor’s note inside the text
+cdc-08-0198,text,gustino,text,join,
+cdc-08-0198,text,1 Theiner:,footnotes,,editor’s note inside the text
+cdc-08-0198,text,cum solemnitate,text,,
+cdc-08-0215,text,Datum nije,footnotes,,editor’s note inside the text
+cdc-08-0215,text,beretis.,text,join,
+cdc-08-0224,text,¹ Fulgentia?,footnotes,,editor’s note inside the text
+cdc-08-0224,text,cum suis,text,,
+cdc-08-0244,text,1 Streuche?,footnotes,,editor’s note inside the text
+cdc-08-0244,text,legato,text,,
+cdc-08-0245,text,* Inače:,footnotes,,editor’s note inside the text
+cdc-08-0245,text,abstinere,text,,
+cdc-08-0262,text,1 Iza ove,footnotes,,editor’s note inside the text
+cdc-08-0262,text,houecz,text,,
+cdc-08-0280,text,Iz prijepisa,source_note,,editor’s note inside the text
+cdc-08-0318,text,Notae I. L.,footnotes,,editor’s note inside the text
+cdc-08-0318,text,Mixa filius,text,,
+cdc-08-0318,text,1 Očevidno,footnotes,,editor’s note inside the text
+cdc-08-0318,text,quam viam,text,,
+cdc-08-0325,text,Slijedi poznijom,footnotes,,editor’s note inside the text
+cdc-08-0325,text,retur,text,join,
+cdc-08-0325,text,¹ Slijedi isto,footnotes,,footnote caught in the text at a page break
+cdc-08-0325,text,per predictum Grisogonum.,text,,
+cdc-08-0396,text,Ove četiri,footnotes,,editor’s note inside the text
+cdc-08-0396,text,sorum,text,join,
+cdc-08-0399,text,1 Riječ,footnotes,,editor’s note inside the text
+cdc-08-0399,text,et Petrus,text,,
+cdc-08-0414,text,* Ovu listinu,footnotes,,editor’s note inside the text
+cdc-08-0414,text,rogatus transsumpsi,text,,
+cdc-08-0436,text,¹ Nije u,footnotes,,editor’s note inside the text
+cdc-08-0436,text,non contingat.,text,,
+cdc-08-0450,text,Iz listine,footnotes,,editor’s note inside the text
+cdc-08-0450,text,que iudicum,text,join,
+cdc-08-0452,text,1 U Lucija:,footnotes,,editor’s note inside the text
+cdc-08-0452,text,episcopum,text,,
+cdc-09-0069,text,1 Buttouan.,footnotes,,
+cdc-09-0069,text,iudice curię,text,,
+cdc-09-0069,text,"Istom rukom,",source_note,,editor’s note inside the text
+cdc-09-0129,text,Nema »presenciam«.,footnotes,,editor’s note inside the text
+cdc-09-0129,text,properare,text,,
+cdc-09-0135,text,Sr. listinu,footnotes,,editor’s note inside the text
+cdc-09-0135,text,"geret,",text,join,
+cdc-09-0254,text,Pogreška pisarska,footnotes,,editor’s note inside the text
+cdc-09-0254,text,sint,text,join,
+cdc-09-0317,text,Iz koaeksa:,source_note,,editor’s note inside the text
+cdc-09-0376,text,' Ova godina,footnotes,,editor’s note inside the text
+cdc-09-0376,text,", testibus",text,,
+cdc-09-0428,text,Doslovno iz,source_note,,editor’s note inside the text

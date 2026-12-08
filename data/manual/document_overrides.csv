@@ -41,3 +41,9 @@ cdc-09-0279,1330,3,16,"1327, 16. aprila. U Avignonu.","edition date wrong, see d
 cdc-08-0361,1317,12,20,"1316, 20. decembra.","edition date wrong, see date_checks.csv"
 cdc-09-0133,1322,12,30,"1323, 30. decembra. U Krku.","Christmas year style, see date_checks.csv"
 cdc-08-0426,1413,3,29,"1319, 29. marta. U Rimu.","John XXIII in his third year, at St Peter's in Rome; Popić and Bećir 2023, 82"
+cdc-09-0097,1323,6,20,"1323, 20. februara.",edition prints February; the dating clause (XII kal. iulii) gives 20 June
+cdc-08-0168,1308,7,3,"1308, 3.—8. jula. U Trogiru.",a date range is stored by its first day
+cdc-08-0182,1308,8,16,"1308, 16. — 23. augusta. U Senju.",a date range is stored by its first day
+cdc-09-0201,1325,6,12,"1325, 12.—15. juna. U Trogiru.",a date range is stored by its first day
+cdc-09-0213,1325,10,10,"1325, 10.—27. oktobra. U Veneciji.",a date range is stored by its first day
+cdc-09-0472,1325,11,5,"1325, 5.—7. novembra. U Čazmi.",a date range is stored by its first day

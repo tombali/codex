@@ -97,6 +97,15 @@ all low-level flags; the eight charters in `data/manual/non_latin.csv` (nos. 124
 in `data/manual/date_checks.csv` settles it (`corrected`, `confirmed` or `doubtful`). A corrected
 value goes in `document_overrides.csv`. Verdict `not_read` means the date is unchecked.
 
+Where the program cannot read a clause, the result of reading the text by hand goes in
+`data/manual/dates_read.csv` and shows as `by_hand_*`. On 2026-12-08, 175 charters: 79 agree,
+10 agree in day (no year in the clause), 6 in year or month only,
+9 are Cyrillic, and 71 have no date of their own in the printed text.
+
+**Those 71 dates rest on the edition alone** and still need an outside source:
+- VIII: 1, 9, 12, 16, 19, 36, 40, 44, 49, 53, 56, 58, 63, 80, 96, 101, 116, 129, 136, 137, 146, 147, 149, 150, 151, 156, 164, 166, 167, 173, 174, 199, 200, 201, 202, 215, 288, 329, 333, 337, 338, 341, 344, 352, 363, 365, 371, 382, 420, 428, 448
+- IX: 5, 20, 41, 55, 57, 62, 87, 112, 151, 189, 195, 240, 263, 276, 291, 329, 364, 409, 437, 474
+
 ## Charter images
 `data/manual/charter_images.csv`: `charter` = record of the cited DL number with the same date;
 `source` = later document carrying the text; `probable` = not certain. Set `checked` after comparing

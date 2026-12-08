@@ -3,6 +3,13 @@
 Newest first.
 
 ## 2026-12-08
+- Vol. VIII: footnotes still inside about 25 charter texts moved out; Vol. IX: eight more, and IX/248
+  marked for Cyrillic. Eleven Latin words with specks read as diacritics fixed.
+- Dates the program cannot read were read by hand (new `data/manual/dates_read.csv`, shown by
+  `check_dates.py` as `by_hand_*`). IX/97 redated to 20 June 1323; IX/217 marked doubtful.
+- Five date ranges now stored by their first day (VIII/168, 182; IX/201, 213, 472).
+- CLAUDE.md: the checks every new volume gets.
+- Roadmap: publishing put off; a server and database option added.
 - Vol. IX: about 4,260 doubtful words read on the scan, about 2,590 of them corrected.
 - Vol. IX: footnotes, notes on the back, printer's marks and page numbers still inside charter texts
   moved out (`field_moves.csv`).

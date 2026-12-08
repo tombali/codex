@@ -2958,13 +2958,13 @@ cdc-09-0014,text,174,Marceloviču).,Marceloviću).,checked_on_scan,1
 cdc-09-0015,text,832,satisfied,satisfieri,checked_on_scan,1
 cdc-09-0015,text,898,instrumentsomnibus,instrumentis omnibus,checked_on_scan,1
 cdc-09-0015,text,935,decretalemt,decretalem,checked_on_scan,1
-cdc-09-0015,text,1262,JMartinus[šium],Martinus[šium],checked_on_scan,1
+cdc-09-0015,text,1262,JMartinus[šium],Martinus[sium],checked_on_scan,1
 cdc-09-0016,text,3,Groattorum,Croattorum,checked_on_scan,1
 cdc-09-0016,text,65,Gregoriunr,Gregorium,checked_on_scan,1
 cdc-09-0016,text,181,adradicatam,adiudicatam,checked_on_scan,1
 cdc-09-0017,text,7,"MCCCXXL,","MCCCXXI.,",checked_on_scan,1
 cdc-09-0017,text,143,morantes,morantes,checked_on_scan,1
-cdc-09-0017,text,295,đimissa,đimissa,checked_on_scan,1
+cdc-09-0017,text,295,đimissa,dimissa,checked_on_scan,1
 cdc-09-0017,text,543,monaster!,monasteri,checked_on_scan,1
 cdc-09-0017,text,598,"rnoriretur,","moriretur,",checked_on_scan,1
 cdc-09-0017,text,771,sorroribusj,sorroribus],checked_on_scan,1
@@ -7134,3 +7134,7 @@ cdc-09-0445,date_text,0,"1331,","1331,",checked_on_scan,1
 cdc-09-0452,date_text,1,13.,13.,checked_on_scan,1
 cdc-09-0346,regest_hr,4,u,u,checked_on_scan,1
 cdc-09-0462,regest_hr,6,kaštelan,kastelan,checked_on_scan,1
+cdc-09-0040,text,10,šerie,serie,checked_on_scan,1
+cdc-09-0097,text,253,Lodovićum,Lodovicum,checked_on_scan,1
+cdc-09-0238,text,12,conšilio,consilio,checked_on_scan,1
+cdc-09-0376,text,174,čonstiterunt,constiterunt,checked_on_scan,1

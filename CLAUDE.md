@@ -119,6 +119,22 @@ Check each of these before the text is used. Corrections go in `data/manual/`, n
   `--all-high`. After corrections, `field_moves.csv` start phrases may no longer match.
 - On Hungaricana the reference-code search takes several bare numbers at once: `JELZ=(2061 OR 309)`.
 
+## Checks every new volume gets (learned rechecking VIII and IX)
+In this order, after splitting and before anything is built on the text:
+1. **Notes inside charter texts.** Searching for a few phrases is not enough. Also search the Latin
+   texts for Croatian words and letters (mjesto, ima, nema, riječ, listina, rukopis, č ć š ž đ),
+   for other editions (Theiner, Farlati, Mon. Vat.) and ditto marks („ „). Footnotes often split a
+   word: rejoin it (`at=join`). Keep the editor's own remarks printed in brackets, "(Vidi listinu…)".
+2. **Search again after fixing,** and do not report the notes as moved out until that search is clean.
+3. **Cyrillic and Glagolitic** can be read as Latin letters, also in footnotes and notes on the back.
+   Look for them on the word sheets and in `footnotes` and `source_note`; list them in `non_latin.csv`.
+4. **Stray diacritics:** a Latin word with č ć š ž đ is usually a speck on the scan.
+5. **Read all strong word flags** with `scan_check.py --all-high`: the default skips common words and
+   bare numbers, where years and archive numbers hide.
+6. **Dates the program does not read** (`not_read`) are read by hand. The clause may stand at the
+   start (notarial acts) or before the witness list (royal privileges), not at the end of the text.
+- Quote counts from the data, and say what was not looked at.
+
 ## Build
 ```
 python pipeline/01_split.py 8 sources/primary/cdc_vol08_1301-1320.pdf

@@ -4232,7 +4232,7 @@ cdc-08-0198,text,339,ceptis4,ceptis⁴,checked_on_scan,1
 cdc-08-0198,text,377,"iransiliit,","transiliit,",checked_on_scan,1
 cdc-08-0198,text,457,dd,dei,checked_on_scan,1
 cdc-08-0198,text,467,"Väciensi,","Vaciensi,",checked_on_scan,1
-cdc-08-0198,text,494,guštino,guštino,checked_on_scan,1
+cdc-08-0198,text,494,guštino,gustino,checked_on_scan,1
 cdc-08-0198,text,498,Nicoläo,Nicolao,checked_on_scan,1
 cdc-08-0198,text,499,ppstülato,postulato,checked_on_scan,1
 cdc-08-0198,text,519,Hamodeo1,Hamodeo¹,checked_on_scan,1
@@ -4585,7 +4585,7 @@ cdc-08-0232,source_note,13,đršav.,držav.,checked_on_scan,1
 cdc-08-0232,source_note,14,arhivu,arkivu,checked_on_scan,1
 cdc-08-0232,source_note,15,"г/,",u,checked_on_scan,1
 cdc-08-0232,source_note,16,Budimpešti:,Budimpešti:,checked_on_scan,1
-cdc-08-0232,text,358,voćari,voćari,checked_on_scan,1
+cdc-08-0232,text,358,voćari,vocari,checked_on_scan,1
 cdc-08-0232,text,649,portara,portam,checked_on_scan,1
 cdc-08-0233,regest_hr,6,Kokosa,Kokoša,checked_on_scan,1
 cdc-08-0233,regest_hr,7,o,o,checked_on_scan,1
@@ -9061,3 +9061,6 @@ cdc-08-0445,date_text,0,"1319,","1319,",checked_on_scan,1
 cdc-08-0473,date_text,1,13.,13.,checked_on_scan,1
 cdc-08-0474,date_text,0,"1300,","1300,",checked_on_scan,1
 cdc-08-0456,text,431,-de,de,checked_on_scan,1
+cdc-08-0258,text,63,ćonsideratis,consideratis,checked_on_scan,1
+cdc-08-0357,text,135,presenčiam,presenciam,checked_on_scan,1
+cdc-08-0262,text,249,houecž,houecz,checked_on_scan,1
