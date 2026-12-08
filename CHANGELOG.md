@@ -3,6 +3,8 @@
 Newest first.
 
 ## 2026-12-08
+- Tools `build`, `show`, `manual`, `page`, `text_checks`, `gazetteer`, `reading`, `batches` in `pipeline/`.
+  Volume instructions moved from `CLAUDE.md` into six skills; `charter-reader` agent (Sonnet). No data changed.
 - Engel used (permission confirmed): 37 more names mapped, 20 places added; `engel2021` cited on 47
   charters. Rules updated; original CSV files stay uncommitted.
 - 100 places added; 1,260 of 2,034 named places mapped. IX/99 moved to Ruma.

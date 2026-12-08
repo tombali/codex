@@ -202,7 +202,7 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 
 **Open**
 - Vopoglav = Lupoglau needs a check by someone who knows the ground.
-- Not committed.
+- Committed and pushed to `new-views`.
 - Later: the user supplied Dobronić 1952; filed with the literature. Nothing in it changes the six walks.
 
 ## 2026-12-07 - Boundary walks stay schematic
@@ -230,7 +230,7 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - The readings are the assistant's, from images; nobody has proofread them.
 - Not checked: high-level flags on common words, low-level flags, the nine Cyrillic charters.
 - A few words could not be read or located and stay flagged.
-- Not committed.
+- Committed and pushed to `new-views`.
 
 ## 2026-12-07 - Common words checked, six dates fixed
 
@@ -250,7 +250,7 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - Strong flags left: 1,665 = 1,577 in the nine Cyrillic charters and 105 others, mostly problems
   of the whole document (no source note found, year differs from the Summarium, no. 152 missing).
 - Low-level flags (about 4,500) not checked. Readings not proofread by a person.
-- Not committed.
+- Committed and pushed to `new-views`.
 
 ## 2026-12-07 - Whole-document problems, dates, Hungaricana
 
@@ -632,5 +632,30 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
   (user).
 
 **Open**
-- Whether to bring back the Engel map layer removed earlier.
+- Engel map layer: left aside for now (user).
 - The exact citation BTK wants.
+
+## 2026-12-08: Cheaper processing of the next volume
+**Done**
+- Reusable tools in `pipeline/`: `build.py`, `show.py`, `manual.py`, `page.py`, `text_checks.py`,
+  `gazetteer.py`, `reading.py`, `batches.py`.
+- `CLAUDE.md` reduced to the standing rules; the volume instructions moved into six skills, one per stage;
+  state per volume in `docs/volumes/`.
+- One `charter-reader` agent reads each charter once for summaries, places, issuer, act, sums and citations.
+- Test on 50 charters of VIII and IX against the present data (itself machine readings, not a standard):
+
+  | | issuer | act | our places found | its places we have |
+  |---|---|---|---|---|
+  | Sonnet | 45/50 | 37/50 | 85/96 | 84/91 |
+  | Haiku | 42/50 | 35/50 | 82/96 | 76/95 |
+
+  Sonnet's summaries matched in substance in nearly all (all 50 read). Haiku's, read in part, had real
+  faults (IX/224 turns the tax reduction round; VIII/225 adds land in Dubrovnik) and ignored the name rules.
+
+**Decided**
+- The reader runs on Sonnet. The blind second reading stays as it was.
+
+**Open**
+- The stages have not yet been run end to end: Vol. X is the first real test, of the savings too.
+- `text_checks.py` hits on VIII and IX are listed in `docs/review.md`, not yet read.
+- Committed and pushed to `new-views`.

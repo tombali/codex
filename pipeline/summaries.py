@@ -15,10 +15,11 @@ import sys
 import textwrap
 from pathlib import Path
 
+from batches import split
+
 ROOT = Path(__file__).resolve().parent.parent
 MANUAL = ROOT / "data" / "manual"
 COLUMNS = ["document_id", "summary_en", "summary_hr", "doubt_en", "doubt_hr", "source", "text_sha"]
-BATCH, PART = 240_000, 48_000          # characters of input for one writer, and for one reading
 
 
 def sha(text):
@@ -68,28 +69,12 @@ def prepare(folder):
         editor = "\n".join([f"=== {key}", wrap("DATE LINE", date_line), wrap("EDITOR'S SUMMARY", (regest or [''])[0])])
         todo.append((key, "\n".join(block) + "\n\n", editor + "\n\n"))
     folder.mkdir(parents=True, exist_ok=True)
-    batches, size = [[]], 0
-    for item in todo:
-        if batches[-1] and size + len(item[1]) > BATCH:
-            batches.append([])
-            size = 0
-        batches[-1].append(item)
-        size += len(item[1])
-    for number, batch in enumerate(batches, 1):
-        if not batch:
-            continue
-        parts, size = [[]], 0
-        for item in batch:
-            if parts[-1] and size + len(item[1]) > PART:
-                parts.append([])
-                size = 0
-            parts[-1].append(item)
-            size += len(item[1])
-        for letter, part in zip("abcdefghijklmnop", parts):
+    for number, batch, parts in split(todo, lambda item: len(item[1])):
+        for letter, part in parts:
             name = f"{number:02d}{letter}"
             (folder / f"text_{name}.txt").write_text("".join(i[1] for i in part), encoding="utf-8")
             (folder / f"editor_{name}.txt").write_text("".join(i[2] for i in part), encoding="utf-8")
-        print(f"batch {number:02d}: {len(batch)} charters, parts {''.join('abcdefghijklmnop'[:len(parts)])}")
+        print(f"batch {number:02d}: {len(batch)} charters, parts {''.join(p[0] for p in parts)}")
     print(f"{len(todo)} charters to summarise")
 
 

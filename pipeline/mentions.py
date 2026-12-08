@@ -17,7 +17,8 @@ import unicodedata
 from collections import Counter
 from pathlib import Path
 
-from summaries import BATCH, PART, MANUAL, database, texts
+from batches import split
+from summaries import MANUAL, database, texts
 
 OUT = MANUAL / "place_mentions.csv"
 COLUMNS = ["document_id", "as_printed", "role", "place_id", "certainty", "note", "source"]
@@ -49,21 +50,10 @@ def prepare(folder, volume=None):
         todo.append((key, "\n".join(block) + "\n\n"))
     folder.mkdir(parents=True, exist_ok=True)
     (folder / "old.json").write_text(json.dumps(old, ensure_ascii=False), encoding="utf-8")
-    batches = [[]]
-    for item in todo:
-        if batches[-1] and sum(len(i[1]) for i in batches[-1]) + len(item[1]) > BATCH:
-            batches.append([])
-        batches[-1].append(item)
-    for number, batch in enumerate(batches, 1):
-        parts = [[]]
-        for item in batch:
-            if parts[-1] and sum(len(i[1]) for i in parts[-1]) + len(item[1]) > PART:
-                parts.append([])
-            parts[-1].append(item)
-        letters = "abcdefghijklmnop"[:len(parts)]
-        for letter, part in zip(letters, parts):
+    for number, batch, parts in split(todo, lambda item: len(item[1])):
+        for letter, part in parts:
             (folder / f"text_{number:02d}{letter}.txt").write_text("".join(i[1] for i in part), encoding="utf-8")
-        print(f"batch {number:02d}: {len(batch)} charters, parts {letters}")
+        print(f"batch {number:02d}: {len(batch)} charters, parts {''.join(p[0] for p in parts)}")
     print(f"{len(todo)} charters")
 
 

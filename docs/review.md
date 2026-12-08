@@ -274,3 +274,10 @@ VIII/447, IX/87, IX/102 and IX/333.
 - Coordinates are from populus or OpenStreetMap (Engel has none).
 - Lipa (VIII/301) and Dedići (IX/343) found no coordinates and stay unmapped.
 - The `engel2021` citation wording was written here: check it against the form BTK asks for.
+
+## Hits of the new text checks, not yet read (2026-12-08)
+`pipeline/text_checks.py` on VIII and IX; nothing was changed.
+- Editor's remarks without brackets or perhaps misplaced: VIII/161, VIII/442, IX/2, IX/90, IX/210.
+- Capital Q perhaps for Ç: VIII/179, VIII/335, IX/78, IX/176.
+- 19 texts ending without a full stop (`--show unfinished`); 20 with Croatian letters, partly summaries
+  standing where there is no Latin (`--show diacritics`).
