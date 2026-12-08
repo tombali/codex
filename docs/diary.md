@@ -390,3 +390,20 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - 71 dates rest on the edition alone, 9 are in Cyrillic (docs/review.md).
 - No new hidden Cyrillic or Glagolitic found in Vol. VIII by searching; pages were not all looked at.
 - IX/97 not checked against an outside source.
+
+## 2026-12-08 - Places and walks for Vol. IX; Engel exports (branch vol09-places)
+
+**Done**
+- 296 place mentions in 204 charters, 149 of them placed, 18 doubtful; 45 new places.
+- Boundary walks for nos. 4, 256, 294, 316 and 457 (65 steps); three looked at in the browser.
+- One more source note found inside a text (IX/294) and moved: the recheck had missed it.
+- Engel exports from the user stored in `sources/secondary/engel/`. Identical copies not kept; the old
+  `engel.csv`, which had lost accented letters, deleted. Same 4,431 Slavonian settlements load.
+
+**Decided**
+- A name is left unlocated rather than guessed.
+
+**Open**
+- All positions and walk readings are unreviewed.
+- The estate table (owners in 1382, 1439, 1498) is stored but not loaded. No Engel file has coordinates.
+- Not yet merged into main.
