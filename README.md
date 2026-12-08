@@ -87,7 +87,7 @@ Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 - **Charter images:** only links are stored. Republishing the images needs the permission of the
   National Archives of Hungary.
 - **Base map:** Natural Earth and AWS Terrain Tiles.
-- **Engel's atlas of medieval Hungary:** not used by the website and not included here.
+- **Engel's atlas of medieval Hungary:**.
 
 ## License
 
