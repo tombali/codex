@@ -1,0 +1,102 @@
+"""Blind second reading: a fresh agent reads the charters without seeing the database.
+
+    python pipeline/second_reading.py prepare DIR [--volume 10]   writes DIR/charters.txt
+    (an agent follows docs/second_reading.md and writes DIR/reading.json)
+    python pipeline/second_reading.py compare DIR                 lists where the two readings differ
+
+DIR is a temporary folder outside the repository. Without --volume the charters are those of the
+accuracy sample. The result is agreement between two machine readings, not measured accuracy.
+"""
+import collections
+import json
+import random
+import sqlite3
+import sys
+from pathlib import Path
+
+import sample
+
+ROOT = Path(__file__).resolve().parent.parent
+FIELDS = ("issuer", "action", "form", "tradition", "archive")
+
+
+def database():
+    return sqlite3.connect(f"file:{(ROOT / 'db' / 'codex.sqlite').as_posix()}?mode=ro", uri=True)
+
+
+def prepare(folder, volume):
+    con = database()
+    if volume:
+        every = [r[0] for r in con.execute(
+            "SELECT document_id FROM document WHERE volume_id=? ORDER BY document_id", (f"cdc-{volume:02d}",))]
+        keys = sorted(random.Random(sample.SEED).sample(every, min(sample.SIZE, len(every))))
+    else:
+        keys = sample.ids(con)
+    folder.mkdir(parents=True, exist_ok=True)
+    with (folder / "charters.txt").open("w", encoding="utf-8") as out:
+        for key in keys:                      # only the text and the source note: none of our readings
+            text = con.execute("SELECT body FROM text WHERE document_id=? AND kind='original'", (key,)).fetchone()
+            note = con.execute("SELECT source_note FROM document WHERE document_id=?", (key,)).fetchone()[0]
+            out.write(f"\n=== {key}\nSOURCE NOTE: {' '.join(note.split())}\n"
+                      f"TEXT: {' '.join((text or [''])[0].split())}\n")
+    print(f"{folder / 'charters.txt'}: {len(keys)} charters")
+    for kind in FIELDS:
+        print(kind, [r[0] for r in con.execute(
+            "SELECT DISTINCT value FROM classification WHERE kind=? ORDER BY 1", (kind,))])
+
+
+def compare(folder):
+    readings = json.loads((folder / "reading.json").read_text(encoding="utf-8"))
+    con = database()
+    tally = collections.defaultdict(lambda: [0, 0, 0])      # same, different, second reader had none
+    lines = collections.defaultdict(list)
+
+    def put(field, key, ours, theirs, silent=False):
+        i = 2 if silent else 0 if ours == theirs else 1
+        tally[field][i] += 1
+        if i:
+            lines[field].append(f"{key}  ours={ours} | other={theirs}")
+
+    beside = []
+    for key, other in sorted(readings.items()):
+        year, month, day, place, printed, date_text = con.execute(
+            """SELECT year, month, day, p.name, issue_place_printed, date_text FROM document
+               LEFT JOIN place p ON p.place_id = issue_place_id WHERE document_id=?""", (key,)).fetchone()
+        ours = "-".join([str(year)] + [f"{v:02d}" for v in (month, day) if v]) if year else None
+        put("date", key, ours, other["date"], other["date"] is None and ours is not None)
+        classes = dict(con.execute("SELECT kind, value FROM classification WHERE document_id=?", (key,)))
+        for field in FIELDS:
+            put(field, key, classes.get(field), other[field],
+                other[field] in (None, "unknown") and classes.get(field) != other[field])
+        amounts = sorted(r[0] for r in con.execute("SELECT amount FROM price WHERE document_id=?", (key,)))
+        theirs = sorted(float(p["amount"]) for p in other.get("prices", []) if p.get("amount") is not None)
+        if amounts or theirs:
+            put("prices", key, amounts, theirs)
+        # free text: no program can judge it, so both are printed to be read side by side
+        english = con.execute("SELECT body FROM text WHERE document_id=? AND kind='summary_en'", (key,)).fetchone()
+        mentions = [r[0] for r in con.execute("SELECT as_printed FROM place_mention WHERE document_id=?", (key,))]
+        beside.append(f"\n{key}   date line: {date_text}\n  place of writing: {place or printed} | {other.get('place')}"
+                      f"\n  A: {english[0] if english else ''}\n  B: {other.get('summary')}"
+                      f"\n  places A: {mentions}\n  places B: {other.get('places')}"
+                      f"\n  refers to: {other.get('refers_to')}\n  unsure: {other.get('unsure')}")
+    for field, (same, differ, none) in tally.items():
+        print(f"{field:10} same {same:3}  differ {differ:3}  second reader had none {none:3}")
+    for field, found in lines.items():
+        print(f"\n## {field}", *found, sep="\n  ")
+    (folder / "side_by_side.txt").write_text("\n".join(beside), encoding="utf-8")
+    print(f"\nRead {folder / 'side_by_side.txt'}: summaries, places of writing, places named, links.")
+
+
+def main():
+    if len(sys.argv) < 3 or sys.argv[1] not in ("prepare", "compare"):
+        sys.exit(__doc__)
+    folder = Path(sys.argv[2])
+    if sys.argv[1] == "compare":
+        compare(folder)
+    else:
+        volume = int(sys.argv[sys.argv.index("--volume") + 1]) if "--volume" in sys.argv else None
+        prepare(folder, volume)
+
+
+if __name__ == "__main__":
+    main()

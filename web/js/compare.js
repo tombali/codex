@@ -18,9 +18,9 @@
   });
 
   function panels(split) {
-    if (split === "period") return years.map(([a, b]) => [a === b ? `${a}` : `${a}–${b}`, DOCS.filter(d => d.y >= a && d.y <= b)]);
+    if (split === "period") return years.map(([a, b]) => [a === b ? `${a}` : `${a}–${b}`, COUNTED.filter(d => d.y >= a && d.y <= b)]);
     const groups = new Map();
-    DOCS.forEach(d => groups.set(d.issuer, [...(groups.get(d.issuer) || []), d]));
+    COUNTED.forEach(d => groups.set(d.issuer, [...(groups.get(d.issuer) || []), d]));
     return [...groups].sort((a, b) => (a[0] === "unclassified") - (b[0] === "unclassified") || b[1].length - a[1].length);
   }
 

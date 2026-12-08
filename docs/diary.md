@@ -474,3 +474,138 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - VIII/396 and the 1270 date, above. CDC vol. V is not among the sources.
 - The 1268 manuscript reading is the project's own; the archive catalogue gives the same day.
 - Margetić was read only in the passages on these dates and conclusions.
+
+## 2026-12-08 - Four new views (branch new-views)
+
+**Done**
+- Connections map layer (150 charters, 118 connections), "how far back" chart (134 links), three
+  grids of issuer, action and year, and chain diagrams on 99 charter pages.
+- Counts on the pages compared with the database. Checked in English and Croatian, light and dark,
+  and in a 400 px frame; no console errors.
+
+**Decided**
+- The editor's cross-references ("cites") are not counted as reuse of an older charter.
+- Charters outside these volumes are not joined across citations: two mentions of one date and issuer
+  may or may not be the same charter.
+
+**Open**
+- All four rest on unreviewed data: places named in summaries only, machine issuer and action, and
+  links known only from the editor's remarks.
+- 580 charters name no identified place, so the connections map shows a small part of the whole.
+
+## 2026-12-08 - Data quality, stage 1, and a translation check
+
+**Done**
+- Better source-note rules in `classify.py`; 13 leftovers and the form of 159 charters read by hand.
+- Six double printings (not three, as first said) counted once in maps and charts.
+- Searched online and in N. Klaić (1972) for translations (details in docs/review.md). IX/256 was
+  found misdated through Halász–Miljan (2014) and corrected.
+
+**Decided**
+- "Confirmation or transcript" remains as an action only where the summary does not say what was
+  confirmed or copied.
+
+**Open**
+- Stages 2-4: accuracy sample for the user, places, people pilot.
+- The rule-based archive and source values have not been checked one by one.
+- The accuracy sample should compare summaries with the Latin, not only English with Croatian.
+
+## 2026-12-08 - Newer editions
+
+**Done**
+- The user's rule: a newer edition replaces the Codex diplomaticus text, and all editions used are
+  listed. Applied to the three charters found (IX/421, VIII/448, VIII/324); rule added to CLAUDE.md.
+
+**Decided**
+- The CDC text is kept in the database (`original_cdc`), not shown. Numbering, date line, Croatian
+  summary and source note remain the CDC's. Two English summaries were corrected from the newer text.
+
+**Open**
+- IX/421: 1330 or 1321. Rights to reproduce the newer texts, before publishing or pushing.
+- Barada's and Popić–Bećir's Trogir editions are not held; image-only books were not searched.
+
+## 2026-12-08 - Places, accuracy sample, people pilot
+
+**Done**
+- Places of writing unmapped: 52 to 21. Named places unidentified: 262 to 223.
+- Accuracy sample written (441 claims) for the user to judge.
+- People pilot on the same 50 charters (332 mentions).
+
+**Decided**
+- Field names and bare name matches are left unidentified rather than guessed.
+- A name alone never joins two people.
+
+**Open**
+- The user's verdicts in `sample_01.csv`.
+- Whether to extract people from all 949 charters (about 326,000 words, 20 times the pilot, some
+  6,000-7,000 mentions), and what views to build on them.
+- Remaining places need the topographic literature (Pavleš, Dobronić, Buturac, Heller).
+
+## 2026-12-08 - Second reading in place of a manual review
+
+**Done**
+- A separate agent read the 50 sample charters blind; disagreements settled against the Latin, and
+  one page image.
+
+**Decided**
+- No manual review of the sample (user). Second-reading results are reported as agreement, not
+  accuracy; corrections stay marked machine and unreviewed.
+
+**Open**
+- English (and Croatian) summaries of the other 899 charters against the Latin: the largest known
+  weakness.
+
+## 2026-12-08 - Summaries from the charter texts
+
+**Done**
+- All summaries rewritten (11 agents; a usage limit stopped two after their files were written).
+- Database, checks and website switched to them; rule added to CLAUDE.md.
+
+**Decided**
+- Summaries come from the charter text, English first (user); newer editions keep their own.
+- The editor's regest stays, shown as printed under ours.
+
+**Open**
+- Splitting faults and readings listed in `docs/review.md`.
+- Categories still rest on the editor's regests and could now be redone from the new summaries.
+
+## 2026-12-08 - Splitting faults, issuer and type of act
+
+**Done**
+- Fixed the splitting faults and readings the summary writers reported; updated those summaries.
+- Reviewed issuer and type of act for all charters; rebuilt database and site.
+
+**Decided**
+- Only clear errors changed; judgement calls stay.
+
+**Open**
+- Places named still come from the editor's regests: a pass over the Latin awaits the user's decision.
+- Footnotes of VIII/325 and VIII/452 listed by `validate.py` not examined.
+
+## 2026-12-08 - Places named, from the Latin
+
+**Done**
+- 11 agents listed the places in all charters; 2034 names, 1077 on the map. Checks, rebuild, map and
+  charter page looked at in the browser.
+
+**Decided**
+- Agents for this too (user). Names already identified were carried over; new ones were linked only to
+  places already in the gazetteer.
+
+**Open**
+- Identify the new names (about 195 mentions have a likely modern name but no coordinates).
+- Whether `origin` should be shown apart by default: parties' home towns now weigh heavily (Zadar).
+
+## 2026-12-08 - Coordinates for the new names; commit
+
+**Done**
+- 100 places added and linked; rebuilt, checked, map looked at. Committed and pushed `new-views`.
+
+**Decided**
+- Engel and populus are consulted where an identification is unsure (user).
+- The three texts copied from the 2014 and 2023 editions stay out of the public repository until
+  their reproduction is cleared.
+
+**Open**
+- Clear the reproduction of those editions' texts.
+- Unidentified names (many are field names) not yet searched in Engel, populus or the literature.

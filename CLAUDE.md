@@ -14,7 +14,7 @@ Croatian translations. Design: `docs/architecture.md`.
 - **Always check text quality with OCR.** Every volume (or other source text) gets
   `pipeline/ocr_check.py` before its text is used, translated or published. Report the result.
 - Words read on the page image are recorded with `pipeline/scan_check.py` (rule `checked_on_scan`).
-  After text changes run `validate.py`: quotations and English summaries must still match.
+  After text changes run `validate.py`: quotations and summaries must still match.
 - **Anything unsure or unconfirmed is flagged and tracked** (`text_flag`, `docs/review.md`).
   New extraction, identification or translation steps must record their doubts the same way.
 - **Always look for the charter on Hungaricana** (https://archives.hungaricana.hu/en/charters/),
@@ -69,6 +69,14 @@ Croatian translations. Design: `docs/architecture.md`.
   `data/manual/prices.csv`. When a volume is added, go back over the earlier ones: citations that
   pointed outside the books may now have a target. A cited date that differs from the charter's own
   is a date to check. Doubts are marked, as everywhere.
+- **A newer edition replaces the Codex diplomaticus text.** Where a later edition prints the same
+  charter (Halász–Miljan 2014, Popić–Bećir 2023, others), take its text, date and readings, and list
+  every edition used. Record it in `data/manual/editions.csv` with the text in
+  `data/manual/edition_texts/<id>.txt`; compare the copied text with an OCR reading of its pages.
+  For every volume and every new book in `sources/`, search for charters printed again. The CDC text
+  stays in the database (`original_cdc`). Check that quotations still match (`validate.py`).
+  Before publishing, check that each newer edition's text may be reproduced. The repository is public:
+  `data/manual/edition_texts/` is ignored by git until that is cleared.
 - **Cite secondary literature.** Whatever is taken from a book or article is recorded in
   `data/manual/literature.csv` and `charter_literature.csv` and shown on the page that uses it.
   Say plainly when a conclusion is the project's own and not the author's.
@@ -114,7 +122,7 @@ Check each of these before the text is used. Corrections go in `data/manual/`, n
 **After any change to the text**
 - Word positions matter: corrections are tied to the raw word index. If the splitter changes, carry
   the rows of `ocr_corrections` to their new places before rerunning `ocr_correct.py`.
-- Run `validate.py`; update quotations and English summaries it reports.
+- Run `validate.py`; update quotations and summaries it reports.
 
 ## Problems added by Vol. IX
 - The Summarium heading can be misread so badly that the splitter does not find it.
@@ -141,7 +149,10 @@ In this order, after splitting and before anything is built on the text:
 4. **Stray diacritics:** a Latin word with č ć š ž đ is usually a speck on the scan.
 5. **Read all strong word flags** with `scan_check.py --all-high`: the default skips common words and
    bare numbers, where years and archive numbers hide.
-6. **Dates the program does not read** (`not_read`) are read by hand. The clause may stand at the
+6. **Text that ends mid-sentence** or leaves "(Slijedi…" unclosed has its end in the source note; a
+   source note starting in lower case is such a tail. Footnotes can be filed under the next number.
+   Ç is read as Q: check capital Q before a, i or u on the page.
+7. **Dates the program does not read** (`not_read`) are read by hand. The clause may stand at the
    start (notarial acts) or before the witness list (royal privileges), not at the end of the text.
 - Quote counts from the data, and say what was not looked at.
 
@@ -154,9 +165,61 @@ In this order, after splitting and before anything is built on the text:
 - The `action` rule is only a first guess (it once read "biskupu" as a purchase). For every new volume,
   read all summaries and record the main act in `classification_overrides.csv` (method `machine`);
   match word stems from the start of the word. Compare with `prices.csv` afterwards.
+  Once our summaries exist, read issuer and act again beside them and the Latin opening.
 - Croatian counted nouns take three forms (1 marka, 2–4 marke, 5 maraka; 21 marka): use `count()`
   with `NOUNS` in `web/js/i18n.js`, never a fixed word after a number.
 - `build_web.py` reads one interface string per line.
+
+## Categories and translations
+- For every new volume: check what `classify.py` makes of the source notes (unknowns), read the
+  confirmations and transcripts, and record form and underlying act.
+- The editor's summaries can be vague or wrong. Where a published translation or regest exists
+  (N. Klaić 1972; Halász–Miljan 2014; others in `sources/secondary/`), compare it and note doubts.
+
+## Summaries (every charter, every volume)
+- Write each summary from the charter's own text, not by translating the editor's regest. **English
+  first, then Croatian** from the checked English.
+- Exception: a charter taken from a newer edition keeps that edition's summary, where it gives one.
+- The editor's regest stays in the database as printed. Summaries are labelled `machine`, unreviewed.
+- Written by agents, one per batch (the user agreed): `pipeline/summaries.py prepare DIR`, then
+  `docs/summaries.md`, then `collect DIR`. `validate.py` lists summaries that are missing or whose charter
+  text has changed since: write those again.
+- Say who does what, to or for whom, about what, with sums. Do not add what the text does not say;
+  where it is damaged, unreadable or only a note, say less and record the doubt.
+- Where the editor's regest disagrees with the text, note it in the doubt column.
+
+## Places, accuracy and people
+- Where an identification is unsure, also check Engel (table `engel_settlement`, local only: confirm
+  with it, never copy its data or coordinates into files) and the populus place list
+  (`../populus-early-modern-croatia/data/clean/place_authority.csv`).
+- Places named are read from the charter text, not the editor's regest, for every new volume:
+  `pipeline/mentions.py prepare DIR --volume NN`, one agent per batch with `docs/place_mentions.md` (the
+  user agreed), then `collect DIR`. Check the names it reports as wrong or not found; then identify the
+  new names (`places.csv`).
+- Places of writing the printed form does not settle go in `issue_place_ids.csv`, with certainty and
+  the reason. A name match alone is `doubtful`; field names stay unidentified.
+- The user does not review samples by hand: do not ask for it. The check is the blind second reading
+  below. (`pipeline/sample.py` can still write a sheet for a person; never fill in its verdicts and
+  never overwrite a judged file.)
+- People (`persons.csv`, `person_mentions.csv`, pilot so far): quote the words of the text; one name is
+  not one person.
+
+## Blind second reading (every new volume, and after changes to how fields are read)
+1. After the volume's own checks: `python pipeline/second_reading.py prepare DIR --volume NN` (DIR in a
+   temporary folder, never in the repository).
+2. Start one fresh agent with the instructions in `docs/second_reading.md`. It gets the Latin and the
+   source notes only, never our values, the edition's summary or its date line. This standing rule is
+   the permission to start it; no fork.
+3. `python pipeline/second_reading.py compare DIR`, then read `side_by_side.txt`: summaries, places of
+   writing, places named, links and the reader's doubts have to be compared by eye.
+4. Settle every difference against the Latin or the page image, not by which reader said it. Editor's
+   footnotes and source notes the second reader lacked count. Record corrections in `data/manual/`
+   (method `machine`), real doubts as flags; leave judgement calls as they are and list them.
+5. Ask of each fault whether it reaches beyond the sample (a rule or parser): fix it there and check
+   every charter it touches.
+6. Correct a summary in both languages against the Latin and note any doubt in both.
+7. Record the counts in `docs/review.md`. Report them as agreement between two machine readings, never
+   as accuracy; bring the user only what cannot be settled.
 
 ## Build
 ```

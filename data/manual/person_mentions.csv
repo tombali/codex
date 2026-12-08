@@ -1,0 +1,334 @@
+document_id,person_id,quote,role,office,kinship,certainty
+cdc-08-0028,p-0001,Frater Nicolaus miseratione diuina Ostiensis et Velletrensis episcopus,issuer,"bishop of Ostia and Velletri, papal legate",,unreviewed
+cdc-08-0028,p-0002,domini Bonifacii pape VIII,dating,pope,,unreviewed
+cdc-08-0044,p-0003,Karlo II. kralj napuljski,issuer,king of Naples,,unreviewed
+cdc-08-0044,p-0004,»Vito Farrensi et Braciensi epi- scopo«,party,bishop of Hvar and Brač,,unreviewed
+cdc-08-0050,p-0005,Paulus banus,party,ban,,unreviewed
+cdc-08-0063,p-0006,Priasnus de Ranena eius humilis,issuer,,,unreviewed
+cdc-08-0063,p-0005,domino Paulo bano Crohatie(!) et comiti civitatum Dalmacie,party,"ban of Croatia, count of the Dalmatian towns",,unreviewed
+cdc-08-0063,p-0007,Marinus de Stilio,party,,,unreviewed
+cdc-08-0063,p-0008,"Petrule, cum quo habet questionem",party,,,unreviewed
+cdc-08-0063,p-0009,dominus comes Georgius frater vester,mentioned,count,brother of ban Paul,unreviewed
+cdc-08-0063,p-0010,dictus Menge de Menge,mentioned,,,unreviewed
+cdc-08-0123,p-0011,Frater Augustinus miseracione diuina Zagrabiensis episcopus,issuer,bishop of Zagreb,,unreviewed
+cdc-08-0123,p-0012,Alexandro et Bank filiis Gozteyk,party,seller,son of Gozteyk,unreviewed
+cdc-08-0123,p-0013,Alexandro et Bank filiis Gozteyk,party,seller,son of Gozteyk,unreviewed
+cdc-08-0123,p-0014,Petro fratre eorum uterino,mentioned,,brother of Alexander and Bank,unreviewed
+cdc-08-0123,p-0015,magistro Stephano canonico ecclesie nostre Chasmensis,party,"canon of Čazma, buyer",,unreviewed
+cdc-08-0123,p-0016,domini Mychaelis episcopi predecessoris nostri,mentioned,former bishop of Zagreb,,unreviewed
+cdc-08-0123,p-0017,magister Johannes cantor Chasmensis,official,"cantor of Čazma, walked the boundary",,unreviewed
+cdc-08-0123,p-0018,Johanne filio Noak tunc comite nostro terrestri,official,bishop's land count,son of Noak,unreviewed
+cdc-08-0123,p-0019,magistri Galli prepositi Chasmensis cancellarii nostri,notary,"provost of Čazma, bishop's chancellor",,unreviewed
+cdc-08-0193,p-0020,Frater Gentilis miseracione divina,issuer,"cardinal priest, papal legate",,unreviewed
+cdc-08-0193,p-0011,pater frater Augustinus dei gracia Zagrabiensis episcopus,party,bishop of Zagreb,,unreviewed
+cdc-08-0193,p-0021,Stephani et Johannis comitum Baboneg,party,count (Babonić),,unreviewed
+cdc-08-0193,p-0022,Stephani et Johannis comitum Baboneg,party,count (Babonić),,unreviewed
+cdc-08-0193,p-0023,Marci canonici Zagrabiensis,mentioned,canon of Zagreb,,unreviewed
+cdc-08-0193,p-0024,domini Clementis pape quinti,dating,pope,,unreviewed
+cdc-08-0194,p-0025,Jacobus Vendelinus plebanus,party,"parish priest in Venice, canon of St Mark and of Zagreb",,unreviewed
+cdc-08-0203,p-0026,Petri Gradonici incliti ducis Venecie,dating,doge of Venice,,unreviewed
+cdc-08-0203,p-0027,domini patris Jacobi venerabilis Jadrensis archiepiscopi,dating,archbishop of Zadar,,unreviewed
+cdc-08-0203,p-0028,domini Mathei Manulessis egregii comitis,dating,count of Zadar,,unreviewed
+cdc-08-0203,p-0029,ego Laçarus Jadrensis curie preco,issuer,crier of the Zadar court,,unreviewed
+cdc-08-0203,p-0030,Andree de Cossa ciuis Jadre,party,"debtor, whose land is sold",,unreviewed
+cdc-08-0203,p-0031,Cerne olim Can do de Ragno,party,buyer,son of the late Cande,unreviewed
+cdc-08-0203,p-0032,Francisco de Carbonosso iudice,official,judge,,unreviewed
+cdc-08-0203,p-0033,Damiano filio olim Andree Riçi,witness,,son of the late Andreas Riçi,unreviewed
+cdc-08-0203,p-0034,Chrelçe filio olim Juani,witness,citizen of Zadar,son of the late Juan,unreviewed
+cdc-08-0203,p-0035,Ego Damianus de Slurado iudex,official,judge,,unreviewed
+cdc-08-0203,p-0036,Ego Biualdus de Botono iudex,official,judge,,unreviewed
+cdc-08-0203,p-0037,Ego presbiter Guilelmus Castrensis canonicus et notarius Jadrensis,notary,"priest, canon, notary of Zadar",,unreviewed
+cdc-08-0239,p-0005,"nobili viro bano Paulo, domino Dalmatie",party,"ban, lord of Dalmatia",,unreviewed
+cdc-08-0239,p-0009,quondam comiti Georgio fratri vestro,mentioned,count,late brother of ban Paul,unreviewed
+cdc-08-0264,p-0038,Regnante domino nostro Karolo dei gracia illustri. rege Hungarie,dating,king of Hungary,,unreviewed
+cdc-08-0264,p-0039,"domini fratris Alexandri* electi, confirmati et consecrati",dating,archbishop of Zadar,,unreviewed
+cdc-08-0264,p-0040,domini Mladini secundi bani,dating,"ban, count of Zadar",,unreviewed
+cdc-08-0264,p-0041,ego Stana relicta Johannis Rainerii de Varicassis,issuer,,widow of Johannes Rainerii de Varicassis,unreviewed
+cdc-08-0264,p-0042,Johannis Rainerii de Varicassis Jadratina,mentioned,,late husband of Stana,unreviewed
+cdc-08-0264,p-0043,tibi Andree genero meo filio olim Federici Grisogoni,party,citizen of Zadar,"son-in-law of Stana, son of the late Federicus Grisogoni",unreviewed
+cdc-08-0264,p-0044,dote Thomasine filie mee,mentioned,,"daughter of Stana, wife of Andreas",unreviewed
+cdc-08-0264,p-0045,nos Nicola et Franciscus et Stasia filii dicte Stane,party,,son of Stana,unreviewed
+cdc-08-0264,p-0046,nos Nicola et Franciscus et Stasia filii dicte Stane,party,,son of Stana,unreviewed
+cdc-08-0264,p-0047,nos Nicola et Franciscus et Stasia filii dicte Stane,party,,daughter of Stana,unreviewed
+cdc-08-0264,p-0048,Micha Sculature,witness,citizen of Zadar,,unreviewed
+cdc-08-0264,p-0049,Vulcinna Mi che Martinussi,witness,citizen of Zadar,son of Micha,unreviewed
+cdc-08-0264,p-0050,Ego Petrus de Bite exsaminator,official,examiner,,unreviewed
+cdc-08-0264,p-0037,Ego presbiter Guillelmus Castrensis canonicus et notarius Jadrensis,notary,"priest, canon, notary of Zadar",,unreviewed
+cdc-08-0265,p-0011,Frater Augustinus miseracione diuina Zagrabiensiensis episcopus,issuer,bishop of Zagreb,,unreviewed
+cdc-08-0265,p-0051,nobilem virum comitem Ladiha,mentioned,"noble of Vrbas, count",,unreviewed
+cdc-08-0265,p-0052,"dominum Johannem episcopum, bone memorie predecessorem nostrum",mentioned,former bishop of Zagreb,,unreviewed
+cdc-08-0265,p-0053,"Stephanum banum, Johannem et Radozlaum",mentioned,ban (Babonić),,unreviewed
+cdc-08-0265,p-0054,"Stephanum banum, Johannem et Radozlaum",mentioned,count,,unreviewed
+cdc-08-0265,p-0055,"Stephanum banum, Johannem et Radozlaum",mentioned,count,,unreviewed
+cdc-08-0265,p-0056,magistro Petro cantori ecclesie nostre Zagrabiensis,party,"cantor of Zagreb, receives the estate",,unreviewed
+cdc-08-0270,p-0057,frater Alexius electus Jadrensis,issuer,"archbishop elect of Zadar, arbiter",,unreviewed
+cdc-08-0270,p-0058,per Marinum presbiterum de Jadra,party,priest,,unreviewed
+cdc-08-0270,p-0059,"Gregorium Bercigne, clericum",party,cleric,,unreviewed
+cdc-08-0270,p-0060,"Francisco Johannis, clerico sancte Anastasie",official,cleric of St Anastasia,,unreviewed
+cdc-08-0270,p-0061,Johannis archidiaconi Faremsis(!) nostri vicarii,official,"archdeacon of Hvar, vicar",,unreviewed
+cdc-08-0270,p-0062,"Guillelmo Stephano de Sloradis, clerico sancti Stephani",witness,cleric of St Stephen,,unreviewed
+cdc-08-0270,p-0063,Francisco Forti clerico sancte Anastasie,witness,cleric of St Anastasia,,unreviewed
+cdc-08-0270,p-0064,Ego Nicolaus filius condam domini Johannis de Verona,notary,"notary, scribe of the archbishop elect",son of the late Johannes,unreviewed
+cdc-08-0270,p-0024,domini Clementis pape quinti,dating,pope,,unreviewed
+cdc-08-0307,p-0038,regnante domino Karullo(!),dating,king of Hungary,,unreviewed
+cdc-08-0307,p-0065,domini Liberii episcopi Traguriensis,dating,bishop of Trogir,,unreviewed
+cdc-08-0307,p-0066,Paulli(!) de Briberio comitis,dating,count of Trogir,,unreviewed
+cdc-08-0307,p-0067,Matei Sori potestatis et capitanei,dating,podestà and captain of Trogir,,unreviewed
+cdc-08-0307,p-0068,Domini Kasariga archidiaconus,party,archdeacon of Trogir,,unreviewed
+cdc-08-0307,p-0069,Lampredius primicerius Traguriensis,party,"primicerius of Trogir, appointed proctor",,unreviewed
+cdc-08-0307,p-0070,Marinus condam Anblassii,party,"canon of Trogir, appointed proctor",son of the late Anblassius,unreviewed
+cdc-08-0307,p-0071,Possilus condam Theodori,party,canon,son of the late Theodorus,unreviewed
+cdc-08-0307,p-0072,Johannes condam Petri,party,canon,son of the late Petrus,unreviewed
+cdc-08-0307,p-0073,Cibrianus condam Gregorii,party,canon,son of the late Gregorius,unreviewed
+cdc-08-0307,p-0074,Matheus condam Luciani,party,canon,son of the late Lucianus,unreviewed
+cdc-08-0307,p-0075,Marini condam Uiti,mentioned,"canon, absent",son of the late Vitus,unreviewed
+cdc-08-0307,p-0076,Dominicus condam Petroxii Carbe,party,canon,son of the late Petroxius Carbe,unreviewed
+cdc-08-0307,p-0077,Sabolini Peruexe,mentioned,"canon, absent",,unreviewed
+cdc-08-0307,p-0078,Johannis Sterbine,mentioned,"canon, absent",,unreviewed
+cdc-08-0307,p-0079,Martini Dessimiri,mentioned,"canon, absent",,doubtful
+cdc-08-0307,p-0080,Dessa condam Anblaxii,witness,noble layman,son of the late Anblaxius,unreviewed
+cdc-08-0307,p-0081,Dessa condam Doymi Morsiçe,witness,noble layman,son of the late Doymus,unreviewed
+cdc-08-0307,p-0082,Dessa condam Doymi Cege,witness,noble layman,son of the late Doymus,unreviewed
+cdc-08-0307,p-0083,Juancha condam Jacobi,witness,layman,son of the late Jacobus,unreviewed
+cdc-08-0307,p-0084,Martino Cibriani Pobrene,witness,cleric,son of Cibrianus,unreviewed
+cdc-08-0307,p-0085,Goge Selauich,witness,cleric,,unreviewed
+cdc-08-0307,p-0086,Ego Petrus condam domini Leonardi dicti Diui,notary,notary,son of the late Leonardus,unreviewed
+cdc-08-0307,p-0072,Et ego Johannes condam Petri Traguriensis canonicus,notary,"canon of Trogir, notary",son of the late Petrus,unreviewed
+cdc-08-0329,p-0087,Mittatur comiti Georgio,mentioned,count,,unreviewed
+cdc-08-0329,p-0088,Dessa Bastiani,official,elected of the eight,,unreviewed
+cdc-08-0329,p-0089,Marcus Julle,official,elected of the eight,,unreviewed
+cdc-08-0329,p-0090,Petrus Suste,official,elected of the eight,,unreviewed
+cdc-08-0329,p-0091,Mersica Dobromiri,official,elected of the eight,,unreviewed
+cdc-08-0329,p-0092,Zubrianus Buble,official,elected of the eight,,unreviewed
+cdc-08-0329,p-0093,Nicola Mathei Dobre,official,elected of the eight,,unreviewed
+cdc-08-0329,p-0094,Rivice Belle,official,elected of the eight,,unreviewed
+cdc-08-0329,p-0095,Micoe Stepe,official,elected of the eight,,unreviewed
+cdc-08-0329,p-0096,Matheus Lucii,party,assessed to pay,,unreviewed
+cdc-08-0329,p-0097,Dessa Morsice CCC,party,assessed to pay,,unreviewed
+cdc-08-0329,p-0098,Lupxa Amblasii,party,assessed to pay,,unreviewed
+cdc-08-0329,p-0099,Simon Marini,party,assessed to pay,,unreviewed
+cdc-08-0329,p-0100,Franciscus Valentini,party,assessed to pay,,unreviewed
+cdc-08-0329,p-0101,Donatus Nicole,party,assessed to pay,,unreviewed
+cdc-08-0329,p-0102,Gregorius Salinguerre,party,assessed to pay,,unreviewed
+cdc-08-0329,p-0103,Frana Luce,party,assessed to pay,,unreviewed
+cdc-08-0332,p-0104,Johannis Superancii incliti ducis Venecie,dating,doge of Venice,,unreviewed
+cdc-08-0332,p-0105,domini fratris Nicolay venerabilis Jadrensis archiepiscopi,dating,archbishop of Zadar,,unreviewed
+cdc-08-0332,p-0106,domini Vitalis Michaelis egregii comitis,dating,count of Zadar,,unreviewed
+cdc-08-0332,p-0107,ego Stane de Juriso ciuis Jadrensis,party,citizen of Zadar,,unreviewed
+cdc-08-0332,p-0049,tibi Vulcine Miche Martinusii,party,citizen of Zadar,son of Micha,unreviewed
+cdc-08-0332,p-0108,Creste de Grubogna,witness,citizen of Zadar,,unreviewed
+cdc-08-0332,p-0109,Marino filio condam Damyani Ursulini,witness,citizen of Zadar,son of the late Damyanus,unreviewed
+cdc-08-0332,p-0110,Ego Domaldus de Zadolinis examinator,official,examiner,,unreviewed
+cdc-08-0332,p-0111,Ego Duymus de Spaleto iuratus Jadrensis notarius,notary,sworn notary of Zadar,,unreviewed
+cdc-08-0355,p-0038,Karolus dei gracia,issuer,king of Hungary,,unreviewed
+cdc-08-0355,p-0112,comitis Dwym,party,count (of Krk),,doubtful
+cdc-08-0355,p-0113,"domini Johannis prepositi, aule nostre vicecancellarii",notary,"provost, royal vice-chancellor",,unreviewed
+cdc-08-0379,p-0114,Capitulum Chasmensis ecclesie,issuer,chapter of Čazma,,unreviewed
+cdc-08-0379,p-0115,Paulus filius Mathey,party,seller,son of Mathew,unreviewed
+cdc-08-0379,p-0116,Johannes filius Lukach,party,buyer,son of Lukach,unreviewed
+cdc-08-0379,p-0117,Jacobus filius Jacov rufi,party,buyer,son of Jacov the red,unreviewed
+cdc-08-0379,p-0118,Petrus filius Luka gener eiusdem Pauli,mentioned,,"son of Luka, son-in-law of Paul",unreviewed
+cdc-08-0412,p-0119,Johannes episcopus servus servorum dei,issuer,pope,,unreviewed
+cdc-08-0412,p-0120,episcopi Farensi,party,"bishop of Hvar, not named",,unreviewed
+cdc-08-0412,p-0121,frater Michael minister generalis fratrum ordinis Minorum,mentioned,minister general of the Friars Minor,,unreviewed
+cdc-08-0412,p-0040,Mladinus princeps Croatie et Bosne,mentioned,prince of Croatia and Bosnia,,unreviewed
+cdc-08-0427,p-0104,Johannis Superancii incliti ducis Venetorum,dating,doge of Venice,,unreviewed
+cdc-08-0427,p-0105,domini fratris Nicolay Jadrensis archiepiscopi,dating,archbishop of Zadar,,unreviewed
+cdc-08-0427,p-0122,domini Balduini Delfini egregii comitis,dating,count of Zadar,,unreviewed
+cdc-08-0427,p-0029,ego Laçarus Jadrensis curie preco,issuer,crier of the Zadar court,,unreviewed
+cdc-08-0427,p-0049,Vulcigna olim Miche de Martinussio,party,co-owner and buyer,son of the late Micha,unreviewed
+cdc-08-0427,p-0123,Mathelde predicte,party,receives part of the price with the executors; relation to the late Jacobus not stated in the text,,doubtful
+cdc-08-0427,p-0124,Petri de Mathafarro,party,executor of the late Jacobus,,unreviewed
+cdc-08-0427,p-0125,Candi de Ragno,party,executor of the late Jacobus,,unreviewed
+cdc-08-0427,p-0126,Leonardum de Furmino(!) iudicem,official,judge,,unreviewed
+cdc-08-0427,p-0127,Chatarino Girardo,witness,,,unreviewed
+cdc-08-0427,p-0128,Matheio pelipario filio condam Grisogoni,witness,furrier,son of the late Grisogonus,unreviewed
+cdc-08-0427,p-0129,Ego Stephanus Zadulinus iudex,official,judge,,unreviewed
+cdc-08-0427,p-0130,Ego Nicolaus de Piçho iudex,official,judge,,unreviewed
+cdc-08-0427,p-0131,Ego Michael Leonardi,notary,sworn notary of Zadar,,unreviewed
+cdc-08-0433,p-0038,Karolus dei gracia,issuer,king of Hungary,,unreviewed
+cdc-08-0433,p-0132,magister Mychael filius Stephani de Morouch,party,royal page,son of Stephen of Morović,unreviewed
+cdc-08-0433,p-0133,domini Andree quondam regis Hungarie,mentioned,former king,,unreviewed
+cdc-08-0433,p-0113,magistri Johannis Albensis ecclesie prepositi,notary,"provost of Székesfehérvár, vice-chancellor",,unreviewed
+cdc-08-0435,p-0038,Nos Karolus dei gracia rex Hungarie,issuer,king of Hungary,,unreviewed
+cdc-08-0435,p-0134,Egidius filius Nicolai de Dumbow,party,grantor,son of Nicholas of Dumbow,unreviewed
+cdc-08-0435,p-0135,magistro Nicolao filio Phile,party,beneficiary,son of Phile,unreviewed
+cdc-08-0447,p-0104,Johannis Superancii incliti ducis Venecie,dating,doge of Venice,,unreviewed
+cdc-08-0447,p-0105,domini fratris Nicolay venerabilis Jadrensis archiepiscopi,dating,archbishop of Zadar,,unreviewed
+cdc-08-0447,p-0136,domini Gabrielis Dandulo egregii comitis,dating,count of Zadar,,unreviewed
+cdc-08-0447,p-0137,ego Barthe filius Petri Orlandi,issuer,citizen of Zadar,son of Petrus Orlandi,unreviewed
+cdc-08-0447,p-0138,patre meo Petro,party,,father of Barthe,unreviewed
+cdc-08-0447,p-0139,condam Nicolote uxoris tue et matris mee,mentioned,,"late wife of Petrus, mother of Barthe",unreviewed
+cdc-08-0447,p-0140,presbitero Damyano de M[en]dina,witness,priest,,unreviewed
+cdc-08-0447,p-0141,Blasio de Galcigna,witness,citizen of Zadar,,unreviewed
+cdc-08-0447,p-0129,Ego Stephanus Zadulinus examinator,official,examiner,,unreviewed
+cdc-08-0447,p-0111,Ego Duymus de Spaleto,notary,sworn notary of Zadar,,unreviewed
+cdc-08-0457,p-0104,Johannis Superantio ducis Venetiarum,dating,doge of Venice,,unreviewed
+cdc-08-0457,p-0142,domini Gregorii dei gratia Farensis et Bragensis episcopi,dating,bishop of Hvar and Brač,,unreviewed
+cdc-08-0457,p-0143,domini Thome Barbadico,dating,podestà of Hvar and Brač,,unreviewed
+cdc-08-0457,p-0144,Jaexe Micxe,official,judge,,unreviewed
+cdc-08-0457,p-0145,Souingne Balsce,official,judge,,unreviewed
+cdc-08-0457,p-0146,Georgii Dessisclaui,official,judge,,unreviewed
+cdc-08-0457,p-0147,Joannes Suirincich de Lixa,party,seller,,unreviewed
+cdc-08-0457,p-0148,Radine Stachielichi,party,buyer,,unreviewed
+cdc-08-0457,p-0149,Danielis Galisic,party,buyer,,unreviewed
+cdc-08-0457,p-0150,Tellonium placgarium comunis,official,town crier,,unreviewed
+cdc-08-0457,p-0151,Bogudanus Martini,official,examiner of boundaries,,unreviewed
+cdc-08-0457,p-0152,Balce Micxe,official,examiner of boundaries,,unreviewed
+cdc-08-0457,p-0153,Grubexa Cossomace,witness,,,unreviewed
+cdc-08-0457,p-0154,Chranota Descouich,witness,,,unreviewed
+cdc-08-0457,p-0155,Dobroschlauo Paulichi,witness,,,unreviewed
+cdc-08-0457,p-0156,Ego Catarinus D' Almario,official,podestà of Hvar and Brač,,unreviewed
+cdc-08-0457,p-0157,Ego Superantius Ranaldutii de Cingulo,notary,"notary, sworn chancellor of Hvar",son of Ranaldutius,unreviewed
+cdc-08-0458,p-0158,Nicolao filio Donati de Casocto,party,canon of Trogir,son of Donatus,unreviewed
+cdc-08-0458,p-0069,promotionem Lampridii ad episcopatum Traguriensem,mentioned,made bishop of Trogir,,unreviewed
+cdc-09-0008,p-0159,Nos frater Phylupus(!) de Gragnana,issuer,prior of the Hospitallers in Hungary,,unreviewed
+cdc-09-0008,p-0160,nobili viro comiti Tomasso Nigro,party,"count, grantee",,unreviewed
+cdc-09-0019,p-0161,Nos Johannes banus tocius Sclauonie,issuer,ban of Slavonia,,unreviewed
+cdc-09-0019,p-0162,magistro Martino archidiacono de Vaska,party,"archdeacon of Vaška, proctor of the chapter",,unreviewed
+cdc-09-0019,p-0163,"magistro Georgio, canonicis ecclesie Zagrabiensis",party,"canon of Zagreb, proctor",,unreviewed
+cdc-09-0019,p-0164,magistro Thoma principali notario civitatis Grecensis,party,"chief notary of Gradec, proctor of the town",,unreviewed
+cdc-09-0019,p-0165,comitem Nicolaum filium Stephani dicti Chupor de Monoslov,official,put the chapter in possession,son of Stephen called Čupor of Moslavina,unreviewed
+cdc-09-0019,p-0166,comitem Stephanum de Vinodol,official,put the chapter in possession,,unreviewed
+cdc-09-0025,p-0167,Petrus dei gracia episcopus Scutaren[sis],issuer,bishop of Shkodër,,unreviewed
+cdc-09-0025,p-0168,domino comiti Ragusinen[si] Bartollomeo,party,count of Dubrovnik,,unreviewed
+cdc-09-0025,p-0169,nostrum nepotem presbiterum Stephanum,mentioned,priest,nephew of the bishop,unreviewed
+cdc-09-0025,p-0170,familiarium nostrum Bardum,mentioned,servant of the bishop,,unreviewed
+cdc-09-0036,p-0038,Karolus dei gracia,issuer,king of Hungary,,unreviewed
+cdc-09-0036,p-0171,Johannes filius Johannis filii Junk,party,,son of John son of Junk,unreviewed
+cdc-09-0036,p-0133,domini Andree quondam regis Hungarie,mentioned,former king,,unreviewed
+cdc-09-0036,p-0113,magistri Johannis Albensis ecclesie prepositi,notary,"provost of Székesfehérvár, vice-chancellor",,unreviewed
+cdc-09-0054,p-0172,Nos Stephanus iudex vice magistri Pauli,issuer,deputy judge of the castellan of Veliki Kalnik,,unreviewed
+cdc-09-0054,p-0173,magistri Pauli castellani de Maiori Kemluk,mentioned,castellan,,unreviewed
+cdc-09-0054,p-0174,Petrus filius Meulad comes terrestris,issuer,"land count, also the buyer",son of Meulad,unreviewed
+cdc-09-0054,p-0175,Thoma et Kurach filiis Phillippi,party,"castle freeman, seller",son of Philip,unreviewed
+cdc-09-0054,p-0176,Thoma et Kurach filiis Phillippi,party,"castle freeman, seller",son of Philip,unreviewed
+cdc-09-0054,p-0177,comite Elya filio Petus,witness,count,son of Petus,unreviewed
+cdc-09-0054,p-0178,Malchech filio Dragona,witness,,son of Dragona,unreviewed
+cdc-09-0054,p-0179,Petro filio Petrona,witness,,son of Petrona,unreviewed
+cdc-09-0054,p-0180,Johanne filio Dionisii,witness,,son of Dionisius,unreviewed
+cdc-09-0054,p-0181,Woynno filio Pribeg,witness,,son of Pribeg,unreviewed
+cdc-09-0054,p-0182,Juan filio Chokul,witness,,son of Chokul,unreviewed
+cdc-09-0054,p-0183,Michaele filio Petk,witness,,son of Petk,unreviewed
+cdc-09-0054,p-0184,Saulo filio Jona,witness,,son of Jona,unreviewed
+cdc-09-0087,p-0185,"Neliptius voyvoda, filius Georgii",party,voivode,son of George son of Isan,unreviewed
+cdc-09-0087,p-0186,comitis Joannis Neliptii de Tignino,mentioned,count of Knin,,doubtful
+cdc-09-0087,p-0187,Valislava eius matre,mentioned,,mother of count Joannes,unreviewed
+cdc-09-0087,p-0188,Banus Vulk,mentioned,noble,,doubtful
+cdc-09-0087,p-0189,voyvoda Paulus frater Chorvatini,mentioned,voivode,brother of Chorvatin,doubtful
+cdc-09-0098,p-0038,Karolus dei gracia,issuer,king of Hungary,,unreviewed
+cdc-09-0098,p-0190,Duymuch filius Friderici comitis de Wegla,party,petitioner,son of Frederick count of Krk,unreviewed
+cdc-09-0098,p-0191,comitis Frederici filii sui,party,"count of Krk, grantee",son of count Duym,unreviewed
+cdc-09-0098,p-0112,quondam comitis Duym,mentioned,late count of Krk,father of Frederick,unreviewed
+cdc-09-0098,p-0192,magistri Ladizlai prepositi ecclesie Albensis,notary,"provost of Székesfehérvár, vice-chancellor",,unreviewed
+cdc-09-0098,p-0193,dominis Bolezlao Strigoniensi,official,archbishop of Esztergom,,unreviewed
+cdc-09-0098,p-0194,fratre Ladizlao Colocensi archiepiscopis,official,archbishop of Kalocsa,,unreviewed
+cdc-09-0098,p-0195,Johanne Nytriensi,official,bishop of Nitra,,unreviewed
+cdc-09-0098,p-0196,Benedicto Chanadiensi,official,bishop of Csanád,,unreviewed
+cdc-09-0098,p-0197,Nicolao Jauriensi,official,bishop of Győr,,unreviewed
+cdc-09-0098,p-0198,Gregorio de Kw,official,bishop of Srijem,,unreviewed
+cdc-09-0098,p-0199,Ladizlao Quinqueecclesiensi,official,bishop of Pécs,,unreviewed
+cdc-09-0098,p-0200,Iwanka Waradiensi,official,bishop of Oradea,,unreviewed
+cdc-09-0098,p-0201,Andrea Transiluano,official,bishop of Transylvania,,unreviewed
+cdc-09-0098,p-0202,Herrico Wesprimiensi,official,bishop of Veszprém,,unreviewed
+cdc-09-0098,p-0203,Chanadino Agriensi episcopis,official,bishop of Eger,,unreviewed
+cdc-09-0098,p-0204,Philippo palatino,official,palatine,,unreviewed
+cdc-09-0098,p-0205,Demetrio magistro tauarnicorum nostrorum,official,master of the royal treasurers,,unreviewed
+cdc-09-0098,p-0206,Lamperto iudice curie nostre,official,judge royal,,unreviewed
+cdc-09-0098,p-0207,Thoma woyuoda Transiluano,official,voivode of Transylvania,,unreviewed
+cdc-09-0098,p-0208,Nicolao bano tocius Sclauonie,official,ban of Slavonia,,unreviewed
+cdc-09-0098,p-0209,Mykch magistro tauarnicorum domine regine,official,master of the queen's treasurers,,unreviewed
+cdc-09-0098,p-0210,Deseu iudice curie eiusdem regine,official,judge of the queen's court,,unreviewed
+cdc-09-0098,p-0211,Paulo bano de Machou,official,ban of Mačva,,unreviewed
+cdc-09-0098,p-0212,Blasio magistro agasonum nostrorum,official,master of the horse,,unreviewed
+cdc-09-0098,p-0213,Dyonisio magistro dapiferorum nostrorum,official,master of the stewards,,unreviewed
+cdc-09-0098,p-0214,Nicolao comite Symigiensi,official,count of Somogy,,unreviewed
+cdc-09-0102,p-0038,Nos Karolus dei gracia rex Hungarie,issuer,king of Hungary,,unreviewed
+cdc-09-0102,p-0215,Nycolaus filius Andree,party,,son of Andrew,unreviewed
+cdc-09-0102,p-0216,Stephanus filius Andree,party,,son of Andrew,unreviewed
+cdc-09-0102,p-0217,Stephanus filius Opey,party,,son of Opey,unreviewed
+cdc-09-0102,p-0218,quondam Ladislai regis Hungarie,mentioned,former king,,unreviewed
+cdc-09-0104,p-0208,Nicolaus banus tocius Sclauonie,issuer,ban of Slavonia,,unreviewed
+cdc-09-0104,p-0219,Emiricus filius Farkasii,party,noble of Čanjevo,son of Farkas,unreviewed
+cdc-09-0104,p-0220,magistri Johannis filii Henrici bani,mentioned,,son of ban Henry,unreviewed
+cdc-09-0104,p-0221,"Benedicti, Ceuetkonis et Mykou",mentioned,,kinsman of Emericus,unreviewed
+cdc-09-0104,p-0222,"Benedicti, Ceuetkonis et Mykou",mentioned,,kinsman of Emericus,unreviewed
+cdc-09-0104,p-0223,"Benedicti, Ceuetkonis et Mykou",mentioned,,kinsman of Emericus,unreviewed
+cdc-09-0128,p-0104,Johannis Superancii incliti ducis Venecie,dating,doge of Venice,,unreviewed
+cdc-09-0128,p-0224,domini Johannis de Butouano venerabilis Jadrensis archiepiscopi,dating,archbishop of Zadar,,unreviewed
+cdc-09-0128,p-0225,domini Vgolini Justiniani egregii comitis,dating,count of Zadar,,unreviewed
+cdc-09-0128,p-0226,"nos Mira, Nicolaus et Niculotta",party,,"heir of Grisogonus de Speia, sister",unreviewed
+cdc-09-0128,p-0227,"nos Mira, Nicolaus et Niculotta",party,,"heir of Grisogonus de Speia, brother",unreviewed
+cdc-09-0128,p-0228,"nos Mira, Nicolaus et Niculotta",party,,"heir of Grisogonus de Speia, wife of Grisogonus son of Dessa",unreviewed
+cdc-09-0128,p-0229,heredes olim Grisogoni de Speia,mentioned,citizen of Zadar,late father,unreviewed
+cdc-09-0128,p-0230,Grisogoni olim Desse Michaelis mariti dicte Niculotte,party,,"husband of Niculotta, son of the late Dessa",unreviewed
+cdc-09-0128,p-0231,Cancio olim Johannis Çancii de Petrigo,witness,citizen of Zadar,son of the late Johannes,unreviewed
+cdc-09-0128,p-0232,Paulo olim Viti de Slorado,witness,citizen of Zadar,son of the late Vitus,unreviewed
+cdc-09-0128,p-0233,Ego Grisogonus Viti Jacobi Çadulini examinator,official,examiner,son of Vitus,unreviewed
+cdc-09-0128,p-0131,Ego Michael Leonardi,notary,sworn notary of Zadar,,unreviewed
+cdc-09-0260,p-0119,Johannes episcopus seruus seruorum dei,issuer,pope,,unreviewed
+cdc-09-0260,p-0234,archiepiscopo Salzeburgensi,party,"archbishop of Salzburg, not named",,unreviewed
+cdc-09-0260,p-0235,Ladislai electi Zagabriensis,party,bishop elect of Zagreb,,unreviewed
+cdc-09-0282,p-0119,Johannes episcopus servus servorum dei,issuer,pope,,unreviewed
+cdc-09-0282,p-0236,Grisogonus Andree de Soppe,party,citizen of Zadar,son of Andrew,unreviewed
+cdc-09-0285,p-0237,Nos Symon filius Demetri comes terrestris,issuer,land count of Moravče and Glavnica,son of Demetrius,unreviewed
+cdc-09-0285,p-0238,magistro Nicolao filio Petri,party,claimant,son of Peter,unreviewed
+cdc-09-0285,p-0239,Vgrini filii Farkasii,party,holder of the land,son of Farkas,unreviewed
+cdc-09-0285,p-0240,Jacobus filius Venchezlay,witness,noble of Moravče,son of Venceslaus,unreviewed
+cdc-09-0285,p-0241,Adam filius Jacobi,witness,noble,son of Jacob,unreviewed
+cdc-09-0285,p-0242,Nicolaus dictus Cordus,witness,noble,,unreviewed
+cdc-09-0285,p-0243,Johan[nes filiujs Mundek,witness,noble,son of Mundek,unreviewed
+cdc-09-0285,p-0244,Thomas filius Gregorii,witness,noble,son of Gregory,unreviewed
+cdc-09-0285,p-0245,Mychael filius Paulis,witness,noble,son of Paul,unreviewed
+cdc-09-0285,p-0246,Irethlen filius Bogdozlay,witness,noble,son of Bogdozlaus,unreviewed
+cdc-09-0285,p-0247,Endre filius Mykow,witness,noble,son of Mykow,unreviewed
+cdc-09-0285,p-0248,Iwan filius Symonis,witness,noble,son of Simon,unreviewed
+cdc-09-0285,p-0249,Petrus de Kalin,witness,noble,,unreviewed
+cdc-09-0333,p-0209,Nos Mykch banus tocius Sclauonie,issuer,ban of Slavonia,,unreviewed
+cdc-09-0333,p-0250,magister Dyonisius notarius capituli Zagrabiensis,party,notary of the Zagreb chapter,,unreviewed
+cdc-09-0333,p-0251,Punek comitis nostri Zagrabiensis,mentioned,count of Zagreb,,unreviewed
+cdc-09-0369,p-0252,domino Raynerio de Musto,witness,,son of the late Johannes,unreviewed
+cdc-09-0369,p-0253,Simone de Poltremulo,witness,servant of Raynerius,,unreviewed
+cdc-09-0369,p-0254,Henrico Theotonico de Colonia,witness,servant of the abbot,,unreviewed
+cdc-09-0369,p-0255,dominus Bertrandus Rotundi canonicus Viuariensis,issuer,"canon of Viviers, papal collector",,unreviewed
+cdc-09-0369,p-0256,domino fratre Johanne abbate monasterii sancti Grisogoni,party,abbot of St Chrysogonus,,unreviewed
+cdc-09-0369,p-0119,domino Johanne digna (!) dei prouidencia pape XXII,mentioned,pope,,unreviewed
+cdc-09-0369,p-0257,Ego Marinus de la Sale,notary,"notary, canon",,unreviewed
+cdc-09-0380,p-0038,Karolus dei gracia rex Vngarie,issuer,king of Hungary,,unreviewed
+cdc-09-0380,p-0209,Mykch bano tocius Sclauonie,party,ban of Slavonia,,unreviewed
+cdc-09-0380,p-0235,dominus Ladizlaus eadem gracia episcopus Zagrabiensis,party,bishop of Zagreb,,unreviewed
+cdc-09-0382,p-0209,Nos Mykch banus tocius Sclauonie,issuer,ban of Slavonia,,unreviewed
+cdc-09-0382,p-0258,magister Paulus filius Laurencii de Pukur,party,grantee,son of Lawrence of Pakrac,unreviewed
+cdc-09-0389,p-0209,Nos Mykch banus Sclauonie,issuer,ban of Slavonia,,unreviewed
+cdc-09-0411,p-0259,Radene Çuetenich,witness,of Lastovo,,unreviewed
+cdc-09-0411,p-0260,Pribio Lucich,witness,of Lastovo,,unreviewed
+cdc-09-0411,p-0261,Prodano Goyslauich,witness,of Lastovo,,unreviewed
+cdc-09-0411,p-0262,Radillus Racich de Lagosta,party,seller,,unreviewed
+cdc-09-0411,p-0263,Radene Juanich,party,buyer,,unreviewed
+cdc-09-0411,p-0264,Ego Petrus Paganus comes in Lagusta,official,count of Lastovo,,unreviewed
+cdc-09-0411,p-0265,Ego presbiter Vitus Symonis Pasce de Ragusio,notary,"priest, chaplain and notary of Lastovo",son of Simon,unreviewed
+cdc-09-0418,p-0266,domini Francisci Danduli incliti ducis Venecie,dating,doge of Venice,,unreviewed
+cdc-09-0418,p-0224,domini Johannis de Butouano venerabilis Jadrensis archiepiscopi,dating,archbishop of Zadar,,unreviewed
+cdc-09-0418,p-0267,domini Andree Basili egregii comitis,dating,count of Zadar,,unreviewed
+cdc-09-0418,p-0268,Ego Diminoy condam Mersote,party,"tenant of Petrus de Matafaro, seller",son of the late Mersota,unreviewed
+cdc-09-0418,p-0269,villanus Petri de Matafaro,mentioned,his lord,,unreviewed
+cdc-09-0418,p-0270,domine Agnese abbatisse,mentioned,abbess of St Mary,,unreviewed
+cdc-09-0418,p-0271,tibi Brathayo'(!) Slafcouich,party,"tenant of Thomas de Petrige, buyer",,unreviewed
+cdc-09-0418,p-0272,Prefsa con dam Johannis,witness,,son of the late Johannes,unreviewed
+cdc-09-0418,p-0273,Striano condam Cipriani,witness,,son of the late Ciprianus,unreviewed
+cdc-09-0418,p-0274,Ego Nicolaus de Victor examinator,official,examiner,,unreviewed
+cdc-09-0418,p-0275,Ego Marinus Simonis de Seracho,notary,sworn notary of Zadar,son of Simon,unreviewed
+cdc-09-0425,p-0119,Johannes episcopus servus servorum dei,issuer,pope,,unreviewed
+cdc-09-0425,p-0276,Dompnio episcopo Catharensi,mentioned,late bishop of Kotor,,unreviewed
+cdc-09-0425,p-0277,Sergii episcopi,party,bishop of Kotor,,unreviewed
+cdc-09-0425,p-0278,Johanni de Viterbio,mentioned,intruder in the see,,unreviewed
+cdc-09-0425,p-0279,Urosium regem Rasie,mentioned,king of Serbia,,unreviewed
+cdc-09-0443,p-0114,Nos capitulum Chasmensis ecclesie,issuer,chapter of Čazma,,unreviewed
+cdc-09-0443,p-0280,German filius Dionisii nobilis de Gresenche,party,donor,son of Dionisius,unreviewed
+cdc-09-0443,p-0281,Desceno fratre suo,mentioned,,brother of German,unreviewed
+cdc-09-0443,p-0282,Georgii filii Gymzina,mentioned,for whose soul,"son of Gymzina, called their brother",doubtful
+cdc-09-0443,p-0283,magister Gregorius socius et concanonicus noster,official,"canon, walked the boundary",,unreviewed
+cdc-09-0451,p-0119,Johannes episcopus seruus seruorum dei,issuer,pope,,unreviewed
+cdc-09-0451,p-0158,Nicolao nato quondam Donati de Tragurio,party,canon of Trogir,son of the late Donatus,unreviewed
+cdc-09-0451,p-0069,Lampredius episcopus Traguriensis,mentioned,bishop of Trogir,,unreviewed
+cdc-08-0427,p-0284,dicti olim Jacobi,mentioned,late owner of the land,apparently son of the late Nicola Johannis de Rainerio,doubtful

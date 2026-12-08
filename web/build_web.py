@@ -66,8 +66,9 @@ def main():
     texts = {}
     for r in con.execute("SELECT * FROM text"):
         texts.setdefault(r["document_id"], {})[r["kind"]] = r["body"]
-    en_doubts = dict(con.execute(
-        "SELECT document_id, note FROM text_flag WHERE field='translation_en' AND status='open'"))
+    summary_doubts = {(r["document_id"], r["field"]): r["note"] for r in con.execute(
+        "SELECT document_id, field, note FROM text_flag WHERE reason='summary_doubt' AND status='open'")}
+    from_edition = {r[0] for r in con.execute("SELECT document_id FROM text WHERE kind='summary_en' AND method='edition'")}
     flags, doubts = {}, {}
     for r in con.execute("SELECT * FROM text_flag WHERE status='open'"):
         if r["field"] == "document":
@@ -109,6 +110,15 @@ def main():
     for r in con.execute("SELECT * FROM charter_image ORDER BY record_date"):
         images.setdefault(r["document_id"], []).append(
             [r["url"], r["dl_number"], r["record_date"], r["form"], r["match"]])
+    # a document printed twice is counted once: the printing whose date had to be corrected is left out
+    twice = {r[0] for r in con.execute("""SELECT d.document_id FROM date_check d JOIN charter_link l
+        ON l.kind='same' AND d.document_id IN (l.document_id, l.target_id) WHERE d.status='corrected'""")}
+    newer = {r["document_id"]: [r["citation"], r["url"], r["where_en"], r["where_hr"]] for r in con.execute(
+        "SELECT * FROM edition_text JOIN literature USING (key)")}
+    editions_used = [[r["title"], r["documents"]] for r in con.execute("""SELECT v.title, count(*) documents
+        FROM volume v JOIN document d USING (volume_id) GROUP BY v.volume_id ORDER BY v.volume_id""")]
+    editions_used += [[r[0], r[1]] for r in con.execute("""SELECT l.citation, count(*) FROM edition_text e
+        JOIN literature l USING (key) GROUP BY e.key ORDER BY l.citation""")]
     documents, volumes = [], {}
     for r in con.execute("SELECT * FROM document ORDER BY volume_id, number"):
         key = r["document_id"]
@@ -118,9 +128,12 @@ def main():
             "d": r["day"], "date": r["date_text"], "page": r["printed_page"], "pdf": r["pdf_page"],
             "place": r["issue_place_id"], "printed": r["issue_place_printed"], "dl": r["dl_number"],
             "issuer": c["issuer"], "action": c["action"], "actionBy": read_by[key, "action"], "issuerBy": read_by[key, "issuer"], "tradition": c["tradition"],
+            "form": c["form"], "formBy": read_by[key, "form"], "dup": key in twice,
             "archive": c["archive"], "editions": c["edition"],
             "regest": texts.get(key, {}).get("regest_hr", ""),
-            "en": texts.get(key, {}).get("translation_en", ""), "enDoubt": en_doubts.get(key),
+            "en": texts.get(key, {}).get("summary_en", ""), "hr": texts.get(key, {}).get("summary_hr", ""),
+            "enDoubt": summary_doubts.get((key, "summary_en")), "hrDoubt": summary_doubts.get((key, "summary_hr")),
+            "sumNew": key in from_edition,
             "doubts": doubts.get(key, []), "mentions": mentions.get(key, []),
             "links": links.get(key, []), "prices": prices.get(key, []),
         })
@@ -128,13 +141,13 @@ def main():
             "text": texts.get(key, {}).get("original", ""), "note": r["source_note"],
             "foot": r["footnotes"], "flags": flags.get(key, {}), "walk": walks.get(key),
             "lit": literature.get(key), "dateCheck": dated.get(key),
-            "images": images.get(key)}
+            "images": images.get(key), "newer": newer.get(key)}
 
     places = {r["place_id"]: {"name": r["name"], "name_hr": r["name_hr"], "lat": r["lat"], "lon": r["lon"],
                               "certainty": r["certainty"], "precision": r["precision"]}
               for r in con.execute("SELECT * FROM place")}
     write("index.js", "INDEX", {
-        "documents": documents, "places": places,
+        "documents": documents, "places": places, "editionsUsed": editions_used,
         "volumes": {r["volume_id"]: {"title": r["title"], "rights": r["rights"], "url": r["source_url"]}
                     for r in con.execute("SELECT * FROM volume")}})
     write("geo.js", "GEO", json.loads((WEB / "geo.json").read_text(encoding="utf-8")))

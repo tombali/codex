@@ -9,6 +9,8 @@ import sqlite3
 import sys
 from pathlib import Path
 
+import summaries
+
 ROOT = Path(__file__).resolve().parent.parent
 HEADING_INSIDE = re.compile(
     r"\b1[23]\d\d, \d{1,2}\. (?:januara|februara|marta|aprila|maja|juna|jula|"
@@ -38,9 +40,11 @@ def check_quotes():
         return
     con = sqlite3.connect(db)
     for label, kind, sql in (
-            ("place mentions", "regest_hr", "SELECT document_id, as_printed FROM place_mention"),
+            ("places in the texts", "original", "SELECT document_id, as_printed FROM place_mention WHERE source='text'"),
+            ("places in the summaries", "regest_hr", "SELECT document_id, as_printed FROM place_mention WHERE source='regest'"),
             ("boundary steps", "original", "SELECT document_id, latin FROM boundary_step"),
-            ("prices", "original", "SELECT document_id, quote FROM price")):
+            ("prices", "original", "SELECT document_id, quote FROM price"),
+            ("people", "original", "SELECT document_id, quote FROM person_mention")):
         bodies = {k: " ".join(v.split()) for k, v in con.execute(
             "SELECT document_id, body FROM text WHERE kind=?", (kind,))}
         rows = con.execute(sql).fetchall()
@@ -63,13 +67,10 @@ def check_quotes():
     lost = [k[4:] for k, v in con.execute("SELECT document_id, footnotes FROM document")
             if len(latin.findall(v or "")) >= 4]
     print(f"footnotes with a run of Latin (look at the page): {lost}")
-    summaries = dict(con.execute("SELECT document_id, body FROM text WHERE kind='regest_hr'"))
-    made = {}
-    for path in sorted((ROOT / "data" / "manual").glob("summaries_en_*.csv")):
-        with path.open(encoding="utf-8", newline="") as f:
-            made.update({r["document_id"]: r["source_hr"] for r in csv.DictReader(f)})
-    print(f"English summaries: {len(made)}; missing: {sorted(set(summaries) - set(made))}; "
-          f"Croatian changed since: {sorted(k for k, v in made.items() if summaries.get(k) != v)}")
+    texts = summaries.texts(con)
+    made = summaries.rows()
+    print(f"summaries: {len(made)}; missing: {sorted(set(texts) - set(made))}; charter text changed since: "
+          f"{sorted(k for k, r in made.items() if summaries.sha(texts[k]) != r['text_sha'])}")
     con.close()
 
 
