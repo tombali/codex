@@ -459,3 +459,18 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 **Open**
 - 178 "private persons" are mostly charters where neither witness names an authority; their
   summaries were looked at, not each Latin text. All unreviewed.
+
+## 2026-12-08 - The six conflicting dates (branch cited-dates)
+
+**Done**
+- Checked each on the page image; one on the manuscript at Hungaricana (DL 33721).
+- Four settled, two left open (docs/review.md). No printed charter's own date was changed.
+- IX/66: marked doubtful. Margetić (1997) holds that the privilege in this form was drawn up shortly
+  before 1358; the support from nos. 67-69 for 8 October is the project's own observation.
+- Found VIII/285 and IX/164 had lost part of their text to the footnotes; restored from the page.
+  VIII/285's price was missing for that reason.
+
+**Open**
+- VIII/396 and the 1270 date, above. CDC vol. V is not among the sources.
+- The 1268 manuscript reading is the project's own; the archive catalogue gives the same day.
+- Margetić was read only in the passages on these dates and conclusions.

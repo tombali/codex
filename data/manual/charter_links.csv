@@ -36,14 +36,14 @@ cdc-08-0348,copies,,1285-09-07,Zagreb chapter,zagrebački kaptol,certain,,
 cdc-08-0358,quotes,cdc-08-0357,,,,certain,,
 cdc-08-0360,quotes,cdc-08-0358,,,,certain,,
 cdc-08-0362,copies,,1293-02-11,Čazma chapter,čazmanski kaptol,certain,,
-cdc-08-0376,copies,,1268-05-26,Požega chapter,požeški kaptol,doubtful,"The summary gives 26 May 1268, the remark in the text 26 August","U regestu stoji 26. svibnja 1268., u napomeni u tekstu 26. kolovoza"
+cdc-08-0376,copies,,1268-05-26,Požega chapter,požeški kaptol,certain,"Dated at the vigil of Pentecost 1268, 26 May, on the manuscript (DL 33721); the remark's 26 August is wrong","Na rukopisu (DL 33721) datirana uoči Duhova 1268., 26. svibnja; 26. kolovoza u napomeni je pogrešno"
 cdc-08-0378,quotes,cdc-08-0375,,,,certain,,
 cdc-08-0378,quotes,cdc-08-0323,,,,certain,,
 cdc-08-0384,confirms,cdc-08-0084,,,,certain,,
-cdc-08-0385,cites,cdc-08-0226,,,,doubtful,Cited as 13 January 1310; that charter dates itself 1311,Navedena kao 13. siječnja 1310.; ta isprava sama nosi godinu 1311.
+cdc-08-0385,cites,cdc-08-0226,,,,certain,"Cited as 13 January 1310; the charter dates itself 1311, so the remark is a slip","Navedena kao 13. siječnja 1310.; sama isprava nosi godinu 1311., pa je napomena omaška"
 cdc-08-0387,confirms,cdc-08-0376,,,,certain,,
 cdc-08-0389,quotes,,1317-11-22,King Charles,kralj Karlo,certain,,
-cdc-08-0396,confirms,cdc-08-0277,,,,doubtful,"The remark speaks of the ban's charter of 23 June; the ban's agreement printed here is dated 10 June, and the one of 23 June is the chapter's letter","Napomena govori o banovoj ispravi od 23. lipnja; banov ugovor ovdje je od 10. lipnja, a ispravu od 23. lipnja izdao je kaptol"
+cdc-08-0396,confirms,cdc-08-0277,,,,doubtful,"The edition says the ban's charter was of 23 June and omits its text; the ban's agreement printed here is of 10 June, and 23 June is the date of the chapter's letter","Izdanje navodi banovu ispravu od 23. lipnja i ne donosi joj tekst; banov ugovor ovdje je od 10. lipnja, a 23. lipnja datirano je kaptolovo pismo"
 cdc-08-0399,confirms,,1290,Queen Elizabeth,kraljica Elizabeta,certain,,
 cdc-08-0400,confirms,cdc-08-0353,,,,certain,,
 cdc-08-0407,confirms,,1230-05,Archbishop Ugrin of Kalocsa,koločki nadbiskup Ugrin,certain,,
@@ -77,7 +77,7 @@ cdc-09-0032,copies,,1287-10-13,Zagreb chapter,zagrebački kaptol,certain,,
 cdc-09-0036,confirms,,1293-06-12,King Andrew,kralj Andrija,certain,,
 cdc-09-0040,confirms,cdc-09-0004,,,,certain,,
 cdc-09-0043,answers,cdc-09-0035,,,,certain,,
-cdc-09-0066,confirms,,1270-07-19,King Stephen,kralj Stjepan,doubtful,"The summary gives 19 July 1270, the remark in the text 29 July","U regestu stoji 19. srpnja 1270., u napomeni u tekstu 29. srpnja"
+cdc-09-0066,confirms,,1270,King Stephen,kralj Stjepan,doubtful,"Day unsettled: the edition gives 19 July and 29 July, L. Margetić (1997) 29 June 1270","Dan nije utvrđen: izdanje navodi 19. i 29. srpnja, L. Margetić (1997.) 29. lipnja 1270."
 cdc-09-0067,confirms,,1279,King Ladislaus,kralj Ladislav,certain,,
 cdc-09-0068,confirms,,1260,King Béla,kralj Bela,certain,,
 cdc-09-0069,confirms,,1219,King Andrew,kralj Andrija,certain,,
@@ -98,13 +98,13 @@ cdc-09-0116,confirms,cdc-08-0423,,,,certain,,
 cdc-09-0119,copies,,1225,King Béla,kralj Bela,certain,,
 cdc-09-0122,confirms,cdc-09-0089,,,,certain,,
 cdc-09-0124,confirms,cdc-09-0067,,,,doubtful,Which charter is meant is our inference,"Koja se isprava misli, naš je zaključak"
-cdc-09-0126,confirms,,1313-10-31,King Charles,kralj Karlo,doubtful,"The summary gives 1 November 1313, the remark in the text 31 October","U regestu stoji 1. studenoga 1313., u napomeni u tekstu 31. listopada"
+cdc-09-0126,confirms,cdc-08-0285,,,,certain,"The summary gives 1 November 1313; the charter is of the vigil of All Saints, 31 October","U regestu stoji 1. studenoga 1313.; isprava je izdana uoči Svih svetih, 31. listopada"
 cdc-09-0127,confirms,cdc-09-0019,,,,certain,,
 cdc-09-0129,confirms,cdc-08-0435,,,,certain,,
 cdc-09-0131,confirms,cdc-09-0063,,,,certain,,
 cdc-09-0133,quotes,cdc-09-0064,,,,certain,,
 cdc-09-0134,confirms,cdc-08-0330,,,,certain,,
-cdc-09-0137,copies,cdc-09-0131,,,,certain,Cited as 13 December; the charter is dated 12 December,Navedena kao 13. prosinca; isprava je datirana 12. prosinca
+cdc-09-0137,copies,cdc-09-0131,,,,certain,"Cited as 13 December; the charter reads secundo idus, 12 December, so the remark is a slip","Navedena kao 13. prosinca; u ispravi stoji secundo idus, 12. prosinca, pa je napomena omaška"
 cdc-09-0140,confirms,cdc-08-0433,,,,doubtful,Which charter is meant is our inference,"Koja se isprava misli, naš je zaključak"
 cdc-09-0141,confirms,,1275-12-04,King Ladislaus,kralj Ladislav,certain,,
 cdc-09-0142,confirms,,1263,King Stephen,kralj Stjepan,certain,,

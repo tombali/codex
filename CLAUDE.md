@@ -107,6 +107,10 @@ Check each of these before the text is used. Corrections go in `data/manual/`, n
 - The volume's Summarium is itself misread (164 as 464): take its entries only in sequence.
 - Cyrillic and Glagolitic text is unreliable. Leave it flagged for later; do not publish it as checked.
 
+**Lost text**
+- A page foot with a short footnote can take the whole passage above it for footnotes (VIII/285,
+  IX/164). `validate.py` lists footnotes with a run of Latin: look at each page.
+
 **After any change to the text**
 - Word positions matter: corrections are tied to the raw word index. If the splitter changes, carry
   the rows of `ocr_corrections` to their new places before rerunning `ocr_correct.py`.
