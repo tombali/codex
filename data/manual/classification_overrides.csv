@@ -1,1 +1,1899 @@
-id,kind,value
+id,kind,value,method
+cdc-08-0001,action,Privilege or permission,machine
+cdc-08-0002,action,Donation or grant,machine
+cdc-08-0003,action,Exchange or division,machine
+cdc-08-0004,action,Agreement or oath,machine
+cdc-08-0005,action,Sale or purchase,machine
+cdc-08-0006,action,Exchange or division,machine
+cdc-08-0007,action,Exchange or division,machine
+cdc-08-0008,action,Exchange or division,machine
+cdc-08-0009,action,Donation or grant,machine
+cdc-08-0010,action,Donation or grant,machine
+cdc-08-0011,action,Dispute or settlement,machine
+cdc-08-0012,action,Donation or grant,machine
+cdc-08-0013,action,Dispute or settlement,machine
+cdc-08-0014,action,Order or mandate,machine
+cdc-08-0015,action,Dispute or settlement,machine
+cdc-08-0016,action,"Letter, report or note",machine
+cdc-08-0017,action,Order or mandate,machine
+cdc-08-0018,action,Privilege or permission,machine
+cdc-08-0019,action,Agreement or oath,machine
+cdc-08-0020,action,"Letter, report or note",machine
+cdc-08-0021,action,Dispute or settlement,machine
+cdc-08-0022,action,"Letter, report or note",machine
+cdc-08-0023,action,Donation or grant,machine
+cdc-08-0024,action,Privilege or permission,machine
+cdc-08-0025,action,Appointment or election,machine
+cdc-08-0026,action,Donation or grant,machine
+cdc-08-0027,action,Privilege or permission,machine
+cdc-08-0028,action,Privilege or permission,machine
+cdc-08-0029,action,Appointment or election,machine
+cdc-08-0030,action,Sale or purchase,machine
+cdc-08-0031,action,Donation or grant,machine
+cdc-08-0032,action,Agreement or oath,machine
+cdc-08-0033,action,Sale or purchase,machine
+cdc-08-0034,action,Sale or purchase,machine
+cdc-08-0035,action,"Letter, report or note",machine
+cdc-08-0036,action,"Letter, report or note",machine
+cdc-08-0037,action,Sale or purchase,machine
+cdc-08-0038,action,Confirmation or transcript,machine
+cdc-08-0039,action,Boundaries or possession,machine
+cdc-08-0040,action,Order or mandate,machine
+cdc-08-0041,action,Privilege or permission,machine
+cdc-08-0042,action,Order or mandate,machine
+cdc-08-0043,action,Order or mandate,machine
+cdc-08-0044,action,Privilege or permission,machine
+cdc-08-0045,action,Order or mandate,machine
+cdc-08-0046,action,Boundaries or possession,machine
+cdc-08-0047,action,Sale or purchase,machine
+cdc-08-0048,action,"Letter, report or note",machine
+cdc-08-0049,action,Privilege or permission,machine
+cdc-08-0050,action,Privilege or permission,machine
+cdc-08-0051,action,"Letter, report or note",machine
+cdc-08-0052,action,Council decision,machine
+cdc-08-0053,action,Council decision,machine
+cdc-08-0054,action,"Letter, report or note",machine
+cdc-08-0055,action,"Letter, report or note",machine
+cdc-08-0056,action,"Letter, report or note",machine
+cdc-08-0057,action,Appointment or election,machine
+cdc-08-0058,action,"Letter, report or note",machine
+cdc-08-0059,action,Order or mandate,machine
+cdc-08-0060,action,Privilege or permission,machine
+cdc-08-0061,action,Sale or purchase,machine
+cdc-08-0062,action,Privilege or permission,machine
+cdc-08-0063,action,"Letter, report or note",machine
+cdc-08-0064,action,Exchange or division,machine
+cdc-08-0065,action,Privilege or permission,machine
+cdc-08-0066,action,"Letter, report or note",machine
+cdc-08-0067,action,Sale or purchase,machine
+cdc-08-0068,action,Sale or purchase,machine
+cdc-08-0069,action,Sale or purchase,machine
+cdc-08-0070,action,Donation or grant,machine
+cdc-08-0071,action,Sale or purchase,machine
+cdc-08-0072,action,Agreement or oath,machine
+cdc-08-0073,action,Sale or purchase,machine
+cdc-08-0074,action,Sale or purchase,machine
+cdc-08-0075,action,Agreement or oath,machine
+cdc-08-0076,action,Order or mandate,machine
+cdc-08-0077,action,Privilege or permission,machine
+cdc-08-0078,action,"Letter, report or note",machine
+cdc-08-0079,action,"Letter, report or note",machine
+cdc-08-0080,action,"Letter, report or note",machine
+cdc-08-0081,action,Sale or purchase,machine
+cdc-08-0082,action,Debt or payment,machine
+cdc-08-0083,action,Agreement or oath,machine
+cdc-08-0084,action,Sale or purchase,machine
+cdc-08-0085,action,Sale or purchase,machine
+cdc-08-0086,action,Donation or grant,machine
+cdc-08-0087,action,"Family, dowry or will",machine
+cdc-08-0088,action,Dispute or settlement,machine
+cdc-08-0089,action,Agreement or oath,machine
+cdc-08-0090,action,Confirmation or transcript,machine
+cdc-08-0091,action,Agreement or oath,machine
+cdc-08-0092,action,Confirmation or transcript,machine
+cdc-08-0093,action,Debt or payment,machine
+cdc-08-0094,action,Donation or grant,machine
+cdc-08-0095,action,"Letter, report or note",machine
+cdc-08-0096,action,Order or mandate,machine
+cdc-08-0097,action,Confirmation or transcript,machine
+cdc-08-0098,action,Lease or pledge,machine
+cdc-08-0099,action,Dispute or settlement,machine
+cdc-08-0100,action,Confirmation or transcript,machine
+cdc-08-0101,action,Privilege or permission,machine
+cdc-08-0102,action,"Letter, report or note",machine
+cdc-08-0103,action,Donation or grant,machine
+cdc-08-0104,action,"Family, dowry or will",machine
+cdc-08-0105,action,Boundaries or possession,machine
+cdc-08-0106,action,Sale or purchase,machine
+cdc-08-0107,action,Dispute or settlement,machine
+cdc-08-0108,action,Debt or payment,machine
+cdc-08-0109,action,Privilege or permission,machine
+cdc-08-0110,action,Lease or pledge,machine
+cdc-08-0111,action,Dispute or settlement,machine
+cdc-08-0112,action,Dispute or settlement,machine
+cdc-08-0113,action,Order or mandate,machine
+cdc-08-0114,action,Order or mandate,machine
+cdc-08-0115,action,Sale or purchase,machine
+cdc-08-0116,action,Confirmation or transcript,machine
+cdc-08-0117,action,"Letter, report or note",machine
+cdc-08-0118,action,Confirmation or transcript,machine
+cdc-08-0119,action,Privilege or permission,machine
+cdc-08-0120,action,Appointment or election,machine
+cdc-08-0121,action,Confirmation or transcript,machine
+cdc-08-0122,action,Confirmation or transcript,machine
+cdc-08-0123,action,Sale or purchase,machine
+cdc-08-0124,action,Sale or purchase,machine
+cdc-08-0125,action,Sale or purchase,machine
+cdc-08-0126,action,"Letter, report or note",machine
+cdc-08-0127,action,"Family, dowry or will",machine
+cdc-08-0128,action,Sale or purchase,machine
+cdc-08-0129,action,"Letter, report or note",machine
+cdc-08-0130,action,Dispute or settlement,machine
+cdc-08-0131,action,Dispute or settlement,machine
+cdc-08-0132,action,"Letter, report or note",machine
+cdc-08-0133,action,Sale or purchase,machine
+cdc-08-0134,action,Dispute or settlement,machine
+cdc-08-0135,action,Donation or grant,machine
+cdc-08-0136,action,Confirmation or transcript,machine
+cdc-08-0137,action,"Letter, report or note",machine
+cdc-08-0138,action,Confirmation or transcript,machine
+cdc-08-0139,action,Sale or purchase,machine
+cdc-08-0140,action,Dispute or settlement,machine
+cdc-08-0141,action,Lease or pledge,machine
+cdc-08-0142,action,Order or mandate,machine
+cdc-08-0143,action,Privilege or permission,machine
+cdc-08-0144,action,Sale or purchase,machine
+cdc-08-0145,action,Council decision,machine
+cdc-08-0146,action,Dispute or settlement,machine
+cdc-08-0147,action,Council decision,machine
+cdc-08-0148,action,Privilege or permission,machine
+cdc-08-0149,action,Council decision,machine
+cdc-08-0150,action,Council decision,machine
+cdc-08-0151,action,Council decision,machine
+cdc-08-0152,action,Privilege or permission,machine
+cdc-08-0153,action,Order or mandate,machine
+cdc-08-0154,action,Dispute or settlement,machine
+cdc-08-0155,action,Agreement or oath,machine
+cdc-08-0156,action,"Letter, report or note",machine
+cdc-08-0157,action,Order or mandate,machine
+cdc-08-0158,action,Order or mandate,machine
+cdc-08-0159,action,Order or mandate,machine
+cdc-08-0160,action,Dispute or settlement,machine
+cdc-08-0161,action,"Letter, report or note",machine
+cdc-08-0162,action,Confirmation or transcript,machine
+cdc-08-0163,action,"Letter, report or note",machine
+cdc-08-0164,action,"Letter, report or note",machine
+cdc-08-0165,action,Order or mandate,machine
+cdc-08-0166,action,Agreement or oath,machine
+cdc-08-0167,action,"Letter, report or note",machine
+cdc-08-0168,action,Appointment or election,machine
+cdc-08-0169,action,"Letter, report or note",machine
+cdc-08-0170,action,Lease or pledge,machine
+cdc-08-0171,action,Order or mandate,machine
+cdc-08-0172,action,Order or mandate,machine
+cdc-08-0173,action,Dispute or settlement,machine
+cdc-08-0174,action,Dispute or settlement,machine
+cdc-08-0175,action,Agreement or oath,machine
+cdc-08-0176,action,Privilege or permission,machine
+cdc-08-0177,action,Sale or purchase,machine
+cdc-08-0178,action,Dispute or settlement,machine
+cdc-08-0179,action,Dispute or settlement,machine
+cdc-08-0180,action,Order or mandate,machine
+cdc-08-0181,action,Order or mandate,machine
+cdc-08-0182,action,Order or mandate,machine
+cdc-08-0183,action,Appointment or election,machine
+cdc-08-0184,action,Order or mandate,machine
+cdc-08-0185,action,Order or mandate,machine
+cdc-08-0186,action,Privilege or permission,machine
+cdc-08-0187,action,Sale or purchase,machine
+cdc-08-0188,action,Appointment or election,machine
+cdc-08-0189,action,Privilege or permission,machine
+cdc-08-0190,action,"Letter, report or note",machine
+cdc-08-0191,action,Donation or grant,machine
+cdc-08-0192,action,Order or mandate,machine
+cdc-08-0193,action,Dispute or settlement,machine
+cdc-08-0194,action,"Letter, report or note",machine
+cdc-08-0195,action,Donation or grant,machine
+cdc-08-0196,action,Order or mandate,machine
+cdc-08-0197,action,Dispute or settlement,machine
+cdc-08-0198,action,Privilege or permission,machine
+cdc-08-0199,action,Privilege or permission,machine
+cdc-08-0200,action,Privilege or permission,machine
+cdc-08-0201,action,Privilege or permission,machine
+cdc-08-0202,action,Privilege or permission,machine
+cdc-08-0203,action,Sale or purchase,machine
+cdc-08-0204,action,Donation or grant,machine
+cdc-08-0205,action,Appointment or election,machine
+cdc-08-0206,action,Privilege or permission,machine
+cdc-08-0207,action,Privilege or permission,machine
+cdc-08-0208,action,Agreement or oath,machine
+cdc-08-0209,action,"Letter, report or note",machine
+cdc-08-0210,action,Donation or grant,machine
+cdc-08-0211,action,Order or mandate,machine
+cdc-08-0212,action,Dispute or settlement,machine
+cdc-08-0213,action,Lease or pledge,machine
+cdc-08-0214,action,Lease or pledge,machine
+cdc-08-0215,action,Order or mandate,machine
+cdc-08-0216,action,"Letter, report or note",machine
+cdc-08-0217,action,Order or mandate,machine
+cdc-08-0218,action,Donation or grant,machine
+cdc-08-0219,action,"Letter, report or note",machine
+cdc-08-0220,action,Donation or grant,machine
+cdc-08-0221,action,Donation or grant,machine
+cdc-08-0222,action,Lease or pledge,machine
+cdc-08-0223,action,Dispute or settlement,machine
+cdc-08-0224,action,Sale or purchase,machine
+cdc-08-0225,action,Exchange or division,machine
+cdc-08-0226,action,Boundaries or possession,machine
+cdc-08-0227,action,Debt or payment,machine
+cdc-08-0228,action,Sale or purchase,machine
+cdc-08-0229,action,Order or mandate,machine
+cdc-08-0230,action,Sale or purchase,machine
+cdc-08-0231,action,Confirmation or transcript,machine
+cdc-08-0232,action,Lease or pledge,machine
+cdc-08-0233,action,Confirmation or transcript,machine
+cdc-08-0234,action,Sale or purchase,machine
+cdc-08-0235,action,"Letter, report or note",machine
+cdc-08-0236,action,Privilege or permission,machine
+cdc-08-0237,action,Dispute or settlement,machine
+cdc-08-0238,action,Dispute or settlement,machine
+cdc-08-0239,action,Dispute or settlement,machine
+cdc-08-0240,action,Donation or grant,machine
+cdc-08-0241,action,Confirmation or transcript,machine
+cdc-08-0242,action,Appointment or election,machine
+cdc-08-0243,action,Donation or grant,machine
+cdc-08-0244,action,Appointment or election,machine
+cdc-08-0245,action,"Letter, report or note",machine
+cdc-08-0246,action,Confirmation or transcript,machine
+cdc-08-0247,action,Lease or pledge,machine
+cdc-08-0248,action,Donation or grant,machine
+cdc-08-0249,action,"Letter, report or note",machine
+cdc-08-0250,action,"Letter, report or note",machine
+cdc-08-0251,action,Exchange or division,machine
+cdc-08-0252,action,Sale or purchase,machine
+cdc-08-0253,action,Sale or purchase,machine
+cdc-08-0254,action,Exchange or division,machine
+cdc-08-0255,action,Donation or grant,machine
+cdc-08-0256,action,Donation or grant,machine
+cdc-08-0257,action,Appointment or election,machine
+cdc-08-0258,action,Donation or grant,machine
+cdc-08-0259,action,"Family, dowry or will",machine
+cdc-08-0260,action,"Family, dowry or will",machine
+cdc-08-0261,action,Appointment or election,machine
+cdc-08-0262,action,Sale or purchase,machine
+cdc-08-0263,action,"Letter, report or note",machine
+cdc-08-0264,action,"Family, dowry or will",machine
+cdc-08-0265,action,Donation or grant,machine
+cdc-08-0266,action,Debt or payment,machine
+cdc-08-0267,action,Confirmation or transcript,machine
+cdc-08-0268,action,Debt or payment,machine
+cdc-08-0269,action,Donation or grant,machine
+cdc-08-0270,action,Dispute or settlement,machine
+cdc-08-0271,action,Sale or purchase,machine
+cdc-08-0272,action,Lease or pledge,machine
+cdc-08-0273,action,Sale or purchase,machine
+cdc-08-0274,action,Sale or purchase,machine
+cdc-08-0275,action,Privilege or permission,machine
+cdc-08-0276,action,Exchange or division,machine
+cdc-08-0277,action,Agreement or oath,machine
+cdc-08-0278,action,"Letter, report or note",machine
+cdc-08-0279,action,Confirmation or transcript,machine
+cdc-08-0280,action,Sale or purchase,machine
+cdc-08-0281,action,Sale or purchase,machine
+cdc-08-0282,action,Confirmation or transcript,machine
+cdc-08-0283,action,Dispute or settlement,machine
+cdc-08-0284,action,Debt or payment,machine
+cdc-08-0285,action,Sale or purchase,machine
+cdc-08-0286,action,Donation or grant,machine
+cdc-08-0287,action,Sale or purchase,machine
+cdc-08-0288,action,Donation or grant,machine
+cdc-08-0289,action,Exchange or division,machine
+cdc-08-0290,action,Privilege or permission,machine
+cdc-08-0291,action,Sale or purchase,machine
+cdc-08-0292,action,Privilege or permission,machine
+cdc-08-0293,action,Privilege or permission,machine
+cdc-08-0294,action,Agreement or oath,machine
+cdc-08-0295,action,Confirmation or transcript,machine
+cdc-08-0296,action,Donation or grant,machine
+cdc-08-0297,action,Donation or grant,machine
+cdc-08-0298,action,Sale or purchase,machine
+cdc-08-0299,action,Confirmation or transcript,machine
+cdc-08-0300,action,Boundaries or possession,machine
+cdc-08-0301,action,Exchange or division,machine
+cdc-08-0302,action,Exchange or division,machine
+cdc-08-0303,action,Sale or purchase,machine
+cdc-08-0304,action,Lease or pledge,machine
+cdc-08-0305,action,Dispute or settlement,machine
+cdc-08-0306,action,Exchange or division,machine
+cdc-08-0307,action,Appointment or election,machine
+cdc-08-0308,action,Lease or pledge,machine
+cdc-08-0309,action,Appointment or election,machine
+cdc-08-0310,action,Dispute or settlement,machine
+cdc-08-0311,action,Exchange or division,machine
+cdc-08-0312,action,Privilege or permission,machine
+cdc-08-0313,action,Dispute or settlement,machine
+cdc-08-0314,action,Donation or grant,machine
+cdc-08-0315,action,Exchange or division,machine
+cdc-08-0316,action,Sale or purchase,machine
+cdc-08-0317,action,"Letter, report or note",machine
+cdc-08-0318,action,Sale or purchase,machine
+cdc-08-0319,action,Sale or purchase,machine
+cdc-08-0320,action,Lease or pledge,machine
+cdc-08-0321,action,Appointment or election,machine
+cdc-08-0322,action,Privilege or permission,machine
+cdc-08-0323,action,Privilege or permission,machine
+cdc-08-0324,action,Exchange or division,machine
+cdc-08-0325,action,Sale or purchase,machine
+cdc-08-0326,action,Appointment or election,machine
+cdc-08-0327,action,Sale or purchase,machine
+cdc-08-0328,action,Sale or purchase,machine
+cdc-08-0329,action,Council decision,machine
+cdc-08-0330,action,Confirmation or transcript,machine
+cdc-08-0331,action,Sale or purchase,machine
+cdc-08-0332,action,Exchange or division,machine
+cdc-08-0333,action,"Letter, report or note",machine
+cdc-08-0334,action,Dispute or settlement,machine
+cdc-08-0335,action,Agreement or oath,machine
+cdc-08-0336,action,Sale or purchase,machine
+cdc-08-0337,action,Agreement or oath,machine
+cdc-08-0338,action,"Letter, report or note",machine
+cdc-08-0339,action,Confirmation or transcript,machine
+cdc-08-0340,action,Dispute or settlement,machine
+cdc-08-0341,action,"Letter, report or note",machine
+cdc-08-0342,action,Donation or grant,machine
+cdc-08-0343,action,Lease or pledge,machine
+cdc-08-0344,action,Dispute or settlement,machine
+cdc-08-0345,action,Sale or purchase,machine
+cdc-08-0346,action,Dispute or settlement,machine
+cdc-08-0347,action,Sale or purchase,machine
+cdc-08-0348,action,Confirmation or transcript,machine
+cdc-08-0349,action,Exchange or division,machine
+cdc-08-0350,action,Order or mandate,machine
+cdc-08-0351,action,Privilege or permission,machine
+cdc-08-0352,action,Council decision,machine
+cdc-08-0353,action,Donation or grant,machine
+cdc-08-0354,action,Debt or payment,machine
+cdc-08-0355,action,Donation or grant,machine
+cdc-08-0356,action,Debt or payment,machine
+cdc-08-0357,action,Donation or grant,machine
+cdc-08-0358,action,Boundaries or possession,machine
+cdc-08-0359,action,Debt or payment,machine
+cdc-08-0360,action,Donation or grant,machine
+cdc-08-0361,action,Donation or grant,machine
+cdc-08-0362,action,Confirmation or transcript,machine
+cdc-08-0363,action,"Letter, report or note",machine
+cdc-08-0364,action,Sale or purchase,machine
+cdc-08-0365,action,"Letter, report or note",machine
+cdc-08-0366,action,Sale or purchase,machine
+cdc-08-0367,action,Lease or pledge,machine
+cdc-08-0368,action,Appointment or election,machine
+cdc-08-0369,action,Sale or purchase,machine
+cdc-08-0370,action,Appointment or election,machine
+cdc-08-0371,action,"Letter, report or note",machine
+cdc-08-0372,action,Appointment or election,machine
+cdc-08-0373,action,Sale or purchase,machine
+cdc-08-0374,action,"Letter, report or note",machine
+cdc-08-0375,action,Sale or purchase,machine
+cdc-08-0376,action,Confirmation or transcript,machine
+cdc-08-0377,action,Sale or purchase,machine
+cdc-08-0378,action,Sale or purchase,machine
+cdc-08-0379,action,Sale or purchase,machine
+cdc-08-0380,action,Dispute or settlement,machine
+cdc-08-0381,action,Appointment or election,machine
+cdc-08-0382,action,"Family, dowry or will",machine
+cdc-08-0383,action,Order or mandate,machine
+cdc-08-0384,action,Confirmation or transcript,machine
+cdc-08-0385,action,Confirmation or transcript,machine
+cdc-08-0386,action,Dispute or settlement,machine
+cdc-08-0387,action,Confirmation or transcript,machine
+cdc-08-0388,action,Privilege or permission,machine
+cdc-08-0389,action,Boundaries or possession,machine
+cdc-08-0390,action,Boundaries or possession,machine
+cdc-08-0391,action,Debt or payment,machine
+cdc-08-0392,action,Debt or payment,machine
+cdc-08-0393,action,Lease or pledge,machine
+cdc-08-0394,action,Debt or payment,machine
+cdc-08-0395,action,Exchange or division,machine
+cdc-08-0396,action,Confirmation or transcript,machine
+cdc-08-0397,action,Appointment or election,machine
+cdc-08-0398,action,Privilege or permission,machine
+cdc-08-0399,action,Confirmation or transcript,machine
+cdc-08-0400,action,Confirmation or transcript,machine
+cdc-08-0401,action,Boundaries or possession,machine
+cdc-08-0402,action,Dispute or settlement,machine
+cdc-08-0403,action,Debt or payment,machine
+cdc-08-0404,action,Sale or purchase,machine
+cdc-08-0405,action,"Family, dowry or will",machine
+cdc-08-0406,action,Privilege or permission,machine
+cdc-08-0407,action,Confirmation or transcript,machine
+cdc-08-0408,action,Confirmation or transcript,machine
+cdc-08-0409,action,Confirmation or transcript,machine
+cdc-08-0410,action,Dispute or settlement,machine
+cdc-08-0411,action,Privilege or permission,machine
+cdc-08-0412,action,Order or mandate,machine
+cdc-08-0413,action,Sale or purchase,machine
+cdc-08-0414,action,Privilege or permission,machine
+cdc-08-0415,action,Donation or grant,machine
+cdc-08-0416,action,Privilege or permission,machine
+cdc-08-0417,action,Exchange or division,machine
+cdc-08-0418,action,Appointment or election,machine
+cdc-08-0419,action,"Family, dowry or will",machine
+cdc-08-0420,action,Agreement or oath,machine
+cdc-08-0421,action,Donation or grant,machine
+cdc-08-0422,action,Donation or grant,machine
+cdc-08-0423,action,Privilege or permission,machine
+cdc-08-0424,action,Sale or purchase,machine
+cdc-08-0425,action,Confirmation or transcript,machine
+cdc-08-0426,action,Privilege or permission,machine
+cdc-08-0427,action,Sale or purchase,machine
+cdc-08-0428,action,Privilege or permission,machine
+cdc-08-0429,action,Sale or purchase,machine
+cdc-08-0430,action,Donation or grant,machine
+cdc-08-0431,action,Order or mandate,machine
+cdc-08-0432,action,Privilege or permission,machine
+cdc-08-0433,action,Confirmation or transcript,machine
+cdc-08-0434,action,Privilege or permission,machine
+cdc-08-0435,action,Donation or grant,machine
+cdc-08-0436,action,"Letter, report or note",machine
+cdc-08-0437,action,Lease or pledge,machine
+cdc-08-0438,action,Debt or payment,machine
+cdc-08-0439,action,"Letter, report or note",machine
+cdc-08-0440,action,Sale or purchase,machine
+cdc-08-0441,action,"Letter, report or note",machine
+cdc-08-0442,action,Appointment or election,machine
+cdc-08-0443,action,"Family, dowry or will",machine
+cdc-08-0444,action,Debt or payment,machine
+cdc-08-0445,action,Sale or purchase,machine
+cdc-08-0446,action,"Letter, report or note",machine
+cdc-08-0447,action,"Family, dowry or will",machine
+cdc-08-0448,action,Boundaries or possession,machine
+cdc-08-0449,action,"Family, dowry or will",machine
+cdc-08-0450,action,Donation or grant,machine
+cdc-08-0451,action,Sale or purchase,machine
+cdc-08-0452,action,Appointment or election,machine
+cdc-08-0453,action,Order or mandate,machine
+cdc-08-0454,action,Agreement or oath,machine
+cdc-08-0455,action,Council decision,machine
+cdc-08-0456,action,Donation or grant,machine
+cdc-08-0457,action,Sale or purchase,machine
+cdc-08-0458,action,Appointment or election,machine
+cdc-08-0459,action,Donation or grant,machine
+cdc-08-0460,action,Privilege or permission,machine
+cdc-08-0461,action,Sale or purchase,machine
+cdc-08-0462,action,Sale or purchase,machine
+cdc-08-0463,action,"Family, dowry or will",machine
+cdc-08-0464,action,Appointment or election,machine
+cdc-08-0465,action,Lease or pledge,machine
+cdc-08-0466,action,Lease or pledge,machine
+cdc-08-0467,action,Donation or grant,machine
+cdc-08-0468,action,Sale or purchase,machine
+cdc-08-0469,action,"Letter, report or note",machine
+cdc-08-0470,action,Debt or payment,machine
+cdc-08-0471,action,Debt or payment,machine
+cdc-08-0472,action,Sale or purchase,machine
+cdc-08-0473,action,Sale or purchase,machine
+cdc-08-0474,action,Agreement or oath,machine
+cdc-08-0475,action,Confirmation or transcript,machine
+cdc-09-0001,action,Order or mandate,machine
+cdc-09-0002,action,Sale or purchase,machine
+cdc-09-0003,action,Dispute or settlement,machine
+cdc-09-0004,action,Boundaries or possession,machine
+cdc-09-0005,action,Dispute or settlement,machine
+cdc-09-0006,action,Lease or pledge,machine
+cdc-09-0007,action,Privilege or permission,machine
+cdc-09-0008,action,Lease or pledge,machine
+cdc-09-0009,action,Lease or pledge,machine
+cdc-09-0010,action,"Family, dowry or will",machine
+cdc-09-0011,action,Lease or pledge,machine
+cdc-09-0012,action,Sale or purchase,machine
+cdc-09-0013,action,Debt or payment,machine
+cdc-09-0014,action,Confirmation or transcript,machine
+cdc-09-0015,action,Dispute or settlement,machine
+cdc-09-0016,action,Dispute or settlement,machine
+cdc-09-0017,action,Donation or grant,machine
+cdc-09-0018,action,Donation or grant,machine
+cdc-09-0019,action,Privilege or permission,machine
+cdc-09-0020,action,"Letter, report or note",machine
+cdc-09-0021,action,Agreement or oath,machine
+cdc-09-0022,action,Donation or grant,machine
+cdc-09-0023,action,Appointment or election,machine
+cdc-09-0024,action,Sale or purchase,machine
+cdc-09-0025,action,"Letter, report or note",machine
+cdc-09-0026,action,Sale or purchase,machine
+cdc-09-0027,action,Order or mandate,machine
+cdc-09-0028,action,Confirmation or transcript,machine
+cdc-09-0029,action,Privilege or permission,machine
+cdc-09-0030,action,Agreement or oath,machine
+cdc-09-0031,action,"Family, dowry or will",machine
+cdc-09-0032,action,Confirmation or transcript,machine
+cdc-09-0033,action,Donation or grant,machine
+cdc-09-0034,action,Appointment or election,machine
+cdc-09-0035,action,Order or mandate,machine
+cdc-09-0036,action,Confirmation or transcript,machine
+cdc-09-0037,action,Agreement or oath,machine
+cdc-09-0038,action,Confirmation or transcript,machine
+cdc-09-0039,action,Confirmation or transcript,machine
+cdc-09-0040,action,Confirmation or transcript,machine
+cdc-09-0041,action,Order or mandate,machine
+cdc-09-0042,action,Dispute or settlement,machine
+cdc-09-0043,action,Boundaries or possession,machine
+cdc-09-0044,action,Agreement or oath,machine
+cdc-09-0045,action,Privilege or permission,machine
+cdc-09-0046,action,Order or mandate,machine
+cdc-09-0047,action,Lease or pledge,machine
+cdc-09-0048,action,Order or mandate,machine
+cdc-09-0049,action,Sale or purchase,machine
+cdc-09-0050,action,Agreement or oath,machine
+cdc-09-0051,action,"Family, dowry or will",machine
+cdc-09-0052,action,Sale or purchase,machine
+cdc-09-0053,action,Appointment or election,machine
+cdc-09-0054,action,Sale or purchase,machine
+cdc-09-0055,action,"Letter, report or note",machine
+cdc-09-0056,action,Boundaries or possession,machine
+cdc-09-0057,action,Order or mandate,machine
+cdc-09-0058,action,Debt or payment,machine
+cdc-09-0059,action,Debt or payment,machine
+cdc-09-0060,action,Donation or grant,machine
+cdc-09-0061,action,Appointment or election,machine
+cdc-09-0062,action,Appointment or election,machine
+cdc-09-0063,action,Privilege or permission,machine
+cdc-09-0064,action,Donation or grant,machine
+cdc-09-0065,action,Confirmation or transcript,machine
+cdc-09-0066,action,Confirmation or transcript,machine
+cdc-09-0067,action,Confirmation or transcript,machine
+cdc-09-0068,action,Confirmation or transcript,machine
+cdc-09-0069,action,Confirmation or transcript,machine
+cdc-09-0070,action,Confirmation or transcript,machine
+cdc-09-0071,action,Debt or payment,machine
+cdc-09-0072,action,Confirmation or transcript,machine
+cdc-09-0073,action,Confirmation or transcript,machine
+cdc-09-0074,action,Donation or grant,machine
+cdc-09-0075,action,Confirmation or transcript,machine
+cdc-09-0076,action,Donation or grant,machine
+cdc-09-0077,action,Debt or payment,machine
+cdc-09-0078,action,Dispute or settlement,machine
+cdc-09-0079,action,Appointment or election,machine
+cdc-09-0080,action,Privilege or permission,machine
+cdc-09-0081,action,Confirmation or transcript,machine
+cdc-09-0082,action,"Letter, report or note",machine
+cdc-09-0083,action,Confirmation or transcript,machine
+cdc-09-0084,action,Confirmation or transcript,machine
+cdc-09-0085,action,Privilege or permission,machine
+cdc-09-0086,action,Agreement or oath,machine
+cdc-09-0087,action,"Letter, report or note",machine
+cdc-09-0088,action,Confirmation or transcript,machine
+cdc-09-0089,action,Confirmation or transcript,machine
+cdc-09-0090,action,Debt or payment,machine
+cdc-09-0091,action,Order or mandate,machine
+cdc-09-0092,action,Sale or purchase,machine
+cdc-09-0093,action,Sale or purchase,machine
+cdc-09-0094,action,Privilege or permission,machine
+cdc-09-0095,action,Sale or purchase,machine
+cdc-09-0096,action,Privilege or permission,machine
+cdc-09-0097,action,Donation or grant,machine
+cdc-09-0098,action,Donation or grant,machine
+cdc-09-0099,action,Exchange or division,machine
+cdc-09-0100,action,"Letter, report or note",machine
+cdc-09-0101,action,Lease or pledge,machine
+cdc-09-0102,action,Confirmation or transcript,machine
+cdc-09-0103,action,Donation or grant,machine
+cdc-09-0104,action,Confirmation or transcript,machine
+cdc-09-0105,action,Dispute or settlement,machine
+cdc-09-0106,action,Donation or grant,machine
+cdc-09-0107,action,Exchange or division,machine
+cdc-09-0108,action,Order or mandate,machine
+cdc-09-0109,action,"Letter, report or note",machine
+cdc-09-0110,action,Debt or payment,machine
+cdc-09-0111,action,"Letter, report or note",machine
+cdc-09-0112,action,"Letter, report or note",machine
+cdc-09-0113,action,Privilege or permission,machine
+cdc-09-0114,action,Confirmation or transcript,machine
+cdc-09-0115,action,"Family, dowry or will",machine
+cdc-09-0116,action,Confirmation or transcript,machine
+cdc-09-0117,action,Sale or purchase,machine
+cdc-09-0118,action,Donation or grant,machine
+cdc-09-0119,action,Confirmation or transcript,machine
+cdc-09-0120,action,Sale or purchase,machine
+cdc-09-0121,action,Appointment or election,machine
+cdc-09-0122,action,Confirmation or transcript,machine
+cdc-09-0123,action,Debt or payment,machine
+cdc-09-0124,action,Confirmation or transcript,machine
+cdc-09-0125,action,Debt or payment,machine
+cdc-09-0126,action,Confirmation or transcript,machine
+cdc-09-0127,action,Confirmation or transcript,machine
+cdc-09-0128,action,Exchange or division,machine
+cdc-09-0129,action,Confirmation or transcript,machine
+cdc-09-0130,action,Order or mandate,machine
+cdc-09-0131,action,Confirmation or transcript,machine
+cdc-09-0132,action,Donation or grant,machine
+cdc-09-0133,action,Donation or grant,machine
+cdc-09-0134,action,Confirmation or transcript,machine
+cdc-09-0135,action,Donation or grant,machine
+cdc-09-0136,action,Sale or purchase,machine
+cdc-09-0137,action,Confirmation or transcript,machine
+cdc-09-0138,action,"Family, dowry or will",machine
+cdc-09-0139,action,Confirmation or transcript,machine
+cdc-09-0140,action,Confirmation or transcript,machine
+cdc-09-0141,action,Confirmation or transcript,machine
+cdc-09-0142,action,Confirmation or transcript,machine
+cdc-09-0143,action,Confirmation or transcript,machine
+cdc-09-0144,action,Appointment or election,machine
+cdc-09-0145,action,Confirmation or transcript,machine
+cdc-09-0146,action,Sale or purchase,machine
+cdc-09-0147,action,"Family, dowry or will",machine
+cdc-09-0148,action,Sale or purchase,machine
+cdc-09-0149,action,Appointment or election,machine
+cdc-09-0150,action,Donation or grant,machine
+cdc-09-0151,action,Privilege or permission,machine
+cdc-09-0152,action,Confirmation or transcript,machine
+cdc-09-0153,action,Appointment or election,machine
+cdc-09-0154,action,Confirmation or transcript,machine
+cdc-09-0155,action,Order or mandate,machine
+cdc-09-0156,action,Dispute or settlement,machine
+cdc-09-0157,action,Confirmation or transcript,machine
+cdc-09-0158,action,Confirmation or transcript,machine
+cdc-09-0159,action,"Family, dowry or will",machine
+cdc-09-0160,action,Order or mandate,machine
+cdc-09-0161,action,Confirmation or transcript,machine
+cdc-09-0162,action,Appointment or election,machine
+cdc-09-0163,action,Donation or grant,machine
+cdc-09-0164,action,Debt or payment,machine
+cdc-09-0165,action,Appointment or election,machine
+cdc-09-0166,action,"Letter, report or note",machine
+cdc-09-0167,action,Agreement or oath,machine
+cdc-09-0168,action,Privilege or permission,machine
+cdc-09-0169,action,Lease or pledge,machine
+cdc-09-0170,action,Exchange or division,machine
+cdc-09-0171,action,"Family, dowry or will",machine
+cdc-09-0172,action,Dispute or settlement,machine
+cdc-09-0173,action,Order or mandate,machine
+cdc-09-0174,action,Exchange or division,machine
+cdc-09-0175,action,Lease or pledge,machine
+cdc-09-0176,action,Appointment or election,machine
+cdc-09-0177,action,Sale or purchase,machine
+cdc-09-0178,action,Sale or purchase,machine
+cdc-09-0179,action,Order or mandate,machine
+cdc-09-0180,action,Confirmation or transcript,machine
+cdc-09-0181,action,Confirmation or transcript,machine
+cdc-09-0182,action,Sale or purchase,machine
+cdc-09-0183,action,Donation or grant,machine
+cdc-09-0184,action,Donation or grant,machine
+cdc-09-0185,action,Confirmation or transcript,machine
+cdc-09-0186,action,Order or mandate,machine
+cdc-09-0187,action,Order or mandate,machine
+cdc-09-0188,action,Confirmation or transcript,machine
+cdc-09-0189,action,Dispute or settlement,machine
+cdc-09-0190,action,Privilege or permission,machine
+cdc-09-0191,action,Appointment or election,machine
+cdc-09-0192,action,"Family, dowry or will",machine
+cdc-09-0193,action,"Family, dowry or will",machine
+cdc-09-0194,action,Confirmation or transcript,machine
+cdc-09-0195,action,"Letter, report or note",machine
+cdc-09-0196,action,Order or mandate,machine
+cdc-09-0197,action,"Letter, report or note",machine
+cdc-09-0198,action,Order or mandate,machine
+cdc-09-0199,action,Confirmation or transcript,machine
+cdc-09-0200,action,Confirmation or transcript,machine
+cdc-09-0201,action,Council decision,machine
+cdc-09-0202,action,Confirmation or transcript,machine
+cdc-09-0203,action,Dispute or settlement,machine
+cdc-09-0204,action,Dispute or settlement,machine
+cdc-09-0205,action,Confirmation or transcript,machine
+cdc-09-0206,action,Privilege or permission,machine
+cdc-09-0207,action,Dispute or settlement,machine
+cdc-09-0208,action,Confirmation or transcript,machine
+cdc-09-0209,action,Confirmation or transcript,machine
+cdc-09-0210,action,Confirmation or transcript,machine
+cdc-09-0211,action,"Family, dowry or will",machine
+cdc-09-0212,action,Confirmation or transcript,machine
+cdc-09-0213,action,Confirmation or transcript,machine
+cdc-09-0214,action,Order or mandate,machine
+cdc-09-0215,action,"Letter, report or note",machine
+cdc-09-0216,action,Debt or payment,machine
+cdc-09-0217,action,Debt or payment,machine
+cdc-09-0218,action,Debt or payment,machine
+cdc-09-0219,action,Privilege or permission,machine
+cdc-09-0220,action,Order or mandate,machine
+cdc-09-0221,action,Lease or pledge,machine
+cdc-09-0222,action,Sale or purchase,machine
+cdc-09-0223,action,Order or mandate,machine
+cdc-09-0224,action,Confirmation or transcript,machine
+cdc-09-0225,action,Sale or purchase,machine
+cdc-09-0226,action,Donation or grant,machine
+cdc-09-0227,action,Debt or payment,machine
+cdc-09-0228,action,Privilege or permission,machine
+cdc-09-0229,action,Dispute or settlement,machine
+cdc-09-0230,action,Appointment or election,machine
+cdc-09-0231,action,Privilege or permission,machine
+cdc-09-0232,action,Privilege or permission,machine
+cdc-09-0233,action,Privilege or permission,machine
+cdc-09-0234,action,Lease or pledge,machine
+cdc-09-0235,action,Sale or purchase,machine
+cdc-09-0236,action,Debt or payment,machine
+cdc-09-0237,action,Debt or payment,machine
+cdc-09-0238,action,"Letter, report or note",machine
+cdc-09-0239,action,"Letter, report or note",machine
+cdc-09-0240,action,Dispute or settlement,machine
+cdc-09-0241,action,Agreement or oath,machine
+cdc-09-0242,action,Privilege or permission,machine
+cdc-09-0243,action,"Letter, report or note",machine
+cdc-09-0244,action,Council decision,machine
+cdc-09-0245,action,Confirmation or transcript,machine
+cdc-09-0246,action,Appointment or election,machine
+cdc-09-0247,action,Order or mandate,machine
+cdc-09-0248,action,Confirmation or transcript,machine
+cdc-09-0249,action,Debt or payment,machine
+cdc-09-0250,action,Debt or payment,machine
+cdc-09-0251,action,"Letter, report or note",machine
+cdc-09-0252,action,Exchange or division,machine
+cdc-09-0253,action,Donation or grant,machine
+cdc-09-0254,action,"Family, dowry or will",machine
+cdc-09-0255,action,Sale or purchase,machine
+cdc-09-0256,action,Boundaries or possession,machine
+cdc-09-0257,action,Boundaries or possession,machine
+cdc-09-0258,action,Sale or purchase,machine
+cdc-09-0259,action,Boundaries or possession,machine
+cdc-09-0260,action,Appointment or election,machine
+cdc-09-0261,action,"Family, dowry or will",machine
+cdc-09-0262,action,Boundaries or possession,machine
+cdc-09-0263,action,"Letter, report or note",machine
+cdc-09-0264,action,Debt or payment,machine
+cdc-09-0265,action,Privilege or permission,machine
+cdc-09-0266,action,"Letter, report or note",machine
+cdc-09-0267,action,Order or mandate,machine
+cdc-09-0268,action,Sale or purchase,machine
+cdc-09-0269,action,Sale or purchase,machine
+cdc-09-0270,action,Sale or purchase,machine
+cdc-09-0271,action,Sale or purchase,machine
+cdc-09-0272,action,Sale or purchase,machine
+cdc-09-0273,action,Exchange or division,machine
+cdc-09-0274,action,Exchange or division,machine
+cdc-09-0275,action,Exchange or division,machine
+cdc-09-0276,action,Dispute or settlement,machine
+cdc-09-0277,action,Donation or grant,machine
+cdc-09-0278,action,"Letter, report or note",machine
+cdc-09-0279,action,Order or mandate,machine
+cdc-09-0280,action,Donation or grant,machine
+cdc-09-0281,action,Order or mandate,machine
+cdc-09-0282,action,Order or mandate,machine
+cdc-09-0283,action,Order or mandate,machine
+cdc-09-0284,action,Donation or grant,machine
+cdc-09-0285,action,Boundaries or possession,machine
+cdc-09-0286,action,Debt or payment,machine
+cdc-09-0287,action,Order or mandate,machine
+cdc-09-0288,action,Order or mandate,machine
+cdc-09-0289,action,Order or mandate,machine
+cdc-09-0290,action,"Letter, report or note",machine
+cdc-09-0291,action,Order or mandate,machine
+cdc-09-0292,action,Order or mandate,machine
+cdc-09-0293,action,"Letter, report or note",machine
+cdc-09-0294,action,Boundaries or possession,machine
+cdc-09-0295,action,Donation or grant,machine
+cdc-09-0296,action,Donation or grant,machine
+cdc-09-0297,action,Debt or payment,machine
+cdc-09-0298,action,"Family, dowry or will",machine
+cdc-09-0299,action,Sale or purchase,machine
+cdc-09-0300,action,Agreement or oath,machine
+cdc-09-0301,action,Order or mandate,machine
+cdc-09-0302,action,Order or mandate,machine
+cdc-09-0303,action,Order or mandate,machine
+cdc-09-0304,action,Lease or pledge,machine
+cdc-09-0305,action,Sale or purchase,machine
+cdc-09-0306,action,Agreement or oath,machine
+cdc-09-0307,action,Dispute or settlement,machine
+cdc-09-0308,action,Sale or purchase,machine
+cdc-09-0309,action,Sale or purchase,machine
+cdc-09-0310,action,Confirmation or transcript,machine
+cdc-09-0311,action,Confirmation or transcript,machine
+cdc-09-0312,action,"Family, dowry or will",machine
+cdc-09-0313,action,Order or mandate,machine
+cdc-09-0314,action,Boundaries or possession,machine
+cdc-09-0315,action,Appointment or election,machine
+cdc-09-0316,action,Boundaries or possession,machine
+cdc-09-0317,action,Confirmation or transcript,machine
+cdc-09-0318,action,Confirmation or transcript,machine
+cdc-09-0319,action,Debt or payment,machine
+cdc-09-0320,action,Confirmation or transcript,machine
+cdc-09-0321,action,Order or mandate,machine
+cdc-09-0322,action,Sale or purchase,machine
+cdc-09-0323,action,Boundaries or possession,machine
+cdc-09-0324,action,Dispute or settlement,machine
+cdc-09-0325,action,Order or mandate,machine
+cdc-09-0326,action,Order or mandate,machine
+cdc-09-0327,action,Sale or purchase,machine
+cdc-09-0328,action,Sale or purchase,machine
+cdc-09-0329,action,"Letter, report or note",machine
+cdc-09-0330,action,Dispute or settlement,machine
+cdc-09-0331,action,Boundaries or possession,machine
+cdc-09-0332,action,Boundaries or possession,machine
+cdc-09-0333,action,Confirmation or transcript,machine
+cdc-09-0334,action,Sale or purchase,machine
+cdc-09-0335,action,Boundaries or possession,machine
+cdc-09-0336,action,Boundaries or possession,machine
+cdc-09-0337,action,"Family, dowry or will",machine
+cdc-09-0338,action,Debt or payment,machine
+cdc-09-0339,action,Lease or pledge,machine
+cdc-09-0340,action,Sale or purchase,machine
+cdc-09-0341,action,Order or mandate,machine
+cdc-09-0342,action,Agreement or oath,machine
+cdc-09-0343,action,Lease or pledge,machine
+cdc-09-0344,action,Appointment or election,machine
+cdc-09-0345,action,Confirmation or transcript,machine
+cdc-09-0346,action,Privilege or permission,machine
+cdc-09-0347,action,Confirmation or transcript,machine
+cdc-09-0348,action,Appointment or election,machine
+cdc-09-0349,action,Dispute or settlement,machine
+cdc-09-0350,action,Dispute or settlement,machine
+cdc-09-0351,action,Order or mandate,machine
+cdc-09-0352,action,Confirmation or transcript,machine
+cdc-09-0353,action,Confirmation or transcript,machine
+cdc-09-0354,action,Privilege or permission,machine
+cdc-09-0355,action,Privilege or permission,machine
+cdc-09-0356,action,Privilege or permission,machine
+cdc-09-0357,action,Privilege or permission,machine
+cdc-09-0358,action,Privilege or permission,machine
+cdc-09-0359,action,Dispute or settlement,machine
+cdc-09-0360,action,Privilege or permission,machine
+cdc-09-0361,action,Appointment or election,machine
+cdc-09-0362,action,Privilege or permission,machine
+cdc-09-0363,action,Debt or payment,machine
+cdc-09-0364,action,"Letter, report or note",machine
+cdc-09-0365,action,Order or mandate,machine
+cdc-09-0366,action,Order or mandate,machine
+cdc-09-0367,action,Confirmation or transcript,machine
+cdc-09-0368,action,Boundaries or possession,machine
+cdc-09-0369,action,Debt or payment,machine
+cdc-09-0370,action,Privilege or permission,machine
+cdc-09-0371,action,Lease or pledge,machine
+cdc-09-0372,action,Lease or pledge,machine
+cdc-09-0373,action,Sale or purchase,machine
+cdc-09-0374,action,Sale or purchase,machine
+cdc-09-0375,action,Sale or purchase,machine
+cdc-09-0376,action,Order or mandate,machine
+cdc-09-0377,action,Donation or grant,machine
+cdc-09-0378,action,Privilege or permission,machine
+cdc-09-0379,action,Order or mandate,machine
+cdc-09-0380,action,Order or mandate,machine
+cdc-09-0381,action,Confirmation or transcript,machine
+cdc-09-0382,action,Boundaries or possession,machine
+cdc-09-0383,action,Lease or pledge,machine
+cdc-09-0384,action,Confirmation or transcript,machine
+cdc-09-0385,action,Donation or grant,machine
+cdc-09-0386,action,Boundaries or possession,machine
+cdc-09-0387,action,Confirmation or transcript,machine
+cdc-09-0388,action,Donation or grant,machine
+cdc-09-0389,action,Privilege or permission,machine
+cdc-09-0390,action,Sale or purchase,machine
+cdc-09-0391,action,Order or mandate,machine
+cdc-09-0392,action,Order or mandate,machine
+cdc-09-0393,action,Sale or purchase,machine
+cdc-09-0394,action,Confirmation or transcript,machine
+cdc-09-0395,action,Confirmation or transcript,machine
+cdc-09-0396,action,Dispute or settlement,machine
+cdc-09-0397,action,Exchange or division,machine
+cdc-09-0398,action,"Family, dowry or will",machine
+cdc-09-0399,action,Order or mandate,machine
+cdc-09-0400,action,Confirmation or transcript,machine
+cdc-09-0401,action,Confirmation or transcript,machine
+cdc-09-0402,action,"Letter, report or note",machine
+cdc-09-0403,action,Order or mandate,machine
+cdc-09-0404,action,Appointment or election,machine
+cdc-09-0405,action,Donation or grant,machine
+cdc-09-0406,action,Sale or purchase,machine
+cdc-09-0407,action,Sale or purchase,machine
+cdc-09-0408,action,"Letter, report or note",machine
+cdc-09-0409,action,Dispute or settlement,machine
+cdc-09-0410,action,Order or mandate,machine
+cdc-09-0411,action,Sale or purchase,machine
+cdc-09-0412,action,Privilege or permission,machine
+cdc-09-0413,action,Order or mandate,machine
+cdc-09-0414,action,Debt or payment,machine
+cdc-09-0415,action,Confirmation or transcript,machine
+cdc-09-0416,action,Exchange or division,machine
+cdc-09-0417,action,Lease or pledge,machine
+cdc-09-0418,action,Sale or purchase,machine
+cdc-09-0419,action,Boundaries or possession,machine
+cdc-09-0420,action,Confirmation or transcript,machine
+cdc-09-0421,action,Sale or purchase,machine
+cdc-09-0422,action,Order or mandate,machine
+cdc-09-0423,action,Order or mandate,machine
+cdc-09-0424,action,Order or mandate,machine
+cdc-09-0425,action,Order or mandate,machine
+cdc-09-0426,action,"Letter, report or note",machine
+cdc-09-0427,action,Confirmation or transcript,machine
+cdc-09-0428,action,Donation or grant,machine
+cdc-09-0429,action,Donation or grant,machine
+cdc-09-0430,action,Confirmation or transcript,machine
+cdc-09-0431,action,"Letter, report or note",machine
+cdc-09-0432,action,Exchange or division,machine
+cdc-09-0433,action,Sale or purchase,machine
+cdc-09-0434,action,Sale or purchase,machine
+cdc-09-0435,action,Donation or grant,machine
+cdc-09-0436,action,Privilege or permission,machine
+cdc-09-0437,action,Lease or pledge,machine
+cdc-09-0438,action,Debt or payment,machine
+cdc-09-0439,action,Order or mandate,machine
+cdc-09-0440,action,Order or mandate,machine
+cdc-09-0441,action,"Family, dowry or will",machine
+cdc-09-0442,action,Boundaries or possession,machine
+cdc-09-0443,action,Donation or grant,machine
+cdc-09-0444,action,Lease or pledge,machine
+cdc-09-0445,action,Sale or purchase,machine
+cdc-09-0446,action,Lease or pledge,machine
+cdc-09-0447,action,Sale or purchase,machine
+cdc-09-0448,action,Appointment or election,machine
+cdc-09-0449,action,Appointment or election,machine
+cdc-09-0450,action,Order or mandate,machine
+cdc-09-0451,action,Appointment or election,machine
+cdc-09-0452,action,Debt or payment,machine
+cdc-09-0453,action,Order or mandate,machine
+cdc-09-0454,action,Appointment or election,machine
+cdc-09-0455,action,Order or mandate,machine
+cdc-09-0456,action,Order or mandate,machine
+cdc-09-0457,action,Boundaries or possession,machine
+cdc-09-0458,action,Dispute or settlement,machine
+cdc-09-0459,action,Privilege or permission,machine
+cdc-09-0460,action,Lease or pledge,machine
+cdc-09-0461,action,Debt or payment,machine
+cdc-09-0462,action,Donation or grant,machine
+cdc-09-0463,action,Confirmation or transcript,machine
+cdc-09-0464,action,"Family, dowry or will",machine
+cdc-09-0465,action,Sale or purchase,machine
+cdc-09-0466,action,Sale or purchase,machine
+cdc-09-0467,action,Dispute or settlement,machine
+cdc-09-0468,action,"Family, dowry or will",machine
+cdc-09-0469,action,Confirmation or transcript,machine
+cdc-09-0470,action,Donation or grant,machine
+cdc-09-0471,action,Confirmation or transcript,machine
+cdc-09-0472,action,Confirmation or transcript,machine
+cdc-09-0473,action,Order or mandate,machine
+cdc-09-0474,action,Donation or grant,machine
+cdc-08-0001,issuer,King or queen,machine
+cdc-08-0002,issuer,King or queen,machine
+cdc-08-0003,issuer,Private persons,machine
+cdc-08-0004,issuer,Ban or magnate,machine
+cdc-08-0005,issuer,Private persons,machine
+cdc-08-0006,issuer,Town or commune,machine
+cdc-08-0007,issuer,Bishop or archbishop,machine
+cdc-08-0008,issuer,Private persons,machine
+cdc-08-0009,issuer,King or queen,machine
+cdc-08-0010,issuer,Chapter,machine
+cdc-08-0011,issuer,Bishop or archbishop,machine
+cdc-08-0012,issuer,King or queen,machine
+cdc-08-0013,issuer,Bishop or archbishop,machine
+cdc-08-0014,issuer,Bishop or archbishop,machine
+cdc-08-0015,issuer,Bishop or archbishop,machine
+cdc-08-0016,issuer,unclassified,machine
+cdc-08-0017,issuer,Pope or papal legate,machine
+cdc-08-0018,issuer,King or queen,machine
+cdc-08-0019,issuer,King or queen,machine
+cdc-08-0020,issuer,Town or commune,machine
+cdc-08-0021,issuer,Bishop or archbishop,machine
+cdc-08-0022,issuer,Private persons,machine
+cdc-08-0023,issuer,Ban or magnate,machine
+cdc-08-0024,issuer,Ban or magnate,machine
+cdc-08-0025,issuer,Bishop or archbishop,machine
+cdc-08-0026,issuer,King or queen,machine
+cdc-08-0027,issuer,Pope or papal legate,machine
+cdc-08-0028,issuer,Pope or papal legate,machine
+cdc-08-0029,issuer,Pope or papal legate,machine
+cdc-08-0030,issuer,Private persons,machine
+cdc-08-0031,issuer,Bishop or archbishop,machine
+cdc-08-0032,issuer,Town or commune,machine
+cdc-08-0033,issuer,Chapter,machine
+cdc-08-0034,issuer,Bishop or archbishop,machine
+cdc-08-0035,issuer,Town or commune,machine
+cdc-08-0036,issuer,Private persons,machine
+cdc-08-0037,issuer,Private persons,machine
+cdc-08-0038,issuer,Private persons,machine
+cdc-08-0039,issuer,Chapter,machine
+cdc-08-0040,issuer,King or queen,machine
+cdc-08-0041,issuer,Pope or papal legate,machine
+cdc-08-0042,issuer,Pope or papal legate,machine
+cdc-08-0043,issuer,Pope or papal legate,machine
+cdc-08-0044,issuer,King or queen,machine
+cdc-08-0045,issuer,King or queen,machine
+cdc-08-0046,issuer,Ban or magnate,machine
+cdc-08-0047,issuer,Town or commune,machine
+cdc-08-0048,issuer,Chapter,machine
+cdc-08-0049,issuer,King or queen,machine
+cdc-08-0050,issuer,King or queen,machine
+cdc-08-0051,issuer,Town or commune,machine
+cdc-08-0052,issuer,Town or commune,machine
+cdc-08-0053,issuer,Town or commune,machine
+cdc-08-0054,issuer,Bishop or archbishop,machine
+cdc-08-0055,issuer,Monastery or friars,machine
+cdc-08-0056,issuer,unclassified,machine
+cdc-08-0057,issuer,Pope or papal legate,machine
+cdc-08-0058,issuer,Pope or papal legate,machine
+cdc-08-0059,issuer,Pope or papal legate,machine
+cdc-08-0060,issuer,Pope or papal legate,machine
+cdc-08-0061,issuer,Private persons,machine
+cdc-08-0062,issuer,Pope or papal legate,machine
+cdc-08-0063,issuer,Private persons,machine
+cdc-08-0064,issuer,Chapter,machine
+cdc-08-0065,issuer,King or queen,machine
+cdc-08-0066,issuer,King or queen,machine
+cdc-08-0067,issuer,Private persons,machine
+cdc-08-0068,issuer,Private persons,machine
+cdc-08-0069,issuer,Private persons,machine
+cdc-08-0070,issuer,Monastery or friars,machine
+cdc-08-0071,issuer,Private persons,machine
+cdc-08-0072,issuer,Chapter,machine
+cdc-08-0073,issuer,Private persons,machine
+cdc-08-0074,issuer,Private persons,machine
+cdc-08-0075,issuer,Ban or magnate,machine
+cdc-08-0076,issuer,Pope or papal legate,machine
+cdc-08-0077,issuer,Pope or papal legate,machine
+cdc-08-0078,issuer,King or queen,machine
+cdc-08-0079,issuer,King or queen,machine
+cdc-08-0080,issuer,King or queen,machine
+cdc-08-0081,issuer,Private persons,machine
+cdc-08-0082,issuer,Private persons,machine
+cdc-08-0083,issuer,Ban or magnate,machine
+cdc-08-0084,issuer,Chapter,machine
+cdc-08-0085,issuer,Private persons,machine
+cdc-08-0086,issuer,King or queen,machine
+cdc-08-0087,issuer,Private persons,machine
+cdc-08-0088,issuer,Town or commune,machine
+cdc-08-0089,issuer,Ban or magnate,machine
+cdc-08-0090,issuer,King or queen,machine
+cdc-08-0091,issuer,Chapter,machine
+cdc-08-0092,issuer,Chapter,machine
+cdc-08-0093,issuer,Private persons,machine
+cdc-08-0094,issuer,Bishop or archbishop,machine
+cdc-08-0095,issuer,Ban or magnate,machine
+cdc-08-0096,issuer,King or queen,machine
+cdc-08-0097,issuer,Chapter,machine
+cdc-08-0098,issuer,Monastery or friars,machine
+cdc-08-0099,issuer,Monastery or friars,machine
+cdc-08-0100,issuer,Chapter,machine
+cdc-08-0101,issuer,Town or commune,machine
+cdc-08-0102,issuer,Chapter,machine
+cdc-08-0103,issuer,Monastery or friars,machine
+cdc-08-0104,issuer,Private persons,machine
+cdc-08-0105,issuer,Chapter,machine
+cdc-08-0106,issuer,Chapter,machine
+cdc-08-0107,issuer,Monastery or friars,machine
+cdc-08-0108,issuer,Private persons,machine
+cdc-08-0109,issuer,King or queen,machine
+cdc-08-0110,issuer,Chapter,machine
+cdc-08-0111,issuer,Chapter,machine
+cdc-08-0112,issuer,Monastery or friars,machine
+cdc-08-0113,issuer,Bishop or archbishop,machine
+cdc-08-0114,issuer,Bishop or archbishop,machine
+cdc-08-0115,issuer,Private persons,machine
+cdc-08-0116,issuer,Chapter,machine
+cdc-08-0117,issuer,unclassified,machine
+cdc-08-0118,issuer,Ban or magnate,machine
+cdc-08-0119,issuer,Ban or magnate,machine
+cdc-08-0120,issuer,Bishop or archbishop,machine
+cdc-08-0121,issuer,Pope or papal legate,machine
+cdc-08-0122,issuer,Bishop or archbishop,machine
+cdc-08-0123,issuer,Bishop or archbishop,machine
+cdc-08-0124,issuer,Private persons,machine
+cdc-08-0125,issuer,Private persons,machine
+cdc-08-0126,issuer,unclassified,machine
+cdc-08-0127,issuer,Private persons,machine
+cdc-08-0128,issuer,County or court official,machine
+cdc-08-0129,issuer,unclassified,machine
+cdc-08-0130,issuer,unclassified,machine
+cdc-08-0131,issuer,Chapter,machine
+cdc-08-0132,issuer,Pope or papal legate,machine
+cdc-08-0133,issuer,Chapter,machine
+cdc-08-0134,issuer,Monastery or friars,machine
+cdc-08-0135,issuer,Monastery or friars,machine
+cdc-08-0136,issuer,King or queen,machine
+cdc-08-0137,issuer,unclassified,machine
+cdc-08-0138,issuer,King or queen,machine
+cdc-08-0139,issuer,Chapter,machine
+cdc-08-0140,issuer,Chapter,machine
+cdc-08-0141,issuer,Ban or magnate,machine
+cdc-08-0142,issuer,Pope or papal legate,machine
+cdc-08-0143,issuer,Town or commune,machine
+cdc-08-0144,issuer,Private persons,machine
+cdc-08-0145,issuer,Town or commune,machine
+cdc-08-0146,issuer,Town or commune,machine
+cdc-08-0147,issuer,Town or commune,machine
+cdc-08-0148,issuer,Ban or magnate,machine
+cdc-08-0149,issuer,Town or commune,machine
+cdc-08-0150,issuer,Town or commune,machine
+cdc-08-0151,issuer,Town or commune,machine
+cdc-08-0152,issuer,Pope or papal legate,machine
+cdc-08-0153,issuer,Pope or papal legate,machine
+cdc-08-0154,issuer,Town or commune,machine
+cdc-08-0155,issuer,Ban or magnate,machine
+cdc-08-0156,issuer,Town or commune,machine
+cdc-08-0157,issuer,Pope or papal legate,machine
+cdc-08-0158,issuer,Pope or papal legate,machine
+cdc-08-0159,issuer,Pope or papal legate,machine
+cdc-08-0160,issuer,Pope or papal legate,machine
+cdc-08-0161,issuer,Pope or papal legate,machine
+cdc-08-0162,issuer,Pope or papal legate,machine
+cdc-08-0163,issuer,Bishop or archbishop,machine
+cdc-08-0164,issuer,Town or commune,machine
+cdc-08-0165,issuer,Pope or papal legate,machine
+cdc-08-0166,issuer,Town or commune,machine
+cdc-08-0167,issuer,Town or commune,machine
+cdc-08-0168,issuer,Town or commune,machine
+cdc-08-0169,issuer,Private persons,machine
+cdc-08-0170,issuer,Chapter,machine
+cdc-08-0171,issuer,Pope or papal legate,machine
+cdc-08-0172,issuer,Pope or papal legate,machine
+cdc-08-0173,issuer,Bishop or archbishop,machine
+cdc-08-0174,issuer,Pope or papal legate,machine
+cdc-08-0175,issuer,Ban or magnate,machine
+cdc-08-0176,issuer,Pope or papal legate,machine
+cdc-08-0177,issuer,Chapter,machine
+cdc-08-0178,issuer,Pope or papal legate,machine
+cdc-08-0179,issuer,Bishop or archbishop,machine
+cdc-08-0180,issuer,Pope or papal legate,machine
+cdc-08-0181,issuer,Town or commune,machine
+cdc-08-0182,issuer,Pope or papal legate,machine
+cdc-08-0183,issuer,Pope or papal legate,machine
+cdc-08-0184,issuer,Pope or papal legate,machine
+cdc-08-0185,issuer,Pope or papal legate,machine
+cdc-08-0186,issuer,Pope or papal legate,machine
+cdc-08-0187,issuer,Private persons,machine
+cdc-08-0188,issuer,Private persons,machine
+cdc-08-0189,issuer,Pope or papal legate,machine
+cdc-08-0190,issuer,Bishop or archbishop,machine
+cdc-08-0191,issuer,King or queen,machine
+cdc-08-0192,issuer,Pope or papal legate,machine
+cdc-08-0193,issuer,Bishop or archbishop,machine
+cdc-08-0194,issuer,Town or commune,machine
+cdc-08-0195,issuer,King or queen,machine
+cdc-08-0196,issuer,Pope or papal legate,machine
+cdc-08-0197,issuer,Town or commune,machine
+cdc-08-0198,issuer,Pope or papal legate,machine
+cdc-08-0199,issuer,Pope or papal legate,machine
+cdc-08-0200,issuer,Pope or papal legate,machine
+cdc-08-0201,issuer,Pope or papal legate,machine
+cdc-08-0202,issuer,Pope or papal legate,machine
+cdc-08-0203,issuer,Town or commune,machine
+cdc-08-0204,issuer,Bishop or archbishop,machine
+cdc-08-0205,issuer,Town or commune,machine
+cdc-08-0206,issuer,Bishop or archbishop,machine
+cdc-08-0207,issuer,Chapter,machine
+cdc-08-0208,issuer,Ban or magnate,machine
+cdc-08-0209,issuer,Bishop or archbishop,machine
+cdc-08-0210,issuer,Chapter,machine
+cdc-08-0211,issuer,King or queen,machine
+cdc-08-0212,issuer,Town or commune,machine
+cdc-08-0213,issuer,Private persons,machine
+cdc-08-0214,issuer,Monastery or friars,machine
+cdc-08-0215,issuer,Pope or papal legate,machine
+cdc-08-0216,issuer,Bishop or archbishop,machine
+cdc-08-0217,issuer,King or queen,machine
+cdc-08-0218,issuer,Pope or papal legate,machine
+cdc-08-0219,issuer,Town or commune,machine
+cdc-08-0220,issuer,King or queen,machine
+cdc-08-0221,issuer,King or queen,machine
+cdc-08-0222,issuer,Chapter,machine
+cdc-08-0223,issuer,Town or commune,machine
+cdc-08-0224,issuer,Private persons,machine
+cdc-08-0225,issuer,Private persons,machine
+cdc-08-0226,issuer,Ban or magnate,machine
+cdc-08-0227,issuer,Private persons,machine
+cdc-08-0228,issuer,Private persons,machine
+cdc-08-0229,issuer,Bishop or archbishop,machine
+cdc-08-0230,issuer,Chapter,machine
+cdc-08-0231,issuer,Bishop or archbishop,machine
+cdc-08-0232,issuer,Private persons,machine
+cdc-08-0233,issuer,Chapter,machine
+cdc-08-0234,issuer,Private persons,machine
+cdc-08-0235,issuer,Ban or magnate,machine
+cdc-08-0236,issuer,Pope or papal legate,machine
+cdc-08-0237,issuer,Bishop or archbishop,machine
+cdc-08-0238,issuer,Bishop or archbishop,machine
+cdc-08-0239,issuer,King or queen,machine
+cdc-08-0240,issuer,Monastery or friars,machine
+cdc-08-0241,issuer,Monastery or friars,machine
+cdc-08-0242,issuer,Pope or papal legate,machine
+cdc-08-0243,issuer,Ban or magnate,machine
+cdc-08-0244,issuer,Chapter,machine
+cdc-08-0245,issuer,Town or commune,machine
+cdc-08-0246,issuer,King or queen,machine
+cdc-08-0247,issuer,Monastery or friars,machine
+cdc-08-0248,issuer,King or queen,machine
+cdc-08-0249,issuer,Town or commune,machine
+cdc-08-0250,issuer,Town or commune,machine
+cdc-08-0251,issuer,Chapter,machine
+cdc-08-0252,issuer,Private persons,machine
+cdc-08-0253,issuer,Private persons,machine
+cdc-08-0254,issuer,Monastery or friars,machine
+cdc-08-0255,issuer,County or court official,machine
+cdc-08-0256,issuer,Ban or magnate,machine
+cdc-08-0257,issuer,Pope or papal legate,machine
+cdc-08-0258,issuer,King or queen,machine
+cdc-08-0259,issuer,Private persons,machine
+cdc-08-0260,issuer,Monastery or friars,machine
+cdc-08-0261,issuer,Pope or papal legate,machine
+cdc-08-0262,issuer,Chapter,machine
+cdc-08-0263,issuer,Town or commune,machine
+cdc-08-0264,issuer,Private persons,machine
+cdc-08-0265,issuer,Bishop or archbishop,machine
+cdc-08-0266,issuer,Private persons,machine
+cdc-08-0267,issuer,Chapter,machine
+cdc-08-0268,issuer,Private persons,machine
+cdc-08-0269,issuer,King or queen,machine
+cdc-08-0270,issuer,Bishop or archbishop,machine
+cdc-08-0271,issuer,Private persons,machine
+cdc-08-0272,issuer,Chapter,machine
+cdc-08-0273,issuer,Private persons,machine
+cdc-08-0274,issuer,Private persons,machine
+cdc-08-0275,issuer,Town or commune,machine
+cdc-08-0276,issuer,Bishop or archbishop,machine
+cdc-08-0277,issuer,Ban or magnate,machine
+cdc-08-0278,issuer,Chapter,machine
+cdc-08-0279,issuer,Chapter,machine
+cdc-08-0280,issuer,Chapter,machine
+cdc-08-0281,issuer,Chapter,machine
+cdc-08-0282,issuer,King or queen,machine
+cdc-08-0283,issuer,Town or commune,machine
+cdc-08-0284,issuer,Private persons,machine
+cdc-08-0285,issuer,King or queen,machine
+cdc-08-0286,issuer,Ban or magnate,machine
+cdc-08-0287,issuer,Private persons,machine
+cdc-08-0288,issuer,Ban or magnate,machine
+cdc-08-0289,issuer,Bishop or archbishop,machine
+cdc-08-0290,issuer,Pope or papal legate,machine
+cdc-08-0291,issuer,Private persons,machine
+cdc-08-0292,issuer,King or queen,machine
+cdc-08-0293,issuer,King or queen,machine
+cdc-08-0294,issuer,Private persons,machine
+cdc-08-0295,issuer,Bishop or archbishop,machine
+cdc-08-0296,issuer,Monastery or friars,machine
+cdc-08-0297,issuer,King or queen,machine
+cdc-08-0298,issuer,Private persons,machine
+cdc-08-0299,issuer,Chapter,machine
+cdc-08-0300,issuer,Chapter,machine
+cdc-08-0301,issuer,Bishop or archbishop,machine
+cdc-08-0302,issuer,Private persons,machine
+cdc-08-0303,issuer,Chapter,machine
+cdc-08-0304,issuer,Private persons,machine
+cdc-08-0305,issuer,Monastery or friars,machine
+cdc-08-0306,issuer,Private persons,machine
+cdc-08-0307,issuer,Chapter,machine
+cdc-08-0308,issuer,Private persons,machine
+cdc-08-0309,issuer,Pope or papal legate,machine
+cdc-08-0310,issuer,Private persons,machine
+cdc-08-0311,issuer,Bishop or archbishop,machine
+cdc-08-0312,issuer,Ban or magnate,machine
+cdc-08-0313,issuer,Chapter,machine
+cdc-08-0314,issuer,Bishop or archbishop,machine
+cdc-08-0315,issuer,Private persons,machine
+cdc-08-0316,issuer,Town or commune,machine
+cdc-08-0317,issuer,Town or commune,machine
+cdc-08-0318,issuer,Bishop or archbishop,machine
+cdc-08-0319,issuer,Town or commune,machine
+cdc-08-0320,issuer,Chapter,machine
+cdc-08-0321,issuer,Town or commune,machine
+cdc-08-0322,issuer,Ban or magnate,machine
+cdc-08-0323,issuer,Chapter,machine
+cdc-08-0324,issuer,Town or commune,machine
+cdc-08-0325,issuer,Town or commune,machine
+cdc-08-0326,issuer,Town or commune,machine
+cdc-08-0327,issuer,Chapter,machine
+cdc-08-0328,issuer,Chapter,machine
+cdc-08-0329,issuer,Town or commune,machine
+cdc-08-0330,issuer,Chapter,machine
+cdc-08-0331,issuer,Town or commune,machine
+cdc-08-0332,issuer,Private persons,machine
+cdc-08-0333,issuer,Town or commune,machine
+cdc-08-0334,issuer,Bishop or archbishop,machine
+cdc-08-0335,issuer,Town or commune,machine
+cdc-08-0336,issuer,Private persons,machine
+cdc-08-0337,issuer,Ban or magnate,machine
+cdc-08-0338,issuer,Town or commune,machine
+cdc-08-0339,issuer,Ban or magnate,machine
+cdc-08-0340,issuer,unclassified,machine
+cdc-08-0341,issuer,Town or commune,machine
+cdc-08-0342,issuer,King or queen,machine
+cdc-08-0343,issuer,Chapter,machine
+cdc-08-0344,issuer,Town or commune,machine
+cdc-08-0345,issuer,Chapter,machine
+cdc-08-0346,issuer,Town or commune,machine
+cdc-08-0347,issuer,Private persons,machine
+cdc-08-0348,issuer,Chapter,machine
+cdc-08-0349,issuer,County or court official,machine
+cdc-08-0350,issuer,Bishop or archbishop,machine
+cdc-08-0351,issuer,Bishop or archbishop,machine
+cdc-08-0352,issuer,Town or commune,machine
+cdc-08-0353,issuer,King or queen,machine
+cdc-08-0354,issuer,Private persons,machine
+cdc-08-0355,issuer,King or queen,machine
+cdc-08-0356,issuer,Private persons,machine
+cdc-08-0357,issuer,King or queen,machine
+cdc-08-0358,issuer,Chapter,machine
+cdc-08-0359,issuer,Private persons,machine
+cdc-08-0360,issuer,King or queen,machine
+cdc-08-0361,issuer,King or queen,machine
+cdc-08-0362,issuer,Chapter,machine
+cdc-08-0363,issuer,unclassified,machine
+cdc-08-0364,issuer,Private persons,machine
+cdc-08-0365,issuer,Town or commune,machine
+cdc-08-0366,issuer,Private persons,machine
+cdc-08-0367,issuer,Private persons,machine
+cdc-08-0368,issuer,Private persons,machine
+cdc-08-0369,issuer,Town or commune,machine
+cdc-08-0370,issuer,Pope or papal legate,machine
+cdc-08-0371,issuer,Pope or papal legate,machine
+cdc-08-0372,issuer,Pope or papal legate,machine
+cdc-08-0373,issuer,Bishop or archbishop,machine
+cdc-08-0374,issuer,Pope or papal legate,machine
+cdc-08-0375,issuer,Chapter,machine
+cdc-08-0376,issuer,Chapter,machine
+cdc-08-0377,issuer,Chapter,machine
+cdc-08-0378,issuer,Chapter,machine
+cdc-08-0379,issuer,Chapter,machine
+cdc-08-0380,issuer,Town or commune,machine
+cdc-08-0381,issuer,Bishop or archbishop,machine
+cdc-08-0382,issuer,unclassified,machine
+cdc-08-0383,issuer,King or queen,machine
+cdc-08-0384,issuer,King or queen,machine
+cdc-08-0385,issuer,King or queen,machine
+cdc-08-0386,issuer,King or queen,machine
+cdc-08-0387,issuer,King or queen,machine
+cdc-08-0388,issuer,Ban or magnate,machine
+cdc-08-0389,issuer,Chapter,machine
+cdc-08-0390,issuer,Chapter,machine
+cdc-08-0391,issuer,Pope or papal legate,machine
+cdc-08-0392,issuer,Pope or papal legate,machine
+cdc-08-0393,issuer,Private persons,machine
+cdc-08-0394,issuer,Private persons,machine
+cdc-08-0395,issuer,Chapter,machine
+cdc-08-0396,issuer,King or queen,machine
+cdc-08-0397,issuer,Private persons,machine
+cdc-08-0398,issuer,King or queen,machine
+cdc-08-0399,issuer,King or queen,machine
+cdc-08-0400,issuer,King or queen,machine
+cdc-08-0401,issuer,King or queen,machine
+cdc-08-0402,issuer,Ban or magnate,machine
+cdc-08-0403,issuer,Private persons,machine
+cdc-08-0404,issuer,Bishop or archbishop,machine
+cdc-08-0405,issuer,Private persons,machine
+cdc-08-0406,issuer,King or queen,machine
+cdc-08-0407,issuer,King or queen,machine
+cdc-08-0408,issuer,King or queen,machine
+cdc-08-0409,issuer,King or queen,machine
+cdc-08-0410,issuer,Monastery or friars,machine
+cdc-08-0411,issuer,Pope or papal legate,machine
+cdc-08-0412,issuer,Pope or papal legate,machine
+cdc-08-0413,issuer,Chapter,machine
+cdc-08-0414,issuer,Pope or papal legate,machine
+cdc-08-0415,issuer,Bishop or archbishop,machine
+cdc-08-0416,issuer,Pope or papal legate,machine
+cdc-08-0417,issuer,Chapter,machine
+cdc-08-0418,issuer,Pope or papal legate,machine
+cdc-08-0419,issuer,Private persons,machine
+cdc-08-0420,issuer,Bishop or archbishop,machine
+cdc-08-0421,issuer,unclassified,machine
+cdc-08-0422,issuer,Chapter,machine
+cdc-08-0423,issuer,King or queen,machine
+cdc-08-0424,issuer,Chapter,machine
+cdc-08-0425,issuer,King or queen,machine
+cdc-08-0426,issuer,Pope or papal legate,machine
+cdc-08-0427,issuer,Town or commune,machine
+cdc-08-0428,issuer,King or queen,machine
+cdc-08-0429,issuer,Chapter,machine
+cdc-08-0430,issuer,Chapter,machine
+cdc-08-0431,issuer,King or queen,machine
+cdc-08-0432,issuer,Bishop or archbishop,machine
+cdc-08-0433,issuer,King or queen,machine
+cdc-08-0434,issuer,Pope or papal legate,machine
+cdc-08-0435,issuer,King or queen,machine
+cdc-08-0436,issuer,Pope or papal legate,machine
+cdc-08-0437,issuer,Chapter,machine
+cdc-08-0438,issuer,Private persons,machine
+cdc-08-0439,issuer,Town or commune,machine
+cdc-08-0440,issuer,Private persons,machine
+cdc-08-0441,issuer,Pope or papal legate,machine
+cdc-08-0442,issuer,Pope or papal legate,machine
+cdc-08-0443,issuer,Chapter,machine
+cdc-08-0444,issuer,Bishop or archbishop,machine
+cdc-08-0445,issuer,Private persons,machine
+cdc-08-0446,issuer,Town or commune,machine
+cdc-08-0447,issuer,Private persons,machine
+cdc-08-0448,issuer,Monastery or friars,machine
+cdc-08-0449,issuer,Private persons,machine
+cdc-08-0450,issuer,Private persons,machine
+cdc-08-0451,issuer,Private persons,machine
+cdc-08-0452,issuer,Pope or papal legate,machine
+cdc-08-0453,issuer,King or queen,machine
+cdc-08-0454,issuer,Private persons,machine
+cdc-08-0455,issuer,Town or commune,machine
+cdc-08-0456,issuer,Monastery or friars,machine
+cdc-08-0457,issuer,Town or commune,machine
+cdc-08-0458,issuer,Pope or papal legate,machine
+cdc-08-0459,issuer,Bishop or archbishop,machine
+cdc-08-0460,issuer,Bishop or archbishop,machine
+cdc-08-0461,issuer,Private persons,machine
+cdc-08-0462,issuer,Town or commune,machine
+cdc-08-0463,issuer,Chapter,machine
+cdc-08-0464,issuer,Private persons,machine
+cdc-08-0465,issuer,Monastery or friars,machine
+cdc-08-0466,issuer,Town or commune,machine
+cdc-08-0467,issuer,Ban or magnate,machine
+cdc-08-0468,issuer,Ban or magnate,machine
+cdc-08-0469,issuer,King or queen,machine
+cdc-08-0470,issuer,Private persons,machine
+cdc-08-0471,issuer,Private persons,machine
+cdc-08-0472,issuer,Private persons,machine
+cdc-08-0473,issuer,Private persons,machine
+cdc-08-0474,issuer,Bishop or archbishop,machine
+cdc-08-0475,issuer,Chapter,machine
+cdc-09-0001,issuer,King or queen,machine
+cdc-09-0002,issuer,Private persons,machine
+cdc-09-0003,issuer,Monastery or friars,machine
+cdc-09-0004,issuer,Chapter,machine
+cdc-09-0005,issuer,King or queen,machine
+cdc-09-0006,issuer,Monastery or friars,machine
+cdc-09-0007,issuer,Pope or papal legate,machine
+cdc-09-0008,issuer,Monastery or friars,machine
+cdc-09-0009,issuer,Monastery or friars,machine
+cdc-09-0010,issuer,Ban or magnate,machine
+cdc-09-0011,issuer,Private persons,machine
+cdc-09-0012,issuer,Private persons,machine
+cdc-09-0013,issuer,Bishop or archbishop,machine
+cdc-09-0014,issuer,Chapter,machine
+cdc-09-0015,issuer,Private persons,machine
+cdc-09-0016,issuer,Ban or magnate,machine
+cdc-09-0017,issuer,Town or commune,machine
+cdc-09-0018,issuer,Chapter,machine
+cdc-09-0019,issuer,Ban or magnate,machine
+cdc-09-0020,issuer,King or queen,machine
+cdc-09-0021,issuer,Private persons,machine
+cdc-09-0022,issuer,Ban or magnate,machine
+cdc-09-0023,issuer,Private persons,machine
+cdc-09-0024,issuer,Private persons,machine
+cdc-09-0025,issuer,Bishop or archbishop,machine
+cdc-09-0026,issuer,Ban or magnate,machine
+cdc-09-0027,issuer,Pope or papal legate,machine
+cdc-09-0028,issuer,Ban or magnate,machine
+cdc-09-0029,issuer,Pope or papal legate,machine
+cdc-09-0030,issuer,Ban or magnate,machine
+cdc-09-0031,issuer,Chapter,machine
+cdc-09-0032,issuer,Chapter,machine
+cdc-09-0033,issuer,Ban or magnate,machine
+cdc-09-0034,issuer,Pope or papal legate,machine
+cdc-09-0035,issuer,King or queen,machine
+cdc-09-0036,issuer,King or queen,machine
+cdc-09-0037,issuer,Town or commune,machine
+cdc-09-0038,issuer,King or queen,machine
+cdc-09-0039,issuer,King or queen,machine
+cdc-09-0040,issuer,King or queen,machine
+cdc-09-0041,issuer,unclassified,machine
+cdc-09-0042,issuer,Ban or magnate,machine
+cdc-09-0043,issuer,Chapter,machine
+cdc-09-0044,issuer,Private persons,machine
+cdc-09-0045,issuer,Pope or papal legate,machine
+cdc-09-0046,issuer,Pope or papal legate,machine
+cdc-09-0047,issuer,Chapter,machine
+cdc-09-0048,issuer,Town or commune,machine
+cdc-09-0049,issuer,Private persons,machine
+cdc-09-0050,issuer,Town or commune,machine
+cdc-09-0051,issuer,Private persons,machine
+cdc-09-0052,issuer,Town or commune,machine
+cdc-09-0053,issuer,Pope or papal legate,machine
+cdc-09-0054,issuer,County or court official,machine
+cdc-09-0055,issuer,Town or commune,machine
+cdc-09-0056,issuer,Chapter,machine
+cdc-09-0057,issuer,King or queen,machine
+cdc-09-0058,issuer,Private persons,machine
+cdc-09-0059,issuer,Private persons,machine
+cdc-09-0060,issuer,Chapter,machine
+cdc-09-0061,issuer,Pope or papal legate,machine
+cdc-09-0062,issuer,Pope or papal legate,machine
+cdc-09-0063,issuer,King or queen,machine
+cdc-09-0064,issuer,Monastery or friars,machine
+cdc-09-0065,issuer,Ban or magnate,machine
+cdc-09-0066,issuer,King or queen,machine
+cdc-09-0067,issuer,King or queen,machine
+cdc-09-0068,issuer,King or queen,machine
+cdc-09-0069,issuer,King or queen,machine
+cdc-09-0070,issuer,King or queen,machine
+cdc-09-0071,issuer,Private persons,machine
+cdc-09-0072,issuer,King or queen,machine
+cdc-09-0073,issuer,King or queen,machine
+cdc-09-0074,issuer,King or queen,machine
+cdc-09-0075,issuer,King or queen,machine
+cdc-09-0076,issuer,King or queen,machine
+cdc-09-0077,issuer,Private persons,machine
+cdc-09-0078,issuer,Town or commune,machine
+cdc-09-0079,issuer,Private persons,machine
+cdc-09-0080,issuer,Pope or papal legate,machine
+cdc-09-0081,issuer,King or queen,machine
+cdc-09-0082,issuer,Pope or papal legate,machine
+cdc-09-0083,issuer,King or queen,machine
+cdc-09-0084,issuer,King or queen,machine
+cdc-09-0085,issuer,Pope or papal legate,machine
+cdc-09-0086,issuer,Private persons,machine
+cdc-09-0087,issuer,unclassified,machine
+cdc-09-0088,issuer,King or queen,machine
+cdc-09-0089,issuer,King or queen,machine
+cdc-09-0090,issuer,Private persons,machine
+cdc-09-0091,issuer,King or queen,machine
+cdc-09-0092,issuer,Private persons,machine
+cdc-09-0093,issuer,Private persons,machine
+cdc-09-0094,issuer,King or queen,machine
+cdc-09-0095,issuer,Private persons,machine
+cdc-09-0096,issuer,King or queen,machine
+cdc-09-0097,issuer,King or queen,machine
+cdc-09-0098,issuer,King or queen,machine
+cdc-09-0099,issuer,Chapter,machine
+cdc-09-0100,issuer,King or queen,machine
+cdc-09-0101,issuer,Monastery or friars,machine
+cdc-09-0102,issuer,King or queen,machine
+cdc-09-0103,issuer,Monastery or friars,machine
+cdc-09-0104,issuer,Ban or magnate,machine
+cdc-09-0105,issuer,Bishop or archbishop,machine
+cdc-09-0106,issuer,Town or commune,machine
+cdc-09-0107,issuer,Monastery or friars,machine
+cdc-09-0108,issuer,Chapter,machine
+cdc-09-0109,issuer,Town or commune,machine
+cdc-09-0110,issuer,Pope or papal legate,machine
+cdc-09-0111,issuer,Private persons,machine
+cdc-09-0112,issuer,King or queen,machine
+cdc-09-0113,issuer,Chapter,machine
+cdc-09-0114,issuer,Ban or magnate,machine
+cdc-09-0115,issuer,Bishop or archbishop,machine
+cdc-09-0116,issuer,King or queen,machine
+cdc-09-0117,issuer,Chapter,machine
+cdc-09-0118,issuer,Ban or magnate,machine
+cdc-09-0119,issuer,Chapter,machine
+cdc-09-0120,issuer,Town or commune,machine
+cdc-09-0121,issuer,Private persons,machine
+cdc-09-0122,issuer,King or queen,machine
+cdc-09-0123,issuer,Private persons,machine
+cdc-09-0124,issuer,King or queen,machine
+cdc-09-0125,issuer,Private persons,machine
+cdc-09-0126,issuer,King or queen,machine
+cdc-09-0127,issuer,King or queen,machine
+cdc-09-0128,issuer,Private persons,machine
+cdc-09-0129,issuer,King or queen,machine
+cdc-09-0130,issuer,Bishop or archbishop,machine
+cdc-09-0131,issuer,King or queen,machine
+cdc-09-0132,issuer,King or queen,machine
+cdc-09-0133,issuer,Ban or magnate,machine
+cdc-09-0134,issuer,King or queen,machine
+cdc-09-0135,issuer,Chapter,machine
+cdc-09-0136,issuer,Private persons,machine
+cdc-09-0137,issuer,Chapter,machine
+cdc-09-0138,issuer,Private persons,machine
+cdc-09-0139,issuer,Ban or magnate,machine
+cdc-09-0140,issuer,King or queen,machine
+cdc-09-0141,issuer,King or queen,machine
+cdc-09-0142,issuer,King or queen,machine
+cdc-09-0143,issuer,Ban or magnate,machine
+cdc-09-0144,issuer,Pope or papal legate,machine
+cdc-09-0145,issuer,King or queen,machine
+cdc-09-0146,issuer,Private persons,machine
+cdc-09-0147,issuer,Private persons,machine
+cdc-09-0148,issuer,Chapter,machine
+cdc-09-0149,issuer,Town or commune,machine
+cdc-09-0150,issuer,Chapter,machine
+cdc-09-0151,issuer,King or queen,machine
+cdc-09-0152,issuer,King or queen,machine
+cdc-09-0153,issuer,Pope or papal legate,machine
+cdc-09-0154,issuer,Ban or magnate,machine
+cdc-09-0155,issuer,Town or commune,machine
+cdc-09-0156,issuer,Chapter,machine
+cdc-09-0157,issuer,Monastery or friars,machine
+cdc-09-0158,issuer,Pope or papal legate,machine
+cdc-09-0159,issuer,Private persons,machine
+cdc-09-0160,issuer,Town or commune,machine
+cdc-09-0161,issuer,King or queen,machine
+cdc-09-0162,issuer,Private persons,machine
+cdc-09-0163,issuer,Chapter,machine
+cdc-09-0164,issuer,Private persons,machine
+cdc-09-0165,issuer,Pope or papal legate,machine
+cdc-09-0166,issuer,County or court official,machine
+cdc-09-0167,issuer,Town or commune,machine
+cdc-09-0168,issuer,King or queen,machine
+cdc-09-0169,issuer,Private persons,machine
+cdc-09-0170,issuer,Chapter,machine
+cdc-09-0171,issuer,Private persons,machine
+cdc-09-0172,issuer,Town or commune,machine
+cdc-09-0173,issuer,Pope or papal legate,machine
+cdc-09-0174,issuer,Chapter,machine
+cdc-09-0175,issuer,Private persons,machine
+cdc-09-0176,issuer,Monastery or friars,machine
+cdc-09-0177,issuer,King or queen,machine
+cdc-09-0178,issuer,Private persons,machine
+cdc-09-0179,issuer,County or court official,machine
+cdc-09-0180,issuer,King or queen,machine
+cdc-09-0181,issuer,Chapter,machine
+cdc-09-0182,issuer,Chapter,machine
+cdc-09-0183,issuer,County or court official,machine
+cdc-09-0184,issuer,Chapter,machine
+cdc-09-0185,issuer,Chapter,machine
+cdc-09-0186,issuer,Pope or papal legate,machine
+cdc-09-0187,issuer,Pope or papal legate,machine
+cdc-09-0188,issuer,Pope or papal legate,machine
+cdc-09-0189,issuer,Town or commune,machine
+cdc-09-0190,issuer,Pope or papal legate,machine
+cdc-09-0191,issuer,Pope or papal legate,machine
+cdc-09-0192,issuer,Private persons,machine
+cdc-09-0193,issuer,County or court official,machine
+cdc-09-0194,issuer,King or queen,machine
+cdc-09-0195,issuer,Town or commune,machine
+cdc-09-0196,issuer,Pope or papal legate,machine
+cdc-09-0197,issuer,Pope or papal legate,machine
+cdc-09-0198,issuer,Pope or papal legate,machine
+cdc-09-0199,issuer,Pope or papal legate,machine
+cdc-09-0200,issuer,King or queen,machine
+cdc-09-0201,issuer,Town or commune,machine
+cdc-09-0202,issuer,King or queen,machine
+cdc-09-0203,issuer,Pope or papal legate,machine
+cdc-09-0204,issuer,Pope or papal legate,machine
+cdc-09-0205,issuer,King or queen,machine
+cdc-09-0206,issuer,King or queen,machine
+cdc-09-0207,issuer,County or court official,machine
+cdc-09-0208,issuer,King or queen,machine
+cdc-09-0209,issuer,Ban or magnate,machine
+cdc-09-0210,issuer,Chapter,machine
+cdc-09-0211,issuer,Private persons,machine
+cdc-09-0212,issuer,Bishop or archbishop,machine
+cdc-09-0213,issuer,Town or commune,machine
+cdc-09-0214,issuer,Chapter,machine
+cdc-09-0215,issuer,King or queen,machine
+cdc-09-0216,issuer,Private persons,machine
+cdc-09-0217,issuer,Private persons,machine
+cdc-09-0218,issuer,Private persons,machine
+cdc-09-0219,issuer,Town or commune,machine
+cdc-09-0220,issuer,Town or commune,machine
+cdc-09-0221,issuer,Bishop or archbishop,machine
+cdc-09-0222,issuer,Private persons,machine
+cdc-09-0223,issuer,Pope or papal legate,machine
+cdc-09-0224,issuer,King or queen,machine
+cdc-09-0225,issuer,Chapter,machine
+cdc-09-0226,issuer,Chapter,machine
+cdc-09-0227,issuer,Town or commune,machine
+cdc-09-0228,issuer,Town or commune,machine
+cdc-09-0229,issuer,County or court official,machine
+cdc-09-0230,issuer,Pope or papal legate,machine
+cdc-09-0231,issuer,King or queen,machine
+cdc-09-0232,issuer,Pope or papal legate,machine
+cdc-09-0233,issuer,Pope or papal legate,machine
+cdc-09-0234,issuer,Chapter,machine
+cdc-09-0235,issuer,Private persons,machine
+cdc-09-0236,issuer,Town or commune,machine
+cdc-09-0237,issuer,Private persons,machine
+cdc-09-0238,issuer,Ban or magnate,machine
+cdc-09-0239,issuer,Town or commune,machine
+cdc-09-0240,issuer,Town or commune,machine
+cdc-09-0241,issuer,Town or commune,machine
+cdc-09-0242,issuer,Bishop or archbishop,machine
+cdc-09-0243,issuer,Town or commune,machine
+cdc-09-0244,issuer,Town or commune,machine
+cdc-09-0245,issuer,Ban or magnate,machine
+cdc-09-0246,issuer,Pope or papal legate,machine
+cdc-09-0247,issuer,King or queen,machine
+cdc-09-0248,issuer,King or queen,machine
+cdc-09-0249,issuer,Town or commune,machine
+cdc-09-0250,issuer,Pope or papal legate,machine
+cdc-09-0251,issuer,Town or commune,machine
+cdc-09-0252,issuer,Chapter,machine
+cdc-09-0253,issuer,Ban or magnate,machine
+cdc-09-0254,issuer,Private persons,machine
+cdc-09-0255,issuer,Chapter,machine
+cdc-09-0256,issuer,County or court official,machine
+cdc-09-0257,issuer,County or court official,machine
+cdc-09-0258,issuer,Town or commune,machine
+cdc-09-0259,issuer,County or court official,machine
+cdc-09-0260,issuer,Pope or papal legate,machine
+cdc-09-0261,issuer,Town or commune,machine
+cdc-09-0262,issuer,Bishop or archbishop,machine
+cdc-09-0263,issuer,Town or commune,machine
+cdc-09-0264,issuer,Pope or papal legate,machine
+cdc-09-0265,issuer,King or queen,machine
+cdc-09-0266,issuer,Town or commune,machine
+cdc-09-0267,issuer,Pope or papal legate,machine
+cdc-09-0268,issuer,Chapter,machine
+cdc-09-0269,issuer,Private persons,machine
+cdc-09-0270,issuer,Private persons,machine
+cdc-09-0271,issuer,Private persons,machine
+cdc-09-0272,issuer,Private persons,machine
+cdc-09-0273,issuer,Private persons,machine
+cdc-09-0274,issuer,Private persons,machine
+cdc-09-0275,issuer,Private persons,machine
+cdc-09-0276,issuer,Town or commune,machine
+cdc-09-0277,issuer,Private persons,machine
+cdc-09-0278,issuer,Pope or papal legate,machine
+cdc-09-0279,issuer,Pope or papal legate,machine
+cdc-09-0280,issuer,Ban or magnate,machine
+cdc-09-0281,issuer,Pope or papal legate,machine
+cdc-09-0282,issuer,Pope or papal legate,machine
+cdc-09-0283,issuer,King or queen,machine
+cdc-09-0284,issuer,Monastery or friars,machine
+cdc-09-0285,issuer,County or court official,machine
+cdc-09-0286,issuer,Private persons,machine
+cdc-09-0287,issuer,Ban or magnate,machine
+cdc-09-0288,issuer,Chapter,machine
+cdc-09-0289,issuer,Pope or papal legate,machine
+cdc-09-0290,issuer,Pope or papal legate,machine
+cdc-09-0291,issuer,King or queen,machine
+cdc-09-0292,issuer,King or queen,machine
+cdc-09-0293,issuer,Pope or papal legate,machine
+cdc-09-0294,issuer,Chapter,machine
+cdc-09-0295,issuer,Private persons,machine
+cdc-09-0296,issuer,Ban or magnate,machine
+cdc-09-0297,issuer,Pope or papal legate,machine
+cdc-09-0298,issuer,Private persons,machine
+cdc-09-0299,issuer,Private persons,machine
+cdc-09-0300,issuer,Town or commune,machine
+cdc-09-0301,issuer,King or queen,machine
+cdc-09-0302,issuer,Ban or magnate,machine
+cdc-09-0303,issuer,King or queen,machine
+cdc-09-0304,issuer,Chapter,machine
+cdc-09-0305,issuer,Private persons,machine
+cdc-09-0306,issuer,Town or commune,machine
+cdc-09-0307,issuer,County or court official,machine
+cdc-09-0308,issuer,Chapter,machine
+cdc-09-0309,issuer,Private persons,machine
+cdc-09-0310,issuer,Monastery or friars,machine
+cdc-09-0311,issuer,Bishop or archbishop,machine
+cdc-09-0312,issuer,County or court official,machine
+cdc-09-0313,issuer,King or queen,machine
+cdc-09-0314,issuer,County or court official,machine
+cdc-09-0315,issuer,Pope or papal legate,machine
+cdc-09-0316,issuer,Chapter,machine
+cdc-09-0317,issuer,Chapter,machine
+cdc-09-0318,issuer,King or queen,machine
+cdc-09-0319,issuer,Private persons,machine
+cdc-09-0320,issuer,King or queen,machine
+cdc-09-0321,issuer,Pope or papal legate,machine
+cdc-09-0322,issuer,Chapter,machine
+cdc-09-0323,issuer,King or queen,machine
+cdc-09-0324,issuer,Private persons,machine
+cdc-09-0325,issuer,King or queen,machine
+cdc-09-0326,issuer,King or queen,machine
+cdc-09-0327,issuer,Chapter,machine
+cdc-09-0328,issuer,Chapter,machine
+cdc-09-0329,issuer,unclassified,machine
+cdc-09-0330,issuer,Town or commune,machine
+cdc-09-0331,issuer,Chapter,machine
+cdc-09-0332,issuer,Chapter,machine
+cdc-09-0333,issuer,Ban or magnate,machine
+cdc-09-0334,issuer,Chapter,machine
+cdc-09-0335,issuer,Chapter,machine
+cdc-09-0336,issuer,Chapter,machine
+cdc-09-0337,issuer,Private persons,machine
+cdc-09-0338,issuer,Private persons,machine
+cdc-09-0339,issuer,Chapter,machine
+cdc-09-0340,issuer,Private persons,machine
+cdc-09-0341,issuer,Town or commune,machine
+cdc-09-0342,issuer,Ban or magnate,machine
+cdc-09-0343,issuer,Ban or magnate,machine
+cdc-09-0344,issuer,Pope or papal legate,machine
+cdc-09-0345,issuer,Bishop or archbishop,machine
+cdc-09-0346,issuer,Ban or magnate,machine
+cdc-09-0347,issuer,Chapter,machine
+cdc-09-0348,issuer,Pope or papal legate,machine
+cdc-09-0349,issuer,Ban or magnate,machine
+cdc-09-0350,issuer,Town or commune,machine
+cdc-09-0351,issuer,Ban or magnate,machine
+cdc-09-0352,issuer,Ban or magnate,machine
+cdc-09-0353,issuer,King or queen,machine
+cdc-09-0354,issuer,Pope or papal legate,machine
+cdc-09-0355,issuer,Pope or papal legate,machine
+cdc-09-0356,issuer,Pope or papal legate,machine
+cdc-09-0357,issuer,Pope or papal legate,machine
+cdc-09-0358,issuer,Pope or papal legate,machine
+cdc-09-0359,issuer,Town or commune,machine
+cdc-09-0360,issuer,Pope or papal legate,machine
+cdc-09-0361,issuer,Pope or papal legate,machine
+cdc-09-0362,issuer,Pope or papal legate,machine
+cdc-09-0363,issuer,Town or commune,machine
+cdc-09-0364,issuer,Ban or magnate,machine
+cdc-09-0365,issuer,Bishop or archbishop,machine
+cdc-09-0366,issuer,Bishop or archbishop,machine
+cdc-09-0367,issuer,Chapter,machine
+cdc-09-0368,issuer,Ban or magnate,machine
+cdc-09-0369,issuer,Pope or papal legate,machine
+cdc-09-0370,issuer,Pope or papal legate,machine
+cdc-09-0371,issuer,Private persons,machine
+cdc-09-0372,issuer,Private persons,machine
+cdc-09-0373,issuer,Private persons,machine
+cdc-09-0374,issuer,Private persons,machine
+cdc-09-0375,issuer,Chapter,machine
+cdc-09-0376,issuer,Bishop or archbishop,machine
+cdc-09-0377,issuer,King or queen,machine
+cdc-09-0378,issuer,King or queen,machine
+cdc-09-0379,issuer,King or queen,machine
+cdc-09-0380,issuer,King or queen,machine
+cdc-09-0381,issuer,King or queen,machine
+cdc-09-0382,issuer,Ban or magnate,machine
+cdc-09-0383,issuer,Private persons,machine
+cdc-09-0384,issuer,Ban or magnate,machine
+cdc-09-0385,issuer,Pope or papal legate,machine
+cdc-09-0386,issuer,Chapter,machine
+cdc-09-0387,issuer,Bishop or archbishop,machine
+cdc-09-0388,issuer,Chapter,machine
+cdc-09-0389,issuer,Ban or magnate,machine
+cdc-09-0390,issuer,Private persons,machine
+cdc-09-0391,issuer,Town or commune,machine
+cdc-09-0392,issuer,King or queen,machine
+cdc-09-0393,issuer,Town or commune,machine
+cdc-09-0394,issuer,Chapter,machine
+cdc-09-0395,issuer,Bishop or archbishop,machine
+cdc-09-0396,issuer,Town or commune,machine
+cdc-09-0397,issuer,Chapter,machine
+cdc-09-0398,issuer,Private persons,machine
+cdc-09-0399,issuer,Bishop or archbishop,machine
+cdc-09-0400,issuer,Chapter,machine
+cdc-09-0401,issuer,Chapter,machine
+cdc-09-0402,issuer,Pope or papal legate,machine
+cdc-09-0403,issuer,Pope or papal legate,machine
+cdc-09-0404,issuer,Pope or papal legate,machine
+cdc-09-0405,issuer,Private persons,machine
+cdc-09-0406,issuer,Private persons,machine
+cdc-09-0407,issuer,Private persons,machine
+cdc-09-0408,issuer,King or queen,machine
+cdc-09-0409,issuer,Private persons,machine
+cdc-09-0410,issuer,Pope or papal legate,machine
+cdc-09-0411,issuer,Private persons,machine
+cdc-09-0412,issuer,King or queen,machine
+cdc-09-0413,issuer,King or queen,machine
+cdc-09-0414,issuer,King or queen,machine
+cdc-09-0415,issuer,King or queen,machine
+cdc-09-0416,issuer,County or court official,machine
+cdc-09-0417,issuer,Town or commune,machine
+cdc-09-0418,issuer,Private persons,machine
+cdc-09-0419,issuer,Chapter,machine
+cdc-09-0420,issuer,Private persons,machine
+cdc-09-0421,issuer,County or court official,machine
+cdc-09-0422,issuer,Pope or papal legate,machine
+cdc-09-0423,issuer,Pope or papal legate,machine
+cdc-09-0424,issuer,Pope or papal legate,machine
+cdc-09-0425,issuer,Pope or papal legate,machine
+cdc-09-0426,issuer,Pope or papal legate,machine
+cdc-09-0427,issuer,King or queen,machine
+cdc-09-0428,issuer,Bishop or archbishop,machine
+cdc-09-0429,issuer,Private persons,machine
+cdc-09-0430,issuer,Chapter,machine
+cdc-09-0431,issuer,Chapter,machine
+cdc-09-0432,issuer,Chapter,machine
+cdc-09-0433,issuer,Chapter,machine
+cdc-09-0434,issuer,Private persons,machine
+cdc-09-0435,issuer,King or queen,machine
+cdc-09-0436,issuer,King or queen,machine
+cdc-09-0437,issuer,Monastery or friars,machine
+cdc-09-0438,issuer,Private persons,machine
+cdc-09-0439,issuer,Pope or papal legate,machine
+cdc-09-0440,issuer,Pope or papal legate,machine
+cdc-09-0441,issuer,Private persons,machine
+cdc-09-0442,issuer,Town or commune,machine
+cdc-09-0443,issuer,Chapter,machine
+cdc-09-0444,issuer,Monastery or friars,machine
+cdc-09-0445,issuer,Private persons,machine
+cdc-09-0446,issuer,Private persons,machine
+cdc-09-0447,issuer,Private persons,machine
+cdc-09-0448,issuer,Pope or papal legate,machine
+cdc-09-0449,issuer,Pope or papal legate,machine
+cdc-09-0450,issuer,King or queen,machine
+cdc-09-0451,issuer,Pope or papal legate,machine
+cdc-09-0452,issuer,Chapter,machine
+cdc-09-0453,issuer,King or queen,machine
+cdc-09-0454,issuer,Pope or papal legate,machine
+cdc-09-0455,issuer,Pope or papal legate,machine
+cdc-09-0456,issuer,King or queen,machine
+cdc-09-0457,issuer,Chapter,machine
+cdc-09-0458,issuer,County or court official,machine
+cdc-09-0459,issuer,Pope or papal legate,machine
+cdc-09-0460,issuer,Private persons,machine
+cdc-09-0461,issuer,County or court official,machine
+cdc-09-0462,issuer,County or court official,machine
+cdc-09-0463,issuer,King or queen,machine
+cdc-09-0464,issuer,Private persons,machine
+cdc-09-0465,issuer,Private persons,machine
+cdc-09-0466,issuer,Chapter,machine
+cdc-09-0467,issuer,Private persons,machine
+cdc-09-0468,issuer,Private persons,machine
+cdc-09-0469,issuer,Bishop or archbishop,machine
+cdc-09-0470,issuer,Chapter,machine
+cdc-09-0471,issuer,King or queen,machine
+cdc-09-0472,issuer,Chapter,machine
+cdc-09-0473,issuer,County or court official,machine
+cdc-09-0474,issuer,unclassified,machine

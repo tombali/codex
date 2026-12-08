@@ -91,6 +91,11 @@ svg.chart{width:100%;display:block;overflow:visible}
 .chart .bar{fill:var(--series)}
 .chart .bar.other{fill:var(--other)}
 .chart .hit{fill:transparent;cursor:pointer}
+.chart .dot{fill:var(--series);stroke:var(--surface);stroke-width:1.5;cursor:pointer}
+.chart .dot.ring{fill:var(--surface);stroke:var(--series);stroke-width:2}
+.chart .median{stroke:var(--ink);stroke-width:2}
+.dotkey{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--series);box-sizing:border-box}
+.dotkey.ring{background:var(--surface);border:2px solid var(--series)}
 details{margin-top:6px;font-size:13px;color:var(--ink2)}
 table{border-collapse:collapse;width:100%;font-size:13.5px}
 td,th{text-align:left;vertical-align:top;padding:5px 10px 5px 0;border-bottom:1px solid var(--grid)}

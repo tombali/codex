@@ -47,3 +47,17 @@ cdc-08-0182,1308,8,16,"1308, 16. — 23. augusta. U Senju.",a date range is stor
 cdc-09-0201,1325,6,12,"1325, 12.—15. juna. U Trogiru.",a date range is stored by its first day
 cdc-09-0213,1325,10,10,"1325, 10.—27. oktobra. U Veneciji.",a date range is stored by its first day
 cdc-09-0472,1325,11,5,"1325, 5.—7. novembra. U Čazmi.",a date range is stored by its first day
+cdc-08-0040,1303,5,21,"1303, 21, maja. U Napulju.",day lost by the splitter (punctuation in the date line)
+cdc-08-0093,1305,5,23,"1305, 23; maja. U Zadru;",day lost by the splitter (punctuation in the date line)
+cdc-08-0234,1311,5,28,"1311, 28, maja. U Skradinu.",day lost by the splitter (punctuation in the date line)
+cdc-08-0277,1313,6,10,"1313, 10 juna. U Topuskom.",day lost by the splitter (punctuation in the date line)
+cdc-08-0317,1315,5,6,"1315, 6 . - 2 7 . maja. U Trogiru.",a date range or two days is stored by the first
+cdc-08-0327,1315,6,25,"1315, 25 juna. U Požegi.",day lost by the splitter (punctuation in the date line)
+cdc-08-0466,1320,9,9,"1320, 9. i 19. septembra. U Zadru.",a date range or two days is stored by the first
+cdc-09-0050,1322,4,24,"1322, 24, aprila. U Trogiru.",day lost by the splitter (punctuation in the date line)
+cdc-09-0078,1322,10,29,"1322, 29, oktobra. U Hvaru.",day lost by the splitter (punctuation in the date line)
+cdc-09-0143,1324,1,26,"1324, 26. januara. U Zagrebu.",stored day did not match the date line and the dating clause
+cdc-09-0167,1324,10,18,"1324, 18, oktobra. U Zagrebu.",day lost by the splitter (punctuation in the date line)
+cdc-09-0205,1325,7,4,"1325, 4, jula.",day lost by the splitter (punctuation in the date line)
+cdc-09-0290,1327,7,1,"1327, 1..jula. U Avignonu.",day lost by the splitter (punctuation in the date line)
+cdc-09-0421,1330,5,21,"1330, 21- maja. U Križevcima.",day lost by the splitter (punctuation in the date line)

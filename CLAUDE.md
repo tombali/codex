@@ -63,6 +63,12 @@ Croatian translations. Design: `docs/architecture.md`.
 - `db/codex.sqlite` is a build product and is not committed.
 - Document IDs (`cdc-VV-NNNN`) follow the printed number and never change.
 - Machine translations are always labelled `machine` and unreviewed.
+- **Links between charters and sale prices are always covered, for every volume,** including those
+  already processed. Record confirmations, transcripts, quotations, replies to orders, cross-references
+  and double printings in `data/manual/charter_links.csv`; sale prices (and pledge sums) in
+  `data/manual/prices.csv`. When a volume is added, go back over the earlier ones: citations that
+  pointed outside the books may now have a target. A cited date that differs from the charter's own
+  is a date to check. Doubts are marked, as everywhere.
 - **Cite secondary literature.** Whatever is taken from a book or article is recorded in
   `data/manual/literature.csv` and `charter_literature.csv` and shown on the page that uses it.
   Say plainly when a conclusion is the project's own and not the author's.
@@ -134,6 +140,19 @@ In this order, after splitting and before anything is built on the text:
 6. **Dates the program does not read** (`not_read`) are read by hand. The clause may stand at the
    start (notarial acts) or before the witness list (royal privileges), not at the end of the text.
 - Quote counts from the data, and say what was not looked at.
+
+## Learned from links and prices
+- The splitter can drop or misread the day when the date line lacks a full stop: compare every stored
+  year, month and day with the date line by program, not by eye.
+- A cited date is a second witness: check every link's date against its target.
+- The `issuer` rule is only a first guess too: check it against the Latin opening ("Capitulum…",
+  "Karolus… rex", a notary's invocation) and record readings the same way.
+- The `action` rule is only a first guess (it once read "biskupu" as a purchase). For every new volume,
+  read all summaries and record the main act in `classification_overrides.csv` (method `machine`);
+  match word stems from the start of the word. Compare with `prices.csv` afterwards.
+- Croatian counted nouns take three forms (1 marka, 2–4 marke, 5 maraka; 21 marka): use `count()`
+  with `NOUNS` in `web/js/i18n.js`, never a fixed word after a number.
+- `build_web.py` reads one interface string per line.
 
 ## Build
 ```

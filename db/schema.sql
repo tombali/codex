@@ -83,7 +83,7 @@ CREATE TABLE classification (
     document_id TEXT NOT NULL REFERENCES document,
     kind        TEXT NOT NULL,   -- issuer | action | tradition | archive | edition
     value       TEXT NOT NULL,
-    method      TEXT NOT NULL CHECK (method IN ('rule', 'human')),
+    method      TEXT NOT NULL CHECK (method IN ('rule', 'machine', 'human')),
     status      TEXT NOT NULL CHECK (status IN ('open', 'confirmed'))
 );
 
@@ -156,6 +156,29 @@ CREATE TABLE boundary_step (
 );
 
 -- dates checked against the charter or outside sources (data/manual/date_checks.csv)
+CREATE TABLE charter_link (             -- data/manual/charter_links.csv
+    document_id TEXT NOT NULL REFERENCES document,
+    kind        TEXT NOT NULL CHECK (kind IN ('confirms','copies','quotes','answers','cites','same')),
+    target_id   TEXT REFERENCES document,  -- NULL: not printed in the volumes processed
+    cited       TEXT,                      -- date of an outside charter, as far as known
+    by_en       TEXT,
+    by_hr       TEXT,
+    certainty   TEXT NOT NULL CHECK (certainty IN ('certain','doubtful')),
+    note_en     TEXT,
+    note_hr     TEXT
+);
+CREATE TABLE price (                    -- data/manual/prices.csv; currencies are not converted
+    document_id TEXT NOT NULL REFERENCES document,
+    kind        TEXT NOT NULL CHECK (kind IN ('sale','auction','pledge')),
+    object      TEXT NOT NULL,
+    amount      REAL NOT NULL,
+    unit        TEXT NOT NULL,
+    gonjaj      REAL,                      -- area, where stated
+    certainty   TEXT NOT NULL CHECK (certainty IN ('unreviewed','doubtful','confirmed')),
+    quote       TEXT NOT NULL,             -- the Latin words that state the sum
+    note_en     TEXT,
+    note_hr     TEXT
+);
 CREATE TABLE date_check (
     document_id TEXT PRIMARY KEY REFERENCES document,
     status      TEXT NOT NULL CHECK (status IN ('corrected','doubtful','confirmed')),
