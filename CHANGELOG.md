@@ -3,6 +3,7 @@
 Newest first.
 
 ## 2026-12-08
+- `/new-volume` takes a PDF file name; books other than CDC are surveyed before anything is run.
 - Tools `build`, `show`, `manual`, `page`, `text_checks`, `gazetteer`, `reading`, `batches` in `pipeline/`.
   Volume instructions moved from `CLAUDE.md` into six skills; `charter-reader` agent (Sonnet). No data changed.
 - Engel used (permission confirmed): 37 more names mapped, 20 places added; `engel2021` cited on 47

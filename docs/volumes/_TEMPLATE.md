@@ -1,6 +1,9 @@
-# Vol. NN
+# <title>
 
-Source: `sources/primary/...pdf`
+Source: `sources/primary/<file>.pdf`
+
+## 0. Survey
+Status: not started
 
 ## 1. Text
 Status: not started
@@ -16,4 +19,3 @@ Status: not started
 
 ## 5. Publication
 Status: not started
-

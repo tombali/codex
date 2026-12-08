@@ -659,3 +659,14 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - The stages have not yet been run end to end: Vol. X is the first real test, of the savings too.
 - `text_checks.py` hits on VIII and IX are listed in `docs/review.md`, not yet read.
 - Committed and pushed to `new-views`.
+
+## 2026-12-08: Other books than the Codex diplomaticus
+**Done**
+- `/new-volume file-name.pdf`; state files in `docs/volumes/` are named after the PDF.
+
+**Decided**
+- The project will take other sources too (user).
+
+**Open**
+- The splitter, the IDs (`cdc-VV-NNNN`) and several file names assume CDC. Generalise them when the first
+  other book is at hand, after its survey.

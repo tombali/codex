@@ -76,5 +76,5 @@ Tools: `pipeline/build.py` (rebuild and check), `show.py` (look), `manual.py` (e
   `edition_texts/README.md` and the page's "Editions used" complete for every text added.
 
 ## When done
-Write the result and what is still open under "Dates and apparatus" in `docs/volumes/volNN.md`, so the next stage can
+Write the result and what is still open under "Dates and apparatus" in the book's file in `docs/volumes/`, so the next stage can
 start in a fresh session. Tell the user to start it with `/clear`.

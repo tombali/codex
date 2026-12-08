@@ -86,5 +86,5 @@ In this order, after splitting and before anything is built on the text:
 - Quote counts from the data, and say what was not looked at.
 
 ## When done
-Write the result and what is still open under "Text" in `docs/volumes/volNN.md`, so the next stage can
+Write the result and what is still open under "Text" in the book's file in `docs/volumes/`, so the next stage can
 start in a fresh session. Tell the user to start it with `/clear`.

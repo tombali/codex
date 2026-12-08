@@ -49,8 +49,9 @@ Croatian translations. Design: `docs/architecture.md`.
 - `python pipeline/gazetteer.py open|suggest|osm|add|link`: identify place names.
 
 ## Processing a volume
-Skill `new-volume NN` runs the stages; each has its own skill (`volume-text`, `-dates`, `-read`,
-`-verify`, `-publish`) and its state is in `docs/volumes/volNN.md`. One stage per session.
+`/new-volume file-name.pdf` (a book in `sources/primary/`) runs the stages; each has its own skill
+(`volume-text`, `-dates`, `-read`, `-verify`, `-publish`) and the state is in `docs/volumes/<file>.md`.
+One stage per session. The scripts so far handle only Codex diplomaticus; other books are surveyed first.
 Changing the splitter: corrections are tied to the raw word index; see `volume-text` first.
 
 ## Needs
