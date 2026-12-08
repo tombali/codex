@@ -58,6 +58,11 @@ def check_quotes():
         WHERE l.kind = 'same' AND (a.year IS NOT b.year OR a.month IS NOT b.month OR a.day IS NOT b.day)""").fetchall()
     total = con.execute("SELECT COUNT(*) FROM charter_link").fetchone()[0]
     print(f"charter links: {total}; dated before their target: {backwards}; double printings with two dates: {twins}")
+    # footnotes are the editor's Croatian: a run of Latin there is usually charter text lost at a page foot
+    latin = re.compile(r"\b(?:et|quod|nos|nostri|eiusdem|dicti|cum|pro|sunt|quam|suis|ecclesie)\b")
+    lost = [k[4:] for k, v in con.execute("SELECT document_id, footnotes FROM document")
+            if len(latin.findall(v or "")) >= 4]
+    print(f"footnotes with a run of Latin (look at the page): {lost}")
     summaries = dict(con.execute("SELECT document_id, body FROM text WHERE kind='regest_hr'"))
     made = {}
     for path in sorted((ROOT / "data" / "manual").glob("summaries_en_*.csv")):

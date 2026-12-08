@@ -3,6 +3,11 @@
 Newest first.
 
 ## 2026-12-08
+- Lost text restored from the page: VIII/285 (most of the charter, with its price of 50 marks),
+  IX/164 (end of the act) and the end of the source note of VIII/277. `validate.py` now looks for
+  Latin caught in footnotes.
+- Cited dates checked: four settled, IX/126 linked to VIII/285, IX/66 marked doubtful (cites Margetić).
+- VIII/285 had no month or day (letter-spaced date line): now 31 October, at Buda.
 - Issuer category redone from the summaries and the Latin openings (`machine`, unreviewed): new
   values "Private persons" and "County or court official"; unclassified down from 387 to 15.
 - Action category fixed. The sale rule matched "biskupu" (kupu); the rules now match word starts.

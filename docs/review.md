@@ -133,9 +133,14 @@ land given for planting vines (counted as lease).
 `data/manual/charter_links.csv` (`certainty`) and `data/manual/prices.csv` (`certainty`, `quote`).
 All are unreviewed; rows marked `doubtful` say why in the note.
 
-Cited dates that differ from the charter's own, still to be settled: IX/66 (19 or 29 July 1270),
-IX/126 (1 November or 31 October 1313), VIII/376 (26 May or 26 August 1268), VIII/385 (1310 or 1311),
-VIII/396 (23 or 10 June), IX/137 (13 December; IX/131 is the 12th). IX/384 prints 1825 in a remark.
+Cited dates checked on 2026-12-08:
+- Settled, the editor's remark or summary is wrong: VIII/376 (26 May 1268, read on the manuscript),
+  VIII/385 (1311), IX/126 (31 October 1313), IX/137 (12 December 1323).
+- **Open:** VIII/396, the ban's charter confirmed (10 or 23 June 1313): the edition omits its text;
+  the Liber privilegiorum or Tkalčić's Monumenta would show it.
+- **Open:** King Stephen's privilege confirmed in IX/66 (19 July, 29 July or 29 June 1270): CDC
+  vol. V, p. 552-553, or the Šibenski diplomatarij (1986) would show it.
+IX/384 prints 1825 in a remark.
 IX/119: an editor's remark is split between the text and the source note.
 
 Left out of the prices: VIII/67 (sum illegible), VIII/298 and IX/397 (money alongside an exchange),
