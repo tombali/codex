@@ -75,8 +75,8 @@ Croatian translations. Design: `docs/architecture.md`.
   `data/manual/edition_texts/<id>.txt`; compare the copied text with an OCR reading of its pages.
   For every volume and every new book in `sources/`, search for charters printed again. The CDC text
   stays in the database (`original_cdc`). Check that quotations still match (`validate.py`).
-  Before publishing, check that each newer edition's text may be reproduced. The repository is public:
-  `data/manual/edition_texts/` is ignored by git until that is cleared.
+  The user has permission to reproduce them on condition that each is referenced (2026-12-08): keep
+  `edition_texts/README.md` and the page's "Editions used" complete for every text added.
 - **Cite secondary literature.** Whatever is taken from a book or article is recorded in
   `data/manual/literature.csv` and `charter_literature.csv` and shown on the page that uses it.
   Say plainly when a conclusion is the project's own and not the author's.

@@ -609,3 +609,15 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 **Open**
 - Clear the reproduction of those editions' texts.
 - Unidentified names (many are field names) not yet searched in Engel, populus or the literature.
+
+## 2026-12-08 - Permission for the newer editions' texts
+
+**Done**
+- Added the three texts with a reference file; committed and pushed.
+
+**Decided**
+- The user has permission to reproduce, provided everything is referenced. This replaces the "stay
+  out of the repository" decision and the open item above.
+
+**Open**
+- Whether the same permission covers Engel's data (BTK) and Hungaricana images: asked.

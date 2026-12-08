@@ -4,8 +4,8 @@ Newest first.
 
 ## 2026-12-08
 - 100 places added; 1,260 of 2,034 named places mapped. IX/99 moved to Ruma.
-- Newer editions' texts (`data/manual/edition_texts/`) are not committed (public repository); the build
-  falls back to the CDC text where they are missing.
+- The three texts from newer editions are in the repository, with their references (permission
+  confirmed by the user).
 - Places named now come from the charter texts: 2034 names (1077 mapped), up from 545. New
   `pipeline/mentions.py` and `docs/place_mentions.md`; `place_mention` has a `source` column; page
   wording updated in both languages. IX/449 reading corrected.

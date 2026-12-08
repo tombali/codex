@@ -184,12 +184,6 @@ def main():
     moves, texts, where = {}, {}, {}
     written_at = {r["document_id"]: r for r in table("issue_place_ids.csv")}
     newer = {r["document_id"]: r for r in table("editions.csv")}
-    # the newer editions' texts are kept local (not in the public repository): without them, the CDC text
-    absent = [k for k in newer if not (ROOT / "data" / "manual" / "edition_texts" / f"{k}.txt").exists()]
-    for k in absent:
-        del newer[k]
-    if absent:
-        print("newer editions' texts not on this machine, CDC text used:", ", ".join(absent))
     for name, found in (("field_moves.csv", moves), ("field_text.csv", texts)):
         for r in table(name):
             found.setdefault(r["id"], []).append(r)
