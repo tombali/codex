@@ -316,7 +316,7 @@ def main():
     loaded = engel.load(con)
     con.commit()
     if loaded:
-        print(f"Engel (local only): {loaded[0]} Slavonian settlements, {loaded[1]} with coordinates")
+        print(f"Engel: {loaded[0]} Slavonian settlements, {loaded[1]} with coordinates")
     print("OCR corrections applied:", applied)
     for label, sql in (
             ("documents", "SELECT count(*) FROM document"),

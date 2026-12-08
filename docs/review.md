@@ -267,3 +267,10 @@ VIII/447, IX/87, IX/102 and IX/333.
 - Far places (for example Alexandria, Methoni) may lie outside the drawn base map; not checked.
 - IX/449 *Polensem* corrected on the scan. VIII/86 is printed as an excerpt; IX/170 *eiusdin* is as printed.
 
+## Identifications after Engel (2026-12-08, project conclusions, unreviewed)
+- Unmapped names matched by spelling against Engel (Slavonian counties) and the populus list: 103
+  candidates, 37 names linked where county and context fit; most marked doubtful. Zadar field names that
+  only happen to match Slavonian villages were rejected.
+- Coordinates are from populus or OpenStreetMap (Engel has none).
+- Lipa (VIII/301) and Dedići (IX/343) found no coordinates and stay unmapped.
+- The `engel2021` citation wording was written here: check it against the form BTK asks for.

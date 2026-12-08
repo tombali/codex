@@ -95,7 +95,8 @@ Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 - **Charter images:** only links are stored. Republishing the images needs the permission of the
   National Archives of Hungary.
 - **Base map:** Natural Earth and AWS Terrain Tiles.
-- **Engel's atlas of medieval Hungary:**.
+- **Engel's atlas of medieval Hungary (Engel2021, BTK):** used to identify places, with a reference on
+  the charter pages. Its original data files are not part of this repository.
 
 ## License
 

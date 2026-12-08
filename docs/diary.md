@@ -621,3 +621,16 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 
 **Open**
 - Whether the same permission covers Engel's data (BTK) and Hungaricana images: asked.
+
+## 2026-12-08 - Using Engel
+
+**Done**
+- Linked more names with Engel's identifications, cited on the charter pages; committed and pushed.
+
+**Decided**
+- Engel may be used and referenced; original CSV files are never committed. Hungaricana: links only
+  (user).
+
+**Open**
+- Whether to bring back the Engel map layer removed earlier.
+- The exact citation BTK wants.

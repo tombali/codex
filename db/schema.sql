@@ -110,7 +110,7 @@ CREATE TABLE classification (
     status      TEXT NOT NULL CHECK (status IN ('open', 'confirmed'))
 );
 
--- LOCAL ONLY: Engel2021, not for publication without BTK permission.
+-- Engel2021: may be used with a reference; the original CSV files are never committed.
 CREATE TABLE engel_settlement (
     engel_id    INTEGER PRIMARY KEY,
     kod         TEXT,
