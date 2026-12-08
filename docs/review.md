@@ -42,6 +42,15 @@ broken summaries) are fixed in `data/manual/field_moves.csv` (move or drop a pas
 - `data/manual/boundary_walks.csv`: nos. 10, 106, 135, 210, 267, 327. English landmark names are machine-made; several
   tree names are readings of mine (`note` column).
 - `pipeline/validate.py` reports any quotation no longer found in the text.
+- What counts: land, houses and estates concerned (`property`); people and merchants described by
+  where they come from (`origin`). Not town governments, church titles or family surnames.
+- Vol. IX (2026-12-08): listed from the summaries; 18 doubtful. Walks for nos. 4, 256 (first parcel),
+  294, 316 (Chychan only) and 457. In no. 294 one leg is drawn west although the text says north.
+  Tree and terrain words marked "our reading" have no cited source.
+- Leads not followed: *otok sv. Mihalja* (left unlocated; perhaps Ugljan); *Veliki otok* (read as Dugi
+  otok, doubtful); the second parcel of no. 256 and the other four estates of no. 316.
+- IX/119: the end of the editor's remark "(Slijedi listina od kralja / Bele od g. 1225.)" stands at the
+  start of the source note.
 
 ## English summaries
 `data/manual/summaries_en_vol08.csv`: machine translations of the editor's Croatian summaries,

@@ -3,6 +3,9 @@
 Newest first.
 
 ## 2026-12-08
+- Vol. IX: 296 places mentioned in 204 charters (45 new places); boundary walks for nos. 4, 256,
+  294, 316 and 457. A source note moved out of the text of no. 294.
+- Engel: newer exports stored in `sources/secondary/engel/` (local only); `engel.py` reads them.
 - Vol. VIII: footnotes still inside about 25 charter texts moved out; Vol. IX: eight more, and IX/248
   marked for Cyrillic. Eleven Latin words with specks read as diacritics fixed.
 - Dates the program cannot read were read by hand (new `data/manual/dates_read.csv`, shown by

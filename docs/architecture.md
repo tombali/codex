@@ -62,7 +62,7 @@ All counts describe **surviving, edited charters**, not past events. Say so on t
 ## 5. Engel2021
 
 ### What you have
-`Desktop\engel.csv`: 24,218 rows, 33 columns, **no coordinates**. The seven Slavonian counties (Zagreb, Križevci, Varaždin, Virovitica, Požega, Vukovar, Srijem) have 4,431 rows, 4,387 with a modern name. The file contains no `ő` or `ű` (`Korös`, `mezovár`), so re-export as UTF-8 if the program allows.
+`sources/secondary/engel/telepulesek.csv` (local only; its README lists the other exports): 24,218 rows, 33 columns, **no coordinates**. The seven Slavonian counties (Zagreb, Križevci, Varaždin, Virovitica, Požega, Vukovar, Srijem) have 4,431 rows, 4,387 with a modern name. The export of 2026-12-08 keeps `ő` and `ű`; the earlier one had lost them.
 
 ### Layers to extract
 | Priority | Layer | Use |

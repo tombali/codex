@@ -4,7 +4,7 @@ LOCAL USE ONLY. Engel data may not be published without permission from BTK
 (see docs/architecture.md). It lives in sources/secondary/ and in the built
 database, never in git.
 
-engel.csv has no coordinates. They are borrowed by modern place name from the
+The settlement table has no coordinates. They are borrowed by modern place name from the
 sibling populus project (OSM / hand-placed): precision 'name' = same modern
 name, 'near' = Engel describes the site relative to that village.
 Used by 02_build_db.py.
@@ -18,11 +18,11 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SOURCE = ROOT / "sources" / "secondary" / "engel.csv"
+SOURCE = ROOT / "sources" / "secondary" / "engel" / "telepulesek.csv"
 POPULUS = ROOT.parent / "populus-early-modern-croatia" / "db" / "tax_lists.sqlite"
-# Slavonian counties as spelled in the export (which has lost ő and ű)
-COUNTIES = ("Zágráb", "Korös", "Varasd", "Veroce", "Pozsega", "Valkó", "Szerém")
-KINDS = {"falu": "village", "puszta": "deserted", "mezovár": "market town", "vár": "castle",
+# Slavonian counties as spelled in the export
+COUNTIES = ("Zágráb", "Kőrös", "Varasd", "Verőce", "Pozsega", "Valkó", "Szerém")
+KINDS = {"falu": "village", "puszta": "deserted", "mezővár": "market town", "vár": "castle",
          "város": "town", "birtok": "estate", "kolostor": "monastery"}
 
 
