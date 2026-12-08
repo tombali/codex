@@ -1,0 +1,59 @@
+---
+name: volume-read
+description: Stage 3 of a volume: summaries, places named, issuer and type of act, from the charter texts.
+---
+
+# Stage 3: readings
+Tools: `pipeline/build.py` (rebuild and check), `show.py` (look), `manual.py` (edit tables), `page.py` (scan).
+
+## One reading of each charter
+```
+python pipeline/reading.py prepare DIR --volume NN      # DIR in a temporary folder
+  one `charter-reader` agent per batch, told only DIR and NN (the user agreed; say the rough cost first)
+python pipeline/reading.py collect DIR                  # summaries, places, issuer and act
+```
+Then check `DIR/to_check.json` (sums for `prices.csv`, cited documents for `charter_links.csv`), the places
+`collect` reports as wrong or not found, and do the charters from newer editions by hand.
+`summaries.py` and `mentions.py` are for redoing one of the two alone.
+
+## Identifying the new names
+`python pipeline/gazetteer.py open|suggest --volume NN`, then `osm`, `add`, `link` (`--engel` cites him).
+
+## Categories
+- The `issuer` rule is only a first guess too: check it against the Latin opening ("Capitulum…",
+  "Karolus… rex", a notary's invocation) and record readings the same way.
+- The `action` rule is only a first guess (it once read "biskupu" as a purchase). For every new volume,
+  read all summaries and record the main act in `classification_overrides.csv` (method `machine`);
+  match word stems from the start of the word. Compare with `prices.csv` afterwards.
+  Once our summaries exist, read issuer and act again beside them and the Latin opening.
+
+## Categories and translations
+- For every new volume: check what `classify.py` makes of the source notes (unknowns), read the
+  confirmations and transcripts, and record form and underlying act.
+- The editor's summaries can be vague or wrong. Where a published translation or regest exists
+  (N. Klaić 1972; Halász–Miljan 2014; others in `sources/secondary/`), compare it and note doubts.
+
+## Summaries
+- Write each summary from the charter's own text, not by translating the editor's regest. **English
+  first, then Croatian** from the checked English.
+- Exception: a charter taken from a newer edition keeps that edition's summary, where it gives one.
+- The editor's regest stays in the database as printed. Summaries are labelled `machine`, unreviewed.
+- `validate.py` lists summaries that are missing or whose charter text has changed since: write those
+  again (`summaries.py prepare DIR`, agents with `docs/summaries.md`, `collect DIR`).
+- Say who does what, to or for whom, about what, with sums. Do not add what the text does not say;
+  where it is damaged, unreadable or only a note, say less and record the doubt.
+- Where the editor's regest disagrees with the text, note it in the doubt column.
+
+## Places and people
+- Where an identification is unsure, also check Engel (table `engel_settlement`; it has no
+  coordinates; cite it when used) and the populus place list
+  (`../populus-early-modern-croatia/data/clean/place_authority.csv`).
+- Places named are read from the charter text, not the editor's regest, for every new volume.
+- Places of writing the printed form does not settle go in `issue_place_ids.csv`, with certainty and
+  the reason. A name match alone is `doubtful`; field names stay unidentified.
+- People (`persons.csv`, `person_mentions.csv`, pilot so far): quote the words of the text; one name is
+  not one person.
+
+## When done
+Write the result and what is still open under "Readings" in `docs/volumes/volNN.md`, so the next stage can
+start in a fresh session. Tell the user to start it with `/clear`.

@@ -1,0 +1,80 @@
+---
+name: volume-dates
+description: Stage 2 of a volume, and ANY time a charter's date is judged or changed: year styles, Hungaricana, links, prices, newer editions.
+---
+
+# Stage 2: dates and apparatus
+Tools: `pipeline/build.py` (rebuild and check), `show.py` (look), `manual.py` (edit tables), `page.py` (scan).
+`python pipeline/check_dates.py` writes `data/review/dates_volNN.csv`.
+
+## Dates
+- **Never trust the edition's date.** Smičiklas's editions can date a charter wrongly. Check every
+  date against the charter's own dating clause (`pipeline/check_dates.py`) or an outside source
+  (Hungaricana, literature). A corrected date goes in `document_overrides.csv` with the reason; the
+  edition's date line stays as printed. A doubtful one is flagged, not silently changed.
+- **The year did not start on 1 January everywhere.** Before calling a date wrong or changing a year,
+  ask which style the writer used. Store the modern year (from 1 January), keep the date as written,
+  and note the style in `date_checks.csv`. Main source: J. Stipišić, *Pomoćne povijesne znanosti u
+  teoriji i praksi* (1991), 185–198, in `sources/secondary/STIPIŠIĆ (1991), VII, 275/` (`stipisic1991`
+  in `literature.csv`). According to it:
+  - Zadar: from 25 March (incarnation, Florentine reckoning, *usus Iadertinus*). 1 January–24 March
+    carry the previous year's number. The Pisan reckoning (one year ahead) was probably not used here.
+    Venetian and Christmas styles also occur in Zadar.
+  - Other Dalmatian towns, and Nin: from 25 December. 25–31 December carry the next year's number.
+  - Dubrovnik (some notaries, from the 13th century) and the chapters of northern Croatia: 1 January.
+  - Venice, and documents of Venetian governors, counts and captains: from 1 March (*more veneto*).
+  - Byzantine style (southern Italy, Orthodox lands): from 1 September.
+  - Indiction changes: Zadar 24 September; other Dalmatian towns 25 December (or 1 January);
+    Greek 1 September. Cycle number = (year + 3) mod 15, with 0 read as 15.
+  - Popes and the Hungarian-Croatian kings count regnal years from the coronation.
+  - Days: Roman calendar, or *mos Bononiensis* in Dalmatian notarial acts to the early 14th century
+    (*intrante* counts forwards, *exeunte* back from the month's end). Dating by feasts and *feria* is
+    northern Croatian; St George is 24 April in Zagreb and Hungary; *quindene* is the 15th day.
+
+  The book does not say what the royal chancery, bans or magnates did at Christmas: flag those.
+  Also useful: https://en.wikipedia.org/wiki/More_veneto , .../Florentine_calendar , .../Pisan_calendar.
+- **Papal letters give no ordinal number.** Check that a pope of that name could have been at the
+  place of issue in that regnal year (VIII/426: John XXIII, 1413, not John XXII, 1319).
+- For Vols. IV and V: Matijević (1937, `matijevic1937`, in `sources/secondary/`) redates IV/198 to
+  25 March 1276 (Innocent V), IV/259 to 4 July 1356 (Innocent VI), and holds V/640 (25 June 1259)
+  to be a misdated copy of V/675 (1260). Our copy stops at p. 20; pp. 21–26 are missing.
+- Hungaricana images may not be republished without the National Archives' permission:
+  store and show links only.
+
+**Dates**
+- Look for the same document printed twice under different years (nos. 155/208, 163/209, 374/412):
+  one of the dates is wrong.
+- Papal letters: check the regnal year against the pope (nos. 411, 418).
+- Compare each stored year, month and day with its date line. Date ranges are stored by the starting
+  date. Overrides go in `document_overrides.csv`.
+
+- The splitter can drop or misread the day when the date line lacks a full stop: compare every stored
+  year, month and day with the date line by program, not by eye.
+- A cited date is a second witness: check every link's date against its target.
+
+## Hungaricana, links, prices, newer editions
+- **Always look for the charter on Hungaricana** (https://archives.hungaricana.hu/en/charters/),
+  the Hungarian archives' database of medieval charters. Where images of the original or a copy
+  exist, save the links (`data/manual/charter_images.csv`) and check the text against the charter
+  when it is in doubt. Do this for every volume.
+  The site refuses automated bulk lookups (403 on 2026-12-07): do not disguise or reroute requests;
+  look charters up a few at a time in the browser. Catalogue dates there can be wrong too.
+
+- **Links between charters and sale prices are always covered, for every volume,** including those
+  already processed. Record confirmations, transcripts, quotations, replies to orders, cross-references
+  and double printings in `data/manual/charter_links.csv`; sale prices (and pledge sums) in
+  `data/manual/prices.csv`. When a volume is added, go back over the earlier ones: citations that
+  pointed outside the books may now have a target. A cited date that differs from the charter's own
+  is a date to check. Doubts are marked, as everywhere.
+- **A newer edition replaces the Codex diplomaticus text.** Where a later edition prints the same
+  charter (Halász–Miljan 2014, Popić–Bećir 2023, others), take its text, date and readings, and list
+  every edition used. Record it in `data/manual/editions.csv` with the text in
+  `data/manual/edition_texts/<id>.txt`; compare the copied text with an OCR reading of its pages.
+  For every volume and every new book in `sources/`, search for charters printed again. The CDC text
+  stays in the database (`original_cdc`). Check that quotations still match (`validate.py`).
+  The user has permission to reproduce them on condition that each is referenced (2026-12-08): keep
+  `edition_texts/README.md` and the page's "Editions used" complete for every text added.
+
+## When done
+Write the result and what is still open under "Dates and apparatus" in `docs/volumes/volNN.md`, so the next stage can
+start in a fresh session. Tell the user to start it with `/clear`.

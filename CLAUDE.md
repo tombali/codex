@@ -10,49 +10,15 @@ Croatian translations. Design: `docs/architecture.md`.
 - `CHANGELOG.md`: add a short dated line for each change to code, data or schema (newest on top).
 - Update both before ending the work, not only when asked.
 
-## Rules
-- **Always check text quality with OCR.** Every volume (or other source text) gets
-  `pipeline/ocr_check.py` before its text is used, translated or published. Report the result.
-- Words read on the page image are recorded with `pipeline/scan_check.py` (rule `checked_on_scan`).
-  After text changes run `validate.py`: quotations and summaries must still match.
+## Standing rules
+- **Always check text quality with OCR** before a text is used, translated or published (`ocr_check.py`).
 - **Anything unsure or unconfirmed is flagged and tracked** (`text_flag`, `docs/review.md`).
   New extraction, identification or translation steps must record their doubts the same way.
-- **Always look for the charter on Hungaricana** (https://archives.hungaricana.hu/en/charters/),
-  the Hungarian archives' database of medieval charters. Where images of the original or a copy
-  exist, save the links (`data/manual/charter_images.csv`) and check the text against the charter
-  when it is in doubt. Do this for every volume.
-  The site refuses automated bulk lookups (403 on 2026-12-07): do not disguise or reroute requests;
-  look charters up a few at a time in the browser. Catalogue dates there can be wrong too.
-- **Never trust the edition's date.** Smičiklas's editions can date a charter wrongly. Check every
-  date against the charter's own dating clause (`pipeline/check_dates.py`) or an outside source
-  (Hungaricana, literature). A corrected date goes in `document_overrides.csv` with the reason; the
-  edition's date line stays as printed. A doubtful one is flagged, not silently changed.
-- **The year did not start on 1 January everywhere.** Before calling a date wrong or changing a year,
-  ask which style the writer used. Store the modern year (from 1 January), keep the date as written,
-  and note the style in `date_checks.csv`. Main source: J. Stipišić, *Pomoćne povijesne znanosti u
-  teoriji i praksi* (1991), 185–198, in `sources/secondary/STIPIŠIĆ (1991), VII, 275/` (`stipisic1991`
-  in `literature.csv`). According to it:
-  - Zadar: from 25 March (incarnation, Florentine reckoning, *usus Iadertinus*). 1 January–24 March
-    carry the previous year's number. The Pisan reckoning (one year ahead) was probably not used here.
-    Venetian and Christmas styles also occur in Zadar.
-  - Other Dalmatian towns, and Nin: from 25 December. 25–31 December carry the next year's number.
-  - Dubrovnik (some notaries, from the 13th century) and the chapters of northern Croatia: 1 January.
-  - Venice, and documents of Venetian governors, counts and captains: from 1 March (*more veneto*).
-  - Byzantine style (southern Italy, Orthodox lands): from 1 September.
-  - Indiction changes: Zadar 24 September; other Dalmatian towns 25 December (or 1 January);
-    Greek 1 September. Cycle number = (year + 3) mod 15, with 0 read as 15.
-  - Popes and the Hungarian-Croatian kings count regnal years from the coronation.
-  - Days: Roman calendar, or *mos Bononiensis* in Dalmatian notarial acts to the early 14th century
-    (*intrante* counts forwards, *exeunte* back from the month's end). Dating by feasts and *feria* is
-    northern Croatian; St George is 24 April in Zagreb and Hungary; *quindene* is the 15th day.
-
-  The book does not say what the royal chancery, bans or magnates did at Christmas: flag those.
-  Also useful: https://en.wikipedia.org/wiki/More_veneto , .../Florentine_calendar , .../Pisan_calendar.
-- **Papal letters give no ordinal number.** Check that a pope of that name could have been at the
-  place of issue in that regnal year (VIII/426: John XXIII, 1413, not John XXII, 1319).
-- For Vols. IV and V: Matijević (1937, `matijevic1937`, in `sources/secondary/`) redates IV/198 to
-  25 March 1276 (Innocent V), IV/259 to 4 July 1356 (Innocent VI), and holds V/640 (25 June 1259)
-  to be a misdated copy of V/675 (1260). Our copy stops at p. 20; pp. 21–26 are missing.
+- **Never trust the edition's date, and the year did not start on 1 January everywhere.** Before judging
+  or changing any date, load the `volume-dates` skill. Doubtful dates are flagged, not silently changed.
+- **Cite secondary literature.** Whatever is taken from a book or article is recorded in
+  `data/manual/literature.csv` and `charter_literature.csv` and shown on the page that uses it.
+  Say plainly when a conclusion is the project's own and not the author's.
 - Hungaricana images may not be republished without the National Archives' permission:
   store and show links only.
 - `sources/` is local only (`primary/` editions, `secondary/` literature and dictionaries). Never commit it.
@@ -65,177 +31,27 @@ Croatian translations. Design: `docs/architecture.md`.
 - `db/codex.sqlite` is a build product and is not committed.
 - Document IDs (`cdc-VV-NNNN`) follow the printed number and never change.
 - Machine translations are always labelled `machine` and unreviewed.
-- **Links between charters and sale prices are always covered, for every volume,** including those
-  already processed. Record confirmations, transcripts, quotations, replies to orders, cross-references
-  and double printings in `data/manual/charter_links.csv`; sale prices (and pledge sums) in
-  `data/manual/prices.csv`. When a volume is added, go back over the earlier ones: citations that
-  pointed outside the books may now have a target. A cited date that differs from the charter's own
-  is a date to check. Doubts are marked, as everywhere.
-- **A newer edition replaces the Codex diplomaticus text.** Where a later edition prints the same
-  charter (Halász–Miljan 2014, Popić–Bećir 2023, others), take its text, date and readings, and list
-  every edition used. Record it in `data/manual/editions.csv` with the text in
-  `data/manual/edition_texts/<id>.txt`; compare the copied text with an OCR reading of its pages.
-  For every volume and every new book in `sources/`, search for charters printed again. The CDC text
-  stays in the database (`original_cdc`). Check that quotations still match (`validate.py`).
-  The user has permission to reproduce them on condition that each is referenced (2026-12-08): keep
-  `edition_texts/README.md` and the page's "Editions used" complete for every text added.
-- **Cite secondary literature.** Whatever is taken from a book or article is recorded in
-  `data/manual/literature.csv` and `charter_literature.csv` and shown on the page that uses it.
-  Say plainly when a conclusion is the project's own and not the author's.
 - Boundary walks are shown as schemas only, not on modern maps. Border data (including located
   points in `data/manual/walk_points.csv`) is kept for later processing.
 - The website is bilingual. Every new interface string goes in `web/js/i18n.js` in English and
   Croatian; new place names need `name_hr`. Charter contents are not translated.
 - Commit or push only when asked.
-
-## Processing a new volume: problems met in Vol. VIII
-Check each of these before the text is used. Corrections go in `data/manual/`, never in the jsonl.
-
-**Splitting into documents**
-- A number missing from the sequence is usually merged into the previous document (no. 152: the date
-  line began with a bracket).
-- Source notes not set in italics by the OCR layer stay at the end of the charter text.
-- Footnotes and printer's sheet marks ("COD. DIPL. VIII. 26") get caught inside texts at page breaks,
-  often splitting a word. Search the texts for them; no flag catches this.
-- Small print is taken for footnotes, so whole notices or letters can vanish (nos. 80, 469, 470).
-- Date lines running to two lines leave the end of the date and the summary inside the text.
-- Move passages with `field_moves.csv`; transcribe lost ones in `field_text.csv`.
-
-**Dates**
-- Look for the same document printed twice under different years (nos. 155/208, 163/209, 374/412):
-  one of the dates is wrong.
-- Papal letters: check the regnal year against the pope (nos. 411, 418).
-- Compare each stored year, month and day with its date line. Date ranges are stored by the starting
-  date. Overrides go in `document_overrides.csv`.
-
-**OCR**
-- Typical misreadings: decern/decem, Nicoiao/Nicolao, hie/hic, tarn/tam, long lists of Latin c/e and
-  rn/m confusions, Cyrillic letters that look Latin, crosses read as "f", and italic digits (3/8,
-  5/6, 9/0) in dates, archive and page numbers.
-- Both OCR readings can agree and still be wrong: read doubtful words on the page image
-  (`scan_check.py`, `--all-high` includes common words).
-- The volume's Summarium is itself misread (164 as 464): take its entries only in sequence.
-- Cyrillic and Glagolitic text is unreliable. Leave it flagged for later; do not publish it as checked.
-
-**Lost text**
-- A page foot with a short footnote can take the whole passage above it for footnotes (VIII/285,
-  IX/164). `validate.py` lists footnotes with a run of Latin: look at each page.
-
-**After any change to the text**
-- Word positions matter: corrections are tied to the raw word index. If the splitter changes, carry
-  the rows of `ocr_corrections` to their new places before rerunning `ocr_correct.py`.
-- Run `validate.py`; update quotations and summaries it reports.
-
-## Problems added by Vol. IX
-- The Summarium heading can be misread so badly that the splitter does not find it.
-- Several numbers can be lost in a row; check that the highest number and the count agree.
-- A scanned page can be cut off at the margin (page 350): look for pages narrower than the rest.
-- Footnotes of one charter can continue inside the text of the next (nos. 106/107).
-- Search texts for words of the editor's apparatus ("Original u", "Na hrptu", "Farlat", "Mjesto:").
-- A DL number can be misread or misprinted: the archive record's date must fit.
-- The OCR layer can render Cyrillic or Glagolitic as Latin letters, so it is not detected. Look for
-  it on the word sheets and list those charters in `data/manual/non_latin.csv`.
-- `scan_check.py` skips common words and bare numbers (years, DL and page numbers) unless run with
-  `--all-high`. After corrections, `field_moves.csv` start phrases may no longer match.
-- On Hungaricana the reference-code search takes several bare numbers at once: `JELZ=(2061 OR 309)`.
-
-## Checks every new volume gets (learned rechecking VIII and IX)
-In this order, after splitting and before anything is built on the text:
-1. **Notes inside charter texts.** Searching for a few phrases is not enough. Also search the Latin
-   texts for Croatian words and letters (mjesto, ima, nema, riječ, listina, rukopis, č ć š ž đ),
-   for other editions (Theiner, Farlati, Mon. Vat.) and ditto marks („ „). Footnotes often split a
-   word: rejoin it (`at=join`). Keep the editor's own remarks printed in brackets, "(Vidi listinu…)".
-2. **Search again after fixing,** and do not report the notes as moved out until that search is clean.
-3. **Cyrillic and Glagolitic** can be read as Latin letters, also in footnotes and notes on the back.
-   Look for them on the word sheets and in `footnotes` and `source_note`; list them in `non_latin.csv`.
-4. **Stray diacritics:** a Latin word with č ć š ž đ is usually a speck on the scan.
-5. **Read all strong word flags** with `scan_check.py --all-high`: the default skips common words and
-   bare numbers, where years and archive numbers hide.
-6. **Text that ends mid-sentence** or leaves "(Slijedi…" unclosed has its end in the source note; a
-   source note starting in lower case is such a tail. Footnotes can be filed under the next number.
-   Ç is read as Q: check capital Q before a, i or u on the page.
-7. **Dates the program does not read** (`not_read`) are read by hand. The clause may stand at the
-   start (notarial acts) or before the witness list (royal privileges), not at the end of the text.
+- A newer edition replaces the CDC text, with every edition referenced (details in `volume-dates`).
 - Quote counts from the data, and say what was not looked at.
+- The user does not review samples by hand: do not ask for it.
 
-## Learned from links and prices
-- The splitter can drop or misread the day when the date line lacks a full stop: compare every stored
-  year, month and day with the date line by program, not by eye.
-- A cited date is a second witness: check every link's date against its target.
-- The `issuer` rule is only a first guess too: check it against the Latin opening ("Capitulum…",
-  "Karolus… rex", a notary's invocation) and record readings the same way.
-- The `action` rule is only a first guess (it once read "biskupu" as a purchase). For every new volume,
-  read all summaries and record the main act in `classification_overrides.csv` (method `machine`);
-  match word stems from the start of the word. Compare with `prices.csv` afterwards.
-  Once our summaries exist, read issuer and act again beside them and the Latin opening.
-- Croatian counted nouns take three forms (1 marka, 2–4 marke, 5 maraka; 21 marka): use `count()`
-  with `NOUNS` in `web/js/i18n.js`, never a fixed word after a number.
-- `build_web.py` reads one interface string per line.
+## Tools (use these; do not write one-off scripts for the same jobs)
+- `python pipeline/build.py [--no-web]`: rebuild, all checks, short report.
+- `python pipeline/show.py 08-301` | `--find REGEX` | `--sheet --volume 8` | `--sql "..."`: look.
+- `python pipeline/manual.py get|set|rm TABLE ...` | `override 08-73 action "..."`: edit `data/manual/`.
+- `python pipeline/page.py show|fix 09-449 WORD [NEW]`: a word on the scan; record the reading.
+- `python pipeline/text_checks.py [--volume 10]`: notes inside texts, cut-off endings, misreadings.
+- `python pipeline/gazetteer.py open|suggest|osm|add|link`: identify place names.
 
-## Categories and translations
-- For every new volume: check what `classify.py` makes of the source notes (unknowns), read the
-  confirmations and transcripts, and record form and underlying act.
-- The editor's summaries can be vague or wrong. Where a published translation or regest exists
-  (N. Klaić 1972; Halász–Miljan 2014; others in `sources/secondary/`), compare it and note doubts.
+## Processing a volume
+Skill `new-volume NN` runs the stages; each has its own skill (`volume-text`, `-dates`, `-read`,
+`-verify`, `-publish`) and its state is in `docs/volumes/volNN.md`. One stage per session.
+Changing the splitter: corrections are tied to the raw word index; see `volume-text` first.
 
-## Summaries (every charter, every volume)
-- Write each summary from the charter's own text, not by translating the editor's regest. **English
-  first, then Croatian** from the checked English.
-- Exception: a charter taken from a newer edition keeps that edition's summary, where it gives one.
-- The editor's regest stays in the database as printed. Summaries are labelled `machine`, unreviewed.
-- Written by agents, one per batch (the user agreed): `pipeline/summaries.py prepare DIR`, then
-  `docs/summaries.md`, then `collect DIR`. `validate.py` lists summaries that are missing or whose charter
-  text has changed since: write those again.
-- Say who does what, to or for whom, about what, with sums. Do not add what the text does not say;
-  where it is damaged, unreadable or only a note, say less and record the doubt.
-- Where the editor's regest disagrees with the text, note it in the doubt column.
-
-## Places, accuracy and people
-- Where an identification is unsure, also check Engel (table `engel_settlement`; it has no
-  coordinates; cite it when used) and the populus place list
-  (`../populus-early-modern-croatia/data/clean/place_authority.csv`).
-- Places named are read from the charter text, not the editor's regest, for every new volume:
-  `pipeline/mentions.py prepare DIR --volume NN`, one agent per batch with `docs/place_mentions.md` (the
-  user agreed), then `collect DIR`. Check the names it reports as wrong or not found; then identify the
-  new names (`places.csv`).
-- Places of writing the printed form does not settle go in `issue_place_ids.csv`, with certainty and
-  the reason. A name match alone is `doubtful`; field names stay unidentified.
-- The user does not review samples by hand: do not ask for it. The check is the blind second reading
-  below. (`pipeline/sample.py` can still write a sheet for a person; never fill in its verdicts and
-  never overwrite a judged file.)
-- People (`persons.csv`, `person_mentions.csv`, pilot so far): quote the words of the text; one name is
-  not one person.
-
-## Blind second reading (every new volume, and after changes to how fields are read)
-1. After the volume's own checks: `python pipeline/second_reading.py prepare DIR --volume NN` (DIR in a
-   temporary folder, never in the repository).
-2. Start one fresh agent with the instructions in `docs/second_reading.md`. It gets the Latin and the
-   source notes only, never our values, the edition's summary or its date line. This standing rule is
-   the permission to start it; no fork.
-3. `python pipeline/second_reading.py compare DIR`, then read `side_by_side.txt`: summaries, places of
-   writing, places named, links and the reader's doubts have to be compared by eye.
-4. Settle every difference against the Latin or the page image, not by which reader said it. Editor's
-   footnotes and source notes the second reader lacked count. Record corrections in `data/manual/`
-   (method `machine`), real doubts as flags; leave judgement calls as they are and list them.
-5. Ask of each fault whether it reaches beyond the sample (a rule or parser): fix it there and check
-   every charter it touches.
-6. Correct a summary in both languages against the Latin and note any doubt in both.
-7. Record the counts in `docs/review.md`. Report them as agreement between two machine readings, never
-   as accuracy; bring the user only what cannot be settled.
-
-## Build
-```
-python pipeline/01_split.py 8 sources/primary/cdc_vol08_1301-1320.pdf
-python pipeline/ocr_correct.py 8 sources/primary/cdc_vol08_1301-1320.pdf
-python pipeline/flag_uncertain.py 8 sources/primary/cdc_vol08_1301-1320.pdf
-python pipeline/02_build_db.py
-python pipeline/validate.py
-python pipeline/check_dates.py
-python pipeline/ocr_check.py 8 sources/primary/cdc_vol08_1301-1320.pdf
-python web/build_web.py
-python -m http.server 8765 --bind 127.0.0.1 --directory web/site
-```
-For Vol. IX use `9 sources/primary/cdc_vol09_1321-1331.pdf` in the same steps. Run
-`check_dates.py` and then `02_build_db.py` again, so that new date differences are flagged.
-`web/fetch_geo.py` and `web/fetch_terrain.py` rebuild the base map (only when its extent changes).
-Needs Python 3, PyMuPDF, and Tesseract with hrv, eng and lat models in `tools/tessdata`.
+## Needs
+Python 3, PyMuPDF, and Tesseract with hrv, eng and lat models in `tools/tessdata`.
