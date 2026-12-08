@@ -3,6 +3,15 @@
 Newest first.
 
 ## 2026-12-08
+- Issuer category redone from the summaries and the Latin openings (`machine`, unreviewed): new
+  values "Private persons" and "County or court official"; unclassified down from 387 to 15.
+- Action category fixed. The sale rule matched "biskupu" (kupu); the rules now match word starts.
+  Every summary was read and given one of 15 categories (`classification_overrides.csv`, method
+  `machine`), replacing 216 "sales" with 130 and 431 unclassified with none.
+- Links between charters: 171 in `data/manual/charter_links.csv` (new table `charter_link`), shown on
+  charter pages. Sale, auction and pledge sums: 141 in `data/manual/prices.csv` (new table `price`),
+  shown on charter pages and in two new charts. `validate.py` checks both.
+- Fourteen days the splitter had dropped or misread are corrected (IX/143 is 26 January, not 5).
 - Vol. IX: 296 places mentioned in 204 charters (45 new places); boundary walks for nos. 4, 256,
   294, 316 and 457. A source note moved out of the text of no. 294.
 - Engel: newer exports stored in `sources/secondary/engel/` (local only); `engel.py` reads them.

@@ -168,7 +168,7 @@ def main():
 
     fixes, applied = corrections(), 0
     dates = {r["id"]: r for r in table("document_overrides.csv")}
-    human = {(r["id"], r["kind"]): r["value"] for r in table("classification_overrides.csv")}
+    readings = {(r["id"], r["kind"]): r for r in table("classification_overrides.csv")}
     decided = decisions()
     moves, texts, where = {}, {}, {}
     for name, found in (("field_moves.csv", moves), ("field_text.csv", texts)):
@@ -205,10 +205,12 @@ def main():
                  dl.group(1).replace(".", "") if dl else None,
                  d["source_note"], d["footnotes"], " ".join(d["flags"])))
             for kind, value in classify(d["regest_hr"], d["source_note"]):
-                chosen = human.get((d["id"], kind))
+                # a reading replaces the rule; only a person's counts as confirmed
+                reading = readings.get((d["id"], kind))
+                method = (reading.get("method") or "human") if reading else "rule"
                 con.execute("INSERT INTO classification VALUES (?,?,?,?,?)",
-                            (d["id"], kind, chosen or value,
-                             "human" if chosen else "rule", "confirmed" if chosen else "open"))
+                            (d["id"], kind, reading["value"] if reading else value,
+                             method, "confirmed" if method == "human" else "open"))
             for kind, key in (("original", "text"), ("regest_hr", "regest_hr")):
                 if d[key]:
                     # the printed Croatian summary is the editor's, read by OCR
@@ -226,6 +228,14 @@ def main():
     for r in table("charter_literature.csv"):
         con.execute("INSERT INTO charter_literature VALUES (?,?,?,?,?)",
                     (r["document_id"], r["key"], r["pages"] or None, r["used_en"], r["used_hr"]))
+    for r in table("charter_links.csv"):
+        con.execute("INSERT INTO charter_link VALUES (?,?,?,?,?,?,?,?,?)",
+                    (r["document_id"], r["kind"], r["target_id"] or None, r["cited"] or None, r["by_en"] or None,
+                     r["by_hr"] or None, r["certainty"], r["note_en"] or None, r["note_hr"] or None))
+    for r in table("prices.csv"):
+        con.execute("INSERT INTO price VALUES (?,?,?,?,?,?,?,?,?,?)",
+                    (r["document_id"], r["kind"], r["object"], float(r["amount"]), r["unit"], r["gonjaj"] or None,
+                     r["certainty"], r["quote"], r["note_en"] or None, r["note_hr"] or None))
     for r in table("walk_points.csv"):
         con.execute("INSERT INTO walk_point VALUES (?,?,?,?,?,?,?,?,?)",
                     (r["document_id"], r["steps"] or None, r["name_en"], r["name_hr"], float(r["lat"]),

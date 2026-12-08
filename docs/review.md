@@ -122,3 +122,22 @@ the image. Not yet searched: charters without a DL number.
 
 ## For later: Cyrillic charters
 Nos. 18, 22, 66, 78, 79, 90, 284, 439, 469. Need Cyrillic OCR or a person who reads them.
+
+## Issuer and action categories (2026-12-08)
+Issuer and one main act per charter, in `data/manual/classification_overrides.csv`, all `machine` and unreviewed.
+To correct one, change the value and clear `method`: it then counts as confirmed.
+Borderline groups worth a look: orders against grants in papal letters, "letter, report or note",
+land given for planting vines (counted as lease).
+
+## Links and prices (2026-12-08)
+`data/manual/charter_links.csv` (`certainty`) and `data/manual/prices.csv` (`certainty`, `quote`).
+All are unreviewed; rows marked `doubtful` say why in the note.
+
+Cited dates that differ from the charter's own, still to be settled: IX/66 (19 or 29 July 1270),
+IX/126 (1 November or 31 October 1313), VIII/376 (26 May or 26 August 1268), VIII/385 (1310 or 1311),
+VIII/396 (23 or 10 June), IX/137 (13 December; IX/131 is the 12th). IX/384 prints 1825 in a remark.
+IX/119: an editor's remark is split between the text and the source note.
+
+Left out of the prices: VIII/67 (sum illegible), VIII/298 and IX/397 (money alongside an exchange),
+VIII/466 and IX/437 (tax farm, rent), IX/177 (Cyrillic). Repeats of the Zrin pledge (IX/343, 353)
+are counted once. Marks of different kinds are charted together.

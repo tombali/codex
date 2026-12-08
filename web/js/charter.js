@@ -35,10 +35,11 @@
       + `<details><summary>${t("show_original")}</summary><p lang="hr">${original}</p></details>`;
   const p = d.place && INDEX.places[d.place];
   const rule = key => `${t(key)} ${t("by_rule")}`;
+  const how = (key, by) => by === "rule" ? rule(key) : by === "machine" ? `${t(key)} ${t("by_machine")}` : t(key);
   const facts = [
     [t("cite"), t("citation", {v: volumeNo(d), n: d.n, p: d.page})],
     [t("place_of_issue"), p ? pname(p) : `${d.printed || t("none_given")}. ${t("not_mapped")}`],
-    [rule("f_issuer"), tv(d.issuer)], [rule("f_action"), tv(d.action)],
+    [how("f_issuer", d.issuerBy), tv(d.issuer)], [how("f_action", d.actionBy), tv(d.action)],
     [rule("f_tradition"), tv(d.tradition)], [rule("f_archive"), tv(d.archive)],
     [t("also_in"), d.editions.join(", ") || t("none_recognised")],
   ];
@@ -56,7 +57,19 @@
     `<li><a href="${esc(url)}" target="_blank" rel="noopener">DL ${esc(dl)}, ${esc(date)}</a>${FORMS[form] ? ", " + t(FORMS[form]) : ""}`
     + ` <span class="note">${t("img_" + (match === "checked" ? "charter" : match))}</span></li>`).join("")
     + `</ul><p class="note">${t("images_note")}</p>` : "";
-  const tabs = [["charter", t("tab_charter"), `<h2>${t("summary_title")}</h2>${summaryHtml}`
+  const priced = d.prices.length ? `<h2>${t("price_title")}</h2><ul class="lit-list">` + d.prices.map(([kind, object, amount, unit, area, certainty, en, hr]) =>
+    `<li>${t("pk_" + kind)}, ${t("o_" + object)}: <b>${count(amount, unit)}</b>${area ? ", " + count(area, "gonjaj") : ""}`
+    + `${certainty === "doubtful" ? ` (${t("doubtful")})` : ""}${en ? ` <span class="note">${esc(HR ? hr : en)}.</span>` : ""}</li>`).join("")
+    + `</ul><p class="note">${t("price_note")}</p>` : "";
+  const day = s => { const [y, m, dd] = (s || "").split("-").map(Number); return y ? dateLabel({y, m, d: dd}) : ""; };
+  const related = d.links.length ? `<h2>${t("related")}</h2><ul class="lit-list">` + d.links.map(([kind, dir, other, cited, byEn, byHr, certainty, en, hr]) => {
+    const o = other && DOCS.find(x => x.id === other);
+    const what = o ? `<a href="${charterLink(o)}">${t("number_short")} ${numberOf(o)}</a>, ${esc(dateLabel(o))}`
+      : `${esc([(HR ? byHr : byEn) || "", day(cited)].filter(Boolean).join(", "))} <span class="note">(${t("outside")})</span>`;
+    return `<li>${t(dir + "_" + kind)}: ${what}${certainty === "doubtful" ? ` (${t("doubtful")})` : ""}`
+      + `${en ? ` <span class="note">${esc(HR ? hr : en)}.</span>` : ""}</li>`;
+  }).join("") + `</ul><p class="note">${t("links_note")}</p>` : "";
+  const tabs = [["charter", t("tab_charter"), `<h2>${t("summary_title")}</h2>${summaryHtml}${priced}${related}`
     + `<h2>${t("text_title")}</h2>${toggles}<p class="latin">${v.text ? words(v.text, "text") : t("no_text")}</p>`
     + `<p class="note">${t("ocr_note")}</p>`]];
   if (v.walk) tabs.push(["walk", t("walk_title"), `<p class="note">${t("walk_note")}</p>`

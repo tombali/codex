@@ -407,3 +407,55 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - All positions and walk readings are unreviewed.
 - The estate table (owners in 1382, 1439, 1498) is stored but not loaded. No Engel file has coordinates.
 - Not yet merged into main.
+
+## 2026-12-08 - Links between charters and sale prices (branch charter-links)
+
+**Done**
+- 171 links (93 between printed charters, 9 doubtful); six texts printed twice.
+- 141 sums from the Latin texts, each with the words that state it; two read on the page image.
+- Charter pages show related charters and price; two price charts (small pounds, marks).
+- The links exposed wrong stored days: 14 corrected.
+
+**Decided**
+- Currencies are never converted. Rents, exchanges and illegible sums are not counted as prices.
+- Both jobs are now rules for every volume (CLAUDE.md).
+
+**Open**
+- All links and sums are unreviewed. Links come from the editor's remarks, summaries and footnotes;
+  charter texts were not read through for further citations.
+- The rule-based "action" category is rough: many charters classed as sale or pledge are neither.
+
+## 2026-12-08 - Action category (branch charter-links)
+
+**Done**
+- Found why papal letters showed as sales: the rule matched "kupu" inside "biskupu". Rules anchored.
+- Read the summaries of all 949 charters and recorded one main act for each.
+- Added categories: exchange or division, boundaries or possession, appointment or election,
+  privilege or permission, agreement or oath, letter or report, debt or payment, council decision.
+  "Dowry or will" became "Family, dowry or will".
+- Compared with the prices: all priced charters are sales or pledges except VIII/231, IX/216, 237
+  (confirmation, promises to pay) and IX/375 (pledge that became a sale).
+
+**Decided**
+- A confirmation or transcript of an older act counts as confirmation, whatever the older act was.
+- A machine reading is stored as `machine` and unreviewed, never as a person's decision.
+
+**Open**
+- Readings rest on the editor's summary only (long ones cut at about 160-230 characters); the Latin
+  texts were not read for this. Borderline cases are not flagged one by one.
+- The issuer category is still by rule and was not checked.
+
+## 2026-12-08 - Issuer category (branch charter-links)
+
+**Done**
+- Drafted each issuer from the editor's summary and the Latin opening, then read the cases where
+  they split, were missing or looked wrong. 333 charters have both witnesses agreeing.
+
+**Decided**
+- An act made before a chapter, convent or official counts as issued by them.
+- The doge of Venice, town courts and court heralds count as town or commune; papal collectors as
+  papal; arbitrators and notarial acts of individuals as private persons.
+
+**Open**
+- 178 "private persons" are mostly charters where neither witness names an authority; their
+  summaries were looked at, not each Latin text. All unreviewed.

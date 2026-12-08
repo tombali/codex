@@ -1,8 +1,9 @@
 """Rule-based classification from the editor's Croatian summary and source note.
 
-Every value is a guess by rule (method 'rule', status 'open') until a person
-records otherwise in data/manual/classification_overrides.csv. Used by
-02_build_db.py. 'unclassified' / 'unknown' are real answers, not failures.
+Every value is a guess by rule (method 'rule', status 'open') unless
+data/manual/classification_overrides.csv records a reading: method 'machine'
+(summary read by Claude, unreviewed) or blank/'human' (confirmed). The action
+rules are only a first guess for a new volume. Used by 02_build_db.py. 'unclassified' / 'unknown' are real answers, not failures.
 """
 import re
 
@@ -16,14 +17,15 @@ ISSUERS = [
     ("Monastery or friars", r"(?:pred )?(?:\w+ )?(?:samostan|opat|opatic|redovnic|prior)"),
     ("Town or commune", r"(?:vijeće|općina|gradjani|građani|dubrovčani|trogirani|zadrani|splećani|knez i općina)"),
 ]
+# Stems must start a word: "kupi" also sits inside "biskupima" and "nadbiskupu".
 ACTIONS = [
-    ("Sale or purchase", r"prodaj|prodav|prodaja|kupu|kupi"),
-    ("Confirmation or transcript", r"potvr[dđ]|prepis"),
-    ("Donation or grant", r"daruj|darov|poklanja|poklon|obdaruj|podjeljuj"),
-    ("Lease or pledge", r"zakup|zalog|zalaž|najam|najm"),
-    ("Dowry or will", r"miraz|oporuk"),
-    ("Dispute or settlement", r"parnic|presud|nagod|izmir|tužb|tuži|pravd|prosvjed"),
-    ("Order or mandate", r"nalaž|nalog|zapovijed|nare[dđ]|naredju"),
+    ("Sale or purchase", r"\b(?:ras)?(?:prodaj|prodav|prodad|proda[lnjv]|kupu|kupi|kupo|otkup|dražb)"),
+    ("Confirmation or transcript", r"\b(?:potvr[dđ]|prepis|prijepis)"),
+    ("Donation or grant", r"\b(?:daruj|darov|poklanja|poklon|obdaruj|nadaruj)"),
+    ("Lease or pledge", r"\b(?:zakup|zalog|zalaž|založ|najam|najm|unajm|iznajm)"),
+    ("Family, dowry or will", r"\b(?:miraz|oporu[kčc])"),
+    ("Dispute or settlement", r"\b(?:parni[cč]|presu[dđ]|nagod|nagadj|izmir|tužb|tuži|prosvje[dđ]|spor\b|spora|sporu)"),
+    ("Order or mandate", r"\b(?:nalaž|nalog|zapovijed|nare[dđ])"),
 ]
 ARCHIVES = [
     ("Zadar", r"u Zadr"), ("Zagreb", r"u -?Zagreb|Zagrebu"), ("Budapest", r"Budim ?pe"),

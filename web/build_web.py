@@ -56,6 +56,7 @@ def main():
         shutil.copytree(WEB / folder, SITE / folder)
 
     classes = {}
+    read_by = {(r[0], r[1]): r[2] for r in con.execute("SELECT document_id, kind, method FROM classification")}
     for r in con.execute("SELECT * FROM classification"):
         entry = classes.setdefault(r["document_id"], {"edition": []})
         if r["kind"] == "edition":
@@ -79,6 +80,15 @@ def main():
     for r in con.execute("SELECT * FROM place_mention"):
         mentions.setdefault(r["document_id"], []).append(
             [r["as_printed"], r["role"], r["place_id"], r["certainty"], r["note"]])
+    links, prices = {}, {}
+    for r in con.execute("SELECT * FROM charter_link"):
+        extra = [r["cited"], r["by_en"], r["by_hr"], r["certainty"], r["note_en"], r["note_hr"]]
+        links.setdefault(r["document_id"], []).append([r["kind"], "out", r["target_id"], *extra])
+        if r["target_id"]:
+            links.setdefault(r["target_id"], []).append([r["kind"], "in", r["document_id"], *extra])
+    for r in con.execute("SELECT * FROM price"):
+        prices.setdefault(r["document_id"], []).append(
+            [r["kind"], r["object"], r["amount"], r["unit"], r["gonjaj"], r["certainty"], r["note_en"], r["note_hr"]])
     walks = {}
     for r in con.execute("SELECT * FROM boundary_step ORDER BY document_id, step"):
         words = texts[r["document_id"]]["original"].split()
@@ -107,11 +117,12 @@ def main():
             "id": key, "vol": r["volume_id"], "n": r["number"], "y": r["year"], "m": r["month"],
             "d": r["day"], "date": r["date_text"], "page": r["printed_page"], "pdf": r["pdf_page"],
             "place": r["issue_place_id"], "printed": r["issue_place_printed"], "dl": r["dl_number"],
-            "issuer": c["issuer"], "action": c["action"], "tradition": c["tradition"],
+            "issuer": c["issuer"], "action": c["action"], "actionBy": read_by[key, "action"], "issuerBy": read_by[key, "issuer"], "tradition": c["tradition"],
             "archive": c["archive"], "editions": c["edition"],
             "regest": texts.get(key, {}).get("regest_hr", ""),
             "en": texts.get(key, {}).get("translation_en", ""), "enDoubt": en_doubts.get(key),
             "doubts": doubts.get(key, []), "mentions": mentions.get(key, []),
+            "links": links.get(key, []), "prices": prices.get(key, []),
         })
         volumes.setdefault(r["volume_id"], {})[key] = {
             "text": texts.get(key, {}).get("original", ""), "note": r["source_note"],
