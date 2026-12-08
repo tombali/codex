@@ -323,3 +323,40 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 **Open**
 - Pages 21-26 of Matijević are missing from the copy.
 - The English summary of VIII/426 follows the editor ("John XXII"); recorded in its date note.
+
+## 2026-12-07 - README
+
+**Done**
+- Pull request #2 (Vol. IX) merged. README written; the build without scans was checked to need
+  only the Python standard library.
+
+**Decided**
+- Nothing new.
+
+**Open**
+- README not committed yet.
+
+## 2026-12-08 - Vol. IX checked against the scan (branch vol09-scan-check)
+
+**Done**
+- Read about 4,260 doubtful words (Latin texts, source notes, last date lines and summaries) on the
+  page images; about 2,590 corrected.
+- Moved the editorial notes still inside charter texts out of them.
+- Rebuilt, checked dates and validated: all quotations and English summaries match. `ocr_check.py`:
+  4.4% of words disputed (text 3.0%, source notes 16.5%, summaries 19.9%, date lines 2.7%).
+- IX/418 date confirmed (the program does not read the spelling "tricesismo").
+
+**Corrects the Vol. IX entries above**
+- There is Cyrillic in Vol. IX: six charters, read by the OCR layer as Latin letters and so not
+  detected. Two more have a Glagolitic note on the back.
+- Not all notes had been moved out of the texts; about 50 charters still had some.
+
+**Decided**
+- A charter with any Cyrillic or Glagolitic is marked unreliable as a whole.
+
+**Open**
+- About 50 strong word flags in other Latin texts and 1 in a source note: not located or not
+  readable (page 350 is cut off).
+- The Latin parts of IX/217, 236, 249 and 363 are not checked, nor are the low-level flags.
+- The readings are the assistant's, not proofread by a person.
+- Committed with the README on branch vol09-scan-check; not merged into main.

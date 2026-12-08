@@ -2,7 +2,16 @@
 
 Newest first.
 
+## 2026-12-08
+- Vol. IX: about 4,260 doubtful words read on the scan, about 2,590 of them corrected.
+- Vol. IX: footnotes, notes on the back, printer's marks and page numbers still inside charter texts
+  moved out (`field_moves.csv`).
+- Vol. IX: eight charters with Cyrillic or Glagolitic marked unreliable (new
+  `data/manual/non_latin.csv`, read by `flag_uncertain.py`; interface message updated).
+- `scan_check.py` no longer puts words already read on new sheets.
+
 ## 2026-12-07
+- README written: contents, how far to trust the text, build steps, sources and rights.
 - VIII/426 redated from 29 March 1319 to 29 March 1413 (John XXIII; Popić and Bećir 2023). The
   comparison page gives a far-off year its own panel.
 - Matijević (1937) added to the literature; its redatings concern Vols. IV and V.

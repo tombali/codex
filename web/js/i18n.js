@@ -152,7 +152,7 @@ const STR = {
   d_no_regest: ["no summary was recognised", "regest nije prepoznat"],
   d_no_source: ["no source note was recognised", "bilješka o izvoru nije prepoznata"],
   d_no_date: ["no date line was recognised", "datumski redak nije prepoznat"],
-  d_cyrillic: ["the text is in Cyrillic and the reading is unreliable", "tekst je ćiriličan i očitanje je nepouzdano"],
+  d_cyrillic: ["all or part of it is in Cyrillic or Glagolitic, and that reading is unreliable", "cijela ili dijelom na ćirilici ili glagoljici; to je očitanje nepouzdano"],
   d_year: ["the volume's summary list gives the year {n}", "popis regesta u svesku navodi godinu {n}"],
   d_second: ["a second charter may be inside this one", "unutar ove povelje možda je još jedna"],
   date_corrected: ["Date corrected.", "Datum ispravljen."],

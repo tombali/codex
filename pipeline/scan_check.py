@@ -61,10 +61,13 @@ def candidates(volume, field, every=False):
     cyrillic = {r["id"] for r in flags if r["reason"] == "cyrillic_text_unreliable"}
     frequency = collections.Counter(key(w) for d in docs.values() if d["id"] not in cyrillic
                                     for w in d[field].split())
+    with (ROOT / "data" / "manual" / f"ocr_corrections_vol{volume:02d}.csv").open(encoding="utf-8", newline="") as f:
+        read = {(r["id"], r["position"]) for r in csv.DictReader(f)
+                if r["field"] == field and r["rule"] == "checked_on_scan"}
     seen, chosen = set(), []
     for r in flags:
         at = (r["id"], r["position"])
-        if r["field"] != field or r["id"] in cyrillic or at in seen:
+        if r["field"] != field or r["id"] in cyrillic or at in seen or at in read:
             continue
         word = r["word"]
         rare = every and r["level"] == "high" or r["level"] == "high" and not re.fullmatch(r"[\W\d_]*", word) and (
