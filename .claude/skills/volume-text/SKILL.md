@@ -66,12 +66,42 @@ Check each of these before the text is used. Corrections go in `data/manual/`, n
   `--all-high`. After corrections, `field_moves.csv` start phrases may no longer match.
 - On Hungaricana the reference-code search takes several bare numbers at once: `JELZ=(2061 OR 309)`.
 
+## Problems added by Vol. X
+- The PDF may be saved under another name (`cdc-vol10_…`): rename it to `cdc_volNN_…`, the scripts look
+  for that. Add the volume to `VOLUMES` in `02_build_db.py` before the first build.
+- A number and its date line can both be lost (X/295: "1§38, 27, j-úUj«."): the splitter now cuts at a
+  short line shaped like a date with an italic summary under it, only where the strict heading fails.
+  Put the date read on the scan in `document_overrides.csv` and drop the garbled line.
+- Whole source notes are often left at the end of the text (46 in X), or read as footnotes because of
+  their small print (also only their last words: "no. 149."). A charter with no source note has it
+  somewhere else: look in its text and footnotes.
+- Field-move start phrases match the text after the OCR corrections (и is already u).
+- Sheet marks in footnotes are left; only those inside texts are dropped.
+- Make the scan sheets after the notes are moved, and read them in one go: about 9,000 words took ten
+  agents with ~14 sheets each. Give each agent the exact words as a list (`index_FIELD.json`): the sheet font
+  hides đ/d and accents. Before `record`, check the answers: a word broken at a line end is stored joined
+  (drop the hyphen), and a word split over two sheets of different batches has to be joined by hand.
+  A reading may hold a space (two printed words in one token).
+- After `scan_check.py record`, rerun `flag_uncertain.py` (the flags are cleared there, not by the build),
+  then the build: `field_moves.csv` start phrases written on the old text stop matching ("1 Pisano" is now
+  "¹ Pisano"). Update them to the corrected words.
+- Date line and summary can be left at the head of the text with `date_text` empty (7 in X): look at the
+  `parser:no_date_line` and `no_regest` flags; move them and put the date in `document_overrides.csv`.
+  Bold 3 is read as 8 (1833, 1883 for 1333). Close the parser flags in `review_decisions.csv`.
+
 ## Checks every new volume gets (learned rechecking VIII and IX)
 In this order, after splitting and before anything is built on the text:
 1. **Notes inside charter texts.** Searching for a few phrases is not enough. Also search the Latin
    texts for Croatian words and letters (mjesto, ima, nema, riječ, listina, rukopis, č ć š ž đ),
    for other editions (Theiner, Farlati, Mon. Vat.) and ditto marks („ „). Footnotes often split a
-   word: rejoin it (`at=join`). Keep the editor's own remarks printed in brackets, "(Vidi listinu…)".
+   word: rejoin it (`at=join`), also when the mark is stuck to the word ("pote¹ … statis").
+   **The editor's remarks do not stay in the charter text** ("(Drugi rukopis.)", "(Signum not.)",
+   "(Monogram not.)", "(Slijedi listina … od 5. oktobra 1273.)"). The build takes them out by itself
+   (`REMARK` in `02_build_db.py`) and puts each in the footnotes with the words it stood before
+   (`— »Ego Michael Blasii …«`). Afterwards search the texts for `rukopis|Signum|Monog|Slijedi`: a remark
+   whose bracket OCR garbled (";", "1", none) needs a `field_moves.csv` pair, one stuck to a word a
+   `page.py fix` that splits it. A place named only in such a remark gets `source=footnotes` in
+   `place_mentions.csv`. Endorsements ("Na hrptu: …") go to the source note.
 2. **Search again after fixing,** and do not report the notes as moved out until that search is clean.
 3. **Cyrillic and Glagolitic** can be read as Latin letters, also in footnotes and notes on the back.
    Look for them on the word sheets and in `footnotes` and `source_note`; list them in `non_latin.csv`.
@@ -86,5 +116,5 @@ In this order, after splitting and before anything is built on the text:
 - Quote counts from the data, and say what was not looked at.
 
 ## When done
-Write the result and what is still open under "Text" in `docs/volumes/volNN.md`, so the next stage can
+Write the result and what is still open under "Text" in the book's file in `docs/volumes/`, so the next stage can
 start in a fresh session. Tell the user to start it with `/clear`.

@@ -20,7 +20,7 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from ocr_check import ROOT, mixed_script, run_tesseract, words
+from ocr_check import ROOT, mixed_script, reading_order, run_tesseract, words
 import fitz
 
 from validate import HEADING_INSIDE, summarium
@@ -90,7 +90,7 @@ def main():
     volume, pdf_path = int(sys.argv[1]), Path(sys.argv[2])
     path = ROOT / "data" / "documents" / f"cdc_vol{volume:02d}.jsonl"
     docs = [json.loads(line) for line in path.open(encoding="utf-8")]
-    pages = range(docs[0]["pdf_page"], max(d["pdf_page"] for d in docs) + 2)
+    pages = reading_order(volume, range(docs[0]["pdf_page"], max(d["pdf_page"] for d in docs) + 2))
 
     fixed = {}
     corrections = ROOT / "data" / "manual" / f"ocr_corrections_vol{volume:02d}.csv"

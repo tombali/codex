@@ -20,6 +20,9 @@ VOLUMES = {
     "cdc-09": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. IX (1911)",
                1321, 1331, "Public Domain Mark (HAZU DiZbi)",
                "https://dizbi.hazu.hr/?pr=i&id=197005"),
+    "cdc-10": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. X (1912)",
+               1332, 1342, "Public Domain Mark (HAZU DiZbi)",
+               "https://dizbi.hazu.hr/?pr=i&id=197006"),
 }
 # "M. O. D. L. no. 1971" = Hungarian National Archives, Diplomatic Archive (DL)
 DL_NUMBER = re.compile(r"[DĐ]\s?[.,]?\s?[LI]\s?[.,*]{0,2}\s*(?:no|br)?\s?\.?\s*(\d{1,3}\.\d{3}|\d{3,6})")
@@ -78,12 +81,35 @@ def load_flags(con, decided, moved, where, replaced):
 FIELD_ORDER = ("date_text", "regest_hr", "text", "source_note", "footnotes")
 
 
+# The editor's own remarks printed inside a charter text: another hand, the notary's sign, an inserted
+# charter left out ("(Drugi rukopis.)", "(Signum not.)", "(Slijedi listina … od 5. oktobra 1273.)").
+# OCR reads the brackets as ( { [ and the closing one also as J.
+REMARK = re.compile(
+    r"(?<!\S)(?:[({\[f]['‘]? ?(?:(?:D\S{1,4}gi|Isti|Treći) rukopis\w*|Signum|Sign\.|Monog\w*|Sigillum|S[lh]\w{2,4}i"
+    r"|Sequitur)(?:[^(){}]|\([^(){}]{0,12}\)){0,300}?(?:[)}\]]\S{0,3}|J[.,;:]?)|(?:Drugi|Isti) rukopis\w*\.)(?!\S)")
+
+
+def take_remarks(text_words):
+    """Take the editor's remarks out of the charter text, in place. Each goes to the footnotes with the
+    words it stood before (»…«), so its position is not lost. Returns the footnote words."""
+    joined = " ".join(w for _, w in text_words)
+    starts = [0]
+    for _, w in text_words:
+        starts.append(starts[-1] + len(w) + 1)
+    out = []
+    for m in reversed(list(REMARK.finditer(joined))):
+        a, b = starts.index(m.start()), next(i for i, s in enumerate(starts) if s > m.end())
+        remark, text_words[a:b] = text_words[a:b], []
+        after = [w for _, w in text_words[a:a + 3]]
+        anchor = [((None, None), f"— »{' '.join(after)} …«")] if after else []
+        out[:0] = remark + anchor
+    return out
+
+
 def rearrange(d, moves, texts, where):
     """Put passages the splitter filed wrongly where they belong (data/manual/field_moves.csv),
     and replace fields transcribed from the page (field_text.csv).
     `where` records, for flags: (id, field, word position) -> new (field, position) or None."""
-    if not moves and not texts:
-        return
     words = {f: [((f, i), w) for i, w in enumerate(d[f].split())] for f in FIELD_ORDER}
     before, after = {f: [] for f in FIELD_ORDER}, {f: [] for f in FIELD_ORDER}
     joins = []                      # first words of moved pieces that finish the word before them
@@ -123,14 +149,22 @@ def rearrange(d, moves, texts, where):
             words[f][i - 1] = (words[f][i - 1][0], words[f][i - 1][1].rstrip("-") + words[f][i][1])
             del words[f][i]
             where[(d["id"], *origin)] = None
+    words["footnotes"] += take_remarks(words["text"])
+    for f in FIELD_ORDER:
         for i, (origin, _) in enumerate(words[f]):
-            if origin != (f, i):
+            if origin != (f, i) and origin[0] is not None:   # (None, None): an anchor added by take_remarks
                 where[(d["id"], *origin)] = (f, i)
         d[f] = " ".join(w for _, w in words[f])
     for r in texts:                 # read on the page: the old word flags no longer apply
         old = {(d["id"], *origin): None for origin, _ in words[r["field"]]}
         where.update(old)
         d[r["field"]] = r["body"]
+        if r["field"] == "text":    # a transcribed text gets the same treatment of the editor's remarks
+            read = [((None, None), w) for w in d["text"].split()]
+            notes = take_remarks(read)
+            if notes:
+                d["text"] = " ".join(w for _, w in read)
+                d["footnotes"] = f"{d['footnotes']} {' '.join(w for _, w in notes)}".strip()
 
 
 def table(name):
@@ -142,9 +176,9 @@ def table(name):
 
 
 def issue_place(date_text):
-    """The place after the date, allowing for brackets, a misread "U" and stray marks around it."""
-    date_text = re.sub(r"[\s;/\-.*»¹]+$", "", date_text)
-    found = re.search(r"(?:[.,»*]\)?|(?<=[a-z]{3}))\s*\(?\s*(?:U|Ü|ü|II|TJ|tt)\s+\(?((?:(?:Sv|Stol)\.\s*)?[^.()]+?)\)?\s*[.)]*\s*$", date_text)
+    """The place after the date, allowing for brackets, a misread "U", a gloss in brackets and stray marks."""
+    date_text = re.sub(r"[\s;/\-.*»¹²³⁴]+$", "", date_text)
+    found = re.search(r"(?:[.,»*\-]\)?|(?<=[a-z]{3}))\s*\(?\s*(?:U|Ü|ü|II|TJ|tt)\s+\(?((?:(?:Sv|Stol)\.\s*)?[^.()]+?(?:\s*\([^.()]+\))?)\)?\s*[.)]*\s*$", date_text)
     return f"U {found.group(1).strip(' ;,/*')}" if found else None
 
 

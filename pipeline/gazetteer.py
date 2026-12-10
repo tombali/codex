@@ -87,7 +87,7 @@ def osm(names):
         if i:
             time.sleep(1.2)
         query = urllib.parse.urlencode({"q": name, "format": "json", "limit": 4,
-                                        "countrycodes": "hr,ba,rs,hu,si,at,it,me"})
+                                        "countrycodes": "hr,ba,rs,hu,si,at,it,me,sk,ro"})
         request = urllib.request.Request(f"https://nominatim.openstreetmap.org/search?{query}",
                                          headers={"User-Agent": "historical-gazetteer-lookup/1.0"})
         with urllib.request.urlopen(request, timeout=30) as answer:

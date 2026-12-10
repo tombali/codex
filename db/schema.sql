@@ -134,7 +134,7 @@ CREATE TABLE place_mention (
     place_id    TEXT REFERENCES place,     -- NULL: not identified
     certainty   TEXT NOT NULL CHECK (certainty IN ('unreviewed', 'doubtful', 'confirmed')),
     note        TEXT,
-    source      TEXT NOT NULL CHECK (source IN ('text', 'regest'))
+    source      TEXT NOT NULL CHECK (source IN ('text', 'regest', 'footnotes'))  -- footnotes: the editor's notes
 );
 
 -- Secondary literature, and what each charter page took from it.

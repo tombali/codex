@@ -25,5 +25,5 @@ description: Stage 4 of a volume, and after changes to how fields are read: the 
   never overwrite a judged file.)
 
 ## When done
-Write the result and what is still open under "Verification" in `docs/volumes/volNN.md`, so the next stage can
+Write the result and what is still open under "Verification" in the book's file in `docs/volumes/`, so the next stage can
 start in a fresh session. Tell the user to start it with `/clear`.

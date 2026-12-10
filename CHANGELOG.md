@@ -2,7 +2,152 @@
 
 Newest first.
 
+## 2026-12-10
+- Vol. X: Rilović 2026 thesis read: `literature.csv` (+1), `charter_literature.csv` (+9: X/82, 137, 148, 186, 224, 225,
+  271, 286, 442), `charter_searches.csv` (+2).
+- Vol. X batch 16 downloads (Ćulibrk 2021, Grčević 2019, Miroslavić 2020, Ječmenica 2010, Nikolić Jakus 2008, Villanti):
+  `literature.csv` (+6), `charter_literature.csv` (+11: X/108 ×3, X/137, 163, 225, 271 ×2, 286, 442 ×2), `charter_searches.csv` (+6).
+- Vol. X stage 6, batch 16 second pass (other sites): `literature.csv` (+5: acta_albaniae1, jazu_rjecnik2, sidak1981,
+  kresic2016, farlati7), `charter_literature.csv` (+9: X/108 ×4, X/113, X/120 ×2, X/147 ×2), `charter_images.csv` (+1:
+  X/147), `charter_searches.csv` (+195).
+- Vol. X stage 6, batch 16 (X/94–149, 20 fresh charters; few sites): X/108 text from Porčić 2017 no. 54
+  (`editions.csv`, `edition_texts/cdc-10-0108.txt`, README) and its summary rewritten; `charter_literature.csv` (+9:
+  Anjou XVIII ×7, Porčić, MES III), `literature.csv` (+mes3), `charter_images.csv` (+5), `charter_searches.csv` (+12),
+  `date_checks.csv` (+1: X/134 doubtful, indiction).
+- Vol. X stage 6, batch 15 (X/31–91, 20 fresh charters; partial site coverage): `charter_searches.csv` (+81),
+  `literature.csv` (+1: mastrovic1989), `charter_literature.csv` (+17), `charter_images.csv` (+11), `date_checks.csv`
+  (+1: X/73 doubtful). Then, on the user's yes: `literature.csv` +tkalcic1879, +vrucina2022; `charter_literature.csv` +2 (X/74, 89).
+- Vol. X stage 6, batch 14 (X/17–61, 20 fresh charters; partial site coverage): `charter_searches.csv` (+~100 lines),
+  `literature.csv` (+9: stojanovic1929, dad2021, bosna2026, wertner1897, mirnik2020, kampus1993, dujmovic2018,
+  benyovsky2021, anjou43), `charter_literature.csv` (+17), `charter_images.csv` (+3: X/57 ×2, X/61), `places.csv` (+2:
+  Stupčanica, Novska), `place_mentions` links for X/22, 27 (doubtful); X/29 redated to 15 August 1332
+  (`date_checks.csv`, `document_overrides.csv`).
+- Vol. X stage 6, batch 13 (20 fresh charters, 14 sites): `charter_searches.csv` (+280 lines), `literature.csv` (+10:
+  ivic2016, gulin1988, skunca2007, kampus1990, begonja_nikolic2019, skok1971, wenzel1874, anjou25, anjou19, anjou37),
+  `charter_literature.csv` (+19), `charter_images.csv` (+6: X/3, 8, 14, 457, 467; X/456), `places.csv` (+2: Stupin,
+  Pridisinc), `literature.csv` (+2 after the downloads: strukic2025, vrkic2017; cited for X/467, X/15; +2 from the user's downloads: gunjaca_tiniensia2, cirkovic1964, for X/6, X/474; anjou26 and saric_susak2014: Anjou XIX no. 733 for X/457, XXVI no. 94 for X/467, the St Nicholas register for 26 charters of Vols. VIII–X); `charter_images.csv` X/467 DL 35850 now `charter`; `summaries_vol10.csv` X/467 (son of the late palatine),
+  `place_mentions.csv` (X/456 Predesinch and X/467 Moroucha linked, doubtful), `issue_place_ids.csv` (X/6 Valle Stelpone =
+  Stupin, doubtful), `summaries_vol10.csv` (X/456 seller's name and coin).
+- Vol. X stage 6, batch 12 (20 fresh charters, 14 sites): `charter_searches.csv` (+280 lines), `literature.csv` (+6:
+  dobronic1952, dokoza2015, zugaj1996, pavles2014b, pisk2011b, plese2011), `charter_literature.csv` (+20, two for X/394; X/414 hrg1977 page corrected),
+  `charter_images.csv` (+8, one older X/399 row replaced), `places.csv` (+1: Velike Sredice), `place_mentions.csv`
+  (X/349 Zredahel linked), `date_checks.csv` (X/349, 426 confirmed), `summaries_vol10.csv` (X/345, 426).
+- Vol. X stage 6, batch 11 (20 fresh charters, 14 sites): `charter_searches.csv` (+280 lines), `literature.csv`
+  (+12: novak1954, lokmer2015, mazuranic1908, porcic2017, anjou52, hrncic1941, kosanovic2013, majnaric2005,
+  nikolicjakus2018, ortvay1892, dazd_krsevan, dazd_dominik), `charter_literature.csv` (+24), `charter_images.csv` (+4),
+  `places.csv` (+2: Dračevo Polje, Butina by Nadin), `place_mentions.csv` (3 links), `date_checks.csv` (X/301
+  corrected; X/311, 321, 322, 331, 343 confirmed).
+- X/301 redated from 1338 to 29 September 1368 (`document_overrides.csv`, `date_checks.csv`), after Anjou LII no. 739,
+  Zsigmondkori oklevéltár V and Végh 2006 (+2 literature, +2 citations).
+- Batch 11 additions: `literature.csv` (+2: bartulovic2022, pavicic1968), `charter_literature.csv` (+4, X/334, 339),
+  `charter_searches.csv` (5 lines updated).
+- Porčić 2017 taken over for 23 more charters of Vols. VIII–X (`editions.csv`, `edition_texts/`, README,
+  `charter_literature.csv` +23); new `pipeline/porcic.py` (list the CDC charters in the book, decode its Cyrillic font).
+  Dates after Porčić in `document_overrides.csv` / `date_checks.csv`: VIII/18, 19, 66; IX/177; X/174, 204, 222; IX/363
+  back to 14 December 1328. Summaries of 15 charters rewritten from the readable Cyrillic; 12 place quotations moved to
+  the new spellings.
+- X/337: text replaced by Porčić 2017 no. 55 (`editions.csv`, `edition_texts/cdc-10-0337.txt`); summary rewritten
+  (markets, not silver); `porcic2017` gets the SANU repository link.
+- From files the user downloaded: `literature.csv` (+3: nekic1997, jurinic2021, vrucina2023), `charter_literature.csv`
+  (+4, X/321, 334, 339, 343), `charter_searches.csv` (9 lines updated).
+
+## 2026-12-09
+- Vol. X stage 6, batch 10 (20 fresh charters, 14 sites): `charter_searches.csv` (+280 lines), `literature.csv`
+  (+4: hilje1995, dundovic2025b, palosfalvi2014, csanki1894), `charter_literature.csv` (+24), `charter_images.csv`
+  (+4), `places.csv` (+4: Kloštar Podravski, Pašijan, Koprivnički Bregi, Csókakő), `place_mentions.csv` (10 links),
+  `date_checks.csv` (X/202 confirmed 5 August, flagged; X/284 note).
+- Vol. X stage 6, batch 9 (20 fresh charters, 14 sites): `charter_searches.csv` (+225 lines), `literature.csv`
+  (+3: pavles2024, blagay1897, por1894), `charter_literature.csv` (+24), `charter_images.csv` (+12),
+  `places.csv` (+3: Račica, Tovarnik, Vinodol by Hrastovica), `place_mentions.csv` (6 links); X/188 date
+  27 February 1336 (`document_overrides.csv`, `date_checks.csv`). Then Gavrilović 2025 (Academia) read and cited for
+  X/184 (`literature.csv` +1, `charter_literature.csv` +1, `date_checks.csv` X/184 confirmed 7 January).
+- `pipeline/pdfgrep.py`: pages without a text layer are OCR'd with Tesseract once (in parallel), cached, and
+  their hits marked `(OCR)`; `--no-ocr` skips it.
+- Vol. X stage 6, batch 8 (20 fresh charters, 14 sites): `charter_searches.csv` (+280), `literature.csv` (+8),
+  `charter_literature.csv` (+21), `editions.csv` and `edition_texts/cdc-10-0119.txt` (Lučić 1977),
+  `charter_images.csv` (+4), `charter_links.csv` (+1), `places.csv` (+2: Prgovo, Obrovac by Zadar),
+  `place_mentions.csv` (X/93, 107, 119), `summaries_vol10.csv` (X/77, 107, 119), `date_checks.csv` (X/119).
+- Vol. X stage 6, batch 7 (batch 1's 20 charters on the newer sites): `charter_searches.csv` (+182 rows; archive
+  and regesta `blocked`), `literature.csv` (+3: buric2009, kekez2008, nagy_ao3), `charter_literature.csv` (+10:
+  X/10, 76, 87 ×2, 117 ×2, 350, 352, 361, 422).
+- `pipeline/pdfgrep.py` (new): search the local PDFs, text cached in `sources/.textcache`. `searches.py`: `known`
+  (what is recorded for a charter) and `batch` (log many results from a CSV). CLAUDE.md, skill `volume-search`.
+- Vol. X stage 6, leads downloaded by the user: `literature.csv` (+4: ovcar2019, skrinjar2015, anzulovic_bibinje,
+  brgles2011), `charter_literature.csv` (+18: X/1, 9, 13, 26, 41, 56, 115, 178, 220, 235, 349, 362, 379, 381, 384,
+  385, 397, 414), `place_mentions.csv` (X/41 Bibinje, X/56 Studeno on Pag; X/13 note).
+- `pipeline/searches.py`: 14 sites (added library, ceeol, jstor, archive, fullview, repositories, researchgate,
+  regesta) with search addresses; `next --fresh` lists only charters not yet searched. Rule in CLAUDE.md,
+  skills `volume-search`, `new-volume`.
+- Vol. X stage 6, batch 6 (20 charters, 14 sites): `charter_searches.csv` (+280 rows), `literature.csv` (+9:
+  becir2022, jaksic1991, hrg1977, skunca2021, skok1950, ivsic2014, pavles2011, pajur2016, piti2007),
+  `charter_literature.csv` (+21, incl. X/90, 249, 364, 430), `charter_images.csv` (X/50, 414, 418, 431, 468),
+  `places.csv` (+2: Žman, Sveti Petar Orehovec), `place_mentions.csv` (links for X/9, 13, 51, 430, 458, 468).
+- `pipeline/searches.py`: Google Scholar added as a sixth site (`scholar`); rule in CLAUDE.md and skills
+  `volume-search`, `new-volume`.
+- Vol. X stage 6, batch 5 (20 charters): `charter_searches.csv` (+120 rows), `literature.csv` (+11),
+  `charter_literature.csv` (+29, incl. X/147, 190, 266, 419), `charter_images.csv` (X/308 ×2, 351, 359, 360,
+  376, 378, 384, 394, 395).
+- Vol. X stage 6, batch 4 (20 charters): `charter_searches.csv` (+100 rows), `literature.csv` (+7: Zichy I,
+  Sorić 2008, Pavleš 2014, Heller 1978, Heller 1980 II, Brdarić 1993, Jakovljević 2015), `charter_literature.csv`
+  (+25), `charter_images.csv` (X/70, 101, 106, 114, 121, 129, 131, 132, 192).
+- Vol. X stage 6, batch 4 follow-up: `literature.csv` (+2: Dickenmann 1939, Novak 2011), `charter_literature.csv` (+3: X/106, 114, 132).
+- Vol. X stage 6, batch 3 (20 charters): `charter_searches.csv` (+100 rows), `literature.csv` (+14: Sebők 2005
+  and 13 studies), `charter_literature.csv` (+30), `charter_images.csv` (X/37, 45, 49, 309, 435),
+  `date_checks.csv` (X/37 corrected, X/49 doubtful), `document_overrides.csv` (X/37 → 1333-01-09),
+  `summaries_vol10.csv` (X/32).
+- Vol. X stage 6, batch 2 (20 charters): `charter_searches.csv` (+100 rows), `literature.csv` (+13: Anjou-oklt.
+  XVII–XXIII and six studies), `charter_literature.csv` (+24), `charter_images.csv` (X/78, 116, 136, 165, 191,
+  216, 316), `date_checks.csv` (X/158 corrected, X/282, 353), `document_overrides.csv` (X/158 → 1335-05-17),
+  `summaries_vol10.csv` (X/136, 158), `prices.csv` (X/295).
+- Vol. X stage 6, batch 1 (20 charters): `charter_searches.csv` (+103 rows), `literature.csv` (+17),
+  `charter_literature.csv`, `charter_images.csv` (X/76, 350, 352, 361, 410, 415), `date_checks.csv`
+  (X/76, 87, 352, 390, 419), `places.csv` (pl-1311–1316), `place_mentions.csv` (X/117, 415, 422),
+  `issue_place_ids.csv` (X/117 now Sátoraljaújhely), `summaries_vol10.csv` (X/95, 117, 419).
+- `gazetteer.py`: OpenStreetMap search also covers Slovakia and Romania.
+- Vol. X stage 5: site rebuilt with Vol. X (1,423 charters, checks passed); no code change.
+- Vol. X stage 4: `classify.py` archive rules (Posedarje, Körmend, Eisenstadt no longer lose to "Other";
+  "listine kaptola zagrebačkog" and *Vjesnik zem. arkiva* no longer mean Zagreb; *Liber stat. cap. Zagrab.*
+  is a manuscript book in Zagreb). `02_build_db.py` place of writing after a hyphen, footnote mark or
+  bracketed gloss. `check_dates.py` reads *medium quadragesime* (Wednesday after Laetare).
+- Data: X/49 and IX/416 dates corrected (`document_overrides.csv`, `date_checks.csv`, X/133 confirmed);
+  X/97 issuer and act; summaries X/14, 22, 97, 250, 447; X/348 place of writing.
+- `docs/second_reading.md`: "form" defined (a later transcript is tradition, not form).
+- Vol. X stage 3: `summaries_vol10.csv` (474), `place_mentions.csv` (Vol. X from the Latin),
+  `classification_overrides.csv` (issuer, act, archive, tradition), `prices.csv` (+99),
+  `charter_links.csv` (+2), `places.csv` (+52), `issue_place_ids.csv` (+59), `charter_literature.csv`
+  (Engel for X/32, 322, 331, 333).
+- `web/js/i18n.js`: currency unit `du` (gold ducat / zlatni dukat).
+
 ## 2026-12-08
+- Vol. X stage 2: `check_dates.py` reads 1330s–40s years (trigesimo, XXXmo, XL, quadragesimo), two-word
+  regnal years, Benedict XII and Clement VI, more movable Sundays, "Anno eiusdem nativitatis".
+- `01_split.py`: `SWAPPED_PAGES` (Vol. X, PDF pp. 168/169); `ocr_check.reading_order` used by `ocr_check.py`
+  and `flag_uncertain.py`. X/102–104 re-split; 54 rows of `ocr_corrections_vol10.csv` carried over.
+- `validate.py`: the backward-link check skips citing charters dated as a range.
+- Data: Vol. X `date_checks.csv` (40 rows), `document_overrides.csv` (+27), `dates_read.csv` (+66),
+  `charter_images.csv` (+53), `charter_links.csv` (+60), `field_text.csv` (X/5, X/6 footnotes),
+  `editions.csv` and `edition_texts/cdc-10-0405.txt` (Halász–Miljan 2014, no. 6), `charter_literature.csv`.
+- X/284 text: XVII. -> XVIII. read on the scan.
+- Vol. X: 8,997 doubtful words read on the scan (`ocr_corrections_vol10.csv`, rule `checked_on_scan`):
+  5,280 changed, 3,699 right as they stood, 17 unreadable. Word flags regenerated.
+- Vol. X: 33 `field_moves.csv` start phrases updated to the corrected text; 51 rows added (footnotes and
+  editor's remarks in the texts of 14 charters; date lines and summaries left in the texts of X/49, 57, 84,
+  148, 292, 450, summary of X/297). Six dates in `document_overrides.csv`; 66 parser flags closed in
+  `review_decisions.csv`.
+- Vol. X: specks in 13 Latin words and X/268 (remark, "misi.", Çoillo) read on the scan.
+- Vol. X (1332–1342) started: split into 474 charters (`cdc-10-NNNN`), OCR corrected and flagged;
+  ~200 rows in `field_moves.csv`, `non_latin.csv` (8 charters), date of X/295 in `document_overrides.csv`.
+- `01_split.py`: where a lost number's date line is garbled too, cut at a date-shaped line followed by an
+  italic summary (X/295). VIII and IX split unchanged.
+- `02_build_db.py`: vol. X in `VOLUMES`; the editor's remarks (Drugi rukopis, Signum not., Slijedi
+  listina …) are taken out of charter texts into the footnotes, with the words they stood before, in all
+  volumes (682). 309 summary hashes of VIII and IX updated (only the remarks changed).
+- `place_mention.source` may be `footnotes` (schema, `validate.py`); IX/68 Senj moved there.
+- Skill `volume-search` and `pipeline/searches.py`: every charter checked on five sites, logged.
+  VIII/27 and /28 cite Marek 2016 (VIII/27 named there as written in Vienna).
+- VIII/27 place of writing: Vienna, not Vienne, as for its twin VIII/28. Both now cite Skorka 2013
+  (`skorka2013`) and are no longer marked doubtful.
+- `/new-volume` takes a PDF file name; books other than CDC are surveyed before anything is run.
 - Tools `build`, `show`, `manual`, `page`, `text_checks`, `gazetteer`, `reading`, `batches` in `pipeline/`.
   Volume instructions moved from `CLAUDE.md` into six skills; `charter-reader` agent (Sonnet). No data changed.
 - Engel used (permission confirmed): 37 more names mapped, 20 places added; `engel2021` cited on 47

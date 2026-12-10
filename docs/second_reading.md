@@ -35,7 +35,8 @@ use null (or "unknown" where listed) rather than inventing.
      "Dispute or settlement","Donation or grant","Exchange or division","Family, dowry or will",
      "Lease or pledge","Letter, report or note","Order or mandate","Privilege or permission",
      "Sale or purchase"],   // for a confirmation or transcript give the underlying act if shown
- "form": one of ["New act","Confirmation","Transcript"],
+ "form": one of ["New act","Confirmation","Transcript"],   // what the charter itself does; one that survives only in a
+     // later transcript is still a "New act" (that goes under "tradition")
  "tradition": what the printed text rests on, from the source note, one of ["Original",
      "Copy or transcript","From a register","From a manuscript book","From a printed work","unknown"],
  "archive": where it is kept, from the source note, one of ["Budapest","Dubrovnik","Hvar",

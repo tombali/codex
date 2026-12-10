@@ -41,19 +41,23 @@ def check_quotes():
     con = sqlite3.connect(db)
     for label, kind, sql in (
             ("places in the texts", "original", "SELECT document_id, as_printed FROM place_mention WHERE source='text'"),
+            ("places in the editor's notes", "footnotes", "SELECT document_id, as_printed FROM place_mention WHERE source='footnotes'"),
             ("places in the summaries", "regest_hr", "SELECT document_id, as_printed FROM place_mention WHERE source='regest'"),
             ("boundary steps", "original", "SELECT document_id, latin FROM boundary_step"),
             ("prices", "original", "SELECT document_id, quote FROM price"),
             ("people", "original", "SELECT document_id, quote FROM person_mention")):
         bodies = {k: " ".join(v.split()) for k, v in con.execute(
-            "SELECT document_id, body FROM text WHERE kind=?", (kind,))}
+            "SELECT document_id, footnotes FROM document" if kind == "footnotes"
+            else "SELECT document_id, body FROM text WHERE kind=?", () if kind == "footnotes" else (kind,))}
         rows = con.execute(sql).fetchall()
         lost = [(k, quote) for k, quote in rows if quote not in bodies.get(k, "")]
         print(f"{label}: {len(rows)} quotations, not found in the text: {lost}")
     # a charter cannot confirm, copy, quote or answer one that is dated later
+    # (one dated as a range is stored by its first day, so it is left out)
     backwards = con.execute("""SELECT l.document_id, l.target_id FROM charter_link l
         JOIN document a ON a.document_id = l.document_id JOIN document b ON b.document_id = l.target_id
         WHERE l.kind IN ('confirms','copies','quotes','answers') AND a.month IS NOT NULL AND b.month IS NOT NULL
+        AND a.date_text NOT LIKE '%—%'
         AND printf('%04d%02d%02d', a.year, a.month, IFNULL(a.day, 31)) < printf('%04d%02d%02d', b.year, b.month, IFNULL(b.day, 1))
         """).fetchall()
     # the same text printed twice should carry one date

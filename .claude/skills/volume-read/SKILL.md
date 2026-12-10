@@ -55,5 +55,5 @@ Then check `DIR/to_check.json` (sums for `prices.csv`, cited documents for `char
   not one person.
 
 ## When done
-Write the result and what is still open under "Readings" in `docs/volumes/volNN.md`, so the next stage can
+Write the result and what is still open under "Readings" in the book's file in `docs/volumes/`, so the next stage can
 start in a fresh session. Tell the user to start it with `/clear`.

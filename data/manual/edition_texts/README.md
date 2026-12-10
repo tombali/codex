@@ -1,6 +1,6 @@
 # Texts taken from newer editions
 
-These three charter texts are not from the *Codex diplomaticus*. They are reproduced with permission,
+These charter texts are not from the *Codex diplomaticus*. They are reproduced with permission,
 on condition that the edition is referenced. Cite the edition whenever a text is used.
 
 | File | Edition |
@@ -8,5 +8,32 @@ on condition that the edition is referenced. Cite the edition whenever a text is
 | `cdc-08-0324.txt` | Tomislav Popić and Ante Bećir, "Vrijeme i okolnosti nastanka zapisnika papinske istrage u Trogiru 1319. godine", *Radovi Zavoda za povijesne znanosti HAZU u Zadru* 65 (2023), appendix 3, pp. 89–92 |
 | `cdc-08-0448.txt` | the same article, appendix 1, pp. 86–87 |
 | `cdc-09-0421.txt` | Éva B. Halász and Suzana Miljan, eds., *Diplomatarium comitum terrestrium Crisiensium (1274–1439)* (Budapest–Zagreb, 2014), no. 3, pp. 150–151 |
+| `cdc-10-0405.txt` | the same edition, no. 6, pp. 153–155 |
+| `cdc-08-0018.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 25, text #25.1, pp. 178–179 |
+| `cdc-08-0019.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 25, text #25.2, pp. 179–180 |
+| `cdc-08-0066.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 26, p. 181 |
+| `cdc-08-0079.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 28, text #28.1, p. 183 |
+| `cdc-08-0284.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 30, p. 185 (the Latin register note before the letter is the CDC text) |
+| `cdc-08-0439.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 209, p. 294 (the Latin register note before the letter is the CDC text) |
+| `cdc-08-0469.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 33, p. 189 |
+| `cdc-09-0125.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 39, pp. 195–196 |
+| `cdc-09-0177.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 50, text #50.3, pp. 211–213 |
+| `cdc-09-0217.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 40, p. 197 (the Latin register note before the letter is the CDC text) |
+| `cdc-09-0227.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 41 (with 42), pp. 198–199 |
+| `cdc-09-0231.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 43, p. 200 |
+| `cdc-09-0236.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 44, texts #44.2 and #44.1, pp. 201–202 |
+| `cdc-09-0249.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 45 (with 46.2) and 46.1, pp. 202–204 |
+| `cdc-09-0363.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 47, pp. 204–205 (the Latin register note before the letter is the CDC text) |
+| `cdc-10-0069.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 51, pp. 214–215 |
+| `cdc-10-0097.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 52, pp. 216–217 |
+| `cdc-10-0099.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 53, pp. 217–218 |
+| `cdc-10-0108.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 54, pp. 218–220 |
+| `cdc-10-0174.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 210, p. 295 |
+| `cdc-10-0204.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 49, p. 207 |
+| `cdc-10-0222.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 48, p. 206 |
+| `cdc-10-0369.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 56, p. 222 |
+| `cdc-10-0383.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 57 (with 58), p. 223 |
+| `cdc-10-0337.txt` | Nebojša Porčić, *Dokumenti srpskih srednjovekovnih vladara u dubrovačkim zbirkama: doba Nemanjića* (Belgrade: Balkanološki institut SANU, 2017), no. 55, pp. 220–221 |
+| `cdc-10-0119.txt` | Josip Lučić, "Miscellanea saeculi XIV ex Archivio Ragusii (Dubrovnik): Lastovo, II. dio", *Arhivski vjesnik* 19–20 (1976–1977), no. 15, p. 243 |
 
 The files hold the text only; the editors' readings and notes are in `../editions.csv`.

@@ -450,3 +450,259 @@ cdc-09-0347,source_note,Original na,source_note,,the source note itself
 cdc-09-0394,source_note,kraljice Elizabete od,text,,end of the charter text was filed with the source note
 cdc-09-0394,source_note,Original u,source_note,,the source note itself
 cdc-08-0375,text,1 Goztouich.,footnotes,,footnote
+cdc-10-0295,text,"1338,",drop,,"date line garbled by OCR (number lost too); date in document_overrides, read on scan"
+cdc-10-0295,text,Pavao dvorski,regest_hr,,summary was left at the start of the text
+cdc-10-0295,text,Nos comes Paulus,text,,
+cdc-10-0002,text,Iz originalnog prijepisa,source_note,,source note was left at the end of the text
+cdc-10-0003,text,Original u arkivu jugoslavenske,source_note,,source note was left at the end of the text
+cdc-10-0017,text,Original u gubernial.,source_note,,source note was left at the end of the text
+cdc-10-0023,footnotes,(Monogram not.),text,,end of the text read as a footnote
+cdc-10-0023,footnotes,Original u arkivu,source_note,,source note read as a footnote
+cdc-10-0031,text,1 Ovo četiri riječi,footnotes,,footnote in the middle of the text
+cdc-10-0031,text,Petri filii filio,text,,
+cdc-10-0032,text,1 Terrea prekriženo.,footnotes,,footnote in the middle of the text
+cdc-10-0032,text,nos duas partes,text,,
+cdc-10-0037,text,Original u narodnom,source_note,,source note was left at the end of the text
+cdc-10-0043,text,1 Ima biti:,footnotes,,footnote in the middle of the text
+cdc-10-0043,text,homines Ragusii,text,,
+cdc-10-0049,text,"1833,",drop,,"date line left in the text; date in document_overrides, read on scan"
+cdc-10-0049,text,Pred kaptolom,regest_hr,,summary was left at the start of the text
+cdc-10-0049,text,Nos capitulum ecclesie,text,,
+cdc-10-0049,text,1 Ovaj datum umetnut,footnotes,,footnote in the middle of the text
+cdc-10-0049,text,filius Martini nobiles,text,,
+cdc-10-0049,text,Original u narodnom,source_note,,source note was left at the end of the text
+cdc-10-0050,text,Original u kr.,source_note,,source note was left at the end of the text
+cdc-10-0053,text,Na hrptu:,source_note,,editor's note inside the text
+cdc-10-0053,text,Original u kr. ugar. državnom,source_note,,source note was left at the end of the text
+cdc-10-0053,text,1 Slijedi prekriženo,footnotes,,footnote
+cdc-10-0059,text,Original u arkivu jugoslavenske,source_note,,source note was left at the end of the text
+cdc-10-0059,text,1 Pisac pogrešno,footnotes,,footnote
+cdc-10-0075,footnotes,Theiner Mon.,source_note,,source note read as a footnote
+cdc-10-0076,text,Iz prijepisa Čazmanskog,source_note,,source note was left at the end of the text
+cdc-10-0076,text,* Valjda prepisač,footnotes,,footnote
+cdc-10-0078,footnotes,a. 1333. Na listini,source_note,,end of the source note read as a footnote
+cdc-10-0083,text,¹ Odozgo ispravljeno:,footnotes,,footnote in the middle of the text
+cdc-10-0083,text,"consilio ciuitatis Sibenici,",text,,
+cdc-10-0083,text,¹ Umetnuto iznad linije drugom,footnotes,,footnote in the middle of the text
+cdc-10-0083,text,determinandorum et designandorum,text,,
+cdc-10-0088,text,1 Ovo u zaporci,footnotes,,footnote in the middle of the text
+cdc-10-0088,text,dixerunt se solutum,text,,
+cdc-10-0091,footnotes,no. 149.,source_note,,end of the source note read as a footnote
+cdc-10-0098,text,Original u arkivu samostana,source_note,,source note was left at the end of the text
+cdc-10-0098,text,1 Pisano najprije,footnotes,,footnote
+cdc-10-0102,text,¹ Pred ovom,footnotes,,footnote in the middle of the text
+cdc-10-0102,text,castri ac virys,text,,
+cdc-10-0106,text,Original u arkivu jugoslavenske,source_note,,source note was left at the end of the text
+cdc-10-0106,text,COD. DIPL. X.,drop,,"printer's sheet mark, not part of the book's text"
+cdc-10-0111,text,¹ Pisano dva puta.,footnotes,,footnote in the middle of the text
+cdc-10-0111,text,omnium salutis largitore.,text,,
+cdc-10-0117,text,1 Pisano iznad linije.,footnotes,,footnote in the middle of the text
+cdc-10-0117,text,devote donaci,text,,
+cdc-10-0120,text,Original u arkivu nadbiskupije,source_note,,"source note was left at the end of the text; it ends with the editor's extract from the chapter statute (Tkalčić), kept with the note"
+cdc-10-0124,text,Iz kodeksa:,source_note,,source note was left at the end of the text
+cdc-10-0124,text,¹ U prijašnjoj,footnotes,,footnote
+cdc-10-0128,text,Iz kodeksa :,source_note,,source note was left at the end of the text
+cdc-10-0128,text,1 Očevidno ime,footnotes,,footnote
+cdc-10-0133,footnotes,о kojima je,source_note,,end of the source note read as a footnote
+cdc-10-0147,text,1 Iznad linije.,footnotes,,footnote in the middle of the text
+cdc-10-0147,text,falsas sugestiones,text,,
+cdc-10-0150,text,Iz prijepisa,source_note,,source note was left at the end of the text
+cdc-10-0150,text,COD. DIPL. X.,drop,,"printer's sheet mark, not part of the book's text"
+cdc-10-0160,text,1 Slijedi rasura.,footnotes,,footnote in the middle of the text
+cdc-10-0160,text,monasterii. Et ego,text,,
+cdc-10-0162,text,¹ Obično:,footnotes,,footnote in the middle of the text
+cdc-10-0162,text,COD. DIPL. X.,drop,,"printer's sheet mark, not part of the book's text"
+cdc-10-0162,text,huiusmodi nostram inhibicionem,text,,
+cdc-10-0163,text,Original u gubernial.,source_note,,source note was left at the end of the text
+cdc-10-0163,text,dominabilis?,footnotes,,footnote (its mark was lost)
+cdc-10-0172,text,Original u arkivu jugoslavenske,source_note,,source note was left at the end of the text
+cdc-10-0172,text,¹ Pisano »Curteor«,footnotes,,footnote
+cdc-10-0180,text,1 Vidi listinu Karlovu,footnotes,,footnote in the middle of the text
+cdc-10-0180,text,quantitate exactionis,text,,
+cdc-10-0181,text,* Farlat stavlja,footnotes,,footnote in the middle of the text
+cdc-10-0181,text,inclusae corpore,text,,
+cdc-10-0192,text,1 Vidi listinu od,footnotes,,footnote in the middle of the text
+cdc-10-0192,text,"ut est premissum,",text,,
+cdc-10-0194,regest_hr,Registri Angioini.,source_note,,source note was read with the summary; the book prints no text for this notice (checked on scan)
+cdc-10-0203,text,1 Očito ispušteno,footnotes,,footnote in the middle of the text
+cdc-10-0203,text,[terr]a tui,text,,
+cdc-10-0204,text,Miklosich Mon.,source_note,,source note was left at the end of the text
+cdc-10-0204,text,COD. Dipt. X.,drop,,"printer's sheet mark, not part of the book's text"
+cdc-10-0210,text,¹ Pisano dvaput.,footnotes,,footnote in the middle of the text
+cdc-10-0210,text,nobis fideliter,text,,
+cdc-10-0214,text,Original u arkivu,source_note,,source note was left at the end of the text
+cdc-10-0218,text,Original u narodnom,source_note,,source note was left at the end of the text
+cdc-10-0218,text,1 Slijedi rupa,footnotes,,footnote
+cdc-10-0226,text,Original u arkivu nadbiskupije,source_note,,source note was left at the end of the text
+cdc-10-0226,text,"¹ Mjesto Gunter,",footnotes,,footnote
+cdc-10-0232,text,"Pogreška pisarska,",footnotes,,"footnote in the middle of the text (mo-|nasterio: the stray ""mo"" dropped)"
+cdc-10-0232,text,monasterio sancti Benedicti de Spaleto,text,,
+cdc-10-0232,text,¹ Isto tako pogrešno.,footnotes,,footnote in the middle of the text
+cdc-10-0232,text,Item lego tuto mio,text,,
+cdc-10-0232,text,Bullettino.,source_note,,source note was left at the end of the text
+cdc-10-0232,text,1 Valjda mjesto,footnotes,,footnote
+cdc-10-0232,text,COD. DIPL. X.,drop,,"printer's sheet mark, not part of the book's text"
+cdc-10-0238,footnotes,Original u narodnom,source_note,,source note read as a footnote
+cdc-10-0239,footnotes,Iz potvrdnice,source_note,,source note read as a footnote
+cdc-10-0246,text,Za cijelo manjka,footnotes,,footnote in the middle of a word
+cdc-10-0246,text,statis plenitudine,text,join,"pote|statis, split by the footnote"
+cdc-10-0251,text,Original u gubern.,source_note,,source note was left at the end of the text
+cdc-10-0251,text,¹ Iza toga,footnotes,,footnote
+cdc-10-0260,text,1 Valjda nečitljivo,footnotes,,footnote in the middle of the text
+cdc-10-0260,text,fuit contentus,text,,
+cdc-10-0260,source_note,(Signum not.).,text,,end of the text was filed as the source note
+cdc-10-0260,footnotes,Descrizione delia,source_note,,source note read as a footnote
+cdc-10-0263,text,1 Valjda nečitljivo,footnotes,,footnote in the middle of the text
+cdc-10-0263,text,Ego Thomasinus,text,,
+cdc-10-0264,text,1 Valjda nečitljivo,footnotes,,footnote in the middle of the text
+cdc-10-0264,text,Ego Thomasinus,text,,
+cdc-10-0265,text,Iz originalne listine,source_note,,source note was left at the end of the text
+cdc-10-0265,text,1 Ratus?,footnotes,,footnote
+cdc-10-0268,text,Original u gubernial.,source_note,,source note was left at the end of the text
+cdc-10-0268,text,1 Korigirano.,footnotes,,footnote
+cdc-10-0268,footnotes,('Drtici,drop,,garbled '(Drugi rukopis)' and 'misi.' of the text (read on scan); the words are missing from the text there
+cdc-10-0271,text,Original u arkivu,source_note,,source note was left at the end of the text
+cdc-10-0275,text,Original u narodnom,source_note,,source note was left at the end of the text
+cdc-10-0277,text,* Ovom listinom,footnotes,,footnote in the middle of the text
+cdc-10-0277,text,Ego Disoyus,text,,
+cdc-10-0278,text,Kercselich Hist.,source_note,,source note was left at the end of the text
+cdc-10-0296,text,Original na perg.,source_note,,source note was left at the end of the text
+cdc-10-0296,text,1 Očevidno ispušten,footnotes,,footnote
+cdc-10-0297,text,t,drop,,"speck, not on the page (seen on scan)"
+cdc-10-0297,text,Lampredije biskup,regest_hr,,summary was left at the start of the text
+cdc-10-0297,text,In Christi nomine,text,,
+cdc-10-0297,text,2 puta. 2 Umetnuto,footnotes,,footnote in the middle of a word
+cdc-10-0297,text,rectioni et,text,join,"cor|rećfioni, split by the footnote"
+cdc-10-0324,text,Nema »noticiam«.,footnotes,,footnote in the middle of the text
+cdc-10-0324,text,dicti Cymba,text,,
+cdc-10-0327,text,COD. DIPL. X.,drop,,"printer's sheet mark, not part of the book's text"
+cdc-10-0327,text,Original u gubernial.,source_note,,source note was left at the end of the text
+cdc-10-0335,text,1 Očito manjka.,footnotes,,footnote in the middle of the text
+cdc-10-0335,text,tyulfa cruce,text,,
+cdc-10-0338,text,Original u arkivu sv.,source_note,,source note was left at the end of the text
+cdc-10-0338,text,1 mjesto :,footnotes,,footnote
+cdc-10-0341,footnotes,no. 1060.,source_note,,end of the source note read as a footnote
+cdc-10-0352,text,¹ Iznad linije.,footnotes,,footnote in the middle of the text
+cdc-10-0352,text,metis [in] tribus,text,,
+cdc-10-0363,text,1 Očevidno suvišno.,footnotes,,footnote in the middle of the text
+cdc-10-0363,text,apostolice sedis gratia,text,,
+cdc-10-0368,text,Original oštećen,source_note,,source note was left at the end of the text
+cdc-10-0368,text,1 Na hrptu,footnotes,,footnote
+cdc-10-0375,text,Original u arkivu grofova,source_note,,source note was left at the end of the text
+cdc-10-0375,text,COD. DIPL. X.,drop,,"printer's sheet mark, not part of the book's text"
+cdc-10-0378,text,Iz kodeksa:,source_note,,source note was left at the end of the text
+cdc-10-0378,text,1 Umetnuto iznad,footnotes,,footnote
+cdc-10-0382,text,1 Pisano dvaputa.,footnotes,,footnote in the middle of the text
+cdc-10-0382,text,paruus pili(!),text,,
+cdc-10-0382,text,Pisano dva puta.,footnotes,,footnote in the middle of a word
+cdc-10-0382,text,gula que continentur,text,join,"sin|gula, split by the footnote"
+cdc-10-0382,text,1 Valjda krivo,footnotes,,footnote in the middle of the text
+cdc-10-0382,text,et Bartuli de Cibriano,text,,
+cdc-10-0386,text,1 Očito manjka:,footnotes,,footnote in the middle of the text
+cdc-10-0386,text,suis naturalibus,text,,
+cdc-10-0387,text,1 Slijedi debelo,footnotes,,footnote in the middle of the text
+cdc-10-0387,text,quem dicta civitas,text,,
+cdc-10-0394,text,Iz originalnog prijepisa,source_note,,source note was left at the end of the text
+cdc-10-0394,text,COD. DIPL. X.,drop,,"printer's sheet mark, not part of the book's text"
+cdc-10-0399,text,Original na pergam.,source_note,,source note was left at the end of the text
+cdc-10-0405,text,¹ Valjda metateza,footnotes,,footnote in the middle of the text
+cdc-10-0405,text,COD. DIPL. X.,drop,,"printer's sheet mark, not part of the book's text"
+cdc-10-0405,text,prima meta incipit,text,,
+cdc-10-0422,text,Iz originalnog prijepisa,source_note,,source note was left at the end of the text
+cdc-10-0426,text,Valjda mjesto »Canturio«.,footnotes,,footnote in the middle of a word
+cdc-10-0426,text,"cima, die vigesimo",text,join,"de|cima, split by the footnote"
+cdc-10-0441,text,Original u arkivu,source_note,,source note was left at the end of the text
+cdc-10-0441,text,1 Moglo bi,footnotes,,footnote
+cdc-10-0446,text,1 Precrtano istom,footnotes,,footnote in the middle of the text
+cdc-10-0446,text,ichar cruce signatam,text,,
+cdc-10-0448,text,¹ U drugoj,footnotes,,footnote in the middle of the text
+cdc-10-0448,text,"ville, videlicet finalis",text,,
+cdc-10-0448,footnotes,647. по. 23.,source_note,,end of the source note read as a footnote
+cdc-10-0449,text,Original na papiru,source_note,,source note was left at the end of the text
+cdc-10-0453,text,Original u arkivu samostana,source_note,,source note was left at the end of the text
+cdc-10-0453,text,1 Pisano dva,footnotes,,footnote
+cdc-10-0453,text,COD. DIPL. X.,drop,,"printer's sheet mark, not part of the book's text"
+cdc-10-0465,text,1 Slijedi precrtano:,footnotes,,footnote in the middle of the text
+cdc-10-0465,text,dicto uenditore,text,,
+cdc-10-0468,text,Original u arkivu jugoslavenske,source_note,,source note was left at the end of the text
+cdc-10-0472,text,Original u kr.,source_note,,source note was left at the end of the text
+cdc-10-0009,text,Na hrptu:,source_note,,editor's note inside the text
+cdc-10-0012,text,Na hrptu:,source_note,,editor's note inside the text
+cdc-10-0018,text,Na hrptu:,source_note,,editor's note inside the text
+cdc-10-0030,text,Na hrptu:,source_note,,editor's note inside the text
+cdc-10-0033,text,Na hrptu:,source_note,,editor's note inside the text
+cdc-10-0146,text,Na hrptu:,source_note,,editor's note inside the text
+cdc-10-0334,text,Na hrptu bilješka,source_note,,editor's note inside the text
+cdc-10-0446,text,Na hrptu:,source_note,,editor's note inside the text
+cdc-10-0464,text,Na hrptu:,source_note,,editor's note inside the text
+cdc-10-0122,source_note,(Slijedi dalje,text,,end of the charter text was filed with the source note
+cdc-10-0122,source_note,Iz kodeksa:,source_note,,the source note itself
+cdc-10-0123,source_note,biensis episcopus,text,join,end of the charter text was filed with the source note; Zagra-|bieńsis
+cdc-10-0123,source_note,Iz kodeksa:,source_note,,the source note itself
+cdc-10-0125,source_note,dilectus et fidelis,text,,end of the charter text was filed with the source note
+cdc-10-0125,source_note,Iz kodeksa:,source_note,,the source note itself
+cdc-10-0126,source_note,prijašnjoj listini,text,,end of the charter text was filed with the source note
+cdc-10-0126,source_note,Iz kodeksa:,source_note,,the source note itself
+cdc-10-0127,source_note,suis se meritoris,text,,end of the charter text was filed with the source note
+cdc-10-0127,source_note,Iz kodeksa:,source_note,,the source note itself
+cdc-10-0175,source_note,magistru Petru Valenti,text,,end of the charter text was filed with the source note (the editor's paraphrase of the notice)
+cdc-10-0175,source_note,Reg. Angioini.,source_note,,the source note itself
+cdc-10-0200,source_note,Ladislava od,text,,end of the charter text was filed with the source note
+cdc-10-0200,source_note,Iz kodeksa:,source_note,,the source note itself
+cdc-10-0201,source_note,bendo. Cuius,text,join,end of the charter text was filed with the source note; transcri-|bendo
+cdc-10-0201,source_note,Iz kodeksa:,source_note,,the source note itself
+cdc-10-0206,source_note,listina istoga kaptola,text,,end of the charter text was filed with the source note
+cdc-10-0206,source_note,Orignal u knjižnici,source_note,,the source note itself
+cdc-10-0374,source_note,zagreb. Ladislava,text,,end of the charter text was filed with the source note
+cdc-10-0374,source_note,Iz kodeksa:,source_note,,the source note itself
+cdc-10-0461,source_note,biogr. od,text,,end of the charter text was filed with the source note
+cdc-10-0461,source_note,Iz kodeksa:,source_note,,the source note itself
+cdc-10-0067,text,(Slijedi listina pape,footnotes,,"editor's remark; its closing bracket was read as ""1"""
+cdc-10-0067,text,Anno domini millesimo trecentesimo trigesimo tercio,text,,
+cdc-10-0084,text,"1333,",drop,,date line left in the text; date in document_overrides
+cdc-10-0084,text,Marin i Stjepan,regest_hr,,summary was left at the start of the text
+cdc-10-0084,text,In Christi nomine,text,,
+cdc-10-0084,text,Slijedi precrtano,footnotes,,footnote in the middle of a word
+cdc-10-0084,text,cembris. Tempor,text,join,"de|cembris, split by the footnote"
+cdc-09-0032,text,(Slijedi listina istoga od g. 1281.;.,footnotes,,"editor's remark; its closing bracket was read as "";"""
+cdc-09-0032,text,Item tenor,text,,
+cdc-10-0046,text,(Signum not,footnotes,,editor's remark; its closing bracket is missing in the OCR
+cdc-10-0046,text,Ego Fredericus,text,,
+cdc-10-0057,text,"1883,",drop,,"date line left in the text; date in document_overrides, read on scan"
+cdc-10-0057,text,Mikić ban,regest_hr,,summary was left at the start of the text
+cdc-10-0057,text,Nos Mykch tocius,text,,
+cdc-10-0148,text,"1335,",drop,,"date line left in the text; date in document_overrides, read on scan"
+cdc-10-0148,text,Andrija sin,regest_hr,,summary was left at the start of the text
+cdc-10-0148,text,In nomine domini dei,text,,
+cdc-10-0292,text,"1338,",drop,,date line left in the text; date in document_overrides
+cdc-10-0292,text,Ivan sin Miligostov,regest_hr,,summary was left at the start of the text
+cdc-10-0292,text,In dei nomine,text,,
+cdc-10-0450,text,"1341,",drop,,date line left in the text; date in document_overrides
+cdc-10-0450,text,Bratoje sin,regest_hr,,summary was left at the start of the text
+cdc-10-0450,text,In nomine domini amen.,text,,
+cdc-10-0161,text,(Slijedi listina,footnotes,,"editor's remark (closing bracket lost), not charter text"
+cdc-10-0161,text,Nos itaque peticionibus,text,,
+cdc-10-0006,text,U originalu je,footnotes,,footnotes in the middle of a word
+cdc-10-0006,text,"sibus, Daniele",text,join,"Spalaten|sibus, split by the footnotes"
+cdc-10-0291,text,1 Poišan.,footnotes,,footnotes in the middle of the text
+cdc-10-0291,text,infra territorium sancti,text,,
+cdc-10-0455,text,Očito manjka,footnotes,,footnote in the middle of a word
+cdc-10-0455,text,tem dicte terre,text,join,"medieta|tem, split by the footnote"
+cdc-10-0397,text,Manjka list.,footnotes,,footnotes in the middle of a word
+cdc-10-0397,text,cretarii cancellarii,text,join,"se|cretarii, split by the footnotes"
+cdc-10-0320,text,(Drugi rukopis,footnotes,,"editor's remark (bracket misread), not charter text"
+cdc-10-0320,text,Ego Michael Cerni,text,,
+cdc-10-0286,text,¹ Ovaj broj,footnotes,,footnote in the middle of the text
+cdc-10-0286,text,* totam terram,text,,
+cdc-10-0259,text,Očito ispušteno:,footnotes,,footnote in the middle of a word
+cdc-10-0259,text,tore et factore,text,join,"procura|tore, split by the footnote"
+cdc-10-0362,text,( U prijepisu,footnotes,,"editor's remark (bracket misread), not charter text"
+cdc-10-0362,text,Omnes ergo premissos:,text,,
+cdc-10-0438,text,"1 Pogrešno, ima",footnotes,,footnote in the middle of the text
+cdc-10-0438,text,prius inter dominos,text,,
+cdc-10-0070,text,Jamačno :,footnotes,,footnote in the middle of the text
+cdc-10-0070,text,manus supradicti magistri,text,,
+cdc-10-0471,text,1 Pisar započeo:,footnotes,,footnote in the middle of the text
+cdc-10-0471,text,Ego Marcus Alberegno,text,,
+cdc-10-0152,text,1 Othotk (?),footnotes,,footnote in the middle of the text
+cdc-10-0152,text,exhiberentur,text,,
