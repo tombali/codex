@@ -29,7 +29,7 @@ cdc-09-0209,1325,8,1,"1325, 2. augusta. U Zagrebu.","edition date wrong, see dat
 cdc-09-0260,1326,12,28,"1326, 26. decembra. U Avignonu.","edition date wrong, see date_checks.csv"
 cdc-09-0307,1327,12,14,"1327, 15. decembra. U Križevcima.","edition date wrong, see date_checks.csv"
 cdc-09-0315,1329,3,20,"1328, 20. marta. U Avignonu.","edition date wrong, see date_checks.csv"
-cdc-09-0363,1328,9,14,"1328, 14. decembra. U Dubrovniku.","edition date wrong, see date_checks.csv"
+cdc-09-0363,1328,12,14,"1328, 14. decembra. U Dubrovniku.","dated after Porčić 2017, see date_checks.csv"
 cdc-09-0366,1329,1,16,"1329, 9. januara. U Zagrebu.","edition date wrong, see date_checks.csv"
 cdc-09-0397,1329,9,18,"1328, 18. septembra. U Djakovu.","edition date wrong, see date_checks.csv"
 cdc-09-0454,1332,6,3,"1331, 3. juna. U Avignonu.","edition date wrong, see date_checks.csv"
@@ -65,3 +65,49 @@ cdc-08-0285,1313,10,31,"1313, 31. oktobra. U Budimu.",month and day lost: the da
 cdc-09-0256,1324,10,1,"1326, 6. oktobra. (U Križevcima).","year and day from the original, see date_checks.csv"
 cdc-08-0448,1315,6,1,"1319, (?). U Trogiru.","Popić and Bećir 2023, appendix 1: Lučić copied the act from the notarial register, dated 1 June 1315; Farlati did not date it"
 cdc-08-0266,1312,11,6,"1312, 16. novembra. U Zadru.",the charter reads die sexto intrante mense novembri (checked on scan)
+cdc-10-0295,1338,7,27,"1338, 27. julija. U Višegradu.",checked on scan; the OCR layer lost the number and garbled the date line
+cdc-10-0049,1333,3,18,"1333, 11. marta. (U Djakovu.)","date line read on scan (bold 3 read as 8 by OCR); day after medium quadragesime = Wednesday after Laetare (as X/265 defines it), 18 March, not the edition's 11"
+cdc-10-0057,1333,4,29,"1333, 29. aprila. U Koprivnici.",date line left in the text by the splitter; read on scan (bold 3 read as 8 by OCR)
+cdc-10-0084,1333,12,10,"1333, 10. decembra. U Zadru.","date line left in the text by the splitter; as printed, agrees with the dating clause"
+cdc-10-0148,1335,4,5,"1335, 5. aprila. U Zadru.",date line left in the text by the splitter; read on scan
+cdc-10-0292,1338,7,18,"1338, 18. jula. U Zadru.","date line left in the text by the splitter; as printed, agrees with the dating clause"
+cdc-10-0450,1341,9,15,"1341, 15. septembra. U Zadru.","date line left in the text by the splitter; as printed, agrees with the dating clause"
+cdc-10-0012,1332,3,30,"1332, 20. marta. U Križevcima.",day from the dating clause; year is the editor's
+cdc-10-0027,1332,10,2,"1332, 10. oktobra. U Budimu.",dating clause read on scan
+cdc-10-0075,1334,8,17,"1333, 17. augusta. U Avignonu.",regnal year of John XXII
+cdc-10-0187,1336,2,25,"1336, 24. februara. U Zagrebu.",day from the dating clause
+cdc-10-0217,1336,12,9,"1336, 8. decembra. U Avignonu.","day from the dating clause, read on scan"
+cdc-10-0234,1337,3,27,"1337, 27. marta. U Požegi",checked on scan: the OCR read the bold 3 as 8
+cdc-10-0284,1338,4,14,"1337, 15. aprila. U Avignonu.",dating clause read on scan; regnal year of Benedict XII
+cdc-10-0289,1338,6,12,"1338, 13. juna. U Zadru.",dating clause read on scan
+cdc-10-0290,1338,6,30,"1338, 30. juna. U Požegi.",checked on scan: the OCR read the bold 3 as 8
+cdc-10-0304,1338,10,3,"1338, 3. octobra. U Zadru.",the splitter did not read the month; dating clause: die tercio mensis octobris
+cdc-10-0332,1339,7,3,"1339, 2. jula. U Zadru.",dating clause read on scan
+cdc-10-0352,1339,11,13,"1339, 6. novembra. (U Srijemu).",dating clause read on scan
+cdc-10-0362,1339,8,15,"1339, 15. augusta—1340. 9. februara. U Ivaniću.",a range is stored by its first day
+cdc-10-0371,1340,2,29,"1340, 28. februara. U Avignonu.",II kalendas martii in a leap year
+cdc-10-0372,1340,2,29,"1340, 28. februara. U Avignonu.",II kalendas martii in a leap year
+cdc-10-0373,1340,2,29,"1340, 28. februara. U Avignonu.",II kalendas martii in a leap year
+cdc-10-0384,1340,5,2,"1346, 2. maja. U Čazmi.",edition misprint 1346; text MCCCXL
+cdc-10-0404,1340,9,3,"1349, 3. septembra. U Zadru.",edition misprint 1349
+cdc-10-0409,1339,10,5,"1340,* 5. oktobra. U Mljetcima.",editor's own footnote: belongs to 1339
+cdc-10-0424,1341,2,9,"1341, 10. februara. U Križevcima.",dating clause read on scan
+cdc-10-0427,1341,2,25,"1241, 25. februara. U Lastovu.",edition misprint 1241
+cdc-10-0435,1341,4,30,1341. 31. aprila. U Topuskom.,edition misprint 31 April
+cdc-10-0463,1342,2,18,1342. 17. februara. U Avignonu.,dating clause read on scan
+cdc-10-0058,1333,5,10,"1333, 10. maja. U Dubrovniku.",checked on scan: the OCR read the bold 3 as 8
+cdc-10-0405,1340,9,23,"1340, 9. septembra. U Križevcima.",dated on the last term named; Hungaricana agrees
+cdc-10-0470,1342,4,27,"1342, 27. aprila. U Zagrebu.",the day was not stored; Saturday after St George 1342 is 27 April
+cdc-09-0416,1330,4,6,"1330, 30. marta. U Višegradu.","tenth day of the octave of medium quadragesime = Wednesday after Laetare (21 March 1330, as X/265 defines it); octave day counted as the first, as the editor did"
+cdc-10-0158,1335,5,17,"1335, 20. juna. U Višegradu.","edition date wrong, see date_checks.csv"
+cdc-10-0037,1333,1,9,"1333, 9. marta. U Višegradu.",dating clause sabbato proximo post octauas strennarum = Saturday 9 January 1333; Anjou XVII no. 11 likewise
+cdc-10-0188,1336,2,27,"1336, 26. februara. U Zagrebu.","edition date wrong, see date_checks.csv"
+cdc-10-0301,1368,9,29,"1338, 29. septembra, U Zagrebu.","edition date wrong (1338 for 1368), see date_checks.csv"
+cdc-08-0018,1302,9,14,"1301,* Na dan sv. križa. U Vrhlabu.","dated after Porčić 2017, see date_checks.csv"
+cdc-08-0019,1301,11,14,"1301, mj es. novembra. U Dubrovniku.","dated after Porčić 2017, see date_checks.csv"
+cdc-08-0066,1303,8,,1303.,"dated after Porčić 2017, see date_checks.csv"
+cdc-09-0177,1333,1,22,"1325, (ili po indikeiji 1333) 22. januara. U Pologu.","dated after Porčić 2017, see date_checks.csv"
+cdc-10-0174,1336,10,,"1335, (mjeseca oktobra.) U D u b r o v n i k u .","dated after Porčić 2017, see date_checks.csv"
+cdc-10-0204,1332,8,14,"1336(?)—1347(?), 14. augusta. U Nerodimlju.","dated after Porčić 2017, see date_checks.csv"
+cdc-10-0222,1331,,,1336. (?)-1347.(9).,"dated after Porčić 2017, see date_checks.csv"
+cdc-10-0029,1332,8,15,"1332, 23. oktobra. U Dubrovniku.","edition date is the Dubrovnik copy's, see date_checks.csv"

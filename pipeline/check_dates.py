@@ -16,12 +16,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 # full stems: "septimo", "octavo" and "decimo" are numbers, not months
-MONTHS = ("ian|jan", "febr", "mar[ctz]", "apr", "ma[iy]|mad", "iun|jun", "iul|jul", "aug", "septemb", "octob|octub", "nov[e]mb|nou[e]r?n?b", "decemb")
+MONTHS = ("ian|jan", "febr", "mar[ctz]", "apr", "ma[iy]|mad", "iun|jun", "iul|jul", "aug", "septemb", "octob|octub", "nov[e]mb|nou[e]r?n?b|nouemb", "decemb")
 MONTH = r"(?:%s)\w*" % "|".join(MONTHS)
 UNITS = {"prim": 1, "secund": 2, "terti": 3, "terci": 3, "quart": 4, "quint": 5, "sext": 6,
          "septim": 7, "octau": 8, "octav": 8, "non": 9, "decim": 10, "undecim": 11, "vndecim": 11,
          "duodecim": 12, "tredecim": 13, "quartodecim": 14, "quintodecim": 15, "quindecim": 15, "sextodecim": 16,
-         "septimodecim": 17, "vigesim": 20, "vigessim": 20, "uigesim": 20, "vigesm": 20, "trigessim": 30, "tricešism": 30, "vicesim": 20, "tricesim": 30, "trigesim": 30}
+         "septimodecim": 17, "vigesim": 20, "vigessim": 20, "uigesim": 20, "vigesm": 20, "trigessim": 30, "tricešism": 30, "vicesim": 20, "tricesim": 30, "trigesim": 30,
+         "tricesym": 30, "trigesym": 30, "trigesin": 30, "tricesin": 30, "tricessim": 30, "trecesim": 30, "tregesim": 30, "quardecim": 14,
+         "quadragesim": 40, "quadragessim": 40, "quatragesim": 40, "second": 2}
 WORD = r"(?:%s)(?:o|a|um|am)(?!s)" % "|".join(sorted(UNITS, key=len, reverse=True))
 ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50}
 FIXED = {   # feast days, as "month, day"; the more particular name comes first
@@ -42,13 +44,20 @@ FIXED = {   # feast days, as "month, day"; the more particular name comes first
     r"thome apostoli": (12, 21),
 }
 MOVABLE = {  # days from Easter Sunday
+    # medium quadragesime is the Wednesday after Laetare (X/265 says so); the edition took the one before
+    r"medi(?:i|e|um|ane?) quadrag": -18,
     r"reminiscere": -35, r"oculi": -28, r"l[ae]?etare": -21, r"iudica|judica": -14, r"ramis ?palmarum": -7,
     r"ascensionis": 39, r"pentecost": 49, r"corporis christi": 60, r"trinitatis": 56,
-    r"resurr?ec[ct]ion|pas[cs]h?[ae]\b|passce": 0, r"quasi modo": 7,
+    r"resurr?ec[ct]ion|pas[cs]h?[ae]\b|passce": 0, r"quasi ?modo": 7,
+    r"circumdederunt": -63, r"exsurge|exurge": -56, r"esto michi|esto mihi": -49, r"cinerum": -46,
+    r"inuocauit|invocavit": -42, r"misericordias? domini": 14, r"iubilate|jubilate": 21,
+    r"cantate": 28, r"[uv]ocem [ij]ocunditatis": 35, r"exaudi\b": 42,
 }
 FERIA = {"secunda": 0, "tercia": 1, "tertia": 1, "quarta": 2, "quinta": 3, "sexta": 4}   # Monday = 0
-POPES = {"Bonifaci": datetime.date(1295, 1, 23), "Benedict": datetime.date(1303, 10, 27),
-         "Clemen": datetime.date(1305, 11, 14), "Ioann|Johann": datetime.date(1316, 9, 5)}
+# coronations, from which regnal years are counted
+POPES = {"Boniface VIII": datetime.date(1295, 1, 23), "Benedict XI": datetime.date(1303, 10, 27),
+         "Clement V": datetime.date(1305, 11, 14), "John XXII": datetime.date(1316, 9, 5),
+         "Benedict XII": datetime.date(1335, 1, 8), "Clement VI": datetime.date(1342, 5, 19)}
 
 
 def easter(year):
@@ -98,15 +107,15 @@ def month_of(word):
 
 
 def year_of(clause):
-    clean = re.sub(r"\(!\)", "", clause)
+    clean = re.sub(r"\(!\)|[\[\]]", "", clause)                    # "trige[simo quinto]"
     clean = re.sub(r"(?<=[CX])[0-9⁰°º^()]+", " ", clean)           # superscript o read as a figure
     clean = re.sub(r"[⁰°º\"*'\[\]|^]+", " ", clean).replace("-", "").replace("G", "C")
-    clean = re.sub(r"(?<=[XVI])L\b", "I", clean)                 # OCR: "VIIL" for "VIII"
+    clean = re.sub(r"(?<=[VI])L\b", "I", clean)                  # OCR: "VIIL" for "VIII" (XL is 40)
     found = re.search(r"(?:\bM[\s.,]?\s?CCC|millesimo\W+(?:trecentesimo|tricentesimo|CCC)|\bM\.?\s+trecentesimo)", clean)
     if found:
         rest, total, words = clean[found.end():], 0, False
         while True:
-            piece = re.match(r"[\s.,0]*(?:([XVI]+)(?![a-z])|((?:%s)))" % WORD.replace("(?!s)", ""), rest)
+            piece = re.match(r"(?:mo)?[\s.,0]*(?:([XLVI]+)(?:mo|o)?(?![a-z])|((?:%s)))" % WORD.replace("(?!s)", ""), rest)
             if not piece:
                 break
             value = number(piece.group(1) or piece.group(2))
@@ -183,7 +192,7 @@ def day_of(clause, year):
         base += datetime.timedelta(days=7)
     elif re.search(r"\bquinden", low):
         base += datetime.timedelta(days=14)
-    later = re.search(r"\b(%s) die (?:festi|quinden|octav|octau)" % WORD, low)
+    later = re.search(r"\b((?:%s\s?){1,2}) die (?:festi|quinden|octav|octau)" % WORD, low)
     if later:
         base += datetime.timedelta(days=number(later.group(1)) - 1)
     near = re.search(r"(?:feria\s+(\w+)|(\w+)\s+feria|(sabbato)|(dominic[ao]))[\w\s]*?\b(ante|post)\b", low)
@@ -207,7 +216,7 @@ def day_of(clause, year):
 
 def clause_of(text):
     """The charter's own date: the opening protocol, else the last Datum / Actum."""
-    opening = re.search(r"(?i)\banno\W+(?:ab? )?(?:incarna|domini|nativitat|natiuitat)", text[:260])
+    opening = re.search(r"(?i)\banno\W+(?:ab? )?(?:eius(?:dem)? )?(?:incarna|domini|nativitat|natiuitat)", text[:260])
     if opening:
         return text[opening.start():opening.start() + 220].split("Temporibus")[0].split("regnante")[0]
     ends = [m.start() for m in re.finditer(r"\b(?:Datum|Data|Dat\.|Actum)\b", text)]
@@ -222,13 +231,14 @@ def judge(text, year, month, day, ranged=False):
     clause = clause_of(text)
     read = year_of(clause)
     # "pontificatus nostri anno nono"; a letter dated at the curia may say only "anno sexto"
-    pope = re.search(r"pontificatus[^,]{0,45}? anno (\w+)", clause)
-    if not pope and re.match(r"Dat\w* (?:Av|Au|Later|Anagn|Pictav)", clause):
-        pope = re.search(r"\banno (?!domini|nativ|natiu|incarn|ab )(\w+)", clause[:160])
+    pope = re.search(r"pontificatus[^,]{0,45}? anno (\w+(?: \w+)?)", clause)
+    if not pope and re.match(r"Dat\w* (?:Av|Au|Later|Anagn|Pictav|apud)", clause):
+        pope = re.search(r"\banno (?!domini|nativ|natiu|incarn|ab )(\w+(?: \w+)?)", clause[:160])
     if read is None and pope and year:
         # a papal letter: the regnal year fixes the calendar year once the pope is known
-        figure = pope.group(1)
-        count = number(figure.upper() if re.fullmatch(r"[ivx]+", figure) else figure.replace("L", "I"))
+        count = None
+        for figure in (pope.group(1), pope.group(1).split()[0]):     # "decimo septimo", else one word
+            count = count or number(figure.upper() if re.fullmatch(r"[ivx]+", figure) else figure.replace("L", "I"))
         when = day_of(clause, year)
         if count and when:
             stored = datetime.date(year, *when)
@@ -263,7 +273,7 @@ def indiction_misfit(text, year, month):
     Only the opening and the end are read, so that indictions of documents quoted inside are left out.
     """
     for part in (text[:350], text[-300:]):
-        hit = re.search(r"\bin?di[ct]\w*\.?[ ,]+(\w+(?: ?decim\w)?)", part.lower())
+        hit = re.search(r"\bin?di[ct]\w*\.?[ ,]+(\w+(?: ?deci ?m\w)?)", part.lower())
         if hit:
             word = hit.group(1).replace(" ", "")
             stated = INDICTIONS.get(word) or (int(word) if word.isdigit() else None)

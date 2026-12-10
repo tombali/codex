@@ -292,7 +292,8 @@ const NOUNS = {charter: {en: ["charter", "charters"],
   gr: {en: ["grosso", "grossi"], hr: ["groš", "groša", "groša"]},
   sg: {en: ["shilling of grossi", "shillings of grossi"], hr: ["soldin groša", "soldina groša", "soldina groša"]},
   lg: {en: ["pound of grossi", "pounds of grossi"], hr: ["libra groša", "libre groša", "libara groša"]},
-  rm: {en: ["romanatus", "romanati"], hr: ["romanat", "romanata", "romanata"]}};
+  rm: {en: ["romanatus", "romanati"], hr: ["romanat", "romanata", "romanata"]},
+  du: {en: ["gold ducat", "gold ducats"], hr: ["zlatni dukat", "zlatna dukata", "zlatnih dukata"]}};
 const RULES = new Intl.PluralRules(LANG);
 function count(n, noun) {
   const form = RULES.select(n), forms = NOUNS[noun][LANG];

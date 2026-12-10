@@ -16,6 +16,9 @@ from pathlib import Path
 import fitz
 
 ROOT = Path(__file__).resolve().parent.parent
+# PDF pages scanned out of printed order, per volume: each maps to the page read in its place.
+# Vol. X: printed p. 157 is PDF p. 169 and p. 158 is PDF p. 168 (found by the cut in X/102).
+SWAPPED_PAGES = {10: {168: 169, 169: 168}}
 MONTHS = {
     "januar": 1, "sije": 1, "februar": 2, "velja": 2, "mart": 3, "ožuj": 3,
     "april": 4, "trav": 4, "maj": 5, "svib": 5, "jun": 6, "lip": 6,
@@ -26,6 +29,7 @@ MONTHS = {
 HEADING = re.compile(
     r"^\W*1[23]\d\d[,.] ?\(?\d{1,2}\. ?(?:januara|februara|marta|aprila|maja|juna|jula|"
     r"augusta|septembra|oktobra|novembra|decembra)")
+LOOSE_HEADING = re.compile(r"^\W*1\S{3}[,.] ?\(?\d{1,2}[,.] ")
 
 
 def visual_lines(page):
@@ -93,9 +97,12 @@ def parse_date(line):
     return result
 
 
-def read_documents(pdf):
+def read_documents(pdf, swapped=None):
+    """`swapped` maps PDF pages bound out of order to the page that should be read in their place."""
     docs, current, offsets = [], None, Counter()
-    for index, page in enumerate(pdf):
+    swapped = swapped or {}
+    for index in (swapped.get(n, n) - 1 for n in range(1, len(pdf) + 1)):
+        page = pdf[index]
         width, height = page.rect.width, page.rect.height
         for line in visual_lines(page):
             text = line["text"].strip()
@@ -137,6 +144,12 @@ def split_at_lost_numbers(docs):
                 number = values[i] + len(cuts) + 1
                 cut = k - 1 if not re.search(r"[^\W\d_]{3}", lines[k - 1]["text"])                     or str(number) in lines[k - 1]["text"] else k
                 cuts.append((cut, k))
+        if not cuts:  # date line garbled too (X/295: "1§38, 27, j-úUj«."): loose shape + italic summary next
+            for k in range(1, len(lines) - 1):
+                if (len(cuts) < values[i + 1] - values[i] - 1 and len(lines[k]["text"]) < 60
+                        and not lines[k]["italic"] and lines[k + 1]["italic"]
+                        and LOOSE_HEADING.search(lines[k]["text"])):
+                    cuts.append((k, k))
         if cuts:
             doc["lines"] = lines[:cuts[0][0]]
             ends = [c for c, _ in cuts[1:]] + [len(lines)]
@@ -175,7 +188,8 @@ def structure(doc, number, volume, offset):
     if date["year"] is None:
         flags.append("no_year")
     return {"id": f"cdc-{volume:02d}-{number:04d}", "volume": volume, "number": number,
-            "pdf_page": doc["pdf_page"], "printed_page": doc["pdf_page"] - offset,
+            "pdf_page": doc["pdf_page"],
+            "printed_page": SWAPPED_PAGES.get(volume, {}).get(doc["pdf_page"], doc["pdf_page"]) - offset,
             "date_text": date_text, **date, "regest_hr": regest, "text": body,
             "source_note": note, "footnotes": join(doc["footnotes"]), "flags": flags}
 
@@ -196,7 +210,7 @@ def number_documents(docs):
 def main():
     volume, path = int(sys.argv[1]), Path(sys.argv[2])
     with fitz.open(path) as pdf:
-        docs, offsets = read_documents(pdf)
+        docs, offsets = read_documents(pdf, SWAPPED_PAGES.get(volume))
     offset = offsets.most_common(1)[0][0]  # PDF page minus printed page
     records = [structure(d, n, volume, offset)
                for n, d in number_documents(split_at_lost_numbers(docs))]

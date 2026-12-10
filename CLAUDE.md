@@ -39,8 +39,11 @@ Croatian translations. Design: `docs/architecture.md`.
 - A newer edition replaces the CDC text, with every edition referenced (details in `volume-dates`).
 - Quote counts from the data, and say what was not looked at.
 - The user does not review samples by hand: do not ask for it.
-- Every charter is also looked up on Google, Google Books, Academia.edu, Hrčak and Hungaricana (skill
-  `volume-search`, which also says how articles are downloaded from the user's Academia.edu account).
+- Every charter is also looked up on every site in `searches.py` SITES: Google, Google Books (also full
+  view only), Google Scholar (follow its PDF/DOC links), Academia.edu, Hrčak, Hungaricana archives and
+  Library, CEEOL, JSTOR, Internet Archive, Croatian repositories (Dabar, darhiv, CROSBI), ResearchGate/CORE
+  and RI-OPAC (skill `volume-search`, which also says how articles are downloaded from the user's
+  Academia.edu account).
 
 ## Tools (use these; do not write one-off scripts for the same jobs)
 - `python pipeline/build.py [--no-web]`: rebuild, all checks, short report.
@@ -49,6 +52,10 @@ Croatian translations. Design: `docs/architecture.md`.
 - `python pipeline/page.py show|fix 09-449 WORD [NEW]`: a word on the scan; record the reading.
 - `python pipeline/text_checks.py [--volume 10]`: notes inside texts, cut-off endings, misreadings.
 - `python pipeline/gazetteer.py open|suggest|osm|add|link`: identify place names.
+- `python -I pipeline/pdfgrep.py REGEX [--in FOLDER]`: search the local PDFs in `sources/` (text cached).
+- `python -I pipeline/porcic.py list|text 25.1`: Porčić 2017 (Serbian rulers' charters in Dubrovnik): CDC charters in it, decoded texts.
+- `python pipeline/searches.py next|log|batch|known|status`: the literature search (skill `volume-search`).
+- A job that repeats often becomes a script here (local work only, never one that queries the search sites).
 
 ## Processing a volume
 `/new-volume file-name.pdf` (a book in `sources/primary/`) runs the stages; each has its own skill

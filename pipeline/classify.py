@@ -28,10 +28,11 @@ ACTIONS = [
     ("Order or mandate", r"\b(?:nalaž|nalog|zapovijed|nare[dđ])"),
 ]
 # Where the manuscript is. The editor names the source used first, so the earliest mention wins.
-# "Monum. Vaticana" is a printed edition and must not count as the Vatican archive.
+# "Monum. Vaticana" is a printed edition and must not count as the Vatican archive. "listine kaptola zagrebačkog"
+# names the issuer of a transcript, not the archive; "Vjesnik kr. zem. arkiva" is a journal (X/265, X/287).
 ARCHIVES = [
     ("Zadar", r"u Za[dä]r|ti Zadru|zadarsk\w+ ark"),
-    ("Zagreb", r"u -?Zagreb|Zagrebu|eppatus\.? ?Zagr|kaptola zagreba|jugoslavensk\w+ akademij|zem\w*\.? arkiv|grada Zagreba|ark\.? Zagreb|arkivi*u? zagr|arkivu kaptola zagr|ark\. nadb"),
+    ("Zagreb", r"Liber stat\w*[.,]? cap\w*\.? Zagrab|u -?Zagreb|Zagrebu|eppatus\.? ?Zagr|(?<!listine )kaptola zagreba|jugoslavensk\w+ akademij|(?<!Vjesnik )(?<!Vjesnik kr\. )zem\w*\.? arkiv|grada Zagreba|ark\.? Zagreb|arkivi*u? zagr|arkivu kaptola zagr|ark\. nadb"),
     ("Budapest", r"Budim ?[pb]e|u Budi\b|ugar\w*\.? (?:narod\w*\.? |dr.avn\w+ )(?:muzej|arkiv)"),
     ("Dubrovnik", r"dubrova[čc]k|Reformationes|Diversa cancellariae"), ("Trogir", r"u Trogiru|trogirsk"),
     ("Split", r"Splje|spljetsk"),
@@ -39,9 +40,9 @@ ARCHIVES = [
                         r"|vatikansk|u Rimu|Reg(?:istr)?\.? ?Vat|Papi Avignonesi|arhiv\w* apost|archiva apost|[Ii]z [Rr]eg\.|reg\. orig|[Ii]z [Aa]rm|Collectoria"),
     ("Venice", r"u Mlecima|u Veneciji|mleta[čc]k\w+ dr.avn"), ("Vienna", r"arkiv\w* u Be[čc]u"),
     ("Naples (Angevin registers)", r"Reg\.? ?Ang|Regist?ri Angioini|reg\. Siclae|magnae curiae regiae Neapol|napuljsk\w+ ark"),
-    ("Posedarje (Begna family)", r"Posedarj"), ("Körmend (Batthyány family)", r"K[öo]rmend"),
+    ("Posedarje (Begna family)", r"Po ?se ?dar|grofova Begna"), ("Körmend (Batthyány family)", r"K[öo]rmend"),
     ("Eisenstadt (Esterházy family)", r"[ŽZ]eljeznom"), ("Hvar", r"u Hvaru"), ("Šibenik", r"u [ŠS]ibeniku"),
-    ("Varaždin", r"Vara.dinu|grada Vara"), ("Other", r"Trsatu|grada[čc]kom|po.unsk|arkivu grof|arkivu knez|obitelji|ljubljansk|[Tt]uropolj|Feri[ćc]a|Festeti|trako[šs]"),
+    ("Varaždin", r"Vara.dinu|grada Vara"), ("Other", r"Koprivnic|Trsatu|grada[čc]kom|po.unsk|arkivu (?:grof|knez)(?![^.:;]*(?:Begna|K[öo]rmend|[ŽZ]eljeznom))|obitelji|ljubljansk|[Tt]uropolj|Feri[ćc]a|Festeti|trako[šs]"),
 ]
 # What the printed text rests on. Statements about a manuscript come first; a printed work only if none.
 TRADITIONS = [
@@ -49,7 +50,7 @@ TRADITIONS = [
     ("Original", r"\bOri[gq]i?nal(?!\w* (?:not\. |ovjerovljenog |\w+\. )?(?:prijepis|potvrde ))|\boriginala u\b"),
     ("From a register", r"Reg\.? ?Ang|Regist?ri Angioini|[Ii]z [Rr]eg\b|[Rr]eg\. (?:orig|an\.)|reg\. Siclae|Registr\. bullarum"
                         r"|Papi Avignonesi|[Ee]x [Rr]egistro|Reformationes|Libri reformationum|Diversa cancellariae"),
-    ("From a manuscript book", r"Liber priv|[Ii]z kodeksa|Privileg\.?,? monaster|Liber acclavatus|[Cc]od(?:ex|ice|\.)? (?:[Vv]atic|[Vv]atik|no\. ?\d{4})"
+    ("From a manuscript book", r"Liber priv|Liber stat|[Ii]z kodeksa|Privileg\.?,? monaster|Liber acclavatus|[Cc]od(?:ex|ice|\.)? (?:[Vv]atic|[Vv]atik|no\. ?\d{4})"
                                r"|rukopis|Notae Joannis Lucii|Zbornik Bar ?toli|Bibl\w*\.? ?Vatic"),
 ]
 PRINTED = (r"Luci|Farlati|Fej|Theiner|Wenzel|Tkal[čc]|Thall|Miklosich|Koller|Eubel|G[ée]res|Kukulj|Monum?\.|Monn?um|"

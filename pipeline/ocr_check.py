@@ -11,6 +11,7 @@ Needs PyMuPDF, Tesseract, and hrv + eng models in tools/tessdata.
 """
 import csv
 import difflib
+import importlib
 import json
 import os
 import re
@@ -69,13 +70,19 @@ def compare(layer, second):
             yield a1, layer[a1:a2], second[b1:b2]
 
 
+def reading_order(volume, pages):
+    """The PDF pages in printed order, with the pages the splitter knows to be swapped put right."""
+    swapped = importlib.import_module("01_split").SWAPPED_PAGES.get(volume, {})
+    return [swapped.get(n, n) for n in pages]
+
+
 def main():
     volume, pdf_path = int(sys.argv[1]), Path(sys.argv[2])
     cache = ROOT / "sources" / "ocr" / f"vol{volume:02d}"
     cache.mkdir(parents=True, exist_ok=True)
     path = ROOT / "data" / "documents" / f"cdc_vol{volume:02d}.jsonl"
     docs = [json.loads(line) for line in path.open(encoding="utf-8")]
-    pages = range(docs[0]["pdf_page"], max(d["pdf_page"] for d in docs) + 2)
+    pages = reading_order(volume, range(docs[0]["pdf_page"], max(d["pdf_page"] for d in docs) + 2))
 
     with ThreadPoolExecutor(max_workers=os.cpu_count()) as pool:
         second = dict(zip(pages, pool.map(

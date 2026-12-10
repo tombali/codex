@@ -2088,3 +2088,593 @@ cdc-09-0317,tradition,From a manuscript book,machine
 cdc-09-0366,tradition,From a manuscript book,machine
 cdc-09-0428,tradition,Copy or transcript,machine
 cdc-09-0450,tradition,Copy or transcript,machine
+cdc-10-0001,issuer,Private persons,machine
+cdc-10-0001,action,Lease or pledge,machine
+cdc-10-0003,issuer,Chapter,machine
+cdc-10-0003,action,Dispute or settlement,machine
+cdc-10-0004,issuer,Private persons,machine
+cdc-10-0005,issuer,Private persons,machine
+cdc-10-0006,issuer,Ban or magnate,machine
+cdc-10-0006,action,Agreement or oath,machine
+cdc-10-0007,issuer,Private persons,machine
+cdc-10-0007,action,Agreement or oath,machine
+cdc-10-0009,action,Dispute or settlement,machine
+cdc-10-0010,action,Dispute or settlement,machine
+cdc-10-0011,issuer,Private persons,machine
+cdc-10-0012,issuer,County or court official,machine
+cdc-10-0012,action,Dispute or settlement,machine
+cdc-10-0013,action,Dispute or settlement,machine
+cdc-10-0014,action,Debt or payment,machine
+cdc-10-0015,action,Privilege or permission,machine
+cdc-10-0016,issuer,Private persons,machine
+cdc-10-0017,issuer,Private persons,machine
+cdc-10-0017,action,Debt or payment,machine
+cdc-10-0018,action,Boundaries or possession,machine
+cdc-10-0019,issuer,Private persons,machine
+cdc-10-0021,issuer,Private persons,machine
+cdc-10-0023,issuer,Town or commune,machine
+cdc-10-0024,issuer,Private persons,machine
+cdc-10-0024,action,Debt or payment,machine
+cdc-10-0025,issuer,Private persons,machine
+cdc-10-0025,action,"Family, dowry or will",machine
+cdc-10-0026,issuer,Private persons,machine
+cdc-10-0026,action,Lease or pledge,machine
+cdc-10-0029,action,Agreement or oath,machine
+cdc-10-0030,issuer,County or court official,machine
+cdc-10-0031,issuer,County or court official,machine
+cdc-10-0031,action,Sale or purchase,machine
+cdc-10-0032,issuer,County or court official,machine
+cdc-10-0032,action,Sale or purchase,machine
+cdc-10-0033,issuer,County or court official,machine
+cdc-10-0033,action,Dispute or settlement,machine
+cdc-10-0034,issuer,Pope or papal legate,machine
+cdc-10-0034,action,Debt or payment,machine
+cdc-10-0035,issuer,Pope or papal legate,machine
+cdc-10-0035,action,Debt or payment,machine
+cdc-10-0036,issuer,Pope or papal legate,machine
+cdc-10-0036,action,Debt or payment,machine
+cdc-10-0037,action,Donation or grant,machine
+cdc-10-0038,issuer,Town or commune,machine
+cdc-10-0038,action,Dispute or settlement,machine
+cdc-10-0039,action,Agreement or oath,machine
+cdc-10-0040,issuer,Private persons,machine
+cdc-10-0040,action,Lease or pledge,machine
+cdc-10-0041,issuer,Private persons,machine
+cdc-10-0043,action,Donation or grant,machine
+cdc-10-0044,action,Donation or grant,machine
+cdc-10-0045,action,"Letter, report or note",machine
+cdc-10-0046,issuer,Town or commune,machine
+cdc-10-0046,action,Dispute or settlement,machine
+cdc-10-0047,issuer,Town or commune,machine
+cdc-10-0047,action,Dispute or settlement,machine
+cdc-10-0048,issuer,Private persons,machine
+cdc-10-0048,action,Debt or payment,machine
+cdc-10-0049,action,Dispute or settlement,machine
+cdc-10-0050,action,"Family, dowry or will",machine
+cdc-10-0052,issuer,Private persons,machine
+cdc-10-0053,action,"Letter, report or note",machine
+cdc-10-0054,issuer,Private persons,machine
+cdc-10-0056,issuer,Private persons,machine
+cdc-10-0056,action,Exchange or division,machine
+cdc-10-0057,action,Privilege or permission,machine
+cdc-10-0058,action,Debt or payment,machine
+cdc-10-0059,issuer,County or court official,machine
+cdc-10-0060,issuer,Private persons,machine
+cdc-10-0062,action,Privilege or permission,machine
+cdc-10-0063,action,Privilege or permission,machine
+cdc-10-0064,action,Privilege or permission,machine
+cdc-10-0067,issuer,Bishop or archbishop,machine
+cdc-10-0068,action,Exchange or division,machine
+cdc-10-0069,action,Debt or payment,machine
+cdc-10-0070,action,Exchange or division,machine
+cdc-10-0072,issuer,Town or commune,machine
+cdc-10-0073,action,"Letter, report or note",machine
+cdc-10-0075,action,Appointment or election,machine
+cdc-10-0076,issuer,County or court official,machine
+cdc-10-0076,action,Boundaries or possession,machine
+cdc-10-0077,action,Appointment or election,machine
+cdc-10-0078,action,Exchange or division,machine
+cdc-10-0079,action,Council decision,machine
+cdc-10-0080,issuer,County or court official,machine
+cdc-10-0080,action,Dispute or settlement,machine
+cdc-10-0081,issuer,Private persons,machine
+cdc-10-0081,action,Debt or payment,machine
+cdc-10-0082,issuer,Private persons,machine
+cdc-10-0082,action,"Family, dowry or will",machine
+cdc-10-0083,action,Appointment or election,machine
+cdc-10-0084,issuer,Private persons,machine
+cdc-10-0084,action,Exchange or division,machine
+cdc-10-0085,action,Appointment or election,machine
+cdc-10-0086,issuer,Private persons,machine
+cdc-10-0087,issuer,Town or commune,machine
+cdc-10-0087,action,Boundaries or possession,machine
+cdc-10-0088,issuer,County or court official,machine
+cdc-10-0089,action,Privilege or permission,machine
+cdc-10-0090,issuer,County or court official,machine
+cdc-10-0091,issuer,County or court official,machine
+cdc-10-0092,issuer,Private persons,machine
+cdc-10-0093,issuer,Private persons,machine
+cdc-10-0094,issuer,King or queen,machine
+cdc-10-0094,action,"Letter, report or note",machine
+cdc-10-0095,action,Dispute or settlement,machine
+cdc-10-0096,issuer,Private persons,machine
+cdc-10-0096,action,Debt or payment,machine
+cdc-10-0097,issuer,Town or commune,machine
+cdc-10-0097,action,Debt or payment,machine
+cdc-10-0098,issuer,Private persons,machine
+cdc-10-0099,issuer,King or queen,machine
+cdc-10-0099,action,"Letter, report or note",machine
+cdc-10-0100,issuer,Private persons,machine
+cdc-10-0101,action,Sale or purchase,machine
+cdc-10-0102,issuer,County or court official,machine
+cdc-10-0102,action,Boundaries or possession,machine
+cdc-10-0103,issuer,Private persons,machine
+cdc-10-0103,action,Debt or payment,machine
+cdc-10-0104,issuer,Private persons,machine
+cdc-10-0104,action,Lease or pledge,machine
+cdc-10-0105,issuer,Private persons,machine
+cdc-10-0106,issuer,County or court official,machine
+cdc-10-0107,issuer,Ban or magnate,machine
+cdc-10-0108,issuer,King or queen,machine
+cdc-10-0108,action,Donation or grant,machine
+cdc-10-0109,issuer,Private persons,machine
+cdc-10-0109,action,Lease or pledge,machine
+cdc-10-0110,issuer,Private persons,machine
+cdc-10-0110,action,"Family, dowry or will",machine
+cdc-10-0111,action,Exchange or division,machine
+cdc-10-0113,action,Appointment or election,machine
+cdc-10-0115,action,Sale or purchase,machine
+cdc-10-0116,action,Sale or purchase,machine
+cdc-10-0117,issuer,Ban or magnate,machine
+cdc-10-0117,action,Donation or grant,machine
+cdc-10-0118,issuer,King or queen,machine
+cdc-10-0118,action,"Letter, report or note",machine
+cdc-10-0119,issuer,Private persons,machine
+cdc-10-0130,issuer,Private persons,machine
+cdc-10-0130,action,Dispute or settlement,machine
+cdc-10-0131,action,Exchange or division,machine
+cdc-10-0132,action,Sale or purchase,machine
+cdc-10-0133,issuer,County or court official,machine
+cdc-10-0134,issuer,King or queen,machine
+cdc-10-0134,action,Order or mandate,machine
+cdc-10-0137,issuer,Private persons,machine
+cdc-10-0138,issuer,Private persons,machine
+cdc-10-0138,action,Appointment or election,machine
+cdc-10-0139,issuer,Ban or magnate,machine
+cdc-10-0139,action,Agreement or oath,machine
+cdc-10-0141,issuer,Private persons,machine
+cdc-10-0141,action,Lease or pledge,machine
+cdc-10-0142,action,Dispute or settlement,machine
+cdc-10-0144,issuer,County or court official,machine
+cdc-10-0145,issuer,Private persons,machine
+cdc-10-0146,issuer,County or court official,machine
+cdc-10-0146,action,Dispute or settlement,machine
+cdc-10-0148,issuer,Private persons,machine
+cdc-10-0148,action,Dispute or settlement,machine
+cdc-10-0149,issuer,Private persons,machine
+cdc-10-0149,action,Debt or payment,machine
+cdc-10-0151,issuer,King or queen,machine
+cdc-10-0151,action,Donation or grant,machine
+cdc-10-0152,issuer,Ban or magnate,machine
+cdc-10-0152,action,Lease or pledge,machine
+cdc-10-0155,action,"Letter, report or note",machine
+cdc-10-0157,issuer,Private persons,machine
+cdc-10-0157,action,Appointment or election,machine
+cdc-10-0158,issuer,County or court official,machine
+cdc-10-0159,action,"Letter, report or note",machine
+cdc-10-0160,issuer,Monastery or friars,machine
+cdc-10-0160,action,Lease or pledge,machine
+cdc-10-0162,issuer,Pope or papal legate,machine
+cdc-10-0162,action,Privilege or permission,machine
+cdc-10-0163,issuer,Private persons,machine
+cdc-10-0165,issuer,Chapter,machine
+cdc-10-0165,action,Council decision,machine
+cdc-10-0166,issuer,County or court official,machine
+cdc-10-0166,action,Sale or purchase,machine
+cdc-10-0167,issuer,Ban or magnate,machine
+cdc-10-0168,issuer,Ban or magnate,machine
+cdc-10-0168,action,Agreement or oath,machine
+cdc-10-0170,issuer,King or queen,machine
+cdc-10-0170,action,Appointment or election,machine
+cdc-10-0171,action,Confirmation or transcript,machine
+cdc-10-0172,issuer,Private persons,machine
+cdc-10-0172,action,Debt or payment,machine
+cdc-10-0173,issuer,Private persons,machine
+cdc-10-0173,action,Lease or pledge,machine
+cdc-10-0174,action,"Letter, report or note",machine
+cdc-10-0175,action,Debt or payment,machine
+cdc-10-0176,action,Order or mandate,machine
+cdc-10-0178,action,Donation or grant,machine
+cdc-10-0182,issuer,Ban or magnate,machine
+cdc-10-0182,action,Donation or grant,machine
+cdc-10-0183,issuer,Private persons,machine
+cdc-10-0184,issuer,Ban or magnate,machine
+cdc-10-0184,action,Agreement or oath,machine
+cdc-10-0185,action,"Letter, report or note",machine
+cdc-10-0186,issuer,Private persons,machine
+cdc-10-0186,action,"Family, dowry or will",machine
+cdc-10-0188,issuer,Chapter,machine
+cdc-10-0189,action,"Letter, report or note",machine
+cdc-10-0190,action,Dispute or settlement,machine
+cdc-10-0191,issuer,County or court official,machine
+cdc-10-0191,action,Dispute or settlement,machine
+cdc-10-0192,action,Dispute or settlement,machine
+cdc-10-0193,issuer,Private persons,machine
+cdc-10-0194,action,"Letter, report or note",machine
+cdc-10-0195,issuer,Bishop or archbishop,machine
+cdc-10-0195,action,Agreement or oath,machine
+cdc-10-0196,issuer,Private persons,machine
+cdc-10-0197,action,Dispute or settlement,machine
+cdc-10-0198,action,Dispute or settlement,machine
+cdc-10-0199,issuer,Private persons,machine
+cdc-10-0199,action,Debt or payment,machine
+cdc-10-0202,issuer,Ban or magnate,machine
+cdc-10-0203,issuer,Private persons,machine
+cdc-10-0204,issuer,King or queen,machine
+cdc-10-0204,action,Privilege or permission,machine
+cdc-10-0205,action,Order or mandate,machine
+cdc-10-0207,issuer,Private persons,machine
+cdc-10-0209,issuer,Private persons,machine
+cdc-10-0212,action,Dispute or settlement,machine
+cdc-10-0213,issuer,Ban or magnate,machine
+cdc-10-0214,issuer,County or court official,machine
+cdc-10-0215,issuer,Private persons,machine
+cdc-10-0216,issuer,Monastery or friars,machine
+cdc-10-0217,action,Appointment or election,machine
+cdc-10-0218,action,Donation or grant,machine
+cdc-10-0219,action,Privilege or permission,machine
+cdc-10-0220,action,"Letter, report or note",machine
+cdc-10-0221,issuer,Private persons,machine
+cdc-10-0221,action,Lease or pledge,machine
+cdc-10-0222,issuer,King or queen,machine
+cdc-10-0222,action,Privilege or permission,machine
+cdc-10-0224,action,Privilege or permission,machine
+cdc-10-0225,issuer,Private persons,machine
+cdc-10-0226,action,Privilege or permission,machine
+cdc-10-0227,issuer,Private persons,machine
+cdc-10-0228,issuer,Private persons,machine
+cdc-10-0228,action,Lease or pledge,machine
+cdc-10-0229,issuer,Private persons,machine
+cdc-10-0229,action,Lease or pledge,machine
+cdc-10-0230,action,Dispute or settlement,machine
+cdc-10-0231,action,Order or mandate,machine
+cdc-10-0232,issuer,Private persons,machine
+cdc-10-0232,action,"Family, dowry or will",machine
+cdc-10-0233,issuer,County or court official,machine
+cdc-10-0233,action,"Letter, report or note",machine
+cdc-10-0236,action,Order or mandate,machine
+cdc-10-0237,issuer,Private persons,machine
+cdc-10-0238,action,Sale or purchase,machine
+cdc-10-0239,action,Boundaries or possession,machine
+cdc-10-0241,action,Boundaries or possession,machine
+cdc-10-0243,issuer,Private persons,machine
+cdc-10-0243,action,Debt or payment,machine
+cdc-10-0244,issuer,Private persons,machine
+cdc-10-0244,action,Lease or pledge,machine
+cdc-10-0245,action,Debt or payment,machine
+cdc-10-0246,action,Appointment or election,machine
+cdc-10-0247,issuer,Monastery or friars,machine
+cdc-10-0247,action,Appointment or election,machine
+cdc-10-0248,issuer,Private persons,machine
+cdc-10-0248,action,Debt or payment,machine
+cdc-10-0249,action,Order or mandate,machine
+cdc-10-0250,issuer,Private persons,machine
+cdc-10-0250,action,Debt or payment,machine
+cdc-10-0251,action,Privilege or permission,machine
+cdc-10-0252,action,Dispute or settlement,machine
+cdc-10-0254,action,Confirmation or transcript,machine
+cdc-10-0255,issuer,Private persons,machine
+cdc-10-0255,action,Exchange or division,machine
+cdc-10-0257,action,Privilege or permission,machine
+cdc-10-0258,issuer,County or court official,machine
+cdc-10-0258,action,Appointment or election,machine
+cdc-10-0259,action,Lease or pledge,machine
+cdc-10-0260,action,Lease or pledge,machine
+cdc-10-0261,action,Lease or pledge,machine
+cdc-10-0262,action,Lease or pledge,machine
+cdc-10-0263,action,Lease or pledge,machine
+cdc-10-0264,action,Lease or pledge,machine
+cdc-10-0265,action,Dispute or settlement,machine
+cdc-10-0268,issuer,Private persons,machine
+cdc-10-0269,action,Agreement or oath,machine
+cdc-10-0271,issuer,Private persons,machine
+cdc-10-0277,issuer,Private persons,machine
+cdc-10-0277,action,Lease or pledge,machine
+cdc-10-0279,action,Order or mandate,machine
+cdc-10-0280,issuer,Private persons,machine
+cdc-10-0280,action,"Family, dowry or will",machine
+cdc-10-0281,issuer,Private persons,machine
+cdc-10-0282,issuer,Ban or magnate,machine
+cdc-10-0282,action,"Letter, report or note",machine
+cdc-10-0283,action,Order or mandate,machine
+cdc-10-0286,issuer,Private persons,machine
+cdc-10-0286,action,"Family, dowry or will",machine
+cdc-10-0287,action,Privilege or permission,machine
+cdc-10-0288,issuer,Town or commune,machine
+cdc-10-0288,action,Debt or payment,machine
+cdc-10-0289,issuer,Private persons,machine
+cdc-10-0291,issuer,Bishop or archbishop,machine
+cdc-10-0291,action,Boundaries or possession,machine
+cdc-10-0292,issuer,Private persons,machine
+cdc-10-0293,action,Lease or pledge,machine
+cdc-10-0294,issuer,Private persons,machine
+cdc-10-0295,issuer,County or court official,machine
+cdc-10-0295,action,Dispute or settlement,machine
+cdc-10-0296,action,Lease or pledge,machine
+cdc-10-0297,action,Appointment or election,machine
+cdc-10-0298,issuer,Private persons,machine
+cdc-10-0298,action,Debt or payment,machine
+cdc-10-0299,issuer,Private persons,machine
+cdc-10-0300,issuer,Private persons,machine
+cdc-10-0300,action,"Family, dowry or will",machine
+cdc-10-0302,issuer,Private persons,machine
+cdc-10-0302,action,Lease or pledge,machine
+cdc-10-0303,issuer,Private persons,machine
+cdc-10-0303,action,Lease or pledge,machine
+cdc-10-0304,issuer,Private persons,machine
+cdc-10-0304,action,Lease or pledge,machine
+cdc-10-0305,issuer,Private persons,machine
+cdc-10-0305,action,Appointment or election,machine
+cdc-10-0306,issuer,Private persons,machine
+cdc-10-0306,action,Exchange or division,machine
+cdc-10-0307,issuer,Private persons,machine
+cdc-10-0309,action,Dispute or settlement,machine
+cdc-10-0310,issuer,Monastery or friars,machine
+cdc-10-0311,issuer,County or court official,machine
+cdc-10-0311,action,Exchange or division,machine
+cdc-10-0312,issuer,County or court official,machine
+cdc-10-0312,action,Dispute or settlement,machine
+cdc-10-0313,issuer,Town or commune,machine
+cdc-10-0313,action,Dispute or settlement,machine
+cdc-10-0314,issuer,Pope or papal legate,machine
+cdc-10-0314,action,Debt or payment,machine
+cdc-10-0315,issuer,Private persons,machine
+cdc-10-0315,action,Exchange or division,machine
+cdc-10-0317,issuer,Private persons,machine
+cdc-10-0317,action,Donation or grant,machine
+cdc-10-0318,issuer,Town or commune,machine
+cdc-10-0318,action,Agreement or oath,machine
+cdc-10-0320,issuer,Private persons,machine
+cdc-10-0321,issuer,Chapter,machine
+cdc-10-0321,action,Agreement or oath,machine
+cdc-10-0322,action,Order or mandate,machine
+cdc-10-0323,issuer,Ban or magnate,machine
+cdc-10-0325,issuer,Private persons,machine
+cdc-10-0326,action,Order or mandate,machine
+cdc-10-0327,action,Privilege or permission,machine
+cdc-10-0328,issuer,Monastery or friars,machine
+cdc-10-0328,action,Privilege or permission,machine
+cdc-10-0329,issuer,Private persons,machine
+cdc-10-0330,action,Order or mandate,machine
+cdc-10-0331,action,Boundaries or possession,machine
+cdc-10-0332,issuer,Private persons,machine
+cdc-10-0332,action,Agreement or oath,machine
+cdc-10-0333,action,Dispute or settlement,machine
+cdc-10-0334,issuer,Private persons,machine
+cdc-10-0334,action,Donation or grant,machine
+cdc-10-0335,action,Boundaries or possession,machine
+cdc-10-0336,issuer,Private persons,machine
+cdc-10-0336,action,Exchange or division,machine
+cdc-10-0337,issuer,King or queen,machine
+cdc-10-0337,action,"Letter, report or note",machine
+cdc-10-0338,issuer,Private persons,machine
+cdc-10-0338,action,Debt or payment,machine
+cdc-10-0339,issuer,Private persons,machine
+cdc-10-0340,issuer,Private persons,machine
+cdc-10-0341,issuer,Private persons,machine
+cdc-10-0341,action,Lease or pledge,machine
+cdc-10-0342,issuer,Town or commune,machine
+cdc-10-0342,action,Appointment or election,machine
+cdc-10-0343,issuer,Monastery or friars,machine
+cdc-10-0343,action,Boundaries or possession,machine
+cdc-10-0344,issuer,Private persons,machine
+cdc-10-0346,issuer,Private persons,machine
+cdc-10-0346,action,Exchange or division,machine
+cdc-10-0347,action,Privilege or permission,machine
+cdc-10-0348,issuer,County or court official,machine
+cdc-10-0348,action,Donation or grant,machine
+cdc-10-0349,action,Order or mandate,machine
+cdc-10-0350,action,Order or mandate,machine
+cdc-10-0352,action,Boundaries or possession,machine
+cdc-10-0353,issuer,Chapter,machine
+cdc-10-0353,action,Dispute or settlement,machine
+cdc-10-0354,issuer,Private persons,machine
+cdc-10-0354,action,Lease or pledge,machine
+cdc-10-0355,issuer,Private persons,machine
+cdc-10-0355,action,Debt or payment,machine
+cdc-10-0356,issuer,Private persons,machine
+cdc-10-0357,issuer,Monastery or friars,machine
+cdc-10-0357,action,Debt or payment,machine
+cdc-10-0358,issuer,Private persons,machine
+cdc-10-0358,action,Agreement or oath,machine
+cdc-10-0359,action,Boundaries or possession,machine
+cdc-10-0360,action,Boundaries or possession,machine
+cdc-10-0362,action,Order or mandate,machine
+cdc-10-0363,issuer,Private persons,machine
+cdc-10-0364,action,Order or mandate,machine
+cdc-10-0365,issuer,Private persons,machine
+cdc-10-0365,action,Debt or payment,machine
+cdc-10-0367,issuer,Private persons,machine
+cdc-10-0368,issuer,Private persons,machine
+cdc-10-0368,action,Lease or pledge,machine
+cdc-10-0369,issuer,King or queen,machine
+cdc-10-0369,action,Privilege or permission,machine
+cdc-10-0370,issuer,Private persons,machine
+cdc-10-0371,action,"Letter, report or note",machine
+cdc-10-0372,action,Order or mandate,machine
+cdc-10-0373,action,Order or mandate,machine
+cdc-10-0374,action,"Letter, report or note",machine
+cdc-10-0375,issuer,Private persons,machine
+cdc-10-0375,action,Debt or payment,machine
+cdc-10-0376,action,Order or mandate,machine
+cdc-10-0377,issuer,Private persons,machine
+cdc-10-0378,action,Order or mandate,machine
+cdc-10-0379,action,Dispute or settlement,machine
+cdc-10-0380,action,Order or mandate,machine
+cdc-10-0382,issuer,Private persons,machine
+cdc-10-0383,issuer,King or queen,machine
+cdc-10-0383,action,Debt or payment,machine
+cdc-10-0384,issuer,County or court official,machine
+cdc-10-0384,action,Dispute or settlement,machine
+cdc-10-0385,action,"Letter, report or note",machine
+cdc-10-0386,action,Donation or grant,machine
+cdc-10-0387,issuer,Town or commune,machine
+cdc-10-0387,action,Council decision,machine
+cdc-10-0388,issuer,Private persons,machine
+cdc-10-0389,action,Council decision,machine
+cdc-10-0390,issuer,Monastery or friars,machine
+cdc-10-0390,action,Dispute or settlement,machine
+cdc-10-0392,issuer,County or court official,machine
+cdc-10-0393,issuer,Town or commune,machine
+cdc-10-0393,action,Agreement or oath,machine
+cdc-10-0395,issuer,County or court official,machine
+cdc-10-0395,action,Dispute or settlement,machine
+cdc-10-0396,issuer,Chapter,machine
+cdc-10-0396,action,"Letter, report or note",machine
+cdc-10-0397,action,Dispute or settlement,machine
+cdc-10-0398,issuer,King or queen,machine
+cdc-10-0398,action,Agreement or oath,machine
+cdc-10-0401,action,Order or mandate,machine
+cdc-10-0404,issuer,Private persons,machine
+cdc-10-0406,issuer,County or court official,machine
+cdc-10-0407,issuer,Town or commune,machine
+cdc-10-0407,action,Dispute or settlement,machine
+cdc-10-0408,issuer,Private persons,machine
+cdc-10-0408,action,Debt or payment,machine
+cdc-10-0409,issuer,Town or commune,machine
+cdc-10-0409,action,Dispute or settlement,machine
+cdc-10-0410,action,Dispute or settlement,machine
+cdc-10-0411,issuer,Private persons,machine
+cdc-10-0411,action,Debt or payment,machine
+cdc-10-0412,issuer,Private persons,machine
+cdc-10-0412,action,Sale or purchase,machine
+cdc-10-0413,issuer,County or court official,machine
+cdc-10-0413,action,Boundaries or possession,machine
+cdc-10-0416,action,Order or mandate,machine
+cdc-10-0417,issuer,Private persons,machine
+cdc-10-0417,action,Debt or payment,machine
+cdc-10-0419,issuer,Private persons,machine
+cdc-10-0419,action,Exchange or division,machine
+cdc-10-0420,issuer,Bishop or archbishop,machine
+cdc-10-0420,action,Dispute or settlement,machine
+cdc-10-0421,issuer,Private persons,machine
+cdc-10-0421,action,Exchange or division,machine
+cdc-10-0422,action,Exchange or division,machine
+cdc-10-0423,issuer,Private persons,machine
+cdc-10-0424,action,Donation or grant,machine
+cdc-10-0426,issuer,Bishop or archbishop,machine
+cdc-10-0426,action,Donation or grant,machine
+cdc-10-0427,issuer,Private persons,machine
+cdc-10-0428,issuer,Private persons,machine
+cdc-10-0429,issuer,Private persons,machine
+cdc-10-0430,action,Lease or pledge,machine
+cdc-10-0431,action,Sale or purchase,machine
+cdc-10-0432,action,Order or mandate,machine
+cdc-10-0434,issuer,Private persons,machine
+cdc-10-0434,action,Debt or payment,machine
+cdc-10-0436,issuer,Private persons,machine
+cdc-10-0437,issuer,Ban or magnate,machine
+cdc-10-0438,issuer,Town or commune,machine
+cdc-10-0438,action,Council decision,machine
+cdc-10-0439,action,Privilege or permission,machine
+cdc-10-0441,issuer,Private persons,machine
+cdc-10-0441,action,Debt or payment,machine
+cdc-10-0442,issuer,Private persons,machine
+cdc-10-0444,action,Privilege or permission,machine
+cdc-10-0446,action,Boundaries or possession,machine
+cdc-10-0447,issuer,County or court official,machine
+cdc-10-0447,action,Boundaries or possession,machine
+cdc-10-0448,action,Exchange or division,machine
+cdc-10-0450,issuer,Private persons,machine
+cdc-10-0450,action,Debt or payment,machine
+cdc-10-0451,issuer,Private persons,machine
+cdc-10-0451,action,Lease or pledge,machine
+cdc-10-0454,issuer,Private persons,machine
+cdc-10-0454,action,Debt or payment,machine
+cdc-10-0455,issuer,Private persons,machine
+cdc-10-0455,action,Agreement or oath,machine
+cdc-10-0458,action,Lease or pledge,machine
+cdc-10-0459,issuer,Private persons,machine
+cdc-10-0459,action,Dispute or settlement,machine
+cdc-10-0460,issuer,Private persons,machine
+cdc-10-0462,issuer,Monastery or friars,machine
+cdc-10-0462,action,Appointment or election,machine
+cdc-10-0463,action,Appointment or election,machine
+cdc-10-0464,action,Dispute or settlement,machine
+cdc-10-0465,issuer,Private persons,machine
+cdc-10-0466,issuer,Private persons,machine
+cdc-10-0469,issuer,King or queen,machine
+cdc-10-0469,action,Privilege or permission,machine
+cdc-10-0470,action,Dispute or settlement,machine
+cdc-10-0471,issuer,Private persons,machine
+cdc-10-0471,action,Appointment or election,machine
+cdc-10-0472,issuer,County or court official,machine
+cdc-10-0472,action,Donation or grant,machine
+cdc-10-0473,action,Appointment or election,machine
+cdc-10-0474,action,Debt or payment,machine
+cdc-10-0405,issuer,County or court official,machine
+cdc-10-0405,action,Dispute or settlement,machine
+cdc-10-0008,archive,Zagreb,machine
+cdc-10-0168,archive,Zagreb,machine
+cdc-10-0177,archive,Zagreb,machine
+cdc-10-0061,archive,Zagreb,machine
+cdc-10-0089,archive,Zagreb,machine
+cdc-10-0165,archive,Zagreb,machine
+cdc-10-0208,archive,Zagreb,machine
+cdc-10-0266,archive,Zagreb,machine
+cdc-10-0323,archive,Zagreb,machine
+cdc-10-0343,archive,Zagreb,machine
+cdc-10-0345,archive,Zagreb,machine
+cdc-10-0416,archive,Zagreb,machine
+cdc-10-0147,archive,Zagreb,machine
+cdc-10-0197,archive,Zagreb,machine
+cdc-10-0349,archive,Zagreb,machine
+cdc-10-0461,archive,Zagreb,machine
+cdc-10-0202,archive,Zagreb,machine
+cdc-10-0425,archive,Zagreb,machine
+cdc-10-0419,archive,Zagreb,machine
+cdc-10-0381,archive,Other,machine
+cdc-10-0348,archive,Other,machine
+cdc-10-0132,archive,Other,machine
+cdc-10-0325,archive,Hvar,machine
+cdc-10-0147,tradition,From a manuscript book,machine
+cdc-10-0385,tradition,From a manuscript book,machine
+cdc-10-0385,archive,Zagreb,machine
+cdc-10-0063,tradition,Original,machine
+cdc-10-0158,tradition,Copy or transcript,machine
+cdc-10-0223,tradition,Copy or transcript,machine
+cdc-10-0290,tradition,Copy or transcript,machine
+cdc-10-0259,tradition,From a manuscript book,machine
+cdc-10-0259,archive,Split,machine
+cdc-10-0260,tradition,From a manuscript book,machine
+cdc-10-0260,archive,Split,machine
+cdc-10-0261,tradition,From a manuscript book,machine
+cdc-10-0261,archive,Split,machine
+cdc-10-0262,tradition,From a manuscript book,machine
+cdc-10-0262,archive,Split,machine
+cdc-10-0263,tradition,From a manuscript book,machine
+cdc-10-0263,archive,Split,machine
+cdc-10-0264,tradition,From a manuscript book,machine
+cdc-10-0264,archive,Split,machine
+cdc-10-0291,tradition,From a manuscript book,machine
+cdc-10-0291,archive,Split,machine
+cdc-10-0383,tradition,From a register,machine
+cdc-10-0419,tradition,From a manuscript book,machine
+cdc-10-0232,tradition,From a printed work,machine
+cdc-10-0237,tradition,From a printed work,machine
+cdc-10-0222,tradition,From a printed work,machine
+cdc-10-0061,action,Boundaries or possession,machine
+cdc-10-0065,action,Privilege or permission,machine
+cdc-10-0066,action,Privilege or permission,machine
+cdc-10-0071,action,Privilege or permission,machine
+cdc-10-0112,action,Privilege or permission,machine
+cdc-10-0381,action,Privilege or permission,machine
+cdc-10-0414,action,Privilege or permission,machine
+cdc-10-0457,action,Privilege or permission,machine
+cdc-10-0107,action,Sale or purchase,machine
+cdc-10-0216,action,Donation or grant,machine
+cdc-10-0361,action,Donation or grant,machine
+cdc-10-0323,action,Agreement or oath,machine
+cdc-10-0391,action,Agreement or oath,machine
+cdc-10-0400,action,Dispute or settlement,machine
+cdc-10-0435,action,Boundaries or possession,machine
