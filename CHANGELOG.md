@@ -3,6 +3,23 @@
 Newest first.
 
 ## 2026-12-22
+- X/181 redated to 23 December 1303 (Benedict XI, the same letter as VIII/59); link made certain, summary corrected.
+- IX/315 (20 March 1329) and VIII/121 (22 April 1307) dates checked again and kept; the Petrović 2021 rows say that he
+  follows the edition's dates.
+- Bećir 2022 appendix tables 2–3 read: X/215's row corrected (he does cite the will, table p. 299); X/342 and X/364 rows
+  given printed pages. The other 16 Vol. VIII–X references there were already cited.
+- Halász 2009b appendices II/III added to 16 Vol. X citation rows (X/014–431) and a new row for IX/139 (II.1.4).
+- Kekez 2011's differing readings checked in the Latin: VIII/278, VIII/342, IX/288, IX/353 summaries stand (IX/353's
+  summary filled out: one-year pledge as surety for Petar son of Henrik); the five Kekez rows say what the text shows.
+  X/312 »Bypouch« linked doubtfully to Lipovec (pl-1218); Dickenmann 1939 cited for X/312.
+- X/414: Hungaricana photographs (DF 230476) looked at; the place name is not legible in them (note and `review.md`).
+- Places of issue: VIII/422 → Vasvár (new pl-0071; the chapter of St Michael »de Castro ferreo«, not Pécs); X/414
+  »Magnalak« → Madžarevo (Magyarlak; new pl-0072), doubtful, the project's conjecture; Engel 2021 cited for it.
+- Summaries corrected: IX/165 (Balian formerly archbishop of Rhodes, not Kalocsa), VIII/457 (buyer Radin, not Radina;
+  he buys half in Daniel's name). Their doubts and VIII/422's are cleared.
+- Dates settled for nine charters flagged from the literature: VIII/109 → 6 June 1291 (VII/28 printed again; Wenzel 1874
+  added to `literature.csv`), IX/088 → 14 Oct 1322 (original DL 49 620, Hungaricana link), IX/180 → 6 Feb 1325, IX/437 → 1324;
+  VIII/023, IX/247, IX/248, X/182 kept with reasons (`date_checks.csv`, `document_overrides.csv`, `charter_links.csv`).
 - `cites.py --cited`: reads every work already cited for the given volumes that has a local PDF (folder or file named by
   its key; nekic2015 → its thesis) and lists only charters it refers to without a row. References now also read: a page
   without »str.« before »nr.«, page ranges and numbers beyond the volume as pages, every charter starting on a cited page,
@@ -10,8 +27,8 @@ Newest first.
   number (»no. 384, 466«), »ibid. vol. 8, no.«, and OCR commas (»vol,«, »no,«).
 - Vols VIII–X: 790 citation rows from 41 works already cited (VIII 303, IX 330, X 157; 572 charters), each passage read; the
   X/368 inventory row corrected (»Or. mancum« belongs to the entry before). Date doubts from the literature in
-  `date_checks.csv` (VIII/023, 109, IX/088, 247, 248, 437, X/182; IX/010 confirmed); VIII/422 place and IX/165 summary
-  flagged doubtful.
+  `date_checks.csv` (VIII/023, 109, IX/088, 180, 247, 248, 437, X/182; IX/010 confirmed); VIII/422 place and IX/165,
+  VIII/457 summaries flagged doubtful; open items listed as one checklist in `docs/review.md`.
 - `manual.py set` no longer overwrites a filled field silently: it shows old and new and needs `--replace`.
 - `searches.py have WORDS|URL`: is a work already in `literature.csv`, `sources/` or the search log (before downloading).
 - New `pipeline/cites.py`: the charters of a volume a local PDF cites (numbers, pages, ibid.), marked cited or new.

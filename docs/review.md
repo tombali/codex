@@ -942,6 +942,7 @@ covers the charters kept in Hungarian or Zagreb archives, with archive numbers a
 - X/181 (Benedict to the nuns »de Altaripa« at Zadar, printed under 1335): text and dating clause (»Datum Laterani, X
   kal. ian., anno primo«) equal VIII/59 (Benedict XI, 23 Dec 1303). Benedict XII lived at Avignon. Vidal no. 9424 takes it
   from Farlati V 95 only (among letters missing from the registers), so there is no independent witness for 1335.
+  **Settled 2026-12-22: redated to 23 December 1303** (`document_overrides.csv`); the `same` link to VIII/59 is now certain.
   Flagged doubtful in `date_checks.csv` and linked to VIII/59 as `same` (doubtful). This is the project's own conclusion.
   The date is not changed. `build.py` now reports the pair as a double printing with two dates, which is expected.
 - X/189: Hungaricana dates DF 252015 (30746) 24 April 1336, and the edition dates it 24 March. The Liber privilegiorum
@@ -1335,6 +1336,49 @@ Flagged from this pass: date doubts in `date_checks.csv` for VIII/023, VIII/109 
 IX/247, IX/248, IX/437, X/182 (IX/010 confirmed: 12 May); place of VIII/422 doubtful (Vasvár, not Pécs?); summary of IX/165
 doubtful (Colossae/Rhodes, not Kalocsa). The rest below is recorded, not flagged. »My/project's conclusion« marks the readers' own judgement.
 Not swept: the 153 cited works with no local PDF named by their key (list printed by the command).
+**Open — to check (tick off here when done):**
+- [x] Dates flagged doubtful from the literature: settled 2026-12-22 (`date_checks.csv`). Redated: VIII/109 (6 June 1291,
+  = VII/28), IX/088 (14 Oct 1322, original), IX/180 (6 Feb 1325), IX/437 (1324). Kept: VIII/023, IX/247, IX/248, X/182.
+- [x] VIII/422 place of issue: **Vasvár** (2026-12-22). The issuer is the chapter of St Michael »de Castro ferreo« (Pécs
+  cathedral is St Peter's); the edition's »U Pečuhu« comes from its source note on the 1340 transcript. New place pl-0071.
+- [x] Summaries with a doubt (2026-12-22): IX/165 corrected to »formerly archbishop of Rhodes (Colossae)« after Petrović;
+  Kalocsa had its own archbishop Ladislaus in 1324 (IX/311, 428). VIII/457: the Latin (»Radine … suo nomine … pro medietate
+  et pro alia medietate vice et nomine Danielis … ementi«) makes Radin the only buyer, buying half for Daniel; Novak's »Ivan
+  sells half for Daniel« does not fit »ementi«. Summary kept in substance, »Radina« corrected to Radin. Doubts cleared.
+- [x] X/414 (2026-12-22): linked **doubtfully** to Madžarevo (Magyarlak, Engel 2KÖ31; new place pl-0072), the project's
+  conjecture: Križevci county fits the ban's itinerary (Koprivnica 21 Oct 1340, Virje 4 Feb 1341), and »Magnalak«/»Maryalak«
+  would be miscopies of Magarlak. Not ruled out: Nagylak (Csanád). Open: the name Magyarlak in a 14th-century source;
+  the 1344 transcript (DF 230476, Hungaricana) could show the reading. Looked at 2026-12-22: DF 230476 has two
+  photographs with text (images 1 and 3, in different hands; image 3 has the years 1328 and 1353 pencilled in the margin).
+  Both show the 1328 letter (»… in festo sancti Galli confessoris«) and the 1340 clause »… feria proxima post festum beati
+  Martini confessoris anno domini … quadragesimo«, but in both the words before it, where the place name stands, fall on a
+  crease (image 3) or the dark fold at the right edge (image 1) and cannot be read. The reading needs the parchment
+  (HAZU D-V-31) or a better image.
+- [ ] Transumpt dates in the inventory differ from the edition: IX/033, IX/285, X/166 (22 May / 11 July 1428), X/013,
+  X/420. Needs the archive items.
+- [x] Halász 2009b appendix II/III entries not yet in the existing rows of X/014, 074, 078, 115, 235, 241, 265 (reader D).
+  Done 2026-12-22, read on the page images (the text layer is font garbage): the entries are now in those rows and in
+  X/120, 152, 167, 219, 230, 236, 287, 351, 431, which also lacked them; IX/139 added (II.1.4, cited from Kukuljević,
+  not CD; the match is the project's). Every date and place agrees with the edition. Her DL 33 582 for X/236 and 241
+  (II.2.30–31) against DL 33 583 in III.2.19 and the edition is noted in both rows.
+- [x] Bećir 2022 appendix 2/3 tables cite more Vol. VIII–X charters: not read (reader E). Read 2026-12-22 (PDF pp.
+  316–351, printed 292–327, text layer good): 19 references to Vols VIII–X (VIII/101, 223, 380, 381; IX/147, 149, 159,
+  219, 359, 396, 398, 437; X/046, 085, 215, 286, 318, 342, 364), all already with a becir2022 row. Only X/215 lacked its
+  table entry, and its row wrongly said Bećir does not cite the will: corrected (p. 299, judges of November 1336, as
+  in the text). X/342 and X/364 now give printed pages. The tables' other sources (MT, Notae, OIL, Lučić 1673, Statut,
+  Listine) were not matched to CDC charters; »Listine I, 515« (May 1322) has no Trogir counterpart in Vol. IX.
+- [ ] Nekić 2015 thesis n. 191 (»no. 210, 280 / no. 208, 344«): fits neither number nor page.
+- [x] Kekez 2011 readings that differ from the project's summaries: VIII/278 (sender), VIII/342 (forgiven or granted),
+  IX/288, IX/353; his »Bypouch« = Lipovac for X/312 (reader C). Read in the Latin (2026-12-22): the summaries stand
+  in all four (the chapter writes VIII/278; »duximus largiendas … cumulamus« is a grant; IX/288's priest is a witness
+  and the feast is 26 June; IX/353 is a one-year pledge as surety for Petar son of Henrik, now in the summary). Each
+  Kekez row says so. X/312: »Bypouch« linked **doubtfully** to Lipovec near Samobor (pl-1218), as the edition's index
+  and Kekez; Dickenmann 1939, 51 (stream Bipovac on the Una near Kostajnica) cited against it. The text says only
+  that the ban's army stayed below the castle, which does not show who held it.
+- [ ] The 547 references the sweep still lists were taken to be the readings rejected below; not compared item by item.
+- [ ] Works cited for Vols VIII–X with no local PDF named by their key (153), not swept; some may be in `sources/`
+  under another name (map them in `cites.py` LOCAL): acta_albaniae1 adamcek1980 andric2010 anjou17 anjou19 anjou20 anjou21 anjou22 anjou23 anjou26 anjou37 anjou43 anjou52 antolkovic2020 antonic2021 anzulovic_bibinje batelja2012 becir2021b begonja2017 begonja_nikolic2019 benyovsky2021 birin2009 blagay1897 bogovic1983 bosna2026 brdaric1993 brkanic2026 brkovic1991 brozovic1978 cepetic2015 coskovic2002 coskovic2013 csanki1894 dad2021 dazd_dominik dazd_krsevan dobronic1952 dokoza2015 drino2006 dujmovic2018 dujmovic2019 dundovic2024 engel2021 eubel1913 fabijanec1999 fabijanec2001 fabijanec2004 farlati7 fejer8_7 fermendzin1892 fraknoi1863 francic2008 gunjaca_tiniensia2 halaszmiljan2014 he_policnik heller1977 heller1978 heller1980 heller1980b hrncic1941 hunyadi2002 ivancan1904 jakovljevic2015 jakubovichpais1929 jazu_rjecnik2 jerkovic_vrucina2017 jurinic2021 karbic1991 katic2020 klaic1904 klaic1972 kosanovic2013 koszta1998 kresic2016 krmpotic2025 lexicon lucic1674 lucic1979 majnaric2005 majnaric2013 majnaric2013lap maleth2020 marasovic1985 marasovicalujevic2022 margetic1997 marijan2026 markovic_ratac mastrovic1989 matijevicsokol2014 mazuranic1908 mes3 minieri1883 nagy_ao3 nagy_ao4 nekic1997 nikolic_nasjezik34 nikolicjakus2018 novak2011 ortvay1892 ostojic1964 pajur2016 palosfalvi2014 pavicic1968 pavles2006 pavles2008 pavles2014 pavles2014b petkovic2006 petric1996 pisk2008 pisk2011 piti2000 piti2007 plese2011 popicbecir2023 por1894 puskas2023 racki1872 ravancic2004 salopekbogavcic2022 saric_susak2014 sebok2005 seletkovic2018 sidak1981 skok1926 skok1950 skok1971 skorka2013 skrinjar2015 skunca2007 soric2008 stipisic1991 stojanovic1929 strukic2025 szeberenyi2012b ternovacz2019 tkalcec2002 tkalcic1879 tkalcic1886 vegh2006 vidal_benoit12 vidas2015 vrkic2017 vrucina2023 weiss2013 wenzel1874 wertner1897 yver1903 zichy1871 zivkovic2012 zsoklt5 zsoklt7 zugaj1996
+
 Read by me after the readers (with the leads they left): Nekić's VIII/384, 385, 389, 467 and IX/450; Vručina's VIII/409
 (n. 52), X/62, 64, 65 (n. 66), IX/351 (n. 88), X/123–129 (n. 95) and X/192 (n. 134). Still open: Nekić's n. 191
 (»no. 210, 280 / no. 208, 344«, fits neither number nor page), Nekić's »no. 156« (X/155 fits, a slip: not cited) and
@@ -1465,7 +1509,7 @@ sweep still lists 547 references: the readings rejected below.
 #### halasz2009b (Halász 2009, diplomatics of the Slavonian bans' charters)
 - halasz2009b, convention: in the appendix inventories (II and III) »CD IX. N« / »CD X. N« is the CHARTER NUMBER. Each entry's date and place match the charter with that number. In the body notes she writes »CD 9, dok. N, str. P«. So every Vol. IX/X candidate read as a page was rejected. All 41 Vol. X candidates are page readings of numbers whose charter already has a halasz2009b row, so no Vol. X rows were added.
 - halasz2009b, cdc-09-0302 (and cdc-09-0362): inventory II.2.6 (p. 73) reads »12. X. 1327., Zagrabiae, MHLRCZ I/140.; CD IX. 362., NAZ Liber privilegiorum (C)«. The page image confirms »362«. No. 362 is a papal letter (Avignon, 12 Dec 1328), so this is the author's slip. Date, place and archive fit no. 302 (Ban Mikac's tithe ordinance, Zagreb, 12 Oct 1327). no row was written. Project's own conclusion: no. 302 is meant.
-- halasz2009b, cdc-10-0235: lost-charter inventory III.2.13 (p. 89) cites »CD X. 308.« for a letter mentioned in Mikac's charter of 3 Apr 1337 (HDA NRA 1597/32, DL 34 010). That is page 308, where no. 235 starts. This is a slip in her convention; III.2.8 and III.2.16 cite the same charter correctly as »CD X. 235«. Not cited; no. 235 already has a row. The existing rows for 10-0235, 10-0265 (III.2.11, .12, .14, .15, .17, .18, .20), 10-0241 (III.2.19) and 10-0115 (III.2.10) do not give these appendix III entries (pp. 88–89). The rows for 10-0014, 10-0074, 10-0078, 10-0115 and others also leave out their appendix II entries. Check whether to add them.
+- halasz2009b, cdc-10-0235: lost-charter inventory III.2.13 (p. 89) cites »CD X. 308.« for a letter mentioned in Mikac's charter of 3 Apr 1337 (HDA NRA 1597/32, DL 34 010). That is page 308, where no. 235 starts. This is a slip in her convention; III.2.8 and III.2.16 cite the same charter correctly as »CD X. 235«. Not cited; no. 235 already has a row. (2026-12-22: now named in the no. 235 row with the slip stated, since page, archive and context all point to it.) The existing rows for 10-0235, 10-0265 (III.2.11, .12, .14, .15, .17, .18, .20), 10-0241 (III.2.19) and 10-0115 (III.2.10) do not give these appendix III entries (pp. 88–89). The rows for 10-0014, 10-0074, 10-0078, 10-0115 and others also leave out their appendix II entries. Check whether to add them.
 - halasz2009b, cdc-09-0209: she dates it 1 August 1325 in inventory II.2.1 and p. 58 n. 147, and 2 August in p. 50 n. 98. The edition has 2 August. The dating clause reads »in octauis beati Jacobi apostoli«, and the octave of 25 July is 1 August. Project's own conclusion: her 1 August may be right. Check with the volume-dates skill; do not change silently.
 - halasz2009b, cdc-09-0253: p. 50 n. 98 dates it »2. kolovoza 1326.«. Elsewhere (pp. 51, 57, inventory) she gives 8 September 1326, as the edition. The n. 98 date is a slip.
 - halasz2009b, cdc-09-0287: inventory II.2.4 gives the place as »in Wyssegrad«. The edition's dating clause is »Datum in Alto lapide« (summary: Na Visokom Kamenu). The place differs; not changed.
@@ -1534,7 +1578,7 @@ sweep still lists 547 references: the readings rejected below.
 
 #### Possibly missed by cites.py (not listed by cites.py, not examined)
 - vrucina2022 cites ranges and later items in the same note that cites.py's list does not list and that have no vrucina2022 row: CD 8 dok. 34, 94, 204, 231, 289, 314 (n. 138), 408–409 (n. 52); CD 9 dok. 351 (n. 88); CD 10 dok. 62, 64–65 (n. 66), 123–129 (n. 95), 192 (n. 134). Only cdc-10-0089 and 10-0120 have rows. Worth a second pass.
-- becir2022 Appendix 2/3 tables and notes cite many more vol. VIII–X charters; only cites.py's list's candidates were checked.
+- becir2022 Appendix 2/3 tables and notes cite many more vol. VIII–X charters; only cites.py's list's candidates were checked. (2026-12-22: the tables read in full; see the checklist.)
 
 ### Reader F: 22 smaller works
 

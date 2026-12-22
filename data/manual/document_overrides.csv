@@ -114,3 +114,8 @@ cdc-10-0029,1332,8,15,"1332, 23. oktobra. U Dubrovniku.","edition date is the Du
 cdc-10-0232,1437,3,18,"1337, 18. marta. U Spljetu.","corrected to 1437 (Korać 2013, 62 n. 38; indiction XV, twice in the text, fits 1437); the edition's 1337 is a misreading of MCCCCXXXVII"
 cdc-10-0275,1338,1,29,"1338, 30. januara. U Zagrebu.","dating clause feria quinta proxima ante festum purificacionis 1338: 2 February 1338 was a Monday, so the Thursday before is 29 January"
 cdc-10-0438,1342,5,15,"1341, 15. maja. U Trogiru.","year 1342 after Popić & Bećir 2022, doc. 50 n. 253 (indiction X; Count Nicholas Barbadico from 1342); the printed date line is kept"
+cdc-09-0180,1325,2,6,"1325, 7. februara. U Višegradu.","quarta feria post Agathe: St Agatha 1325 was a Tuesday, so the Wednesday is 6 Feb (Stipišić & Šamšalović 1959 agree); edition has 7"
+cdc-08-0109,1291,6,6,"1306, 6. juna. U Napulju.","printed twice: = VII/28 (6 June 1291); same register entry in Wenzel 1874 nos. 95, 125; Kekez 2011, 85"
+cdc-09-0088,1322,10,14,1322.,day from the original DL 49620 (Hungaricana image): secundo Idus Octobris; Szeberényi 2012 agrees; edition (from Fejér) has the year only
+cdc-09-0437,1324,,,(1330.) U Trogiru.,"officials named (count Marino Morosini, judges Dessa Bastiani and Federicus Matthaei, councillors Baron Silvestri, Vitalis Martini, Maurus Mirce) are the curia of March–May 1324; Bećir 2022, 296 n. 938 (May 1324)"
+cdc-10-0181,1303,12,23,"1335,* 23. decembra. U Lateranu.","edition date wrong, see date_checks.csv"

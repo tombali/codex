@@ -1613,6 +1613,133 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 
 **Open**
 - 153 cited works have no local PDF named by their key (some may be local under another name): not swept.
-- `review.md` lists the leads: Halász appendix II/III entries missing from existing X rows, Bećir 2022 appendix tables,
-  Nekić n. 191, the inventory's transumpt dates (09-0033, 0285, 10-0166, 0013, 0420), VIII/457 summary (Novak), X/414
-  place, VIII/109 against VII/28. Nothing committed.
+- All open items are one checklist (»Open — to check«, 11 items) at the head of the `review.md` section, including
+  the 153 works not swept. Added afterwards: IX/180 date doubtful (St Agatha 1325 was a Tuesday, so the Wednesday is
+  6 February, not the edition's 7th) and a summary doubt on VIII/457 (Novak). Nothing committed.
+
+## 2026-12-22: Vols VIII–X, the nine flagged dates settled (volume-dates)
+**Done**
+- IX/180 → 6 February 1325: St Agatha 1325 was a Tuesday.
+- IX/088 → 14 October 1322: read on the original DL 49 620 (Hungaricana image, »secundo Idus Octobris«); link saved.
+- VIII/109 → 6 June 1291: Wenzel, *Magyar diplomacziai emlékek* I (1874; Internet Archive text) prints the mandate twice,
+  nos. 95 (1291) and 125 (1306), with the same register reference, so VII/28 and VIII/109 are one document. The year
+  follows Kekez 2011. Link `same` to VII/28, whose text I did not see (Vol. VII is not local); Wenzel no. 95 stood in for it.
+- IX/437 → 1324: the count, judges and councillors it names are the curia of March–May 1324 (Bećir 2022, appendix).
+- Kept: VIII/023 (Kekez misreads »quondam banus« in VIII/10, where Stephen acts in person; Nekić 2015 agrees), IX/247–248
+  (Kekez gives no reason; IX/248 has year and regnal year 1326), X/182 (Karbić does not redate it; year from Lucius).
+
+**Decided**
+- IX/437 stored with the year only: the month (May, Bećir) is likely but not in the text.
+- »Quondam banus« in a living person's act means former ban: an author's »late« is checked against the act itself.
+
+**Open**
+- VIII/109's year rests on Kekez's historical argument; the Angevin register was destroyed in 1943. Not checked against
+  the printed VII/28.
+- The build's double-printing problem X/181 against VIII/59 (Benedict XI/XII) predates this session.
+- Nothing committed.
+
+## 2026-12-22: Vols VIII–X, places of issue VIII/422 and X/414, summaries IX/165 and VIII/457
+**Done**
+- VIII/422 → Vasvár (new issue place pl-0071): the act is the Vasvár chapter's own (St Michael »de Castro ferreo«), as the
+  Academy inventory files it; the edition's Pécs comes from its note on the 1340 transcript. Summary doubt cleared.
+- IX/165: Balian »olim archiepiscopo Colosensi« = formerly archbishop of Rhodes (Petrović 2021); Kalocsa had Ladislaus in
+  1324 (IX/311, 428). Both summaries corrected, doubt cleared.
+- VIII/457 read in the Latin: Radin is the one buyer, half in his own name and half in Daniel Galisić's. Novak's reading
+  (Ivan sells half for Daniel) does not fit »ementi«. Summary kept, the name corrected (Radin, not Radina), doubt cleared.
+- X/414 »Magnalak« linked **doubtfully** to Madžarevo (Magyarlak, Engel 2KÖ31; new pl-0072, OSM coordinates): Križevci
+  county fits the ban's itinerary (Koprivnica 21 Oct 1340, Virje 4 Feb 1341). Engel 2021 cited. Build clean (the X/181 –
+  VIII/59 problem is older).
+
+**Decided**
+- A chapter's act is placed at the chapter's seat when the text names the chapter and nothing else gives a place.
+- A settled summary keeps no doubt text: a filled doubt is shown as an open doubt on the page.
+
+**Open**
+- X/414: Magyarlak not yet found in a 14th-century source; Nagylak (Csanád) not ruled out; the 1344 transcript
+  (DF 230476) would show the reading. Remaining checklist items in `docs/review.md`. Nothing committed.
+- Later: X/414's transcripts on Hungaricana (DF 230476, images 1 and 3) looked at. The 1328 and 1340 dating clauses are there
+  (St Gall; after St Martin, »… quadragesimo«), but the place name falls on a crease or the dark fold in both photographs:
+  not readable. Madžarevo stays doubtful; `review.md` and the place note updated.
+
+## 2026-12-22: Vols VIII–X, Kekez 2011's differing readings checked in the Latin
+**Done**
+- VIII/278, VIII/342, IX/288, IX/353 read against Kekez 2011: our summaries stand in all four (the chapter, not the
+  bishop, writes VIII/278; »duximus largiendas … cumulamus« is a grant, not a remission; IX/288's priest goes as witness,
+  and St John and Paul is 26 June; IX/353 is a pledge, not a renunciation). IX/353's summary filled out (one-year pledge
+  as surety for the son-in-law Petar son of Henrik; the pledgees named; the king's man). Each Kekez row now says what the
+  text shows, marked as the project's reading.
+- X/312 »Bypouch« added as a place named, linked **doubtfully** to Lipovec near Samobor (pl-1218): the edition's index
+  (»fortasse Lipovac«) and Kekez agree, but the B- is unexplained, and Dickenmann 1939, 51, has a stream Bipovac on the Una
+  near Kostajnica. Dickenmann cited for X/312. Build clean except the old X/181–VIII/59 problem.
+
+**Decided**
+- An army »subtus castrum« shows where the army stayed, not who held the castle: Kekez's »Lipovac in the ban's hands«
+  is left as his conclusion.
+
+**Open**
+- Bipovac on the Una not looked for in other medieval sources; the ban's 1338 campaign not traced. Next on the list:
+  Halász 2009b appendices II/III for X/014, 074, 078, 115, 235, 241, 265; Bećir 2022 tables; IX/315, VIII/121 dates.
+  Nothing committed.
+
+## 2026-12-22: Vols VIII–X, Halász 2009b appendices II and III
+**Done**
+- Read appendix II (inventory of the bans' surviving charters, pp. 72–76) and III (charters known only from mentions,
+  pp. 88–89) on the page images; the PDF's text layer is unreadable font garbage.
+- Entries added to the existing halasz2009b rows of X/014, 074, 078, 115, 235, 241, 265 (the seven listed) and of X/120,
+  152, 167, 219, 230, 236, 287, 351, 431, which also lacked them (16 rows). Appendix III's lost acts are named in the rows
+  of the charters that mention them (X/115 one, X/235 three, X/241 one, X/265 seven).
+- New row: IX/139 = II.1.4 (17 January 1324, Križevci; she cites Kukuljević's Jura regni I 110, the edition I 101).
+- Every date and place she gives for Vol. IX–X agrees with the edition. Her DL 33 582 for X/236 and 241 (II.2.30–31)
+  differs from DL 33 583 in her III.2.19 and the edition; noted in both rows. Build clean except the old X/181–VIII/59.
+
+**Decided**
+- III.2.13's »CD X. 308« (the page where no. 235 starts, archive DL 34 010 the same) is recorded in the X/235 row with the
+  slip stated: page, archive and context all point to that charter.
+
+**Open**
+- Entries II.1.6–7 (Sopron 1325, Zakan 1325) and III.1–III.2 items marked »nondum editae« have no CDC charter; not looked
+  for elsewhere. Next on the list: Bećir 2022 tables 2 and 3; IX/315 and VIII/121 dates. Nothing committed.
+
+## 2026-12-22: Vols VIII–X, Bećir 2022 appendix tables 2 and 3
+**Done**
+- Read the Curia table (appendix 2) and the consuls table (appendix 3), PDF pp. 316–351 (printed 292–327); the text layer
+  is good. Every »CD, VIII/IX/X, dok. N« there was listed with its table row: 19 references, all to charters that already
+  had a becir2022 row (VIII 4, IX 8, X 7), 18 of them already giving the table page.
+- X/215: the row said Bećir does not cite the will; table 2 (p. 299) does, for the judges of November 1336, who are the
+  four named in the will's dating clause. Row corrected. X/342 and X/364: PDF pages replaced by printed ones.
+- No new rows. The fear that the tables held many unread charters came from cites.py's candidate list, not the tables.
+
+**Open**
+- The tables' other sources (Monumenta Traguriensia, Notae, OIL, Lučić 1673, Statut, Listine) are not matched to CDC
+  charters; that would be the project's own identification, by date and judges. Checked only »Listine I 515« (May 1322):
+  no Vol. IX counterpart. Next on the list: IX/315 and VIII/121 dates, X/181–VIII/59. Nothing committed.
+
+## 2026-12-22: Vols VIII–IX, dates of IX/315 and VIII/121 checked again
+**Done**
+- Both were already corrected (`document_overrides.csv`, `date_checks.csv`); checked again (volume-dates). IX/315: »XIII.
+  kalendas aprilis, pontificatus nostri anno tertiodecimo« of John XXII (crowned 5 Sept 1316, year 13 = Sept 1328 – Sept
+  1329) = 20 March 1329; the edition's source note cites »reg. an. XIII«. VIII/121: »X. kalendas maii … Clementis V. anno
+  secundo« = 22 April 1307. Both kept.
+- The Petrović 2021 rows (who follows the edition: 23 April 1307, 20 March 1328) now say so and give the project's date.
+
+**Open**
+- Theiner, Mon. Slav. Mer. I no. 228 is not local; not seen. Last item on the list: the double printing X/181–VIII/59.
+  Nothing committed.
+
+## 2026-12-22: X/181 and VIII/59, the double printing settled
+**Done**
+- X/181 redated to **23 December 1303** (`document_overrides.csv`, `date_checks.csv` now »corrected«). It is Benedict
+  XI's letter to the Dominicans on the nuns of St Mary de Altaripa (VIII/59, original in Zadar), printed again from
+  Farlati V 95 under Benedict XII. The text and the clause »Datum Laterani, X kal. ian., pontificatus nostri anno primo«
+  are the same; Benedict XI was crowned 27 Oct 1303 and was in Rome until spring 1304, while Benedict XII, crowned at
+  Avignon on 8 Jan 1335, never resided at the Lateran, and Vidal finds no register copy for him.
+- The `same` link to VIII/59 is now certain; X/181's summary names Benedict XI (the edition's Benedict XII noted).
+- The build's last problem is gone: »checks passed«.
+
+**Decided**
+- A double printing with a surviving original and an identical dating clause is redated without waiting for a third
+  witness when the other pope could not have issued it at that place.
+
+**Open**
+- Benedict XI's register (Grandjean) and Ostojić 1966 not seen locally. The list from the earlier pass is done.
+  Nothing committed.
