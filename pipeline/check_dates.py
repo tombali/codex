@@ -115,14 +115,15 @@ def year_of(clause):
     if found:
         rest, total, words = clean[found.end():], 0, False
         while True:
-            piece = re.match(r"(?:mo)?[\s.,0]*(?:([XLVI]+)(?:mo|o)?(?![a-z])|((?:%s)))" % WORD.replace("(?!s)", ""), rest)
+            # number words in any case: "M°CCC°XXXmo Septimo" (X/236)
+            piece = re.match(r"(?:mo)?[\s.,0]*(?:([XLVI]+)(?:mo|o)?(?![a-z])|((?i:%s)))" % WORD.replace("(?!s)", ""), rest)
             if not piece:
                 break
             value = number(piece.group(1) or piece.group(2))
             # tens may be followed by units ("XX. V.", "MCCCX nono"); after units the date is over
             if total and "," in piece.group(0):               # "tricesimo, quinto idus": the day
                 break
-            teen = words and (piece.group(2) or "").startswith("decim")        # "quarto decimo"
+            teen = words and (piece.group(2) or "").lower().startswith("decim")        # "quarto decimo"
             if value is None or (total % 10 and not teen):
                 break
             total, words, rest = total + value, bool(piece.group(2)), rest[piece.end():]

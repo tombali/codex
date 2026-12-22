@@ -7,10 +7,17 @@
     python pipeline/searches.py known 10-390,10-117      what is already recorded: literature, date checks, finds
     python pipeline/searches.py batch FILE               log many lines at once; FILE is a CSV with the columns
                                                          ids,site,result,url,note (ids may be 10-1,10-2; "-" = stdin)
+    python pipeline/searches.py blocked [--volume 10]    sites logged blocked and not done since, by site: retry
+                                                         each site once for all its charters
+    python pipeline/searches.py todo                     what only the user can do (robot checks, hand downloads)
+    python pipeline/searches.py todo add "TASK" [--url U] [--note 10-206,10-207]
+    python pipeline/searches.py todo done 3
 
 SITE is one of SITES below. The log is data/manual/charter_searches.csv.
 Charters of one day and one issuer are listed together: search for them once, log them all.
 This only keeps the list; the searches are made in the browser (skill volume-search).
+The sites in GROUPED (few finds: 2-6% of searches up to 2026-12-21) are searched once for the whole batch,
+with the combined queries `next` prints at the end, and the result is logged for every charter of the batch.
 """
 import argparse
 import collections
@@ -33,8 +40,11 @@ SITES = ("google", "books", "scholar", "academia", "hrcak", "hungaricana",
          "fullview",       # Google Books, full view only
          "repositories",   # Croatian theses and papers: Dabar, FFZG darhiv, CROSBI, university repositories
          "researchgate",   # ResearchGate and CORE: PDFs behind Academia's login
-         "regesta")        # RI-OPAC (Regesta Imperii): literature on the Middle Ages, papal and royal acts
+         "regesta",        # RI-OPAC (Regesta Imperii): literature on the Middle Ages, papal and royal acts
+         "mdz")            # digitale-sammlungen.de (Bavarian State Library): full text of old editions and histories
 RESULTS = ("found", "nothing", "blocked")
+GROUPED = ("ceeol", "jstor", "researchgate", "regesta", "mdz")    # one combined search per batch
+TASKS = LOG.parent / "user_tasks.csv"
 
 
 def logged():
@@ -51,6 +61,11 @@ def names(text):
     """The proper names of a summary: the words a search can use."""
     words = re.findall(r"[A-ZČĆŠŽĐ][\wčćšžđ'’-]{2,}", " ".join((text or "").split()[1:]))
     return " ".join(list(dict.fromkeys(words))[:5])
+
+
+def names_all(text):
+    """Every proper name of a summary (the rarest ones make the batch queries)."""
+    return list(dict.fromkeys(re.findall(r"[A-ZČĆŠŽĐ][\wčćšžđ'’-]{2,}", " ".join((text or "").split()[1:]))))
 
 
 def doubtful(con):
@@ -85,7 +100,8 @@ def urls(english, croatian):
             "repositories": g("site:dabar.srce.hr OR site:darhiv.ffzg.unizg.hr OR site:crosbi.znanstvenici.hr"
                               " OR site:repozitorij.unizg.hr OR site:repozitorij.unicath.hr " + croatian),
             "researchgate": g("site:researchgate.net OR site:core.ac.uk " + english),
-            "regesta": f"http://opac.regesta-imperii.de/lang_en/suche.php?qs={q}"}
+            "regesta": f"http://opac.regesta-imperii.de/lang_en/suche.php?qs={q}",
+            "mdz": f"https://www.digitale-sammlungen.de/en/search?query={q}"}
 
 
 def upcoming(count, volume, fresh=False):
@@ -96,12 +112,20 @@ def upcoming(count, volume, fresh=False):
         (SELECT body FROM text t WHERE t.document_id=d.document_id AND kind='summary_en'),
         (SELECT body FROM text t WHERE t.document_id=d.document_id AND kind='summary_hr')
         FROM document d ORDER BY 1""").fetchall()
+    common = collections.Counter(w for r in rows for w in set(names_all(r[6])))
+    rare = lambda text: " ".join(sorted(names_all(text), key=lambda w: (common[w], -len(w)))[:2])
+    latin = dict(con.execute("SELECT document_id, body FROM text WHERE kind='original'").fetchall())
+    in_texts = collections.Counter(w for body in latin.values() for w in set(re.findall(r"\w+", body or "")))
+    # MDZ reads (A B) OR (C D) wrongly: it gets single words, the rarest name of each charter that is spelt the same
+    # in its Latin text (old editions have only the Latin forms) and rare there (in at most 3 texts)
+    rarest = lambda key, text: next((w for w in sorted(names_all(text), key=lambda w: (common[w], -len(w)))
+                                     if len(w) >= 5 and in_texts[w] <= 3 and re.search(rf"\b{re.escape(w)}\b", latin.get(key) or "")), "")
     groups = collections.defaultdict(list)
     for r in rows:
         if (not volume or int(r[0][4:6]) == volume) and done[r[0]] != set(SITES) and not (fresh and done[r[0]]):
             groups[(r[1], r[2], r[3], r[5]) if r[3] else r[0]].append(r)
     order = sorted(groups.values(), key=lambda g: (-max(weight[r[0]] for r in g), g[0][0]))
-    shown = 0
+    shown, batch_ids, batch_en, batch_hr, batch_word = 0, [], [], [], []
     for group in order:
         if shown >= count:
             break
@@ -114,7 +138,24 @@ def upcoming(count, volume, fresh=False):
         english, croatian = f"{names(en)} {year}", f"{names(hr)} {year}"
         links = urls(english, croatian)
         for site in left:
-            print(f"   {site:13}{links[site]}")
+            if site not in GROUPED:
+                print(f"   {site:13}{links[site]}")
+        if any(s in GROUPED for s in left):
+            batch_ids += [r[0][4:] for r in group]
+            batch_en.append(rare(en))
+            batch_hr.append(rare(hr))
+            batch_word.append(rarest(key, en))
+    if batch_ids:
+        print(f"== once for the batch ({', '.join(GROUPED)}): {','.join(batch_ids)}")
+        for i in range(0, len(batch_en), 5):               # a few charters per query: long queries find nothing
+            english = " OR ".join(f"({x})" for x in batch_en[i:i + 5] if x)
+            links = urls(english, " OR ".join(f"({x})" for x in batch_hr[i:i + 5] if x))
+            for site in GROUPED:
+                if site != "mdz":
+                    print(f"   {site:13}{links[site]}")
+        words = list(dict.fromkeys(w for w in batch_word if w))
+        for i in range(0, len(words), 8):
+            print(f"   {'mdz':13}{urls(' OR '.join(words[i:i + 8]), '')['mdz']}")
     print(f"{sum(map(len, order))} charters still to search")
 
 
@@ -175,6 +216,46 @@ def batch(path):
         log(r["ids"], r["site"], r["result"], r.get("url"), r.get("note"))
 
 
+def blocked(volume):
+    """Sites whose last word for a charter is `blocked`: one retry per site covers all of them."""
+    done, waiting = logged(), collections.defaultdict(list)
+    with LOG.open(encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            key = r["document_id"]
+            if r["result"] == "blocked" and r["site"] not in done[key] and (not volume or int(key[4:6]) == volume):
+                if key[4:] not in waiting[r["site"]]:
+                    waiting[r["site"]].append(key[4:])
+    for site, keys in sorted(waiting.items(), key=lambda kv: -len(kv[1])):
+        print(f"{site:13}{len(keys):4}  {','.join(keys)}")
+    if not waiting:
+        print("nothing blocked")
+
+
+def todo(values, url, note):
+    """The list of what only the user can do: data/manual/user_tasks.csv."""
+    table = Table(TASKS.name)
+    rows = [table.row(r) for r in table.records if r]
+    if values[:1] == ["add"] and len(values) == 2:
+        number = str(max((int(r["id"]) for r in rows), default=0) + 1)
+        table.upsert({"id": number, "added": datetime.date.today().isoformat(), "task": values[1],
+                      "url": url or "", "charters": note or "", "status": "open", "done": ""}, ["id"])
+        table.save()
+        print("added", number)
+    elif values[:1] == ["done"] and len(values) == 2:
+        if table.upsert({"id": values[1], "status": "done", "done": datetime.date.today().isoformat()}, ["id"]) != "changed":
+            raise SystemExit(f"no task {values[1]}")
+        table.save()
+        print("done", values[1])
+    elif not values:
+        open_ = [r for r in rows if r["status"] == "open"]
+        for r in open_:
+            print(f"{r['id']:>3}  {r['task']}" + (f"\n     {r['url']}" if r["url"] else "")
+                  + (f"  [{r['charters']}]" if r["charters"] else ""))
+        print(f"{len(open_)} open")
+    else:
+        raise SystemExit(__doc__)
+
+
 def status(volume):
     con = database()
     keys = [k for k, in con.execute("SELECT document_id FROM document") if not volume or int(k[4:6]) == volume]
@@ -186,7 +267,7 @@ def status(volume):
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("command", choices=("next", "log", "status", "known", "batch"))
+    p.add_argument("command", choices=("next", "log", "status", "known", "batch", "blocked", "todo"))
     p.add_argument("values", nargs="*")
     p.add_argument("--volume", type=int)
     p.add_argument("--url")
@@ -203,6 +284,10 @@ def main():
         batch(a.values[0])
     elif a.command == "status":
         status(a.volume)
+    elif a.command == "blocked":
+        blocked(a.volume)
+    elif a.command == "todo":
+        todo(a.values, a.url, a.note)
     else:
         raise SystemExit(__doc__)
 

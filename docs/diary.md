@@ -1172,3 +1172,381 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - Later: Rilović 2026 (saved by the user) read; 9 citations; her dates for X/82, 148, 186, 286 differ from the
   edition's and are noted in `docs/review.md`, not acted on.
 
+
+## 2026-12-15: Vol. X, literature search batch 17
+**Done**
+- Batch 17 (X/150–180, 20 charters): all 14 sites logged (280 lines). Anjou XIX regests for 13 charters; Hungaricana
+  links for 9; 28 citations (new: Karbić 1991, Minieri Riccio 1883, Yver 1903, Tkalčić 1886, Antolković 2020).
+- Place Tordas added (X/164); X/166 places linked; X/150 summary corrected. Downloaded Karbić 1991 from Hrčak.
+  Build checks passed.
+
+**Decided**
+- X/164 Tordus = Tordas and X/166 Globochicha = Globočec linked as doubtful. The 4 May 1335 grant to Ban Mikac's wife
+  Elena (Minieri Riccio) is noted, not added as a charter.
+
+**Open**
+- Yver's page number; Tkalčić's article title; the X/180 parallel records; unread leads and downloads needing a yes
+  (`docs/review.md`, batch 17). Nothing committed.
+- Later: with the user's yes, downloaded and read Marijan 2026 (X/167: Thernoch = Trnovec, Turopolje; citation and a
+  doubtful link to the Turopolje area). Forțiu 2017 did not download (Arad server timeout); still open.
+
+
+## 2026-12-15: Vol. X, literature search batch 18 (first pass)
+**Done**
+- Batch 18 (X/181–217, 20 charters never searched): 137 site lines logged; only X/181 has all 14 sites. Anjou XX regests
+  and Hungaricana links for 10 charters; 23 citations (new: Pavleš 2006, Halász 2009, Vidal's Benedict XII letters).
+- X/181 is the 1303 letter of Benedict XI (VIII/59), printed again under 1335 from Farlati: flagged doubtful and linked.
+- Places Prozorje, Bliznafew, Tršci added; six place names linked. Downloaded Halász 2009 (Szeged) and Jakšić 2000
+  (Hrčak). Build checks passed (the X/181–VIII/59 double printing is reported, as expected).
+
+**Decided**
+- X/181's date is not changed; the identification with VIII/59 is the project's own and marked doubtful.
+- Jovan Oliver (X/199) not recorded: the only source read was Wikipedia.
+
+**Open**
+- The sites left for the other 19 charters; unread leads (Ostojić 1966, HBL Lovro, Pirivatrić 2013,
+  »Dubrovčani u Kotoru«); the article quoting X/215 (`docs/review.md`, batch 18). Nothing committed.
+- Later: with the user's yes, downloaded Weisz 2013 (REAL-MTAK) and read it. It confirms Szentmárton = Prozorje. It also
+  led to Anjou XX no. 203: the X/189 Pécs report also exists dated 24 April 1336. X/189 is flagged doubtful (two dates)
+  and the date is not changed.
+
+## 2026-12-15: Vol. X, literature search batch 18 completed
+**Done**
+- Finished the sites left for batch 18 (109 log entries). 13 of the 20 charters now have all 14 sites. The other 7
+  lack only the Hungaricana Library, which was down (504).
+- New literature: Fermendžin 1892 (X/185, 217), Eubel 1913 (X/185, 217), Halász 2014 (Kalnik officials, X/214),
+  Gulin 1983 (Požega chapter, X/189, 206), Ivančan 1933 (X/208, 211). Koszta 1998 is now also cited for X/180 and 189.
+  Downloaded from Hrčak: Halász 2014, Gulin 1983, Ivančan 1933 (kept); other files checked and deleted. Build checks
+  passed.
+
+**Decided**
+- Google showed a CAPTCHA, so Google, Books and Scholar were stopped. Following the user, DuckDuckGo was used instead
+  (Bing challenged as well), and each line says which engine was used. From now on, searches are spaced out.
+- Koszta's Vaska-Szentmárton for X/189 is noted, not followed (the Požega report says »Zagrabie«).
+
+**Open**
+- Hungaricana Library for X/183, 193, 194, 196, 203, 207, 215. The X/189 dates (Gulin: Požega reported on 24 April?).
+  Leads needing a yes for download (`docs/review.md`). Nothing committed.
+
+## 2026-12-15: Vol. X batch 18, leads read
+**Done**
+- Read Maliković 2007 (SCIndeks) and Ladić & Budeč 2007 (Academia.edu, free download): nothing on X/194. Both files deleted.
+- The Trogir canons lead was Bećir 2021 (already local, no mention of X/215). Bećir 2022 gives Petar Desse Petrova and
+  his brother Ivan (»Gracia«), recorded for X/215 as the project's own identification.
+
+**Decided**
+- Academia.edu's free download came as a zip with an installer. Only the PDF was taken out; the installer was neither
+  extracted nor run, and the zip was deleted.
+
+**Open**
+- The Požega thesis (hrstud:2374) is behind a robot check: the user would have to save it by hand.
+- Evening retry of the Hungaricana Library for the seven charters: the home page loads, but searches give 504 or hang.
+  Logged `blocked` again; `library` stays open for X/183, 193, 194, 196, 203, 207, 215.
+
+## 2026-12-15/16: Vol. X literature search, batch 19
+**Done**
+- `searches.py next 20 --volume 10 --fresh`: X/218, 219, 221, 224, 225, 226, 227, 231, 232, 233, 236, 237, 238, 239,
+  241, 242, 245, 247, 248, 251. All 14 sites are logged for all 20 (129 log lines, many for several charters).
+- X/232 redated from 1337 to 18 March 1437 after Korać 2013 (the will of Jelena, widow of Vuk Hranić). The indiction
+  agrees, and the summary has been corrected.
+- New literature (6): Adamček 1980, Petrić 2010, Korać 2013, Bracanović 2019, Salopek Bogavčić 2022 and Rački 1872.
+- `charter_literature.csv`: 27 rows added. Besides the six new works they cite Anjou XX and XXI, Pavleš 2014 and 2024,
+  Halász–Miljan 2014, Vručina 2023, Jakšić 2000, Bartulović 2022, Novak 1954 and Škunca 2007.
+- Hungaricana image links for 9 charters.
+- New places: Varaždinske Toplice (pl-1339) and Orljavica (pl-1340, doubtful).
+- Downloaded from Hrčak and kept: Petrić 2010, Korać 2013 and Bracanović 2019.
+- Also downloaded from Hrčak: Lovrić–Berdica 2012 and hrcak101361 (no text layer). Petrić 2009 was deleted.
+- Build checks passed after merging two duplicate image rows and dropping one duplicate literature key.
+
+**Decided**
+- The Rački 1872 extract dated 1335 is the grant (X/151), not the payment (X/245), so X/245 is not flagged.
+- Aryauicha (X/223 and X/233) is linked to the Čeh family's Orljavica at Lipovac. This is the project's own
+  identification and is marked doubtful.
+- Hrčak (robot check) was searched through DuckDuckGo site searches, as in batch 18. CORE (bot check) was not used.
+
+**Open**
+- The X/238 newer edition (Anjou XXI no. 173) still needs OCR of its page images before it can replace the CDC text.
+- The X/189 dates. See also the leads in `docs/review.md`, batch 19. One of them, *Ó-magyar olvasókönyv* on REAL-EOD,
+  needs a yes before it can be downloaded.
+- Nothing committed.
+
+## 2026-12-16: X/236 and X/239, newer edition
+**Done**
+- After the user's yes, downloaded Jakubovich & Pais, *Ó-magyar olvasókönyv* (1929, 92 MB) from REAL-EOD to
+  `sources/secondary/jakubovich_pais1929/`.
+- Its no. XXXI (pp. 149–153) now gives the text of X/239 and of the inserted mandate X/236. I transcribed it from the
+  page images and checked it against a Tesseract reading.
+- Recorded in `editions.csv`, `edition_texts` (and README), `literature.csv` and `charter_literature.csv`. Summary
+  hashes refreshed; X/236 date confirmed by hand. Build and validate pass.
+
+**Decided**
+- The long s is printed as s and the editors' || line marks are left out (noted in `editions.csv`). The run-together
+  words (admetamterream) are kept as the edition prints them.
+
+**Open**
+- The date checker still counts X/236 as differing (it reads »XXXmo Septimo« as 1330). Nothing committed.
+
+## 2026-12-16: Hungaricana Library retry for batch 18
+**Done**
+- Searched the Library for X/183, 193, 194, 196, 203, 207 and 215; nothing on them. All 14 sites are now done for 117
+  Vol. X charters.
+
+**Open**
+- Batch 20 (`searches.py next 20 --volume 10 --fresh`). Nothing committed.
+
+## 2026-12-21: Vol. X literature search, batch 20
+**Done**
+- Searched 20 charters (X/252–274) on 13 of the 14 sites. The Internet Archive full-text search did not answer and
+  is logged `blocked`. Local PDFs searched first (Ternovácz 2019 for X/256, Heller 1978 for X/265).
+- The Hungaricana Library (Anjou XXI) has regests for X/253, 254, 256, 265, 266, 267 and 269. X/253's original survives
+  (DF 251 995); the CDC printed the Liber privilegiorum copy. Hungaricana archive links recorded for six charters.
+- Read and cited: Živković 2012 (X/252), Škunca 2007 (X/257), Marasović-Alujević 2022 (Brač leases), Heller 1978 and
+  Lončarić 2003 (X/265), Ćošković 2013 HBL (X/266, 269), Bogović 1983, 1988, 2015 and Bolonić 1973 (X/272–274).
+- Downloaded from Hrčak to `sources/secondary/`: bogovic1988, bogovic2015, bolonic1973, loncaric2003, hrcak423186
+  (Marasović-Alujević), hrcak335102 (Koprivnica do 1356, nothing on X/265), cepetic_granice (nothing on these).
+- Build checks pass; only the known X/181–VIII/59 double printing is reported.
+
+**Decided**
+- Peturkegoricha (X/265) is linked to Koprivnički Bregi, marked doubtful. This placing is the project's own.
+- X/266: the year is flagged doubtful, not changed (Anjou XXI prints »MoCCCo [VII]«).
+- X/272–274: 7 January 1338 is confirmed. Bogović's 1983 date (1337) is recorded as a divergent opinion.
+- That Bunaliza = Bolica (X/252) is noted in review only, as the project's own inference.
+- Bulk searches for the low-yield sites (CEEOL, JSTOR, ResearchGate, repositories, full view) were combined across
+  charters, as in batch 19.
+
+**Open**
+- Internet Archive retried the same day: it works, but each full-text search takes about a minute. Found Brozović
+  1978 (X/265: Koprivnica's market right, Peturkova Gorica), Ivančan 1933 (X/266), Ostojić 1964 (Brač leases) and
+  Theiner I (X/272–274). All 14 sites now done for all 20 (Vol. X: 137 complete).
+- Downloads approved and read the same day: Krstić 2016, Živković 2011 (whole Istorijski časopis 60), Paunović 2023
+  (nothing on 1337), A. Vidas 2015 (Academia.edu; only the PDF taken from the zip, the bundled »Academia Library
+  Setup.exe« not opened; the paid »PDF Pack« offer declined). Cited for X/265, X/252 and the Brač leases.
+- J. Vidas 2021 thesis: Dabar shows a robot check; left for the user to download by hand.
+- Nothing committed.
+
+## 2026-12-21: Process review; Anjou matching script
+**Done**
+- Looked at the search log (4,275 lines): finds per search are highest on the Hungaricana Library (47%), Hungaricana
+  (45%), Google (43%) and Hrčak (30%), lowest on RI-OPAC (4%) and JSTOR (2%). 137 of 1,423 charters have all 14 sites,
+  all in Vol. X.
+- Git's `safe.directory` set for D:/codex (the user's yes); `git status` works again.
+- New `pipeline/anjou.py` (`match`, `show`, `list`). It reads 655 of the 664 regests in Anjou XVIII and 429 of the
+  ~443 in the XXV thesis (Supplementum II's lettered entries are read too). Vol. X: 70 candidates for 47 charters
+  (41 by the CDC number cited in the regest); 8 of the 47 cite no Anjou volume yet. Vol. IX: 4 (3 charters),
+  Vol. VIII: 3 (3 charters), all weak (Supplementum II only).
+- Check against what is already recorded: of the 39 Vol. X citations of Anjou XVIII/XXV, 35 are found. The other 4
+  are not misses of the matcher: X/68 and X/178 cite a related regest, X/456 and 457 are beyond the end of the
+  local XXV thesis (no. 443).
+
+**Decided**
+- The CSVs hold numbers and dates only, no regest text, so they can be committed.
+- A DL/DF number held by more than two charters or regests (Liber privilegiorum, DF 283 555; Diplomatarium
+  Sibenicense, DF 289 135) counts only with the same day and a shared name.
+
+**Open**
+- Not read yet (leads only): X/14 (XVIII no. 514, DL 36231), X/93 and 95 (XVIII no. 38, cites CDC p. 146 without a
+  number), X/330 and 432 (Supplementum II), X/424, 432, 439, 440 (XXV thesis, cited by CDC number).
+- Only three Anjou PDFs are local. Other volumes covering 1301–1342 locally would make the script cover the
+  best-yielding source for Vols. VIII and IX too.
+- Nothing committed.
+
+## 2026-12-21: The other process suggestions
+**Done**
+- `searches.py next` prints the CEEOL, JSTOR, ResearchGate/CORE and RI-OPAC searches once for the batch:
+  combined queries from the two rarest names of each charter, five charters a query.
+- `searches.py blocked`: Vol. X has Scholar blocked and never retried for 121 charters, RI-OPAC for 40, the
+  Internet Archive for 38, JSTOR for 20, repositories and Hrčak for 5 each.
+- `searches.py todo` with `data/manual/user_tasks.csv`, seeded with the 5 open hand jobs found in `review.md`
+  (theses hrstud:2374 and unizd:6916, Rilović on zir.nsk.hr, CORE 14464070, RI-OPAC's bot check).
+- `check_dates.py` reads »XXXmo Septimo« (X/236 now agrees). `zip_pdf.py` tested on a made-up zip: it took the PDF
+  (dropping the folder path), and left an .exe and a false .pdf unopened.
+
+**Decided**
+- The user agreed to the once-per-batch rule for the four sites (CLAUDE.md and the skill changed). Each charter is
+  still logged for each site.
+
+**Open**
+- Retry Scholar for the 121 Vol. X charters, spaced out. The 5 user tasks. Nothing committed.
+
+## 2026-12-21: Vol. X literature search, batch 21
+**Done**
+- 20 charters (X/275–323, the next unsearched), all 14 sites logged (280 entries, 41 finds). Details in
+  `docs/volumes/cdc_vol10_1332-1342.md`, batch 21.
+- Anjou-kori oklevéltár XXII (1338) and XXIII (1339) read in the Hungaricana Library for nine charters. Three originals
+  in the Academy archive found in the Hungaricana catalogue by date (X/304, 312, 323); X/323's original was unknown to
+  the edition, which printed the Liber statutorum copy.
+- X/275 date corrected to 29 January 1338 (override and date check); X/319 confirmed. X/297 linked as answering X/284.
+- Literature: Petrić 1996, Pavleš 2022 (both downloaded from Hrčak earlier in the session), Nikolić in *Naš jezik* 34;
+  citations from Petrović, Bećir, Begonja, Begonja–Nikolić Jakus, Kampuš, Koszta, Pisk, Brozović. Also downloaded:
+  Piti 2022 (Acta Historica, Szeged; nothing for this batch).
+- User task 5 (RI-OPAC's bot check) closed: it answers again. Task 6 added: Hrčak's robot check.
+
+**Decided**
+- Answer to the user: `anjou.py match` compares only with the three local Anjou PDFs (XVIII, the XXV thesis,
+  Supplementum II). It does not check which years they cover and never goes online, so »no leads« for 1338–1339 meant
+  nothing to compare against. Those volumes are read on the Hungaricana Library, as the skill says.
+- Bećir 2021 reads X/297's John Castrafoci and Gaudius Stojše as the bishop's proctors; the text makes them the
+  commune's syndics. Both readings are recorded; ours is marked as the project's.
+
+**Open**
+- Proposal: `anjou.py match` should list the batch's charters whose year no local Anjou volume covers, so the
+  Library step is not skipped.
+- 80 Vol. X date lines use feria or feast days; `check_dates.py` checks only their year. X/275 was off by one day.
+- Retry Hrčak (user task 6) and the Internet Archive (single-word queries, about a minute each) for batch 21.
+- Downloaded after the user's yes: Matijević Sokol 2014, *Studia diplomatica* (FHS, cited for X/287) and Škreblin 2024
+  (Academia.edu, a plain PDF, no zip; the $1 »PDF Pack« offer declined; cited for X/321, nothing on X/323).
+- An attempt to load pdf.js from a CDN into the FHS PDF page was refused by the permission check; not retried.
+- Nothing committed.
+
+## 2026-12-21: Secondary literature in the user's folder »D:\Knjige s harda«
+**Done**
+- Listed the folder (1,231 PDFs, DjVu, EPUB, RAR and ZIP files; about 6,500 TIF/JPG scan pages) and read the opening
+  pages of the likely items (text layer or OCR). Most of it is late antique, Byzantine and early medieval Europe.
+- Copied to `sources/secondary/` at the user's word: `nekic2015_thesis` (the CEU thesis wanted for X/308 and 351),
+  `karbic2000` (Šubići, 85 CDC VIII–X charters cited), `benyovsky2009` (Trogir), `stipisic_samsalovic1959` (inventory of
+  the Academy archive's charters to 1437, TIF scans OCR'd into one PDF). Recorded in `review.md`.
+- Also copied, at the user's word: `niermeyer`, J. F. Niermeyer, *Mediae Latinitatis Lexicon Minus* (Leiden: Brill,
+  fascicle edition), 1,252 TIF pages without OCR; each file name carries the page's first headword (e.g.
+  »Medi1137 xenodo.tif«), so a word is found by name order. The year of this printing is not on the title page read.
+- Then, at the user's word, everything in the »Found and left in place« list below was copied too (50 files and
+  folders, none missing): CDC I (Stipišić–Šamšalović 1967, 294 JPG pages plus its RAR, not compared) to
+  `sources/primary/cdc_vol01_stipisic_samsalovic1967/`; the rest to `sources/secondary/`, one folder per work
+  (e.g. `oxford_latin_dictionary` 2,189 TIF, `engel2001`, `gunjaca_ispravci`, `margetic`, `palaeography`). None has
+  been OCR'd or cited yet.
+- README: says the aim is the whole Middle Ages, not the 14th century (the user's correction).
+
+**Decided**
+- The project covers all medieval centuries over time (user, 2026-12-21), so the folder was also searched for
+  earlier periods. Found and left in place (not copied):
+  - Editions and narrative sources: Stipišić–Šamšalović, CDC I (1967; JPG pages in `S\`), Kukuljević, *Jura regni*
+    and *Acta Croatica* (Google scans), Kos, *Gradivo za zgodovino Slovencev* II (801–1000), Thomas Archdeacon,
+    *Historia Salonitana* (2003 ed.), Klaić 1967 *Historia Salonitana maior*, Gligo–Morović, *Legende i kronike*
+    (1977), Mályusz–Kristó's commentary on Thuróczy (*Chronica Hungarorum* II.1), Lučić, *De regno* (translation),
+    Dölger, *Regesten der Kaiserurkunden* 2.
+  - Diplomatics, seals, inscriptions: Gulin 1998, *Royal seals of the Árpád dynasty*, *Sigilla regum* (2001), Zmajić
+    (heraldry), Čremošnik 1958–59 (Bosnian rulers' seals), Wolfram, *Intitulatio* I–II, Jarrett–McKinley 2015
+    (early medieval charters), Delonga 1996 (Latin inscriptions of early medieval Croatia).
+  - Histories: Gunjača, *Ispravci i dopune* I–II, Budak 2001 and Milošević 2000 (Carolingians), Goldstein 1997
+    (Zvonimir), Margetić (several), Steindorff 1984 (12th-c. Dalmatian towns), Ivanišević (Trogir to 1097),
+    Ostojić II–III, Lakić 2001 (Šibenik), Kosztolnyik (Árpád Hungary, two books), Engel, *Realm of St Stephen*,
+    Curta 2006, Klaić, *Srednjovjekovna Bosna*, Barada, *Starohrvatska seoska zajednica*, Krekić 1980, Praga.
+  - Reference: Niermeyer (*Mediae Latinitatis Lexicon Minus*, 1,252 TIF pages), *Oxford Latin Dictionary* (TIF),
+    Blaise, *Lexicon latinitatis medii aevi*, Cappelli, Bischoff and Derolez (palaeography), Šimunović
+    (onomastics), Antoljak (sources guide), *Pregled arhivskih fondova i građe RH*.
+
+**Open**
+- Read the Nekić thesis for X/308 and 351; cite Karbić 2000 and Benyovsky 2009 where they discuss the charters.
+- Check the 1959 inventory against Vols. VIII–X (originals, unprinted transumpts); its OCR is unchecked.
+- Not looked at: the 19 RAR archives and most TIF folders beyond one or two sample pages.
+- Nothing committed.
+
+## 2026-12-21: Vol. X literature search, batch 22
+**Done**
+- `searches.py next 20 --volume 10 --fresh`: 21 charters (X/326–373) on all 14 sites, 302 log entries (31 found,
+  13 blocked). Details in `docs/volumes/cdc_vol10_1332-1342.md` (batch 22) and `docs/review.md` (batch 22).
+- New literature: `jelic1898`, `anjou_supp2`, `seletkovic2018`, `brkovic1991`, `lucic1979` (not seen),
+  `fabijanec2004`, `markovic_ratac`, and the first citation of `stipisic_samsalovic1959` (X/368, no. 467).
+- Hungaricana links for X/330, 333, 335, 371–373. User task 7 added (Jerković thesis, robot check).
+- Downloaded from Hrčak (allowed without asking): Jelić 1898, Novak 1954, Bracanović 2019, Seletković 2018, Brković
+  1991, Fabijanec 2004, Galović 2012 and 2023 (no 1339 act in either).
+- `pdfgrep.py` OCRs pages with a broken font encoding (Fabijanec 2004 had only symbols in its text layer).
+
+**Decided**
+- DuckDuckGo's HTML search ignores `site:` joined with OR; the grouped CEEOL and ResearchGate/CORE queries went through
+  Google instead.
+- digitale-sammlungen.de (MDZ, Bavarian State Library) was tried (user's question): its full-text search answered in
+  seconds and has old editions and histories (Theiner, *Acta Bosnae*, Pucić, Klaić 1882, Du Cange). The user decided
+  to add it as a site searched once per batch (`mdz`). It misreads `(A B) OR (C D)`, so `next` gives it single rare
+  Latin name forms. Batch 22 searched on it: only the CDC's own sources (Nagy AO III, Hazai okmánytár V, Theiner,
+  Pucić). All other charters now lack `mdz` (status: all 15 sites done 15).
+
+**Open**
+- X/362 joins three acts (15 Aug 1339; 9 Feb 1340 twice): split or date per part.
+- X/335 place identifications (Seletković after Ćuk) to link; X/328 name form on the scan.
+- Retry the Internet Archive for batches 21–22. Leads not read are listed in `docs/review.md` (batch 22).
+- The background search of all local PDFs for batch 22's names was stopped while it was still OCR'ing (only targeted
+  `--in` searches were done). Nothing committed.
+
+## 2026-12-21: Vol. X literature search, batch 23
+**Done**
+- `searches.py next 20 --volume 10 --fresh`: 20 charters (X/374–405) on all 15 sites, grouped sites once for the
+  batch. Details in `docs/volumes/cdc_vol10_1332-1342.md` (batch 23) and `docs/review.md` (batch 23).
+- `anjou.py` now also reads Anjou XXIV (1340), which was local but not in its file list: regests for 16 of the 20.
+- Hungaricana links for X/380, 381, 391, 392, 397, 398, 400–403. New literature: Popić–Bećir 2020, Janeković Römer
+  2019, Bećir 2021b, Lučić 1969 (downloaded from Hrčak, allowed without asking). Also cited Bećir 2022, Jakšić 2000,
+  Kampuš 1993, Škrinjar 2015 from local copies.
+- X/396: date note `doubtful` (Piti: after 21 August 1340; the CDC's 26 June is the editor's). Stored date kept.
+
+**Decided**
+- The Belegno name was dropped from the MDZ query: a common Venetian surname (839 hits with it, 10 without).
+
+**Open**
+- At the user's yes: downloaded and cited Batelja 2012 (darhiv), Karbić 2008 (Academia.edu, free tier; the paid pack
+  was declined) and Birin 2009 (pilar.hr). The Korođski thesis (Dabar) showed a robot check: the user saved it by hand
+  (Brkanić 2026, task 8 done); cited for X/386, where it identifies Ladislaus de Newna as Ladislaus Čeh of Levanjska.
+- X/386 place identifications from the Anjou XXIII index (Dersfolua = Drzevce) to check and link.
+- Internet Archive full text still failing (batches 21–23). Nothing committed.
+
+## 2026-12-21: Vol. X literature search, batch 24
+**Done**
+- `searches.py next 20 --volume 10 --fresh`: 20 charters (X/407–450) logged on all 15 sites (300 lines), grouped
+  sites once for the batch. Details in `docs/volumes/cdc_vol10_1332-1342.md` (batch 24) and `docs/review.md` (batch 24).
+- X/427: newer edition Lučić 1977 no. 18 (`edition_texts/cdc-10-0427.txt`, `editions.csv`), OCR-checked on the scan.
+  Summary and place quote now follow Lučić's readings (Gerdanus Desenit, Çubrianus Dobroeuit, Pod Ostre berdo).
+- Anjou XXV regests read on the Hungaricana Library for X/446–449 (the local PDF stops at no. 443); ZsO VII no. 176
+  for X/448's 1419 transcript. Hungaricana links for X/416, 424, 432, 439, 446, 447.
+- New literature `andric2010`, `koszta2007`, `fabijanec1999`, `szeberenyi2012`, `szeberenyi2012b`, `heller1977`,
+  `skok1926`, `petkovic2006`, `zsoklt7`. PDFs downloaded from Hrčak and Szeged (allowed without asking).
+
+**Decided**
+- MDZ: »Olvir« (an Old Norse name, 281 hits) and »Stefanello« (a common Italian name) dropped from the queries.
+- Google's robot check stopped the repositories, full view, CEEOL and ResearchGate searches. Bing showed a challenge and
+  DuckDuckGo ignored the site words, so these are logged `blocked` and not worked round.
+
+**Open**
+- X/447 and X/424: the CDC and the archive disagree on original or copy; flagged in `docs/review.md`.
+- X/438: Popić & Bećir 2022 may redate the Trogir council decision; Academia download to ask for, then `volume-dates`.
+- Places of the batch to link with `gazetteer.py` (list in `docs/review.md`). User tasks 9 (CORE) and 10 (Dabar) added.
+- The user asked whether Bosnian and Serbian sites are searched: they are not, as sites of their own (see report). Nothing committed.
+
+## 2026-12-21: batch 24 downloads (the user's yes) and X/438 redated
+**Done**
+- Downloaded and read: Popić & Bećir 2022 (Trogir council edition with introduction), Nikolić Jakus 2026, Begović 2023
+  (all from Academia.edu, free tier; the $1 PDF pack was declined each time), Giamboni 2025 (eScholarship, through the
+  browser: scripted download refused), Maléth 2020 (PTE), Ribi 2020 (MTAK).
+- Newer edition texts for X/387, 389, 438 from Popić & Bećir 2022, docs. 48–50, OCR-checked (a Cyrillic »е« in the PDF text
+  layer replaced). X/438 redated to 15 May 1342 after the editors (`document_overrides.csv`, date note `corrected`), with
+  the `volume-dates` rules checked (Trogir Christmas style does not affect May; indiction X fits 1342).
+- X/389 summary: the vote is 34 to 32 in the edition (CDC 24). Place quotes of X/387, 389 now »Tragurii«.
+- Cited: `popicbecir2022`, `nikolicjakus2026`, `begovic2023`, `giamboni2025`, `maleth2020`; `rilovic2026` row for X/442
+  extended (an accidental overwrite of that row was put back with the old pages and wording).
+
+**Decided**
+- The editors' redating of X/438 is followed: two independent reasons (indiction and the count's first record) against
+  the printed year in Lučić's copy. Benyovsky's »Barbarigo from 1341« is not followed (it may rest on this act).
+
+**Open**
+- X/432: Reg. Vat. 129 fol. 120 (Maléth) or 219v–220v (Hungaricana).
+- Giamboni's Routledge chapter on Pelegrina (2025) not read. Nothing committed.
+
+## 2026-12-22: Vol. X literature search, batch 25 (the last 15)
+**Done**
+- `searches.py next 20 --volume 10 --fresh`: the last 15 charters (X/451–473) logged on all 15 sites (225 lines), grouped
+  sites once for the batch. Every charter of Vol. X has now been searched. Details in `docs/volumes/cdc_vol10_1332-1342.md`
+  (batch 25) and `docs/review.md` (batch 25).
+- Anjou XXVI read on the Hungaricana Library (not local) for X/464, 470, 472; Anjou XXV for X/452. Hungaricana links for
+  X/451, 452, 470.
+- New literature `klaic1904`, `fraknoi1863` (X/469, MDZ) and `fejer8_7` (X/463). Novak 1954 downloaded from Hrčak (cited
+  for X/451); local copies cited: Stipišić & Šamšalović 1959, Jakšić 1991, Novak 2011, Heller 1980b, Szeberényi 2012,
+  Bećir 2021 and 2022, Petrović 2021.
+- Place Marija Bistrica added (pl-1341); X/470 Raphanoch linked to it as doubtful (Heller).
+
+**Decided**
+- MDZ: »Nicolinus« (a printer) and »Saracha« (a Ragusan family) dropped from the query.
+- X/451's place (Vis, not Hvar) and its inner date of 1369 are flagged, not changed; X/470's DL number (35851, not 852)
+  is flagged, as DL numbers have no override.
+
+**Open**
+- Internet Archive full text still not answering (batches 21–25). Retry the blocked sites (`searches.py blocked`).
+- Leads not read and the duplicate key `piti2007`/`anjou26`: see `docs/review.md`. Nothing committed.
+

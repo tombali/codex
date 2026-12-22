@@ -2,6 +2,88 @@
 
 Newest first.
 
+## 2026-12-22
+- Vol. X literature search, batch 25 (X/451–473, the last 15 charters, 15 sites): Anjou XXVI regests for X/464, 470,
+  472 and Anjou XXV for X/452; Hungaricana links for X/451, 452, 470; new literature `klaic1904`, `fraknoi1863`,
+  `fejer8_7`; new place Marija Bistrica (pl-1341), X/470 Raphanoch linked (doubtful); X/470 and X/451 flagged.
+
+## 2026-12-21
+- Vol. X: newer edition texts for X/387, 389, 438 (Popić & Bećir 2022, docs. 48–50); X/438 redated to 15 May 1342; X/389
+  summary vote corrected (34 to 32); new literature `popicbecir2022`, `nikolicjakus2026`, `begovic2023`, `giamboni2025`,
+  `maleth2020`.
+- Vol. X literature search, batch 24 (X/407–450, 20 charters, 15 sites): newer edition for X/427 (Lučić 1977), Anjou XXV
+  regests for X/446–449, Hungaricana links for 6, new literature `andric2010`, `koszta2007`, `fabijanec1999`,
+  `szeberenyi2012`, `szeberenyi2012b`, `heller1977`, `skok1926`, `petkovic2006`, `zsoklt7`; X/424 and 447 flagged
+  (original or copy).
+- Vol. X literature search, batch 23 (X/374–405, 20 charters, 15 sites): Anjou XXIV regests for 16, Hungaricana links
+  for 10, new literature `popicbecir2020`, `janekovic2019`, `lucic1969`, `becir2021b`, `karbic2008`, `birin2009`, `batelja2012`, `brkanic2026`;
+  X/396 date flagged doubtful.
+- `anjou.py` also reads the local Anjou-kori oklevéltár XXIV (1340, `piti_aoklt24` → `piti2000`).
+- `searches.py`: new site `mdz` (digitale-sammlungen.de), searched once per batch; `next` builds its query from single
+  rare Latin name forms (MDZ misreads grouped OR queries). Batch 22 logged on it; `nagy_ao3` now links its MDZ copy.
+- Vol. X literature search, batch 22 (X/326–373, 21 charters, 302 log entries): literature `jelic1898`, `anjou_supp2`,
+  `seletkovic2018`, `brkovic1991`, `lucic1979`, `fabijanec2004`, `markovic_ratac`, `stipisic_samsalovic1959` (first
+  citation); `novak1954` given journal and pages; citations for 17 of the 21 charters; Hungaricana links for X/330, 333,
+  335, 371–373; user task 7 (Jerković thesis).
+- `pdfgrep.py`: pages whose text layer is mostly non-letters (a font without a Unicode map) are OCR'd too.
+- Vol. X literature search, batch 21 (X/275–323, 20 charters, 280 log entries): literature `petric1996`, `pavles2022`,
+  `nikolic_nasjezik34`, `matijevicsokol2014`, `skreblin2024`; 25 citations; 8 new Hungaricana links; X/275 date 30 → 29 January 1338 (override, date check);
+  X/319 date confirmed; link X/297 answers X/284; user tasks: 5 closed, 6 added (Hrčak).
+- `searches.py`: CEEOL, JSTOR, ResearchGate/CORE and RI-OPAC searched once per batch (`next` prints combined
+  queries from each charter's two rarest names); new `blocked` (blocked sites still to retry, by site) and `todo`
+  (what only the user can do, new table `data/manual/user_tasks.csv`, 5 open tasks).
+- `check_dates.py`: number words with a capital (»M°CCC°XXXmo Septimo«) are read; X/236 now 1337, agreeing with
+  the stored date (Vol. X dates differing: 21 → 20; Vols. VIII and IX unchanged).
+- New `pipeline/zip_pdf.py`: takes only real PDFs out of a downloaded zip into `sources/secondary/<key>/`.
+- CLAUDE.md and the `volume-search` skill: the once-per-batch rule, `blocked`, `todo` and `zip_pdf.py`.
+- New `pipeline/anjou.py`: matches CDC charters to the regests of the local Anjou-kori oklevéltár PDFs (XVIII,
+  XXV thesis, Supplementum II) by CDC citation, CDC page, DL/DF number and date. Leads written to
+  `data/review/anjou_vol08.csv`, `anjou_vol09.csv` and `anjou_vol10.csv` (numbers only, no regest text). Documented
+  in CLAUDE.md and the `volume-search` skill.
+- Vol. X literature search, batch 20 (X/252–274, 20 charters): `charter_searches.csv` +280 (182 lines, groups);
+  `literature.csv` +8 (zivkovic2012, coskovic2013, bogovic1983, bogovic1988, bogovic2015, bolonic1973, loncaric2003,
+  marasovicalujevic2022); `charter_literature.csv` +32; `charter_images.csv` +6 (X/253 ×2, 254, 265, 267, 269);
+  `place_mentions.csv`: X/265 Peturkegoricha → pl-1326 (doubtful); `date_checks.csv`: X/266 doubtful, X/272–274 confirmed.
+- Batch 20 downloads read: `literature.csv` +3 (krstic2016, zivkovic2011, vidas2015); `charter_literature.csv` +7
+  (X/265, X/252, X/259, 261–264).
+- Batch 20, Internet Archive retry: `charter_searches.csv` +20; `literature.csv` +2 (brozovic1978, ostojic1964);
+  `charter_literature.csv` +7 (X/265, X/266 ivancan1933, X/259, 261–264).
+
+## 2026-12-16
+- Vol. X: Hungaricana Library retried for X/183, 193, 194, 196, 203, 207, 215: `charter_searches.csv` +7 (nothing).
+- X/236 and X/239: text from Jakubovich & Pais 1929, no. XXXI:
+  - `editions.csv` +2; `edition_texts/cdc-10-0236.txt` and `cdc-10-0239.txt` (+README).
+  - `literature.csv` +1 (jakubovichpais1929); `charter_literature.csv` +2.
+  - `date_checks.csv` X/236 confirmed; `summaries_vol10.csv` text hashes refreshed.
+- Vol. X batch 19 completed:
+  - `charter_searches.csv`: +129 lines (20 charters × 14 sites).
+  - `literature.csv`: +6 (adamcek1980, petric2010, korac2013, bracanovic2019, salopekbogavcic2022, racki1872).
+  - `charter_literature.csv`: +27.
+  - `charter_images.csv`: +9; X/233 and 238 merged with earlier rows.
+  - `places`: +2 (pl-1339 Varaždinske Toplice; pl-1340 Orljavica, doubtful); `place_mentions` linked for X/219, 223 and 233.
+- X/232 redated to 1437-03-18:
+  - `document_overrides.csv` and `date_checks.csv` (corrected), after Korać 2013.
+  - `summaries_vol10.csv`: year corrected in both languages.
+
+## 2026-12-15
+- Vol. X: Hungaricana Library retried for 7 batch-18 charters, still failing: `charter_searches.csv` +7 `blocked`.
+- Vol. X batch 18 leads: `charter_literature.csv` +1 (X/215 becir2022, identification the project's own),
+  `charter_searches.csv` +3 (X/194 ×2, X/215).
+- Vol. X batch 18 completed: `charter_searches.csv` (+109 entries, many for several charters), `literature.csv` (+5:
+  fermendzin1892, eubel1913, halasz2014, gulin1983, ivancan1933), `charter_literature.csv` (+11: X/180, 185, 189 ×2,
+  206, 208, 211, 214, 217 ×2), `place_mentions.csv` (X/189 note: Koszta's Vaska-Szentmárton).
+- Vol. X: Weisz 2013 read: `literature.csv` (+1), `charter_literature.csv` (+3, X/180, 189), `date_checks.csv` (X/189
+  doubtful: 24 March or 24 April), `charter_images.csv` (X/189 note), `place_mentions.csv` (notes).
+- Vol. X batch 18 (first pass): `charter_searches.csv` (+137), `charter_literature.csv` (+23), `literature.csv` (+3:
+  pavles2006, halasz2009, vidal_benoit12), `charter_images.csv` (+10), `date_checks.csv` (X/181 doubtful),
+  `charter_links.csv` (X/181 same as VIII/59, doubtful), `places.csv` (+3: pl-1336–1338), `place_mentions.csv` (+6).
+- Vol. X: Marijan 2026 read: `literature.csv` (+1), `charter_literature.csv` (+1, X/167), `place_mentions.csv`
+  (X/167 Thernoch → Turopolje, doubtful), `charter_searches.csv` (+2).
+- Vol. X batch 17: `charter_searches.csv` (+280), `charter_literature.csv` (+28), `literature.csv` (+5: karbic1991,
+  minieri1883, yver1903, antolkovic2020, tkalcic1886), `charter_images.csv` (+9).
+- `places.csv`: Tordas (pl-1335); `place_mentions.csv`: X/164 Tordus, X/166 Marowcha and Globochicha (doubtful).
+- `summaries_vol10.csv`: X/150 summary corrected.
+
 ## 2026-12-10
 - Vol. X: Rilović 2026 thesis read: `literature.csv` (+1), `charter_literature.csv` (+9: X/82, 137, 148, 186, 224, 225,
   271, 286, 442), `charter_searches.csv` (+2).

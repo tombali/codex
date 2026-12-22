@@ -33,6 +33,12 @@ TESSERACT = shutil.which("tesseract") or r"C:\Program Files\Tesseract-OCR\tesser
 EMPTY = 20          # a page with fewer characters than this has no usable text layer
 
 
+def unusable(text):
+    """No usable text layer: almost empty, or mostly non-letters (a font without a Unicode map)."""
+    chars = text.replace(" ", "")
+    return len(chars) < EMPTY or sum(c.isalpha() for c in chars) < 0.5 * len(chars)
+
+
 def ocr_page(pdf, index):
     """Tesseract's reading of one page (0-based index), whitespace folded."""
     import pymupdf
@@ -65,7 +71,7 @@ def pages(pdf, ocr=True):
         data = {"pages": text, "ocr": []}
         CACHE.mkdir(exist_ok=True)
         cached.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
-    todo = [i for i, t in enumerate(data["pages"]) if len(t) < EMPTY and i not in data["ocr"]]
+    todo = [i for i, t in enumerate(data["pages"]) if unusable(t) and i not in data["ocr"]]
     if ocr and todo and Path(TESSERACT).exists():
         print(f".. OCR of {len(todo)} pages: {pdf.relative_to(SOURCES)}", file=sys.stderr)
         with ThreadPoolExecutor(max(1, (os.cpu_count() or 2) - 1)) as pool:

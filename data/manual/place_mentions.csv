@@ -2361,7 +2361,7 @@ cdc-10-0160,Jadra,origin,pl-0001,unreviewed,,text
 cdc-10-0162,Zagrabiensi,property,pl-0004,unreviewed,the diocese,text
 cdc-10-0163,Capodura,property,,unreviewed,,text
 cdc-10-0163,Jadre,origin,pl-0001,unreviewed,,text
-cdc-10-0164,Tordus,property,,unreviewed,,text
+cdc-10-0164,Tordus,property,pl-1335,doubtful,"Tordus = Tordas, Fejér county (Koszta 1998, 34, after Győrffy ÁMF II 411); the charter itself names no county",text
 cdc-10-0164,Pukur,origin,,unreviewed,,text
 cdc-10-0165,Zagrabie,property,pl-0004,unreviewed,,text
 cdc-10-0165,Guerche,property,,doubtful,"tithe district, uncertain",text
@@ -2371,9 +2371,9 @@ cdc-10-0165,Zitech,property,,doubtful,,text
 cdc-10-0165,Thoplica,property,,doubtful,,text
 cdc-10-0165,Casna,property,pl-0002,unreviewed,,text
 cdc-10-0166,Thoplicha,property,,unreviewed,,text
-cdc-10-0166,Globochicha,property,,unreviewed,"valley, stream",text
-cdc-10-0166,Marowcha,origin,,unreviewed,,text
-cdc-10-0167,Thernoch,property,,unreviewed,,text
+cdc-10-0166,Globochicha,property,pl-1251,doubtful,"the valley and stream Globočica by Globočec in Moravče (Strukić 2025, 87); the project's own link to the village",text
+cdc-10-0166,Marowcha,origin,pl-1073,doubtful,"Marowcha = the county of Moravče (Strukić 2025, 69, 80, 122-123)",text
+cdc-10-0167,Thernoch,property,pl-1066,doubtful,"Thernoch = Trnovec, one of the Turopolje estates (Marijan 2026, PDF p. 19 n. 79, and p. 31); the village itself was not located, so linked to the area",text
 cdc-10-0167,Campo,property,pl-1066,unreviewed,,text
 cdc-10-0168,monte Grech,origin,pl-0004,unreviewed,,text
 cdc-10-0169,Rakythnicha,property,pl-1238,doubtful,river in the district of Čazma,text
@@ -2394,21 +2394,21 @@ cdc-10-0178,Berezd,property,,unreviewed,,text
 cdc-10-0178,Harastricha,property,pl-1078,doubtful,"Harastrica(!) read as the bishop's Hrastovica castles by Novak 2011, 61 and Anjou-oklt. XIX no. 734",text
 cdc-10-0179,Iwangh,property,pl-1106,unreviewed,,text
 cdc-10-0180,Iwangh,property,pl-1106,unreviewed,,text
-cdc-10-0180,Scent Martin,property,,unreviewed,,text
+cdc-10-0180,Scent Martin,property,pl-1336,doubtful,"the same toll place as X/189; Prozorje after Heller 1980 (II, 78) and Weisz 2013 (pp. 201, 368)",text
 cdc-10-0181,Altaripa,property,pl-0001,unreviewed,,text
 cdc-10-0182,Novoselaz,property,,unreviewed,,text
 cdc-10-0182,None,property,pl-0023,unreviewed,territory of Nin,text
 cdc-10-0182,Birberio,origin,pl-0053,unreviewed,,text
-cdc-10-0183,Bibanum,property,,unreviewed,,text
+cdc-10-0183,Bibanum,property,pl-1126,unreviewed,Bibanum = Bibinje after Anzulović (p. 166),text
 cdc-10-0183,Jadra,origin,pl-0001,unreviewed,,text
 cdc-10-0184,Stenischnach,origin,pl-0049,doubtful,Steničnjak castle (Anjou-oklt. XX index: Sjeničak; Kekez 2011),text
 cdc-10-0185,Boznensis,property,pl-1084,unreviewed,the Bosnian see,text
 cdc-10-0186,Grubogna,origin,,doubtful,,text
 cdc-10-0186,Jadere,origin,pl-0001,unreviewed,,text
-cdc-10-0187,Bliznafew,property,,unreviewed,,text
+cdc-10-0187,Bliznafew,property,pl-1337,doubtful,Pavleš 2006 places Bliznafew around Velike Sesvete on the upper Blizna; the point is the modern village,text
 cdc-10-0187,Crisiensi,property,pl-0022,unreviewed,county,text
 cdc-10-0188,Moroucha,origin,pl-1119,doubtful,"Anjou-oklt. XVIII index: Marócsa (Moroucha) = Moravče, Zagreb county",text
-cdc-10-0189,Scenth Martin,property,,unreviewed,,text
+cdc-10-0189,Scenth Martin,property,pl-1336,doubtful,"Heller 1980 (II, 78) places the 1336 Scenth Martin at Prozorje; Weisz 2013 (p. 368) also gives Prozorje; Kampuš 1993 and the toll on the road to Zagreb fit. Koszta 1998 (p. 34) gives Vaska-Szentmárton on the Drava instead (not followed: the Požega report he quotes calls it a possession »Zagrabie«)",text
 cdc-10-0190,Chasma,property,pl-0002,unreviewed,,text
 cdc-10-0190,Iwangh,property,pl-1106,unreviewed,,text
 cdc-10-0190,Dombro,property,pl-1104,doubtful,,text
@@ -2421,7 +2421,7 @@ cdc-10-0192,sancto Johanne,origin,,doubtful,,text
 cdc-10-0193,Cerodol,property,,unreviewed,,text
 cdc-10-0193,Jadre,origin,pl-0001,unreviewed,,text
 cdc-10-0195,Tragurio,origin,pl-0003,unreviewed,,text
-cdc-10-0196,Trecci,property,,unreviewed,,text
+cdc-10-0196,Trecci,property,pl-1338,doubtful,"the medieval village Tršci by Galovac, after Jakšić 2000; the point is modern Galovac",text
 cdc-10-0196,Jadre,origin,pl-0001,unreviewed,,text
 cdc-10-0197,Chasme,property,pl-0002,unreviewed,,text
 cdc-10-0197,lwangh,property,pl-1106,unreviewed,,text
@@ -2445,7 +2445,7 @@ cdc-10-0207,Cudecham ueterem,property,,unreviewed,,text
 cdc-10-0207,Jadre,origin,pl-0001,unreviewed,,text
 cdc-10-0209,Hobrouec,property,pl-1320,doubtful,"Klarić 1935 (23, no. 22) and Anzulović (196 n. 360): Obrovac of St Mary's villeins, near Bibinje",text
 cdc-10-0209,Tcecy,origin,,doubtful,,text
-cdc-10-0210,Wyuduor,property,,unreviewed,,text
+cdc-10-0210,Wyuduor,property,pl-1325,unreviewed,"Wyuduar = Újudvar, today Pašijan, after the indexes of Anjou-oklt. XX and XXI and Heller 1978",text
 cdc-10-0210,Crisiensi,property,pl-0022,unreviewed,county,text
 cdc-10-0213,Breg,property,pl-1326,doubtful,"as X/202: Pavleš 2014, 31; Engel",text
 cdc-10-0213,Crisiensi,property,pl-0022,unreviewed,county,text
@@ -2456,11 +2456,11 @@ cdc-10-0215,Tragurii,origin,pl-0003,unreviewed,,text
 cdc-10-0216,Tusna,property,,unreviewed,,text
 cdc-10-0217,Boznensis,property,pl-1084,unreviewed,the Bosnian see,text
 cdc-10-0218,Hraschina,property,pl-1062,unreviewed,,text
-cdc-10-0219,Thoplica,property,,unreviewed,,text
+cdc-10-0219,Thoplica,property,pl-1339,unreviewed,"Adamček 1980, 453: the market confirmed in 1336 by Ban Mikac was in Varaždinske Toplice; the Zagreb chapter's estate there had the church of St Martin.",text
 cdc-10-0220,Wyudwor,property,pl-1325,unreviewed,Újudvar = Pašijan (Anjou XX index; Heller 1978); Pisk 2011 calls it Novi Dvor in the Garić district,text
 cdc-10-0220,Nabrad,origin,,doubtful,,text
 cdc-10-0221,Jadere,origin,pl-0001,unreviewed,,text
-cdc-10-0223,Aryauicha,property,,unreviewed,,text
+cdc-10-0223,Aryauicha,property,pl-1340,doubtful,"Orljavica of Nicholas son of Aladar; taken as the Čeh family estate at Lipovac (Aladar held Orljavica from 1277, Salopek Bogavčić 2022, 242–243): the project's own identification",text
 cdc-10-0223,Posaga,property,pl-0010,unreviewed,county,text
 cdc-10-0223,Ferrou,origin,,doubtful,,text
 cdc-10-0224,Briberio,origin,pl-0053,unreviewed,,text
@@ -2482,7 +2482,7 @@ cdc-10-0230,Gorbonuk,origin,pl-1324,doubtful,"Gorbonuk = Kloštar Podravski (Hel
 cdc-10-0231,Ancone,origin,pl-1079,unreviewed,,text
 cdc-10-0231,Schibinici,origin,pl-0030,unreviewed,,text
 cdc-10-0232,Spaleti,origin,pl-0006,unreviewed,,text
-cdc-10-0233,Aryauicha,property,,unreviewed,,text
+cdc-10-0233,Aryauicha,property,pl-1340,doubtful,"Orljavica of Nicholas son of Aladar; taken as the Čeh family estate at Lipovac (Aladar held Orljavica from 1277, Salopek Bogavčić 2022, 242–243): the project's own identification",text
 cdc-10-0233,Posaga,property,pl-0010,unreviewed,,text
 cdc-10-0234,Ilua,property,,unreviewed,,text
 cdc-10-0234,Vereucha,property,,doubtful,,text
@@ -2556,7 +2556,7 @@ cdc-10-0263,Dol,origin,pl-1298,unreviewed,,text
 cdc-10-0264,Postire,property,pl-1259,unreviewed,,text
 cdc-10-0264,Brazia,origin,pl-1009,unreviewed,,text
 cdc-10-0264,Dol,origin,pl-1298,unreviewed,,text
-cdc-10-0265,Peturkegoricha,property,,unreviewed,,text
+cdc-10-0265,Peturkegoricha,property,pl-1326,doubtful,"Area by the Koprivnica stream between Reka and Bregi, after Heller 1978, 180 (bordered Bregi Koprivnički) and Lončarić 2003, 312–313 (Rechicha); approximate, the project's own conclusion",text
 cdc-10-0265,Zygeth,property,,unreviewed,,text
 cdc-10-0268,insula magna,property,,doubtful,"great island, unidentified",text
 cdc-10-0268,Meruicam,property,,unreviewed,,text
@@ -2879,10 +2879,10 @@ cdc-10-0386,Korpona,property,,unreviewed,,text
 cdc-10-0386,Vylamteleke,property,,unreviewed,,text
 cdc-10-0386,Ebres,property,,unreviewed,,text
 cdc-10-0386,Barana,property,pl-1044,unreviewed,,text
-cdc-10-0387,Traguriensis,origin,pl-0003,unreviewed,,text
+cdc-10-0387,Tragurii,origin,pl-0003,unreviewed,,text
 cdc-10-0388,Jadre,property,pl-0001,unreviewed,,text
 cdc-10-0388,Pusterle,property,,unreviewed,,text
-cdc-10-0389,Traguriensis,origin,pl-0003,unreviewed,,text
+cdc-10-0389,Tragurii,origin,pl-0003,unreviewed,,text
 cdc-10-0390,Zagrabiensi,property,pl-0004,doubtful,diocese,text
 cdc-10-0390,Noua curia,origin,,doubtful,,text
 cdc-10-0390,Gora,origin,,doubtful,,text
@@ -2991,7 +2991,7 @@ cdc-10-0424,Kemnechniche,property,,unreviewed,,text
 cdc-10-0424,Iwanchinch,property,,unreviewed,,text
 cdc-10-0425,Glogonicha,origin,pl-1031,doubtful,,text
 cdc-10-0426,Berberio,property,pl-0053,doubtful,,text
-cdc-10-0427,Podostreberdo,property,,unreviewed,,text
+cdc-10-0427,Pod Ostre berdo,property,,unreviewed,,text
 cdc-10-0428,Cerno,property,,doubtful,,text
 cdc-10-0429,Chintham,property,,doubtful,,text
 cdc-10-0430,Mecani,property,pl-1317,doubtful,"Škunca 2021, 134: Insula Meçani = Žman",text
@@ -3065,7 +3065,7 @@ cdc-10-0469,Kaproncha,property,,unreviewed,,text
 cdc-10-0469,Felso Kamancha,property,,unreviewed,,text
 cdc-10-0469,Also Kamancha,property,,unreviewed,,text
 cdc-10-0469,Posega,property,pl-0010,unreviewed,county,text
-cdc-10-0470,Raphanoch,origin,,unreviewed,village of the castle people,text
+cdc-10-0470,Raphanoch,origin,pl-1341,doubtful,"Heller 1980b, 10, 85 (s.v. Marija Bistrica: 1342 Raphanoch v, Cod. X 662; 1579/80 Superior Byzthrycza al. nom. Roffanyewcz); the boundaries run along the Bistrica. Anjou-oklt. XXVI index: Zagreb county. CDC index: Rafanovac.",text
 cdc-10-0471,Cadra,origin,pl-0001,doubtful,reading of Zadar uncertain,text
 cdc-10-0472,Riucha,origin,,unreviewed,county of Rojc,text
 cdc-10-0473,Traguriensis,property,pl-0003,unreviewed,church and diocese of Trogir,text

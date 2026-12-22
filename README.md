@@ -4,6 +4,10 @@ Medieval charters from the *Codex diplomaticus regni Croatiae, Dalmatiae et Slav
 T. Smičiklas and others) turned into a database and a website with maps, charts and charter pages,
 in Croatian and English.
 
+The aim is the whole Middle Ages: every volume of the *Codex diplomaticus* and the other editions of
+medieval charters from Croatia, Dalmatia and Slavonia, from the earliest documents to the end of the
+period. Volumes are added one at a time; the 14th-century volumes below are only the first.
+
 **Work in progress.** The website is not published yet. The text comes from OCR and has not been
 reviewed by a person, so check it against the printed edition before you quote it.
 

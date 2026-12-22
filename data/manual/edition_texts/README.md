@@ -35,5 +35,11 @@ on condition that the edition is referenced. Cite the edition whenever a text is
 | `cdc-10-0383.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 57 (with 58), p. 223 |
 | `cdc-10-0337.txt` | Nebojša Porčić, *Dokumenti srpskih srednjovekovnih vladara u dubrovačkim zbirkama: doba Nemanjića* (Belgrade: Balkanološki institut SANU, 2017), no. 55, pp. 220–221 |
 | `cdc-10-0119.txt` | Josip Lučić, "Miscellanea saeculi XIV ex Archivio Ragusii (Dubrovnik): Lastovo, II. dio", *Arhivski vjesnik* 19–20 (1976–1977), no. 15, p. 243 |
+| `cdc-10-0427.txt` | the same article, no. 18, pp. 244–245 |
+| `cdc-10-0387.txt` | Tomislav Popić and Ante Bećir, eds., *Acta et reformationes consiliorum civitatis Tragurii (saec. XIII–XV) / Zapisnici i odluke vijećâ grada Trogira (13.–15. stoljeće)* (Zagreb: Hrvatski institut za povijest, 2022), doc. 48, pp. 150–151 |
+| `cdc-10-0389.txt` | the same edition, doc. 49, pp. 151–153 |
+| `cdc-10-0438.txt` | the same edition, doc. 50, pp. 153–155 |
+| `cdc-10-0239.txt` | Emil Jakubovich and Dezső Pais, eds., *Ó-magyar olvasókönyv* (Pécs: Danubia, 1929), no. XXXI, pp. 149–153 (long s given as s; the editors' line marks left out) |
+| `cdc-10-0236.txt` | the same edition, no. XXXI, pp. 149–150 (the mandate as inserted in X/239) |
 
 The files hold the text only; the editors' readings and notes are in `../editions.csv`.

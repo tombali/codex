@@ -911,3 +911,371 @@ covers the charters kept in Hungarian or Zagreb archives, with archive numbers a
     in the heading; X/186 looks like the Zadar year left unconverted); nothing changed, not checked on the scans.
   - Still not searched: CEEOL, JSTOR, Archive, full view, repositories, ResearchGate and RI-OPAC for some of X/94, 111,
     112, 118, 134, 135, 140, 142 (see `searches.py known`); Hrčak after the block.
+
+## Vol. X literature search, batch 17 (2026-12-15, 20 charters never searched, 14 sites)
+- X/151: Minieri Riccio (ASPN 8, 1883, p. 19) has a grant of 4 May 1335 to Elena, »bana di Schiavonia«, of 200 ounces a
+  year for life, paid in Venice by the Buonaccorsi; it is not in the CDC. Yver 1903 gives the same pension as 200
+  florins and cites Reg. 1331: year and currency disagree, not reconciled. Yver's page number is not verified (chapter
+  »La politique extérieure des Angevins«, n. 3). The Angevin registers were not seen.
+- X/164: Tordus = Tordas (Fejér county) rests on Koszta 1998 after Győrffy; the charter names no county. Linked as
+  doubtful. Anjou XIX leaves the chapter unnamed; Koszta and Smičiklas give Požega.
+- X/166: Globochicha linked to Globočec is the project's own step from Strukić's valley and stream Globočica.
+- X/180: the DF 252015 and 252027 transcripts each have three Hungaricana records of 2 December 1335 (30412–30414,
+  30415–30417) that do not name the addressee (Pécs, Fehérvár or another chapter); only the Liber privilegiorum
+  record (30420) is linked.
+- `tkalcic1886`: title of Tkalčić's article in Rad JAZU 79 not verified (page header only).
+- Hungaricana: X/150, 151, 153, 157, 160, 163, 173, 174, 175 have no DL/DF number and were not searched by date.
+- Library logged »nothing« for X/157, 160, 163, 173, 174 without a specific search (Dalmatian or Serbian charters).
+- Unread leads (snippets or downloads needing a yes): Sorin Forțiu, »Banissa (l.l.) – banica (l.cr.) – băneasă
+  (l.r.)«, Restituiri bănățene 5 (2017) (X/151); Grga Novak in Mélanges Šišić (1929), p. 170 (X/151, snippet);
+  Boronkai–Szovák 1995 (X/151, Scholar); Bónis–Balogh, Szentszéki regeszták no. 99 (X/162); Ladić 2012 »Last will:
+  passport to heaven« (X/163); the thesis »Postanak plemenite općine Turopoljske« (apps.unizg.hr), Kaj 1984 p. 59 and
+  Wippel 1963 (X/167); Frangepán oklevéltár I 61 (X/168); Građa SANU 14 (1964) p. 41 (X/175, uncertain); Kaj 2004
+  p. 56, Herman 2013 and Škreblin's thesis on the Gradec elite (X/176); »Srednjovjekovni Ivanić – razvoj i prostorna
+  organizacija« (Academia) and Cvekan 1979 (X/180).
+- Downloads (user's yes, 2026-12-15): Josip Marijan, »Postanak plemenite općine Turopoljske« (2026) read: X/167
+  Thernoch = Trnovec in Turopolje (PDF p. 19, n. 79); linked to the Turopolje area as doubtful, since the village was not
+  found on OpenStreetMap. Forțiu 2017 (Restituiri bănățene 5, Biblioteca Digitală Arad) could not be downloaded: the
+  server timed out (524) three times. Try again later.
+
+## Vol. X literature search, batch 18 (2026-12-15, 20 charters never searched; first pass)
+- X/181 (Benedict to the nuns »de Altaripa« at Zadar, printed under 1335): text and dating clause (»Datum Laterani, X
+  kal. ian., anno primo«) equal VIII/59 (Benedict XI, 23 Dec 1303). Benedict XII lived at Avignon. Vidal no. 9424 takes it
+  from Farlati V 95 only (among letters missing from the registers), so there is no independent witness for 1335.
+  Flagged doubtful in `date_checks.csv` and linked to VIII/59 as `same` (doubtful). This is the project's own conclusion.
+  The date is not changed. `build.py` now reports the pair as a double printing with two dates, which is expected.
+- X/189: Hungaricana dates DF 252015 (30746) 24 April 1336, and the edition dates it 24 March. The Liber privilegiorum
+  records of 24 March (30656/30657) are both catalogued as Fehérvár. Anjou XX no. 145 (Pécs, canon Nicholas of Ezek)
+  agrees with the CDC; no. 144 is the Fehérvár parallel. The image link is marked probable.
+- X/208: Hungaricana dates 30963 about 27 September; the dating clause gives 24 September. Link marked probable.
+- X/214: Hungaricana gives the year only (30482). X/217: 31100 probable (another record of that day: 31099).
+- Places linked this batch, after the literature (doubtful where marked): Scenth Martin (X/189, also X/180) =
+  Prozorje after Heller 1980 (new place pl-1336, doubtful); Bliznafew (X/187) = upper Blizna by Velike Sesvete after
+  Pavleš 2006 (pl-1337, doubtful); Wyuduor (X/210) = Pašijan; Bibanum (X/183) = Bibinje after Anzulović; Trecci (X/196)
+  = Tršci by Galovac after Jakšić 2000 (pl-1338, doubtful; point is modern Galovac). Not acted on: Cerodol (X/183?,
+  between Bokanjac and Diklo, Klarić 1935 p. 23), Raccha = Rača (X/203). Pisk 2011 reads Wyuduor as Novi Dvor, which
+  disagrees with the Anjou indexes and Heller.
+- X/199: »Oliver Gherchinich« is presumably Jovan Oliver Grčinić. This identification rests on Wikipedia only and is
+  not recorded. X/215: a paper in Povijesni prilozi 33 (2007) quotes Peter Desse's will (Academia/Scribd snippet). The
+  Hrčak file under the snippet's title (Marić–Šimić–Škegro, »Pop Tjehodrag i njegov natpis«) is on another subject and
+  was deleted. The article that quotes it is not identified.
+- Jakšić 2000 n. 20 cites »CD X 298« for Krševan de Vitaça selling to Daniel de Varicassis: a different charter, not
+  checked.
+- Unread leads: Ostojić 1966 (Hrčak, the Zadar nuns »de Alta ripa sive de Melta«, X/181); HBL »Lovro« (X/185, 217);
+  »Dubrovčani u Kotoru
+  tokom XIII i XIV veka« (ResearchGate, X/194); Pirivatrić 2013, »The Byzantine titles of Jovan Oliver«, ZRVI 50
+  (RI-OPAC, X/199); Begonja 2021 and Ravančić on the Vitcor family (X/193). Pálosfalvi 2014 p. 68 names Bliznafő but not
+  this charter. Vručina 2023, Bećir 2021 and Bećir 2022 (local) do not cite X/208 or X/195.
+- Sites not yet searched (`searches.py known`): only X/181 is complete. Missing for most: books, fullview, archive,
+  jstor. Google and the combined site query are missing for X/211 and 212. Scholar is missing for X/193–215 except 199.
+  The combined site query is missing for X/194, 206, 208, 215. RI-OPAC was searched only by general terms.
+- Later the same day (user's yes): downloaded and read Boglárka Weisz, »A királyketteje és az ispán harmada« (2013,
+  REAL-MTAK). She places Szentmárton at Prozorje too (p. 368). Note 3208 led to Anjou XX no. 203 (p. 189): the same
+  Pécs report dated 24 April 1336 (Wednesday, St George's day), from the 1486 and 1521 transcripts, while the edition's
+  text (no. 145) has Palm Sunday, 24 March. X/189 is flagged doubtful in `date_checks.csv` and the date is not changed.
+  The Hungaricana record 30746 is the April version, so the image link stays `probable` with that note. Not settled: whether the
+  chapter reported twice, or which witness has the right date.
+
+## Vol. X literature search, batch 18 completed (2026-12-15)
+- Google (search, Books, Scholar) showed a CAPTCHA partway through and was stopped. Bing then showed a challenge too.
+  The rest went through DuckDuckGo site and PDF searches, noted on each line. Hrčak's own search (robot check) and
+  CORE (Cloudflare) were not used. The Hungaricana Library was down all afternoon (504, home page not loading), so
+  X/183, 193, 194, 196, 203, 207 and 215 still need it (logged `blocked`). These are Dalmatian charters, which the
+  Anjou volumes do not cover.
+- X/189 (Szentmárton toll): Koszta 1998 (pp. 10, 34) says the king sent the mandate to three chapters (Požega, Pécs
+  and Fehérvár), which inquired at different times but give the same tariff. He places Szentmárton at Vaska-Szentmárton
+  on the Drava (Verőce county), not Prozorje. The Požega report he quotes calls it a possession »Zagrabie«, so the
+  Prozorje link stays (doubtful) and the disagreement is noted on the place. Gulin 1983 (pp. 64–65) dates the three
+  reports 24 March and 24 April 1336 and puts the Požega report on 24 April. **Lead (project's own, not acted on):**
+  the April date in Anjou XX no. 203 might belong to the Požega report rather than a second Pécs report. This needs the
+  1341 charter (DF 283555) or Anjou XX nos. 144, 145 and 203 read side by side. The date is not changed.
+- X/211: Ivančan 1933 (p. 59) gives the bishop's court against the predialists at Čazma on 10 April 1336. Linking it to
+  the letter transcribed in X/211 is the project's own step. Gulin 1983 (p. 64) says the *Požega* chapter also
+  transcribed the 10 April letter (CD X 269), a separate transcript.
+- X/217: Fermendžin 1892 and Eubel I (1913) both give 9 December (agrees with the correction already made).
+- Leads read after the user's yes: Maliković 2007 (»Dubrovčani u Kotoru«, SCIndeks open access) and Ladić & Budeč 2007
+  (»Stranci u Kotoru«, Academia.edu) have nothing on the X/194 seizure (files deleted). The Trogir canons article is
+  Bećir 2021, already local: it does not mention the X/215 will. Bećir 2022 (thesis, local, pp. 64 n. 223, 81–82
+  n. 291) has Petar Desse Petrova and his brother Ivan, kin »Gracia«. Taking them as the testator of X/215 and his
+  brother is **the project's own identification** (Bećir does not cite the will); recorded in charter_literature.
+  The thesis »Požeški kaptol: društveno-institucionalni razvoj …« (repozitorij.hrstud.unizg.hr, hrstud:2374, X/206)
+  is behind a robot check: the user would have to save it to `sources/secondary/` by hand.
+- Other leads not read:
+  Historijski zbornik 23–24 (1970) p. 247 on the X/196 sale (snippet only, author not seen); Leber 2023 (JSTOR, Zadar
+  women founders); Pirivatrić 2013 (X/199); Bodrožić 2022 (X/195, no preview).
+- Checked and not citing these charters: Gulin 1988 (Čazma), Koszta 2007 (Požega canons, OCR), Karbić 2010 (another
+  Leukus; file deleted), Babić 2010 (Casotti), Benyovsky 2003 (Trogir suburb), Hilje 1995 and Hilje (Zadar goldsmiths).
+
+## Vol. X literature search, batch 19 (2026-12-15/16, 20 charters never searched, 14 sites)
+X/218, 219, 221, 224, 225, 226, 227, 231, 232, 233, 236, 237, 238, 239, 241, 242, 245, 247, 248, 251: all 14 sites done.
+- **X/232 redated to 18 March 1437.** Korać 2013 (pp. 62–63 n. 38, after Ančić) says Smičiklas misdated the will of
+  Jelena, daughter of Ban Vuk Vukčić Hrvatinić and widow of Vuk Hranić, who lived at St Benedict's in Split from 1425.
+  The text's indiction XV (twice) fits 1437, not 1337; the CDC footnote had "corrected" it to V. Stored as 1437
+  (`document_overrides.csv`, `date_checks.csv` corrected); the date line stays as printed. Not checked against the
+  original (State Archives in Zadar) or Ančić's article (»Prosopografske crtice o Hrvatinićima i Kosačama«, not read).
+  X/232 now sits among the 1337 charters by number only.
+- **X/238, newer edition (not yet used):** Anjou XXI no. 173 (pp. 96–98) prints both originals (DL 33 583/1 and /2)
+  in Érszegi's reading, with variants. Taking it into `editions.csv`/`edition_texts` needs an OCR check of the page
+  images, which are Hungaricana Library images: not downloaded.
+- **X/189, extra data point (no change):** Anjou XXI no. 43 (for X/226) gives the chapter reports on the St Martin
+  toll as Fehérvár 24 March 1336 and Požega 24 April 1336; Pécs is not mentioned.
+- **X/233 (and X/223) Aryauicha = Orljavica, doubtful, the project's own identification.** Linked to new place
+  pl-1340 (Srednji Lipovac, area, doubtful) after Salopek Bogavčić 2022 (pp. 242–243: the Čeh family's Orljavica,
+  held by Aladar from 1277). Engel puts Orjavica at Gornji Lipovac, Katić 2020 and Milčić 2014 at Srednji Lipovac.
+  Several estates of this name lay along the Orljava. Anjou XXI calls the claimant Nicholas son of Aladar *of Forrou*;
+  whether he is of the Čeh kin is not settled.
+- X/219: Varaždinske Toplice located (pl-1339) after Adamček 1980; Petrić 2010 and Vručina 2023 cite the 1336 market.
+- X/245: Rački 1872 (Rad 18, 228) has an extract under 1335 from the same Makušev page; it is the grant (X/151), not
+  this payment. Recorded under X/151; no date doubt for X/245.
+- X/247: Novak 1954 says Abbot Radoš resigned (»zahvalio«); Bracanović 2019 says he was deposed. Both recorded.
+- X/251: Škunca 2007 nos. 43–44 (the brief, and the archbishop's absolution of 38 nuns on 3 August 1337) recorded.
+- Searches: Hrčak's own search and CORE showed bot checks and were not used; Hrčak was searched through DuckDuckGo site
+  searches, ResearchGate through a Google site search. Internet Archive full text gives 0 for OR queries, so only
+  single-phrase searches (X/224, 245) count as real there.
+- **Leads not read:**
+  - Laszowski, »Tri sajamska privilegija XIV vieka«, VZA 1 (1899), 194–197 (X/219).
+  - Fejér VIII/4 86 (older edition of X/226, snippet).
+  - Budak, *Gradovi Varaždinske županije*, 51–52 (cited by Petrić).
+  - Bösendorfer, *Crtice iz slavonske povijesti* p. 75 (local, OCR): forms of Orljavica 1275–1470 (X/233).
+  - Academia.edu: »Trgovci i njihovi odnosi sa zadarskim crkvenim …« (X/221) and »Štovanje sv. Ludovika Tuluškog u
+    anžuvinskom Zadru« (Clares 1371, X/251); not opened.
+  - Magdić 1900 (regests of Bartoli's copies, Vjestnik zemaljskog arkiva 2, 25) and Margetić on donations (X/237).
+  - Galović, a diploma thesis on darhiv (possibly Krk, X/237).
+  - Karbić 2019 (the Šubići's cult, FS Koszta; X/224).
+  - Cepetić Rogić 2018 (roads of the episcopal estates; X/226).
+  - Kurtović, *Veliki vojvoda bosanski Sandalj Hranić* (X/232).
+  - *Spisi zadarskih bilježnika* II (1969), index p. 303 (Piloso family; X/248).
+- Downloaded and kept: Petrić 2010, Korać 2013, Bracanović 2019 (Hrčak). Downloaded and checked, not citing these
+  charters: Lovrić–Berdica 2012 (hrcak142090), Petrić 2009 (deleted). hrcak101361 (»Opisi međa … između Lonje i
+  Glogovnice«) has no text layer and was not read.
+- `charter_images.csv`: two batch rows (X/233, 238) duplicated earlier rows and were merged.
+- Pre-existing, not touched: `charter_literature.csv` has two rows for X/189 with key `anjou20`.
+- **Follow-up (2026-12-16, after the user's yes): Jakubovich & Pais 1929 downloaded from REAL-EOD and used.**
+  No. XXXI (pp. 149–153) prints the Čazma report (X/239) with the ban's mandate inserted (X/236), from the Zagreb
+  transcript DL 33 582. It is now the text of both charters (`editions.csv`, `edition_texts/cdc-10-0236.txt` and
+  `-0239.txt`). I transcribed it from the page images; a Tesseract reading differs only where it misread long s.
+  Readings differing from the CDC are in `editions.csv`, e.g. *Deseu filio Thome* (CDC *Deseń*), *Raquicie*,
+  *Cerasij*, *in diget [!]*. The long s is given as s and the editors' line marks are left out. The summary hashes
+  were refreshed (the summaries still fit).
+  The date checker reads the new year form »M°CCC°XXXmo Septimo« in X/236 as 1330 and so counts it as differing
+  (vol. X: 21). It was checked by hand: the Saturday before Judica 1337 is 5 April, as stored (`date_checks.csv`
+  confirmed).
+- **Batch 18 Library retry (2026-12-16):** the Hungaricana Library works again. X/183, 193, 194, 196, 203, 207 and 215
+  were searched there and nothing was found (only 13th-century Zadar acts and Anjou XLIII–XLIV of 1359–60). All seven
+  now have all 14 sites.
+
+## Vol. X literature search, batch 20 (2026-12-21, 20 charters never searched, 14 sites)
+X/252, 253, 254, 256, 257, 258, 259–264, 265, 266, 267, 269, 271, 272–274: all 14 sites done. The Internet Archive
+full-text search first seemed to hang; on the retry the same day it answered after about a minute (wait, do not reload).
+- **X/266, year doubtful (not changed).** The CDC and Tkalčić (MHEZ II 32) print MCCCXXXVII; Anjou XXI no. 524 prints
+  »a. d. MoCCCo [VII]«, as if the copy in the Liber statutorum (DF 291 740) lacked part of the year. Not checked on
+  the manuscript.
+- **X/272–274, date confirmed.** Bogović 1983 (HBL, »Bernard«) dates the three letters 7 January 1337; Benedict XII's
+  third year (from the coronation, 8 January 1335) gives 7 January 1338, as do Bogović 1988, Bogović 2015 and
+  Bolonić 1973.
+- **X/252, Bunaliza = Bolica? (the project's own inference).** Marin is »quondam Domagne de Bunaliza«, brother of
+  Bishop Sergius; Živković 2012 calls the bishop Sergije Bolica, and a genealogy on Academia.edu calls him son of
+  Domanja Bolica (paid download; not used). The summary is not changed.
+- **X/265, Peturkegoricha located approximately (doubtful, own conclusion):** linked to Koprivnički Bregi (pl-1326)
+  after Heller 1978, 180 and Lončarić 2003, 312–313 (Rechicha = stream at Reka west of Koprivnica). Zygeth is not
+  identified (Pavleš 2014 has a Siget east of Koprivnica, without certainty).
+- **X/254, Hungaricana:** the Liber privilegiorum record (31656) is dated 1 July 1337, the dating clause 12 July;
+  linked as probable.
+- **X/258:** not in Anjou XXI; nothing found outside the CDC.
+- **Read after the downloads were approved (2026-12-21):** Krstić 2016 (X/265: the absent Nicholas is Nicholas son of
+  Paul Bánffy, perhaps the first Hungarian castellan of Golubac; its PDF uses a shifted Cyrillic font, decoded by
+  adding 0x1F5 to the code points; digits are lost, so the note number is not recorded), Živković 2011 (X/252),
+  A. Vidas 2015 (Brač leases, p. 5). Paunović 2023 has nothing on 1337 (only the 1328 appointment of Sergije Bolica).
+- **J. Vidas 2021 thesis not downloaded:** repozitorij.unizd.hr (Dabar) answers with a »Confirm you're not a robot«
+  check, which is not to be got round. The user can download it by hand
+  (https://repozitorij.unizd.hr/object/unizd:6916).
+- **Leads not read:**
+  - J. J. Martinović, Crkvene prilike u Kotoru (2003) and »Papinski interdikt i ekskomunikacija Kotorana« (2009);
+    L. Blehova Čelebić, Hrišćanstvo u Boki (2006), 47–50 (cited by Živković for X/252).
+  - Anna Vidas, »Postira, Mirje i Lovrečina u svjetlu novih arheoloških istraživanja« (Academia.edu), and J. Vidas,
+    Mjesni govori Dola, Postira i Škripa (thesis, Zadar, 2021): both say Postira is first recorded in 1337.
+  - L. Katić, »Reambulacija dobara splitskog nadbiskupa 1397. godine«, Starohrvatska prosvjeta (1956) (X/259–264).
+  - I. K. Tkalčić, »Odpor i buna radi desetine u biskupiji zagrebačkoj u XIV. vieku«, Rad JAZU 49 (1879) (X/269).
+  - Bogović–Frković, »Povijest redovništva u Senju i okolici«, Senjski zbornik 48 (2021) (X/272–274).
+
+## Vol. X literature search, batch 21 (2026-12-21, 20 charters never searched, 14 sites)
+X/275, 276, 278, 279, 280, 285, 287, 290, 297, 300, 303, 304, 305, 306, 307, 312, 318, 319, 320, 323. Hrčak answered with
+a robot check (not got round; user task 6); the Internet Archive's full-text search answered only for single words
+after about a minute (18 charters `blocked`).
+- **X/275, date corrected (30 → 29 January 1338).** Dated feria quinta proxima ante festum purificacionis 1338; the
+  Purification fell on a Monday in 1338, so the Thursday before is 29 January (project's computation; the Zagreb
+  chapter counted from 1 January). `check_dates.py` checked only the year; about 80 Vol. X date lines with feria or
+  feast days are in the same position.
+- **X/319, Hungaricana date unsupported:** the catalogue (record 33108) gives 9 May 1339; the letter is dated on the
+  quindene of Easter, 11 April, as the edition and Anjou XXIII no. 175. The Bosnian chapter's transcript is of 13 May
+  (X/324, Anjou XXIII no. 280).
+- **X/297, Bećir 2021's reading differs from the text:** he makes John son of Peter Castrafoci and Gaudius Stojše the
+  bishop's proctors; the charter calls them the commune's syndics and proctors, who accused the bishop. Both recorded.
+- **X/280, own identification:** the persons are taken to be of the Peter de Sloradis branch after Begonja 2017, 260,
+  who does not cite the charter.
+- **X/323:** the original survives (Academy archive III.114, DF 230 363; Anjou XXIII no. 271); the edition printed the
+  Liber statutorum copy. The text has not been compared with the original.
+- **X/312:** Anjou XXII no. 599 gives the place of issue as Tapolca; not compared with the place stored.
+- **Škreblin 2024:** downloaded and read; it cites the 1339 compromise (X/321) from Tkalčić, not X/323. Its volume's
+  editors and place are not yet in `literature.csv`.
+- **Nikolić, Naš jezik 34:** Google Books gives both 2001 and 2003 for the volume; the year is not verified.
+- **Leads not read:**
+  - A regest with the Latin text in *Acta historica* (2007), p. 25 (Google Books snippet) (X/276): not identified.
+  - Hrvoje Kekez, »Cistercians and Nobility in Medieval Croatia: The Babonići Family and the Monasteries of Topusko
+    (Toplica) and Kostanjevica«, Cîteaux 61 (2010), 257–277 (X/278; it may stop before 1338).
+  - T. Popić and A. Bećir, »Najstariji sačuvani sveščić srednjovjekovnih zapisnika komunalnih vijeća grada Trogira«,
+    Povijesni prilozi (2020) (X/297, 318?).
+  - The Anjou XXII p. 137 note cites É. B. Halász, *Szlavón* … no. 69 (X/287) — not identified in `literature.csv`.
+
+## Literature found in the user's book folder »D:\Knjige s harda« (2026-12-21)
+Copied to `sources/secondary/` (local only); none is cited yet and none was read against charters.
+- `nekic2015_thesis`: Antun Nekić, *Oligarchs, King and Local Society: Medieval Slavonia 1301–1343* (MA thesis, CEU,
+  2015), 98 pp. This is the thesis wanted for X/308 and X/351 (batch 6, above); still to be read for them.
+- `karbic2000`: Damir Karbić, *The Šubići of Bribir: An Example of the Croatian Noble Kindred* (PhD, CEU, 2000). Cites
+  85 different CDC VIII–X charters (»CD 8/9/10, doc. N«; count from the text layer).
+- `benyovsky2009`: Irena Benyovsky Latin, *Srednjovjekovni Trogir: prostor i društvo* (Zagreb: HIP, 2009). 44 citations
+  of CD VIII–X.
+- `stipisic_samsalovic1959`: J. Stipišić and M. Šamšalović, »Isprave u Arhivu Jugoslavenske akademije (Inventar)«,
+  Zbornik Historijskog instituta JAZU 2 (1959), 289–379: every Academy-archive charter to 1437, with signature, CD
+  reference or a regest of the unpublished ones. Scans (TIF) OCR'd here into one PDF; the OCR is unchecked (machine
+  readings of signatures such as »D-III-44« vary: »D-1H-43«, »D-ITI-50«). `pdfgrep.py` finds at least 124 different CD VIII–X references in
+  it (31 VIII, 44 IX, 49 X; OCR misreadings not counted). The journal title and volume are from the
+  file name and the first page, not checked against a catalogue.
+- Not copied, useful later (see the diary of the same day for the full list): the Stipišić–Šamšalović 1967 edition of
+  CDC I (scanned pages), Niermeyer's *Mediae Latinitatis Lexicon Minus* and the *Oxford Latin Dictionary* (scanned
+  pages), Engel, *The Realm of St Stephen*, Gulin 1998, Ostojić III, Lakić 2001, and others.
+
+## Vol. X literature search, batch 22 (2026-12-21, 21 charters never searched, 14 sites)
+X/326, 327, 328, 330, 332, 333, 335, 338, 342, 344, 347, 355, 357, 362, 365, 368, 369, 370, 371, 372, 373. 302 log
+entries (31 found, 13 blocked). Nothing beyond the CDC for X/338, 344, 355, 365. CORE, Dabar and repozitorij.unizg.hr
+showed robot checks (Jerković thesis → user task 7); the Internet Archive's full-text search did not finish for
+X/333, 368, 369, 371–373 (`blocked`).
+- **X/362, three acts under one number (project's reading):** the text joins Bishop Ladislaus's decree of 15 August
+  1339 (Anjou XXIII no. 495) and two acts of 9 February 1340 (Anjou XXIV nos. 72–73). The CDC dates the whole to 1339.
+  To be split or dated per part; not changed.
+- **X/326, page reference:** Anjou XXIII no. 310 cites Smičiklas X 465–466, but the CDC text starts on p. 463.
+- **X/328, name form:** CDC *Manucich*, Novak 1954 (113 n. 31) »Mamucić«. Not checked on the scan.
+- **X/335, places (Seletković 2018 after Ćuk, not the project's):** Nyuna = Nevna (Levanjska Varoš), Zelyche = Selci
+  Đakovački, Surusnicha/Sunisnicha = Svržnica, Kendrewpaka = Kindrovo. The place mentions are still unidentified;
+  to be linked with `gazetteer.py`, marked as Seletković's identifications.
+- **X/371–373, date:** Anjou XXIV nos. 100–102 date all three letters 29 February 1340 (II kal. Mart., 1340 a leap
+  year) and note the CDC's 28 February. This agrees with the project's date. Hungaricana DF 291783 has the three
+  register entries (records 33672–33674), matched by folio.
+- **X/368:** the 1959 Academy inventory (no. 467, OCR reading) calls the original »Or. mancum« (damaged); signature
+  D-III-155. The OCR of the inventory is unchecked.
+- **Bibliography to check:** `jelic1898` (series »n.s. 3« not on the PDF itself); `anjou_supp2` (URL only the REAL
+  home page); `lucic1979` (cited by Brković 1991 and Bećir 2022, not seen); `markovic_ratac` (journal and year from a
+  Google Books snippet, volume not known; text read on Academia.edu, PDF not downloaded); `novak1954` page numbers
+  from the Hrčak PDF.
+- **Leads not read:** Marko Jerković, *Djelovanje Zagrebačkog kaptola i njegovi kanonici u 14. stoljeću* (doctoral
+  thesis, Zagreb, Hrvatski studiji) (X/326, 362; user task 7); Klaić, *Poviest Bosne* (1882), p. 44 on Benedict XII's
+  letter to Ban Stephen (X/371; MDZ snippet only); Anjou L (1366) p. 17, Louis's confirmation for X/335; Anjou XXIII
+  nos. 533 and 637 (further decrees of Bishop Ladislaus, October 1339; X/326, 362); Vručina 2023; Pop 2019
+  (Philobiblon, PDF not readable in the browser); Jelaš 2018 thesis on the Franciscans (darhiv); Korođski thesis
+  (hrstud:4792); Grlić 2021 thesis (zir.nsk.hr); Pintač 2018; »Mechanisms of Immovable Property Transfer … Zadar«
+  (Academia.edu 9961131) (X/332, 370).
+
+## Vol. X literature search, batch 23 (2026-12-21, 20 charters never searched, 15 sites)
+X/374, 377, 380, 381, 383, 386, 387, 388, 389, 391, 392, 393, 396, 397, 398, 400, 401, 402, 403, 405. Internet Archive
+full-text search answered with an error (`blocked` for all 20). Nothing beyond the CDC for X/383 and 388.
+- **X/396, date (doubtful, not changed):** the fragment has no dating clause; Piti (Anjou XXIV nos. 501–502) dates the
+  king's order and the Székesfehérvár report after 21 August 1340, not 26 June. The project's own support: Anthony,
+  provost of Hay, named in it, is the royal man of the tithe orders of 27 August (X/401–403). The CDC's source note says
+  the text comes from Charles I's confirmation of 1341 (Liber privilegiorum, fol. 80); not checked.
+- **Hungaricana, one record for several charters:** DF 283555 has one record for 16 August 1340 (X/397, 398) and one
+  for 27 August 1340 (X/401–403); linked as `probable`. No record found for X/374 (1 March) or X/396.
+- **X/386, places (Piti's, not the project's):** Anjou XXIII index (Hungaricana Library, index p. 380, read in the search
+  snippet only): Dersfolua, part of Ebres, »ma Drzevce« (Croatia); Fenekfolua lay within Ebres. Place mentions still
+  unidentified; to check the index page and link with `gazetteer.py`.
+- **X/387, 389, closing of the Trogir council:** Bećir 2022 holds the statute's father-and-grandfather rule (dated 1322)
+  to be later than 1340; Janeković Römer 2019 follows the statute. Recorded as the authors' views.
+- **Bibliography to check:** `lucic1969` volume (»21–22 (1968–1969), printed 1971«) and last page (343) from the PDF,
+  not from a catalogue.
+- **Downloaded after the user's yes (2026-12-21) and cited:** Batelja 2012 (X/381), Karbić 2008 and Birin 2009 (X/393;
+  Birin cites the act as »dok. 398«, a slip for 393). The Korođski thesis (Brkanić 2026, hrstud:4792, X/386) showed a robot check;
+  the user saved it by hand (task 8 done) and it is cited for X/386 (it does not cite X/335). `birin2009`: volume year and page range from the PDF and the Pilar file name, not from a catalogue.
+- **Leads not read:** Tkalčić 1879, »Odpor i buna radi desetine u biskupiji zagrebačkoj u XIV. vieku«, Rad JAZU 49,
+  165–230 (the predials' revolt, X/374, 396–403); Margetić 1983 on the tithe; Lucio, *Memorie istoriche di Tragurio*
+  (1674, full view) pp. 227–228 (X/387, 389); Wertner, »A Garaiak«, Századok 1897, 913 (X/386); »Towns and Cities of
+  the Croatian Middle Ages« (Scribd) on Lampre Menčetić (X/383); Antoljak 1984 on a Zadar house of 1340 (probably not
+  X/388).
+- **Related act:** Gyárfás, *A Jász-kunok története* III (1883), no. 24, p. 480 (MDZ) prints a judgment of the same
+  Požega judges Pytuuch and Ivan of 8 June 1340, not in the CDC as far as seen (X/392 is of 15 June).
+
+## Vol. X literature search, batch 24 (2026-12-21, 20 charters never searched, 15 sites)
+X/407, 409, 412, 416, 417, 423, 424, 427, 432, 436, 438, 439, 440, 441, 442, 446, 447, 448, 449, 450. Google showed a
+robot check during the repository searches; Bing showed a challenge and DuckDuckGo ignored the search words, so
+`repositories` (X/440–450), `fullview` (all but X/427, 440, 448), `ceeol` and `researchgate` (all 20, grouped through
+Google) are logged `blocked`, and so is `archive` (the full-text search never answers). Dabar's own search also showed a
+robot check (user task 10). Nothing beyond the CDC was found for X/407, 409, 416, 417, 436, 446 (beyond Anjou XXV) or 450.
+- **X/427, newer edition:** Lučić 1977 (Arhivski vjesnik 19–20) no. 18 replaces the CDC text
+  (`edition_texts/cdc-10-0427.txt`, OCR-checked). *Presbitero Andrea de Serena* (Lučić) against the CDC's reading is not
+  settled (in `editions.csv`). Ostro brdo / *Podostreberdo* is not located (Lučić 1974, n. 81; Skok 1926, 69); linking it
+  to a modern place is left open.
+- **X/447, original or transcript? (flagged, not changed):** the CDC calls it an original (NRA fasc. 516 no. 7, seal on
+  silk). Anjou XXV no. 540 and Hungaricana (DL 33367) give it only in the Čazma chapter's transcript of 22 July 1342,
+  inside a letter of 10 May 1423 of Elias son of Mikech, comes terrestris of Rovišće (NRA 561.7). To check on the DL image.
+- **X/424, original or copy? (flagged, not changed):** the CDC says a copy (Zagreb archdiocese, Donationalia VII 13) with
+  the seal lost; Hungaricana (DF 252347) calls it an original with a hanging seal. Anjou XXV no. 106 dates it 9 February
+  (the CDC's heading says 10 February, its date field 9).
+- **X/448, the transcript:** the CDC names the Buda chapter's transcript without a date; Zsigmondkori oklevéltár VII
+  no. 176 dates it 12 March 1419 (Reminiscere). Anjou XXV no. 575 names the Požega chapter; that looks like a slip in
+  the regest (the project's reading).
+- **X/387, 389, 438: newer edition and X/438 redated (the editors' conclusion):** Popić & Bećir 2022, *Acta et
+  reformationes consiliorum civitatis Tragurii* (downloaded at the user's yes), docs. 48–50, edit the three Great Council
+  decisions from Lučić's copy (OIL vol. 542); their texts replace the CDC's (`edition_texts/`, OCR-checked; one Cyrillic
+  »е« in the PDF text layer replaced). Doc. 50 n. 253: X/438 is of **15 May 1342**, not 1341 (indiction X; Count
+  Nicholas Barbadico first named 26 May 1342, Marco Celso last 16 January 1342). Stored date changed
+  (`document_overrides.csv`, date note `corrected`); the printed date line is kept. Benyovsky 2021 (after Cappellari)
+  has Barbarigo count from 1341, possibly from this act's printed year: not followed. X/389: the edition gives the vote as
+  34 to 32 (CDC 24); the summary now follows it. The project has no second witness for the count's dates in Vol. X.
+- **X/446:** the Hungaricana record (DF 230375) is filed under the date of the ban's mandate of 12 April that the
+  chapter's report of 9 July transcribes; linked as `charter`.
+- **Places to link with `gazetteer.py` (the authors' identifications):** Kemnechniche = Kamešnica by Kalnik (Heller
+  1978, 111), Iwanchinch = Ivančec (Heller 1977, 63) (X/424); Alsowkamaricha = Komorica and Felsewkaproncha = Koprivnica
+  near Pleternica (Csánki II 413) (X/440, 448); Kamenica = Šimljana, Garić = Grić grad (Petković 2006, 246) (X/449);
+  Gorica, Podvršje, Bubnjani (Dokoza 2015, 99) (X/423).
+- **Downloaded at the user's yes (2026-12-21) and cited:** Popić & Bećir 2022 (edition and introduction; X/387, 389,
+  438), Nikolić Jakus 2026 (X/442; cites it as »CD 8, doc. 442«, a slip), Begović 2023 (X/449; follows Petković), Giamboni
+  2025 thesis (X/442: the original is St Mary's parchment 120; she says »golden ducats« where the act has pounds),
+  Maléth 2020 (X/432; the book is of 2020, not 2025). Ribi 2020 read: nothing on X/448. Rilović 2026 (local) also lists
+  X/442 in its tables.
+- **X/432, register folio (flagged):** Maléth gives Reg. Vat. 129, fol. 120r–120v (after letter 282); the Hungaricana
+  record gives fols. 219v–220v. Not checked on the image.
+- **Leads not read:** Giamboni, »The Many Lives of Pelegrina de Saladino«, in *Medieval Work, Worship, and Power*
+  (Routledge, 2025), 214 (X/442); Keil 2011, *Besitz, Geschäft und Frauenrechte*; C. Tóth & Ternovácz, »Káptalanok…«
+  (Academia 49043407; X/432); Academia 44371878, »Razvoj i prostorna organizacija srednjovjekovnih posjeda…« (X/424);
+  Cvekan, *Franjevci u Ivaniću*, and »Kloštar prije Kloštra« (Academia 144491798) (X/416); Cremošnik 1939, *Notarske
+  listine sa Lastova* (X/427, persons); *Bullettino di archeologia e storia dalmata*, p. 55, no preview (X/407, 409).
+- **Downloaded (allowed sites) and cited:** Andrić 2010, Fabijanec 1999, Petković 2006, Szeberényi 2012 (Croatian
+  version) from Hrčak; Koszta 2007 and Szeberényi 2012 from Szeged. Read and not relevant: Miljan 2017 (Franciscans in
+  Zadar), the Sošice/Đurđevac article (VAMZ 2021). Dokoza 2015 was downloaded again from Hrčak (already cited).
+- **Bibliography to check:** `skok1926` volume and pages come from the SANU repository record; `szeberenyi2012b` page
+  references are from OCR of the Hrčak PDF.
+
+## Vol. X literature search, batch 25 (2026-12-22, the last 15 charters never searched, 15 sites)
+- **X/470, archive number (flagged):** Anjou-oklt. XXVI no. 161 and the Hungaricana database give the original as
+  DL 35851 (Kukuljević collection, Q 342, record 35326); the CDC prints »M. O. D. L. no. 852«, perhaps an old
+  Kukuljević number. The document table still holds 852 (no override exists for DL numbers); the image link uses 35851.
+- **X/470, place:** Raphanoch linked to Marija Bistrica (pl-1341, new) as `doubtful` after Heller 1980b, 10, 85; the
+  boundaries along the Bistrica fit; the Anjou index puts it only in Zagreb county; the CDC index gives »Rafanovac«.
+  Novak 2011 calls the castle people »bistrički« and identifies the oath-helper Cretlin with Irethlen of Moravče.
+- **X/451, place and inner date (flagged):** the act is »actum Lissi apud ripam maris« (Vis), as Novak 1954 says;
+  the CDC heading »Na Hvaru« and the stored issue place (Hvar, pl-0018) are where the copy was made. Not changed. The
+  text also has »MCCCLXVIIII° die VIIII° mensis matii« (9 May 1369) before Rapr's subscription, later than the copy of
+  16 October 1368: to read on the scan (`page.py`) before the date note is trusted.
+- **X/464:** Anjou-oklt. XXVI gives the old signature as NRA 1558. 40; the CDC and the Hungaricana database read
+  1508. 40 (likely a misprint in Anjou). The theft is dated there to 24 September [1341], at the market of Morowch.
+- **X/463:** Fejér VIII/7 no. 265 prints the companion letter to the people of Dubrovnik, not the letter to Elias;
+  the CDC's date note (18 February) was not checked against it.
+- **X/472:** issued »in Riucha« (Anjou: Rojcsa); Heller (Comitatus Crisiensis) puts Ryucha at Rovišće, so the CDC's
+  »U Rovištu« stands.
+- **Downloaded (Hrčak, allowed):** Novak 1954 (cited, X/451); Čizmin & Begić 2023 on the abbesses of St Mary, Zadar
+  (read, nothing on the 1341 vicars of X/453).
+- **Leads not read:** G. Novak, *Vis* I (1961), 84 (Pomirje 1341, snippet; X/451); Mályusz, »A szlavóniai és horvátországi
+  középkori pálos kolostorok oklevelei…«, *Levéltári Közlemények* 9 (1931), 284–315, and Bogdán, *Magyar földmértékek*
+  (1978), 333 nn. 573, 578, both cite DL 35185 (X/472, the land of 6 dieta); CEEOL document 355085 »Važnost za
+  srednjovjekovnu hrvatsku povijest« (grouped query, charter unknown); Hrčak 246320, »Promišljanje o rodovima Lukari u
+  Splitu…« (X/473, Dessa's family).
+- **Bibliography:** `piti2007` and `anjou26` are the same book (Anjou XXVI), each used once; to merge.
+
