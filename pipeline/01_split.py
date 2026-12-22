@@ -19,15 +19,17 @@ ROOT = Path(__file__).resolve().parent.parent
 # PDF pages scanned out of printed order, per volume: each maps to the page read in its place.
 # Vol. X: printed p. 157 is PDF p. 169 and p. 158 is PDF p. 168 (found by the cut in X/102).
 SWAPPED_PAGES = {10: {168: 169, 169: 168}}
+# Blank on the scan, but the text layer repeats another page (XI p. 645: the end of no. 417).
+BLANK_PAGES = {11: {645}}
 MONTHS = {
     "januar": 1, "sije": 1, "februar": 2, "velja": 2, "mart": 3, "ožuj": 3,
     "april": 4, "trav": 4, "maj": 5, "svib": 5, "jun": 6, "lip": 6,
     "jul": 7, "srp": 7, "august": 8, "kolovoz": 8, "septemb": 9, "ruj": 9,
-    "oktob": 10, "listopad": 10, "novemb": 11, "studen": 11,
+    "oktob": 10, "octob": 10, "jann": 1, "listopad": 10, "novemb": 11, "studen": 11,
     "decemb": 12, "prosin": 12,
 }
 HEADING = re.compile(
-    r"^\W*1[23]\d\d[,.] ?\(?\d{1,2}\. ?(?:januara|februara|marta|aprila|maja|juna|jula|"
+    r"^\W*1[23]\d\d\)?[,.] ?\(?\d{1,2}\. ?(?:januara|februara|marta|aprila|maja|juna|jula|"
     r"augusta|septembra|oktobra|novembra|decembra)")
 LOOSE_HEADING = re.compile(r"^\W*1\S{3}[,.] ?\(?\d{1,2}[,.] ")
 
@@ -88,20 +90,24 @@ def parse_date(line):
         result["place_as_printed"] = place.group(1).strip()
     if year:
         rest = line[year.end():]
+        # the first month named: a line may give a second date ("1345, 1. decembra. … — 1349, 16. februara")
+        # days are printed "29 oktobra", "9, oktobra", "10- decembra" or "8.¹ jula" too (Vol. XI)
+        hits = []
         for stem, number in MONTHS.items():
-            hit = re.search(r"(?:\b(\d{1,2})\.\s*)?\b" + stem + r"\w*", rest, re.I)
+            hit = re.search(r"(?:(?<!\d )\b(\d{1,2})\s?[.,\-]?(?:[¹²³*]|(?<=\.)1(?= ))?\s*)?\b" + stem + r"\w*", rest, re.I)
             if hit:
-                result["month"] = number
-                result["day"] = int(hit.group(1)) if hit.group(1) else None
-                break
+                hits.append((hit.start(), number, int(hit.group(1)) if hit.group(1) else None))
+        if hits:
+            _, result["month"], result["day"] = min(hits)
     return result
 
 
-def read_documents(pdf, swapped=None):
-    """`swapped` maps PDF pages bound out of order to the page that should be read in their place."""
+def read_documents(pdf, swapped=None, blank=()):
+    """`swapped` maps PDF pages bound out of order to the page that should be read in their place;
+    `blank` pages are skipped."""
     docs, current, offsets = [], None, Counter()
     swapped = swapped or {}
-    for index in (swapped.get(n, n) - 1 for n in range(1, len(pdf) + 1)):
+    for index in (swapped.get(n, n) - 1 for n in range(1, len(pdf) + 1) if n not in blank):
         page = pdf[index]
         width, height = page.rect.width, page.rect.height
         for line in visual_lines(page):
@@ -120,8 +126,10 @@ def read_documents(pdf, swapped=None):
                 continue
             if current is None:
                 continue
-            if re.match(r"^(INDEX|KAZALO|DODATAK)\b", text) and line["size"] > 11.5:
+            if re.match(r"^(INDEX|KAZALO)\b", text) and line["size"] > 11.5:
                 return docs, offsets
+            if re.match(r"^DODATAK\b", text) and line["size"] > 11.5:
+                continue  # heading of the additions (XI 485-487): their numbers go on in sequence
             if line["size"] < 9.5 and line["y"] > height * 0.6:
                 current["footnotes"].append(line)
             else:
@@ -210,7 +218,7 @@ def number_documents(docs):
 def main():
     volume, path = int(sys.argv[1]), Path(sys.argv[2])
     with fitz.open(path) as pdf:
-        docs, offsets = read_documents(pdf, SWAPPED_PAGES.get(volume))
+        docs, offsets = read_documents(pdf, SWAPPED_PAGES.get(volume), BLANK_PAGES.get(volume, ()))
     offset = offsets.most_common(1)[0][0]  # PDF page minus printed page
     records = [structure(d, n, volume, offset)
                for n, d in number_documents(split_at_lost_numbers(docs))]

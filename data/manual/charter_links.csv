@@ -235,5 +235,53 @@ cdc-10-0271,cites,cdc-10-0137,,,,certain,The dowry instrument of 15 November 133
 cdc-10-0111,confirms,cdc-10-0068,,Anjou XVIII no. 265,Anjou XVIII br. 265,doubtful,"The privilege of 2 June 1334 puts in privilege form the exchange of the letter of 1333, as that letter promised. The link is the project's reading of the two regests.","Privilegij od 2. lipnja 1334. izdaje u obliku privilegija zamjenu iz isprave iz 1333., kako je ta isprava obećala. Veza je čitanje projekta na temelju dvaju regesta."
 cdc-10-0181,same,cdc-08-0059,,,,certain,"The same letter as VIII/59 (Benedict XI, Lateran, 23 December 1303): the same text and dating clause, printed here from Farlati under Benedict XII. The project's own conclusion.","Isto pismo kao VIII/59 (Benedikt XI., Lateran, 23. prosinca 1303.): isti tekst i datacija, ovdje tiskano prema Farlatiju pod Benediktom XII. Zaključak projekta."
 cdc-10-0297,answers,cdc-10-0284,,"Petrović 2021, 134 nn. 664, 666","Petrović 2021., 134 bilj. 664, 666",certain,The bishop names proctors at the curia in answer to the papal summons of April 1338.,Biskup imenuje prokuratore pri Kuriji kao odgovor na papin poziv iz travnja 1338.
-cdc-10-0396,cites,cdc-10-0400,,Anjou XXIV nos. 501–502,Anjou XXIV br. 501–502,doubtful,"the report on reading out the sentence; Piti takes the sentence to be the king's letter of 21 August (the CDC dates the report 26 June)","izvješće o čitanju presude; Piti drži da je presuda kraljeva isprava od 21. kolovoza (CDC izvješće datira 26. lipnja)"
+cdc-10-0396,cites,cdc-10-0400,,Anjou XXIV nos. 501–502,Anjou XXIV br. 501–502,doubtful,the report on reading out the sentence; Piti takes the sentence to be the king's letter of 21 August (the CDC dates the report 26 June),izvješće o čitanju presude; Piti drži da je presuda kraljeva isprava od 21. kolovoza (CDC izvješće datira 26. lipnja)
 cdc-08-0109,same,,1291-06-06,,,certain,The same register entry printed again as VII/28 (6 June 1291); Wenzel 1874 nos. 95 and 125 give one and the same register reference,Isti upis u registru tiskan ponovno kao VII/28 (6. lipnja 1291.); Wenzel 1874 br. 95 i 125 navode isti upis u registru
+cdc-11-0031,same,,1243-02,,,certain,The same peace printed as CDC IV no. 162 (February 1243); here from Thallóczy's Blagay books under 1343. The project's conclusion (see date_checks.csv),Isti mir tiskan kao CDC IV br. 162 (veljača 1243.); ovdje prema Thallóczyjevim knjigama o Blagajskima pod 1343. Zaključak projekta (vidi date_checks.csv)
+cdc-11-0026,copies,cdc-10-0290,,,,certain,,
+cdc-11-0051,confirms,cdc-09-0389,,,,certain,,
+cdc-11-0079,copies,cdc-11-0070,,,,doubtful,"The summary gives 26 October 1343; nos. 70 and 71 are both of that day, and the wording copied is closer to no. 70. Our inference","Sažetak navodi 26. listopada 1343.; br. 70 i 71 oba su od toga dana, a prepisani tekst bliži je br. 70. Naš zaključak"
+cdc-11-0095,confirms,cdc-10-0414,,,,certain,,
+cdc-11-0104,copies,cdc-09-0225,,,,certain,,
+cdc-11-0122,copies,cdc-10-0162,,,,certain,,
+cdc-11-0167,confirms,cdc-09-0073,,,,certain,,
+cdc-11-0179,cites,,1326,King Charles I,kralj Karlo I.,certain,,
+cdc-11-0214,answers,cdc-11-0171,,,,certain,,
+cdc-11-0216,copies,cdc-11-0214,,,,certain,,
+cdc-11-0222,confirms,cdc-11-0066,,,,certain,,
+cdc-11-0225,confirms,cdc-10-0399,,,,certain,,
+cdc-11-0227,copies,cdc-11-0226,,,,certain,,
+cdc-11-0227,quotes,cdc-11-0128,,,,doubtful,The king's order of 1344 to walk the bounds of Rakitovac; our inference,Kraljev nalog iz 1344. da se obiđu međe Rakitovca; naš zaključak
+cdc-11-0252,answers,cdc-11-0249,,,,certain,,
+cdc-11-0264,copies,cdc-10-0071,,,,certain,,
+cdc-11-0286,confirms,cdc-10-0161,,,,certain,,
+cdc-11-0302,cites,,1329-07-13,Čazma chapter,čazmanski kaptol,certain,A letter of the Čazma chapter on the bounds in Toplica (St Margaret's day 1329); not found among the printed charters,Pismo čazmanskoga kaptola o međama u Toplici (dan sv. Margarete 1329.); nije nađeno među tiskanim ispravama
+cdc-11-0311,answers,,1347-09-17,"Stephen, vice-župan of Varaždin","Stjepan, varaždinski podžupan",certain,,
+cdc-11-0312,copies,cdc-11-0311,,,,certain,,
+cdc-11-0364,copies,cdc-08-0377,,,,doubtful,Nos. VIII/377 and 378 are both of 28 September 1317 on the sale of Gostović; the summary names the sale (no. 377). Our inference,Br. VIII/377 i 378 oba su od 28. rujna 1317. o prodaji Gostovića; sažetak navodi prodaju (br. 377). Naš zaključak
+cdc-11-0367,copies,cdc-11-0361,,,,certain,,
+cdc-11-0374,confirms,cdc-11-0240,,,,certain,,
+cdc-11-0374,confirms,,1345-07-13,,,certain,The first of the two charters confirmed; not among the printed charters,Prva od dviju potvrđenih isprava; nije među tiskanim ispravama
+cdc-11-0381,copies,cdc-09-0381,,,,certain,,
+cdc-11-0385,copies,cdc-10-0076,,,,certain,,
+cdc-11-0412,confirms,cdc-08-0423,,,,certain,,
+cdc-11-0412,confirms,cdc-09-0116,,,,certain,,
+cdc-11-0439,confirms,,1323,King Charles I,kralj Karlo I.,certain,,
+cdc-11-0485,copies,cdc-11-0402,,,,certain,,
+cdc-11-0012,copies,,1272-07,King Stephen V,kralj Stjepan V.,certain,,
+cdc-11-0099,copies,,1257,King Béla IV,kralj Bela IV.,certain,,
+cdc-11-0103,copies,,1291,King Andrew III,kralj Andrija III.,certain,,
+cdc-11-0143,copies,,1296-09-12,Čazma chapter,čazmanski kaptol,certain,,
+cdc-11-0144,copies,,1279-03-15,Čazma chapter,čazmanski kaptol,certain,,
+cdc-11-0169,copies,,1166,King Stephen III,kralj Stjepan III.,certain,,
+cdc-11-0230,confirms,,1245,Bishop Stephen of Zagreb,zagrebački biskup Stjepan,certain,,
+cdc-11-0242,copies,,1296-03,Pécs chapter,pečuški kaptol,certain,,
+cdc-11-0262,confirms,,1242,King Béla IV,kralj Bela IV.,certain,,
+cdc-11-0373,confirms,,1275-07-21,King Ladislaus IV,kralj Ladislav IV.,certain,,
+cdc-11-0377,copies,,1273-04-30,judges of Vrbas,vrbaški suci,certain,,
+cdc-11-0476,copies,,1273,"Croatian diet, confirmed by Ban Matthew","hrvatski sabor, potvrdio ban Matej",certain,,
+cdc-11-0481,confirms,,1322,King Charles I,kralj Karlo I.,certain,,
+cdc-11-0481,confirms,,1245-04-11,King Béla IV,kralj Bela IV.,certain,,
+cdc-11-0365,cites,,1266,King Béla IV,kralj Bela IV.,certain,,
+cdc-11-0326,confirms,cdc-08-0243,,,,certain,,
+cdc-11-0399,answers,cdc-11-0396,,,,certain,,

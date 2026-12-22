@@ -242,3 +242,68 @@ cdc-10-0460,sale,land,600,du,,unreviewed,sexcentorum ducatorum auri,Rights to a 
 cdc-10-0465,sale,house,50,lp,,unreviewed,libras quinquaginta denariorum paruorum,Quarter of a house,Četvrtina kuće
 cdc-10-0466,sale,house,30,lp,,unreviewed,libras triginta denariorum paruorum,,
 cdc-10-0295,sale,estate,133,mk,,unreviewed,"centum triginta tres marce, vnus ferto et quatuor pondera","Redemption of a pledged third of Borh at its valuation; plus a ferto and four pondera, not added to the amount (pondus not converted). Paid in three instalments.","Otkup založene trećine Borha po procjeni; uz to ferto i četiri ponderija, koji nisu dodani iznosu (ponderij nije preračunat). Plaćeno u tri obroka."
+cdc-11-0004,sale,house,186.783,lp,,unreviewed,"centum octuaginta sex libras, quindecim solidos et denarios octo denariorum uenetorum paruorum",Rights in a palace and its site; 186 pounds 15 shillings 8 pence,Prava na palaču i njezino zemljište; 186 libara 15 solida 8 denara
+cdc-11-0013,sale,house,200,lp,,unreviewed,precio ducentarum librarum denariorum uenetorum paruorum,,
+cdc-11-0014,sale,goods,50,lp,,unreviewed,quinqueginta(!) libras denariorum uenetorum paruorum,A bay horse,Riđi konj
+cdc-11-0015,sale,vineyard,10,pp,,unreviewed,pro yperperos(!) decem,,
+cdc-11-0021,sale,land,60,du,,unreviewed,ducatos sexaginta boni auri et iusti ponderis,Lands and shares of rent,Zemlje i dijelovi renti
+cdc-11-0024,auction,land,25,lp,,unreviewed,pro libris uiginti quinque denariorum paruorum,Lands and vineyards,Zemlje i vinogradi
+cdc-11-0025,auction,land,64,lp,,unreviewed,pro precio librarum sexaginta quatuor denariorum venetorum paruorum,Olive land,Zemlja s maslinama
+cdc-11-0034,sale,land,1,mk,,unreviewed,pro vna marca denariorum bonorum banalium,,
+cdc-11-0034,sale,vineyard,6,ps,,unreviewed,pro sex pensis denariorum bonorum banalium,,
+cdc-11-0036,sale,land,20,sg,7.5,unreviewed,soldos uiginti grossorum,Half of about 15 gonjaj,Polovina od oko 15 gonjaja
+cdc-11-0038,sale,vineyard,3,lp,,unreviewed,libras tres denariorum paruorum,,
+cdc-11-0039,sale,vineyard,4,mk,,unreviewed,pro quatuor marcis denariorum bonorum banalium,,
+cdc-11-0041,sale,vineyard,8,pp,,unreviewed,per yperperos octo,With land and a fig tree,Sa zemljom i smokvom
+cdc-11-0043,sale,land,30,lp,,unreviewed,pro precio triginta librarum denariorum uenetorum paruorum,,
+cdc-11-0045,sale,vineyard,26,lp,1,unreviewed,viginti sex librarum denariorum uenetorum paruorum,About one gonjaj,Oko jednoga gonjaja
+cdc-11-0064,sale,estate,25,mk,,unreviewed,pro viginti quinque marcis denariorum banalium,,
+cdc-11-0080,sale,land,200,lp,30,unreviewed,pro precio librarum ducentarum denariorum paruorum,About 30 gonjaj,Oko 30 gonjaja
+cdc-11-0081,sale,house,50,lp,,unreviewed,quinquaginta librarum denariorum uenetorum paruorum,A wooden house with its plot,Drvena kuća sa zemljištem
+cdc-11-0082,sale,house,52,lp,,unreviewed,libras quinquaginta duas denariorum paruorum,A quarter of a house,Četvrtina kuće
+cdc-11-0083,sale,land,18,du,1.5,unreviewed,decem octo ducatorum auri,,
+cdc-11-0091,sale,land,2,mk,,unreviewed,duabus marcis denariorum bonorum banalium,,
+cdc-11-0092,sale,vineyard,45,lp,,unreviewed,quatraginta(!) quinque librarum denariorum venetorum paruorum,,
+cdc-11-0093,sale,land,2,lp,0.25,unreviewed,soldos quadraginta denariorum paruorum,40 shillings,40 solida
+cdc-11-0096,sale,estate,5,mk,,unreviewed,quinque marcis denariorum,A share of Gradisca,Dio Gradiske
+cdc-11-0107,sale,land,16,lp,,unreviewed,libras sexdecim denariorum paruorum,"Half of a land, a sassada and a farmstead","Polovina zemlje, sasade i dvorišta"
+cdc-11-0124,sale,land,20,lp,,unreviewed,viginti librarum denariorum uenetorum paruorum,A garden,Vrt
+cdc-11-0142,auction,goods,40,pp,,unreviewed,perperos quadraginta,All movable and immovable goods,Sva pokretna i nepokretna dobra
+cdc-11-0154,sale,goods,100,lp,,unreviewed,centum pro libris centum denariorum paruorum,A hundred wethers,Sto ovnova
+cdc-11-0191,sale,estate,10,mk,,unreviewed,pro decem marcis promptorum denariorum veronensium,Marks of Verona denarii,Marke veronskih denara
+cdc-11-0212,sale,land,3,lp,,unreviewed,pro precio et nomine precii librarum trium denariorum paruorum,,
+cdc-11-0218,sale,house,64,lp,,unreviewed,libras sexaginta quatuor denariorum paruorum,,
+cdc-11-0219,sale,estate,60,mk,,unreviewed,pro sexaginta marcis b[onorum] denariorum antiquorum,,
+cdc-11-0260,sale,estate,3,mk,,unreviewed,pro tribus marcis denariorum,,
+cdc-11-0265,sale,vineyard,6,lp,,unreviewed,librarum sex denariorum venetorum paruorum,,
+cdc-11-0267,sale,vineyard,30,lp,,unreviewed,treginta(!) librarum denariorum uenetorum paruorum,,
+cdc-11-0277,sale,land,11.5,lp,2,unreviewed,librarum vndecim et dimidie denariorum venetorum paruorum,,
+cdc-11-0278,sale,vineyard,10,lp,2,unreviewed,precio librarum decem denariorum venetorum paruorum,,
+cdc-11-0279,sale,land,5.75,lp,1,unreviewed,librarum quinque et soldorum quindecim denariorum venetorum paruorum,5 pounds 15 shillings,5 libara 15 solida
+cdc-11-0280,sale,house,70,mk,,unreviewed,pro septuaginta marcis,"Shares in a palace and other property, for 70 marks of Srijem reckoning and two horses","Dijelovi palače i drugih dobara, za 70 maraka srijemskoga računa i dva konja"
+cdc-11-0295,sale,land,30,mk,,unreviewed,pro triginta marcis bonorum denariorum banalium,With half of a forest,S polovinom šume
+cdc-11-0303,auction,estate,1200,lp,,unreviewed,libras mille ducentas paruorum,Ten shares of the village Cerne,Deset dijelova sela Cerne
+cdc-11-0304,sale,vineyard,8,du,5,unreviewed,pro ducatis octo auri,,
+cdc-11-0306,sale,other,4,lp,,unreviewed,libras quatuor denariorum paruorum,Five parts of a place in Pag,Pet dijelova mjesta u Pagu
+cdc-11-0314,pledge,land,8,mk,,unreviewed,pro octo marcis pignori obligatam,Marks of six pensae,Marke od šest pensa
+cdc-11-0315,pledge,estate,20,mk,,unreviewed,pro viginti marcis promptorum et dupplicatorum denariorum compoti Syrimiensis,Marks of Srijem reckoning; with a mill,Marke srijemskoga računa; s mlinom
+cdc-11-0317,sale,land,20,gr,1,unreviewed,pro pretio grossorum viginti,,
+cdc-11-0332,sale,land,20,lp,10,unreviewed,librarum viginti denariorum venetorum paruorum,,
+cdc-11-0376,sale,vineyard,3.5,pp,1,unreviewed,pro yperperos tres et dimidium,,
+cdc-11-0393,sale,estate,30,mk,,unreviewed,pro marcis triginta monete domini Nycholai bani nunc currentis,,
+cdc-11-0395,sale,estate,3000,lp,,unreviewed,librarum trium millium denariorum paruorum venetorum,Five villages in Lika,Pet sela u Lici
+cdc-11-0402,pledge,estate,40,mk,,unreviewed,"pro eiusdem quadraginta marcis plene ab ipsa nobili domina, filio et genero suis receptis, pignori obligauimus",Pledged by the court's decision,Založeno odlukom suda
+cdc-11-0406,sale,estate,52,mk,,unreviewed,pro quinquaginta duabus marcis bonorum denariorum,,
+cdc-11-0410,sale,saltpans,5,du,,unreviewed,precio quii quinque ducatorum auri boni et iusti ponderis,A share in twelve salt pans,Dio dvanaest solana
+cdc-11-0420,sale,land,47,gr,,unreviewed,pro precio et nomine precii grossos quadraginta septem,,
+cdc-11-0422,pledge,estate,50,mk,,unreviewed,pro quinquaginta marcis promptorum denariorum veronensium,Marks of Verona denarii,Marke veronskih denara
+cdc-11-0424,sale,estate,44,mk,,unreviewed,pro quadraginta quatuor marcis bonorum denariorum banalium,,
+cdc-11-0430,pledge,land,30,du,,unreviewed,ducatos triginta auri boni et iusti ponderis,,
+cdc-11-0435,pledge,land,10,fl,,unreviewed,"propter quedam necessaria sua in decem florenis, prefixo magistro Johanni Caplan pignori obligasset",,
+cdc-11-0440,sale,house,100,du,,unreviewed,pro precio et nomine precii ducatorum centum de auro,A masonry house in Senj,Zidana kuća u Senju
+cdc-11-0446,pledge,house,30,pp,,unreviewed,pro perperis treginta(!) de cruce,Perpers »de cruce«,Perperi »de cruce«
+cdc-11-0458,sale,land,10,mk,,unreviewed,pro decem marcis promptorum denariorum veronensium,Marks of Verona denarii,Marke veronskih denara
+cdc-11-0464,pledge,land,40,mk,,unreviewed,marcis denariorum pignori obligasse,,
+cdc-11-0474,sale,land,6,lp,,unreviewed,pro contradono librarum sex denariorum venetorum paruorum,"Called a gift, with a counter-gift in money","Nazvano darovanjem, s protudarom u novcu"
+cdc-11-0482,sale,estate,15,mk,,unreviewed,pro quindecim marcis denariorum veronensium,Marks of Verona denarii,Marke veronskih denara
+cdc-11-0221,sale,estate,58,mk,,unreviewed,pro quibus quidem quinquaginta octo marcis,28 marks lent earlier on the pledge of the share and 30 paid now,28 maraka posuđenih ranije na zalog dijela i 30 plaćenih sada

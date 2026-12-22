@@ -1789,3 +1789,122 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 
 **Open**
 - Useful later only for charters of 1346–1371 (a future volume). Nothing committed.
+
+## 2026-12-22: X/474, Antunica 2020
+**Done**
+- The user saved Dolores Antunica, »Značaj Stona i stonske solane u Dubrovačkoj Republici« (BA thesis, Zagreb: Fakultet
+  hrvatskih studija, 2020); moved to `sources/secondary/antunica2020/`. Read pp. 2, 5–6: Pelješac was called Stonski
+  Rat, in Latin »Puncta Stagni«; Ban Stephen II's charter (15 Feb 1333, Srebrenik) gave Dubrovnik only Rat for 500
+  perpera a year (after Taljeran and Beretić). She does not mention the 1342 payment.
+- `literature.csv` (antunica2020), `charter_literature.csv` for X/474 (the identification marked as the project's own),
+  X/474 »Punte« linked to pl-1068 Pelješac. Logged under repositories; user task 15 done. Build: checks passed.
+
+**Decided**
+- The link stays flagged doubtful: no source names this payment; the match rests on the name and the 500-perpera tribute.
+
+**Open**
+- Foretić, »Kada je i kako Stonski Rat došao pod vlast Dubrovnika?« (Antunica's main source) not seen. Nothing committed.
+
+## 2026-12-22: the Internet Archive answers, slowly
+**Done**
+- The user said the Internet Archive works. Tested again: the full-text search for »Bossiglina« answered after about
+  60 s (128 results). The earlier »blocked« calls gave up at 30 s. User task 12 closed; the `volume-search` skill now
+  says to wait 60–90 s.
+
+**Open**
+- The 117 Vol. X charters logged `blocked` on the archive are to be searched again (about a minute each). Nothing committed.
+
+## 2026-12-22: Vol. XI surveyed (stage 0)
+**Done**
+- The Vol. X Internet Archive retry (117 charters) was started and stopped at the user's word: skipped for now,
+  nothing logged; the charters stay `blocked`.
+- The user added Vol. XI (Smičiklas 1913, HAZU dizbi record 197007, PDM). Renamed to
+  `sources/primary/cdc_vol11_1342-1350.pdf`; state file `docs/volumes/cdc_vol11_1342-1350.md`. Same layout as
+  VIII–X, text layer present, 749 PDF pages, contents list nos. 1–487 (485–487 additions), printed p. 1 = PDF p. 12.
+  Vol. X ends 11 July 1342, Vol. XI begins 21 July 1342: no overlap.
+
+**Decided**
+- IDs `cdc-11-NNNN` (CDC rule).
+
+**Open**
+- Stage 1 (`volume-text`) next, in its own session. Vol. X Internet Archive retry still open. Nothing committed.
+
+## 2026-12-22: Vol. XI text (stage 1)
+**Done**
+- Split Vol. XI: 487 charters, none missing. The splitter now skips the upper-case »DODATAK« heading (it lost
+  485–487), ignores the blank PDF p. 645 (its text layer repeats 417) and accepts a bracketed year in the date line
+  (417 had merged into 416). VIII–X re-split identically.
+- `ocr_check.py`: 12,007 of 203,563 words disputed (5.9%). 244 `field_moves.csv` rows take source notes, footnotes,
+  endorsements, sheet marks and »Slijedi« tails out of the texts; 135, 163, 470 dated on the scan.
+- Ten agents read 8,072 flagged words on 124 sheets (about 1.1M tokens in all): 4,630 changed, 3,360 right,
+  7 unreadable. Strong flags 9,375 -> 1,534 (1,443 in the eight non-Latin charters).
+- Fixed after recording: 51 move phrases written on the old words; a double join (440); the row order for 137 and
+  399, which had sent the rest of both texts to the footnotes; Cyrillic answers that `scan_check.py record` had
+  turned into Latin look-alikes (5); 14 specks and misreadings; 174's chirograph letters »A B C«.
+- `02_build_db.py` applies corrections to footnotes as well. Build and `validate.py`: passed (only summaries missing).
+
+**Decided**
+- The Cyrillic line under 415's footnotes belongs to 417 (seen on PDF p. 559) and is dropped from 415.
+
+**Open**
+- See »1. Text« in `docs/volumes/cdc_vol11_1342-1350.md` and »Vol. XI« in `docs/review.md`. Stage 2 (`volume-dates`)
+  next, in a fresh session. Nothing committed.
+
+## 2026-12-22: Vol. XI dates and apparatus (stage 2)
+**Done**
+- `check_dates.py` extended (1350, »XL, tercio«, more feasts, »Datum feria …«); `01_split.py` takes the first date of a
+  range and odd day punctuation. VIII–X: more dates read, no new differences; re-split changed only stored dates.
+- Vol. XI: 76 differences -> 11, all settled (18 corrected, 10 confirmed, 9 doubtful); 23 overrides; 55 read by hand.
+  Five Clement VI letters a year off; XI/31 is the Senj–Babonić peace of 1243 (CDC IV no. 162, Kekez 2011).
+- Porčić 2017 taken as newer edition for nine charters (agent, about 230k tokens); from it XI/418 -> September 1348,
+  XI/452 doubtful, XI/9 and 10 noted as copies of 1340 and 1341 charters.
+- 46 links; Hungaricana 8 of 73 DL numbers.
+
+**Decided**
+- Dubrovnik register copies (XI/9, 10) stay dated by the copy; the earlier charter's date goes in the note.
+- XI/18 and 20 are not a double printing.
+
+**Open**
+- Hungaricana stopped by auto mode after 8 lookups (a script in the browser tab, five numbers at a time): user task 16.
+- XI/417 in Porčić no. 74; Anjou-kori oklevéltár 1342–1350 not local; doubtful dates listed in the state file.
+- Stage 3 (`volume-read`) next, in a fresh session. Nothing committed.
+
+
+## 2026-12-22: Vol. XI Hungaricana lookups
+**Done**
+- The other 65 Vol. XI DL numbers looked up on Hungaricana at the user's request, one search page at a time in the
+  browser (no script). All 73 are now done: 72 rows in `charter_images.csv` (53 charter, 15 source, 4 probable);
+  XI/484 (DL 33740) not found. User task 16 closed.
+- Every catalogue date compared with the stored date. Six catalogue dates are refuted by the dating clause (XI/50, 179,
+  222, 326, 390, 406); the edition's dates stand.
+- XI/253: the archive has 18 Nov 1356, the edition 17 Nov 1346, and both fit the clause. I tried the image but could
+  not read the year for certain. Flagged `doubtful` in `date_checks.csv`.
+
+**Decided**
+- Numbers below 2000 are searched with `JELZ=(N)` (the »Reference code« field), because a plain number is read as a year.
+- XI/409 (DL 35589) and XI/457 (DL 35963) carry misprinted DL numbers in the edition. They are linked to DL 33589 and 33963
+  as `probable` (our inference: same suit and the same old signature, or the same report).
+
+**Open**
+- XI/253: the year, 1346 or 1356 (»Nicolaus quondam banus«, a sharper image).
+- XI/484: no record of 1350 under DL 33740. Try the Hungaricana issuer or date search in stage 6.
+
+## 2026-12-22: Vol. XI readings (stage 3)
+**Done**
+- Six reader agents (about 1.1M tokens) read 478 charters; one skipped two parts and was sent back. The nine Porčić
+  2017 charters summarised by hand from his texts. 487 summaries, 92 with a doubt.
+- Places: 1,000 mentions, 501 linked; 22 places added; 67 linked as doubtful by the spelling used in VIII–X (the link
+  command overwrote the readers' notes; restored and joined). 440 of 487 places of writing mapped.
+- 65 prices, 2 links, categories checked: 24 confirmations given the act underneath, 5 forms corrected.
+- `classify.py`: archive and tradition rules widened for XI's source notes; in VIII–X only corrections followed
+  (VIII/350, IX/108 Zagreb; VIII/439, X/337, 357, 369 from a register).
+- Halász–Miljan 2014 edits XI/91; compared and cited. Build and `validate.py`: passed.
+
+**Decided**
+- A supplication's issuer is the petitioner (as the other XI supplications).
+- A pledge turned into a sale counts as a price (XI/221); earlier purchases and pledges quoted do not (XI/50, 71, 194).
+- Dubrovnik »Diversa notariae« are registers, like »Diversa cancellariae«.
+
+**Open**
+- See »3. Readings« in `docs/volumes/cdc_vol11_1342-1350.md`. Stage 4 (`volume-verify`) next, in a fresh session.
+  Nothing committed.

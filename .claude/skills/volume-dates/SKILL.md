@@ -59,6 +59,9 @@ Tools: `pipeline/build.py` (rebuild and check), `show.py` (look), `manual.py` (e
   when it is in doubt. Do this for every volume.
   The site refuses automated bulk lookups (403 on 2026-12-07): do not disguise or reroute requests;
   look charters up a few at a time in the browser. Catalogue dates there can be wrong too.
+  Search URL: `https://archives.hungaricana.hu/en/charters/search/results/?query=33741`; a number below 2000 is read
+  as a year, so search it as `?query=JELZ%3D(497)` (»Reference code«). A DL can hold several records: take the one
+  whose date and issuer fit, and compare its old signature with the edition's when they differ.
 
 - **Links between charters and sale prices are always covered, for every volume,** including those
   already processed. Record confirmations, transcripts, quotations, replies to orders, cross-references

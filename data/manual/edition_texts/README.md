@@ -33,6 +33,15 @@ on condition that the edition is referenced. Cite the edition whenever a text is
 | `cdc-10-0222.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 48, p. 206 |
 | `cdc-10-0369.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 56, p. 222 |
 | `cdc-10-0383.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 57 (with 58), p. 223 |
+| `cdc-11-0009.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 59, pp. 224–226 |
+| `cdc-11-0010.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 60, pp. 226–227 |
+| `cdc-11-0282.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), nos. 64 and 63, pp. 230–232 |
+| `cdc-11-0290.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), nos. 66 and 65, texts #66.2, #66.1 and #65, pp. 232–234 |
+| `cdc-11-0292.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), nos. 68 and 67, texts #68.2, #68.1 and #67, pp. 234–236 |
+| `cdc-11-0387.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 71 (texts #71, #70.3, #70.2) and no. 70, text #70.1, pp. 243–246 |
+| `cdc-11-0384.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), nos. 73 and 72, texts #73.2, #73.1 and #72.2, pp. 246–249 |
+| `cdc-11-0418.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 72, text #72.1, pp. 246–247 |
+| `cdc-11-0452.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 214, pp. 298–299 |
 | `cdc-10-0337.txt` | Nebojša Porčić, *Dokumenti srpskih srednjovekovnih vladara u dubrovačkim zbirkama: doba Nemanjića* (Belgrade: Balkanološki institut SANU, 2017), no. 55, pp. 220–221 |
 | `cdc-10-0119.txt` | Josip Lučić, "Miscellanea saeculi XIV ex Archivio Ragusii (Dubrovnik): Lastovo, II. dio", *Arhivski vjesnik* 19–20 (1976–1977), no. 15, p. 243 |
 | `cdc-10-0427.txt` | the same article, no. 18, pp. 244–245 |

@@ -192,3 +192,50 @@ cdc-10-0449,document,,parser:no_source_note,fixed,,source note was left in the t
 cdc-10-0453,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
 cdc-10-0468,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
 cdc-10-0472,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0002,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0027,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0037,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0040,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0095,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0111,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0125,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0135,document,,parser:no_date_line,fixed,,"date line and summary were left in the text; moved (field_moves.csv), date read on scan (document_overrides.csv)"
+cdc-11-0135,document,,parser:no_regest,fixed,,"date line and summary were left in the text; moved (field_moves.csv), date read on scan (document_overrides.csv)"
+cdc-11-0135,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0135,document,,parser:no_year,fixed,,"date line and summary were left in the text; moved (field_moves.csv), date read on scan (document_overrides.csv)"
+cdc-11-0147,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0148,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0163,document,,parser:no_date_line,fixed,,"date line and summary were left in the text; moved (field_moves.csv), date read on scan (document_overrides.csv)"
+cdc-11-0163,document,,parser:no_regest,fixed,,"date line and summary were left in the text; moved (field_moves.csv), date read on scan (document_overrides.csv)"
+cdc-11-0163,document,,parser:no_year,fixed,,"date line and summary were left in the text; moved (field_moves.csv), date read on scan (document_overrides.csv)"
+cdc-11-0179,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0188,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0189,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0243,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0268,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0291,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0305,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0306,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0311,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0317,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0328,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0335,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0380,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0389,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0398,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0399,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0410,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0425,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0430,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0431,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0432,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0441,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0446,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0449,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0452,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0461,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0464,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0467,document,,parser:no_source_note,fixed,,source note was left in the text or footnotes; moved (field_moves.csv)
+cdc-11-0470,document,,parser:no_date_line,fixed,,"date line and summary were left in the text; moved (field_moves.csv), date read on scan (document_overrides.csv)"
+cdc-11-0470,document,,parser:no_regest,fixed,,"date line and summary were left in the text; moved (field_moves.csv), date read on scan (document_overrides.csv)"
+cdc-11-0470,document,,parser:no_year,fixed,,"date line and summary were left in the text; moved (field_moves.csv), date read on scan (document_overrides.csv)"

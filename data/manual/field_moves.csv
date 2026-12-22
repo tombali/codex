@@ -706,3 +706,247 @@ cdc-10-0471,text,1 Pisar započeo:,footnotes,,footnote in the middle of the text
 cdc-10-0471,text,Ego Marcus Alberegno,text,,
 cdc-10-0152,text,1 Othotk (?),footnotes,,footnote in the middle of the text
 cdc-10-0152,text,exhiberentur,text,,
+cdc-11-0002,text,Theiner Mon. Slav.,source_note,,source note was left at the end of the text
+cdc-11-0027,text,Original u kr. ugarskom,source_note,,source note was left at the end of the text
+cdc-11-0031,text,1 Očito ima,footnotes,,footnote caught in the text
+cdc-11-0031,text,"non indicantur, nisi",text,,
+cdc-11-0037,text,Theiner Mon. Hist.,source_note,,source note was left at the end of the text
+cdc-11-0040,text,* U ovim se,footnotes,,footnote caught in the text
+cdc-11-0040,text,doctori]s et Jadrensis,text,,
+cdc-11-0040,text,Original na pergam.,source_note,,source note was left at the end of the text
+cdc-11-0041,text,1 Pogrešno napisano,footnotes,,footnote caught in the text
+cdc-11-0041,text,sexto mensis madii,text,,
+cdc-11-0050,text,¹ Mjesto: »scitu«.,footnotes,,footnote caught in the text
+cdc-11-0050,text,filius Vencezlai,text,,
+cdc-11-0051,text,¹ Očito manjka:,footnotes,,footnote caught in the text
+cdc-11-0051,text,COD. DIPL. XI.,drop,,COD. DIPL. sheet mark
+cdc-11-0051,text,bani de uerbo,text,,
+cdc-11-0068,text,1 Slijedi precrtano:,footnotes,,footnote caught in the text
+cdc-11-0068,text,nostram auctoritatem vos,text,,
+cdc-11-0095,text,Originalna potvrda od,source_note,,source note was left at the end of the text
+cdc-11-0095,text,COD. DIPL. XI. 9,drop,,COD. DIPL. sheet mark
+cdc-11-0099,source_note,Bele od g.,text,,tail of the text was filed as the source note
+cdc-11-0099,source_note,Iz originalnog prijepisa,source_note,,
+cdc-11-0103,source_note,tenor talis est:,text,,tail of the text was filed as the source note
+cdc-11-0103,source_note,Original u arkivu,source_note,,
+cdc-11-0104,source_note,tenor talis est:,text,,tail of the text was filed as the source note
+cdc-11-0104,source_note,Original u kr.,source_note,,
+cdc-11-0111,text,Original u arkivu jugoslavenske,source_note,,source note was left at the end of the text
+cdc-11-0125,text,Prijepis kaptola zagrebačkoga,source_note,,source note was left at the end of the text
+cdc-11-0135,text,"1345, 6.",drop,,"date line left in the text; date in document_overrides, read on scan"
+cdc-11-0135,text,Nikola ban,regest_hr,,summary was left at the start of the text
+cdc-11-0135,text,Discretis et honestis,text,,
+cdc-11-0135,footnotes,Iz listine kaptola,source_note,,source note was read as footnotes (small print)
+cdc-11-0143,source_note,talis est:,text,,tail of the text was filed as the source note
+cdc-11-0143,source_note,Original u arkivu,source_note,,
+cdc-11-0144,source_note,listina istoga,text,,tail of the text was filed as the source note
+cdc-11-0144,source_note,Original na papiru,source_note,,
+cdc-11-0147,footnotes,Original u ugar.,source_note,,source note was read as footnotes (small print)
+cdc-11-0148,text,Iz originalnog prijepisa,source_note,,source note was left at the end of the text
+cdc-11-0148,text,1 U drugim,footnotes,,footnote caught in the text
+cdc-11-0155,text,1 Multones?,footnotes,,footnote caught in the text
+cdc-11-0155,text,et sapienti viro,text,,
+cdc-11-0162,text,* Mećemo ovu,footnotes,,footnote caught in the text
+cdc-11-0162,text,eodem domino papa,text,,
+cdc-11-0163,text,"1845, 10.",drop,,"date line left in the text; date in document_overrides, read on scan"
+cdc-11-0163,text,Nadbiskupija,regest_hr,,summary was left at the start of the text
+cdc-11-0163,text,in nomine domini dei,text,,
+cdc-11-0176,text,¹ Pisano: Barthomei.,footnotes,,footnote caught in the text
+cdc-11-0176,text,praeparamus celeri,text,,
+cdc-11-0179,footnotes,Original na pergam.,source_note,,source note was read as footnotes (small print)
+cdc-11-0188,text,Original u gubernijal.,source_note,,source note was left at the end of the text
+cdc-11-0188,text,¹ Nema potvrde,footnotes,,footnote caught in the text
+cdc-11-0189,footnotes,Clement. VI. Reg.,source_note,,source note was read as footnotes (small print)
+cdc-11-0193,text,¹ Slijedi prekriženo:,footnotes,,footnote caught in the text
+cdc-11-0193,text,et ibi presente,text,,
+cdc-11-0215,text,1 Kuri(?).,footnotes,,footnote caught in the text
+cdc-11-0215,text,Na hrptu: Pro Paulo,source_note,,endorsement (Na hrptu) goes to the source note
+cdc-11-0216,source_note,22. marta 1346.).,text,,tail of the text was filed as the source note
+cdc-11-0216,source_note,Original u arkivti,source_note,,
+cdc-11-0223,text,Mjesto: logice.,footnotes,,footnote caught in the text
+cdc-11-0223,text,tualem semel,text,join,
+cdc-11-0224,text,Imalo bi,footnotes,,footnote caught in the text
+cdc-11-0224,text,sentes ostenduntur,text,join,
+cdc-11-0227,source_note,quidem litterarum,text,,tail of the text was filed as the source note
+cdc-11-0227,source_note,Original na pergameni,source_note,,
+cdc-11-0235,source_note,23. septembra 1241.).,text,,tail of the text was filed as the source note
+cdc-11-0235,source_note,Thallóczy-Barabas,source_note,,
+cdc-11-0240,text,"1 Pergamena razdrta,",footnotes,,footnote caught in the text
+cdc-11-0240,text,"contineri, quod idem",text,,
+cdc-11-0242,text,Premješteni ovamo,footnotes,,footnote caught in the text
+cdc-11-0242,text,trius filius Johannis,text,join,
+cdc-11-0243,text,Original na perg.,source_note,,source note was left at the end of the text
+cdc-11-0243,text,1 Mjesto: exhibitoribus.,footnotes,,footnote caught in the text
+cdc-11-0255,text,"¹ Farlat primjećuje,",footnotes,,footnote caught in the text
+cdc-11-0255,text,eisdem singulis locis,text,,
+cdc-11-0258,text,1 Pisano dva,footnotes,,footnote caught in the text
+cdc-11-0258,text,"uolo, che quel",text,,
+cdc-11-0268,text,Murtnicha?,footnotes,,footnote caught in the text
+cdc-11-0268,text,"dotis, per quam",text,join,
+cdc-11-0288,text,1 Nema kratice.,footnotes,,footnote caught in the text
+cdc-11-0288,text,gracia speciali et,text,,
+cdc-11-0290,text,¹ Pisano svuda,footnotes,,footnote caught in the text
+cdc-11-0290,text,a Presarin ad,text,,
+cdc-11-0291,text,Iz prijepisa bana,source_note,,source note was left at the end of the text
+cdc-11-0291,text,1 Izvornik ove,footnotes,,footnote caught in the text
+cdc-11-0292,text,¹ Mjesto: »a dare.«,footnotes,,footnote caught in the text
+cdc-11-0292,text,et Domagna de,text,,
+cdc-11-0298,text,1 Pisano: »eadem,footnotes,,footnote caught in the text
+cdc-11-0298,text,illo uero homine,text,,
+cdc-11-0305,text,Original u arkivu,source_note,,source note was left at the end of the text
+cdc-11-0305,text,1 Iza »est«,footnotes,,footnote caught in the text
+cdc-11-0306,text,Original u gubernij.,source_note,,source note was left at the end of the text
+cdc-11-0307,text,1 Umetnuto na,footnotes,,footnote caught in the text
+cdc-11-0307,text,de eius matribus,text,,
+cdc-11-0311,text,Iz prijepisa istoga,source_note,,source note was left at the end of the text
+cdc-11-0311,text,¹ Pisano dva,footnotes,,footnote caught in the text
+cdc-11-0312,source_note,bačkog od,text,join,tail of the text was filed as the source note
+cdc-11-0312,source_note,Iz originalnog prijepisa,source_note,,
+cdc-11-0317,text,(Vlastoručni potpis).,footnotes,,editor's remark (own signature)
+cdc-11-0328,text,Original u arkivu samostana,source_note,,source note was left at the end of the text
+cdc-11-0335,text,Original perg.,source_note,,source note was left at the end of the text
+cdc-11-0335,text,¹ Pisano dva,footnotes,,footnote caught in the text
+cdc-11-0345,text,"¹ Pisano cultattarum,",footnotes,,footnote caught in the text
+cdc-11-0345,text,de Breberio in,text,,
+cdc-11-0353,text,1 U listini rastavljeno.,footnotes,,footnote caught in the text
+cdc-11-0353,text,Jadra pro anima,text,,
+cdc-11-0353,text,(Rukopis kao,footnotes,,editor's remark (another hand)
+cdc-11-0353,text,Ego Bartholomeus filius ser,text,,
+cdc-11-0364,source_note,signari. Quarum,text,join,tail of the text was filed as the source note
+cdc-11-0364,source_note,Original u kr.,source_note,,
+cdc-11-0372,text,¹ Vidi listinu,footnotes,,footnote caught in the text
+cdc-11-0372,text,quo nobis in,text,,
+cdc-11-0378,text,¹ Očito manjka:,footnotes,,footnote caught in the text
+cdc-11-0378,text,et Avizena non,text,,
+cdc-11-0380,text,Na hrptu: »Egregio,source_note,,endorsement (Na hrptu) goes to the source note
+cdc-11-0380,text,¹ Pisano bledjom,footnotes,,footnote caught in the text
+cdc-11-0381,source_note,listina Karla,text,,tail of the text was filed as the source note
+cdc-11-0381,source_note,Original na pergameni,source_note,,
+cdc-11-0388,text,1 Pod ovom,footnotes,,footnote caught in the text
+cdc-11-0388,text,quod per idem,text,,
+cdc-11-0388,text,1 Mjesto: Kaprinna.,footnotes,,footnote caught in the text
+cdc-11-0388,text,ad arborem haraszth,text,,
+cdc-11-0389,text,Original u ark.,source_note,,source note was left at the end of the text
+cdc-11-0389,text,¹ Petrica,footnotes,,footnote caught in the text
+cdc-11-0398,text,Na hrptu: Pro Martino,source_note,,endorsement (Na hrptu) goes to the source note
+cdc-11-0398,text,1 Actorum sa,footnotes,,footnote caught in the text
+cdc-11-0399,text,¹ Terezouch?,footnotes,,footnote caught in the text
+cdc-11-0399,text,tempore vestro,text,,
+cdc-11-0403,text,Na hrptu: Prorogatorie,source_note,,endorsement (Na hrptu) goes to the source note
+cdc-11-0410,text,Original u arkivu samostana,source_note,,source note was left at the end of the text
+cdc-11-0410,text,¹ Pisano dva,footnotes,,footnote caught in the text
+cdc-11-0413,source_note,marta 1348.),text,,tail of the text was filed as the source note
+cdc-11-0413,source_note,Lib. stat.,source_note,,
+cdc-11-0414,text,Iz vana: Fideli,source_note,,address on the outside and source note were left at the end of the text
+cdc-11-0416,text,Na hrptu: Super,source_note,,endorsement (Na hrptu) goes to the source note
+cdc-11-0423,text,Na hrptu: Viris,source_note,,endorsement (Na hrptu) goes to the source note
+cdc-11-0424,text,Original na pergameni,source_note,,source note was left at the end of the text
+cdc-11-0425,text,¹ Drugom tintom,footnotes,,footnote caught in the text
+cdc-11-0425,text,Iz prijepisa XV.,source_note,,source note was left at the end of the text
+cdc-11-0427,text,Na rubu istom,footnotes,,editor's note on the marginal addition
+cdc-11-0427,text,Millesimo CCCLI.,text,,
+cdc-11-0427,text,U orig.,footnotes,,footnote caught in the text
+cdc-11-0430,text,Original na pergam.,source_note,,source note was left at the end of the text
+cdc-11-0431,text,Na hrptu: Pro Dyonisio,source_note,,endorsement (Na hrptu) goes to the source note
+cdc-11-0432,text,Iznad linije. 2 Potroh?,footnotes,,footnote caught in the text
+cdc-11-0432,text,nonicum nostrum,text,join,
+cdc-11-0436,text,Dva originala u,source_note,,source note was left at the end of the text
+cdc-11-0437,text,Na hrptu: Pro magistro,source_note,,endorsement (Na hrptu) goes to the source note
+cdc-11-0441,text,Original u arkivu nadbiskupije,source_note,,source note was left at the end of the text
+cdc-11-0445,text,1 Vidi: Cod.,footnotes,,footnote caught in the text
+cdc-11-0445,text,seu conseruacionem iurium,text,,
+cdc-11-0445,text,1 U listini Andrijinoj:,footnotes,,footnote caught in the text
+cdc-11-0445,text,auene et gallinam,text,,
+cdc-11-0446,text,Original na pergameni,source_note,,source note was left at the end of the text
+cdc-11-0446,text,¹ Iz listine,footnotes,,footnote caught in the text
+cdc-11-0449,text,Original na pergameni veoma,source_note,,source note was left at the end of the text
+cdc-11-0451,text,Na hrptu: Pro,source_note,,endorsement (Na hrptu) goes to the source note
+cdc-11-0452,text,Diversa cancellariae g.,source_note,,source note was left at the end of the text
+cdc-11-0453,text,Na hrptu: Pro,source_note,,endorsement (Na hrptu) goes to the source note
+cdc-11-0457,text,Na hrptu: [Pro,source_note,,endorsement (Na hrptu) goes to the source note
+cdc-11-0461,text,"Original u arkivu grof,",source_note,,source note was left at the end of the text
+cdc-11-0461,text,1 Na koncu,footnotes,,footnote caught in the text
+cdc-11-0464,text,Original na papiru u knjižnici,source_note,,source note was left at the end of the text
+cdc-11-0464,text,¹ Očito manjka:,footnotes,,footnote caught in the text
+cdc-11-0464,text,COD. DIPL. XI.,drop,,COD. DIPL. sheet mark
+cdc-11-0467,text,Farlati III.,source_note,,source note was left at the end of the text
+cdc-11-0469,text,Na hrptu: Pro,source_note,,endorsement (Na hrptu) goes to the source note
+cdc-11-0470,text,"1350,",drop,,"date line left in the text; date in document_overrides, read on scan"
+cdc-11-0470,text,Pred čazmanskim,regest_hr,,summary was left at the start of the text
+cdc-11-0470,text,Nos capitulum Chasmensis,text,,
+cdc-11-0471,text,Original na perg.,source_note,,source note was left at the end of the text
+cdc-11-0483,text,Original u gubernijalnom,source_note,,source note was left at the end of the text
+cdc-11-0485,source_note,listina Stjepana,text,,tail of the text was filed as the source note
+cdc-11-0485,source_note,Original na pergameni,source_note,,
+cdc-11-0008,text,Notar je potpisan,footnotes,,footnote caught in the text
+cdc-11-0008,text,nius continetur,text,join,
+cdc-11-0440,text,Mjesto: bannita.,footnotes,,footnote caught in the text
+cdc-11-0440,text,fuit,text,,
+cdc-11-0012,text,Pisano: »Seruitio.«,footnotes,,footnote caught in the text
+cdc-11-0012,text,pentium et circum,text,join,
+cdc-11-0076,text,1 Precrtano.,footnotes,,footnote caught in the text
+cdc-11-0076,text,episcopatus multipliciter,text,,
+cdc-11-0140,text,(Slijedi pismo,footnotes,,editor's remark; its closing bracket is missing in the OCR
+cdc-11-0140,text,Volentes igitur,text,,
+cdc-11-0211,text,Pisano ponajprije:,footnotes,,footnote caught in the text
+cdc-11-0211,text,"dendo, convocatis",text,join,
+cdc-11-0231,text,¹ B. ima:,footnotes,,footnote caught in the text
+cdc-11-0231,text,a modo et deinceps,text,,
+cdc-11-0272,text,Slijedi precrtano: de.,footnotes,,footnote caught in the text
+cdc-11-0272,text,"mus, quod ubique",text,join,
+cdc-11-0326,text,¹ Ima biti,footnotes,,footnote caught in the text
+cdc-11-0326,text,occulis nobis,text,,
+cdc-11-0427,text,COD. DIPL. XI.,drop,,COD. DIPL. sheet mark
+cdc-11-0427,text,datum fuit curie,text,join,
+cdc-11-0432,text,Slijedi debelo,footnotes,,footnote caught in the text
+cdc-11-0432,text,monii nostri pro,text,join,
+cdc-11-0432,text,Na hrptu: Pro magistro Denk,source_note,,endorsement (Na hrptu) goes to the source note
+cdc-11-0432,text,1 Sato?,footnotes,,footnote caught in the text
+cdc-11-0450,text,COD. DIPL. XI. 38,drop,,COD. DIPL. sheet mark
+cdc-11-0450,text,"retractari, presentes",text,,
+cdc-11-0459,text,Iznad linije.,footnotes,,footnote caught in the text
+cdc-11-0459,text,morie commendantes,text,join,
+cdc-11-0470,text,1 Po svoj,footnotes,,footnote caught in the text
+cdc-11-0470,text,filii Nicolai filii Vgrini,text,,
+cdc-11-0169,footnotes,exempli fidem et,drop,,put back in the text (field_text.csv): the lower part of p. 230 was read as footnotes
+cdc-11-0415,footnotes,конꙗ на,drop,,a printed line of no. 417 (PDF p. 559) that the text layer put among the footnotes of 415
+cdc-11-0122,text,1 Očevidno ispušteno:,footnotes,,footnote caught in the text
+cdc-11-0122,text,earundem litterarum copiam,text,,
+cdc-11-0141,text,1 Feria festum,footnotes,,footnote caught in the text
+cdc-11-0141,text,confessus fuit et contentus,text,,
+cdc-11-0180,text,Prožura.,footnotes,,footnote caught in the text
+cdc-11-0180,text,tiens per ipsam,text,join,
+cdc-11-0242,text,(Slij'edi listina,footnotes,,editor's remark; OCR put an apostrophe in »Slijedi«
+cdc-11-0242,text,Nos igitur peticionibus,text,,
+cdc-11-0352,text,¹ Ispušteno od,footnotes,,footnote caught in the text
+cdc-11-0352,text,suis dedit et concessit,text,,
+cdc-11-0129,text,(Vlastoručni potpis).,footnotes,,editor's remark (own signature)
+cdc-11-0129,text,Ego Petrus de Ranina,text,,
+cdc-11-0317,text,Et ego Jacobus de Montealto,text,,
+cdc-11-0317,text,Ovjerovljeni savremeni prijepis,source_note,,source note was left at the end of the text
+cdc-11-0006,text,1 Menche,footnotes,,footnote caught in the text
+cdc-11-0006,text,nobilium virorum dominorum,text,,
+cdc-11-0065,text,1 Thomechteleke,footnotes,,footnote caught in the text
+cdc-11-0065,text,et pervenit,text,,
+cdc-11-0070,text,¹ Bilo »ubidem«,footnotes,,footnote caught in the text
+cdc-11-0070,text,"(cum) vineis,",text,,
+cdc-11-0137,text,¹ Dratta,footnotes,,footnote caught in the text
+cdc-11-0137,text,castro Medwe,text,,
+cdc-11-0258,text,1 Mastro Petro.,footnotes,,footnote caught in the text
+cdc-11-0258,text,† Ego Vitus,text,,
+cdc-11-0268,text,Original na pergam.,source_note,,source note was left at the end of the text
+cdc-11-0268,text,COD. DIPL. XI.,drop,,COD. DIPL. sheet mark
+cdc-11-0286,text,¹ Manjka,footnotes,,footnote caught in the text
+cdc-11-0286,text,Nos igitur supplicacionibus,text,,
+cdc-11-0316,text,"¹ Mrlja,",footnotes,,footnote caught in the text
+cdc-11-0316,text,"veneretur, omnibus",text,,
+cdc-11-0343,text,(Monogr.,footnotes,,editor's remark; OCR read »Monogr.« as »Mondgr.«
+cdc-11-0343,text,Et ego Netrimcius,text,,
+cdc-11-0373,text,¹ Hemerricii,footnotes,,footnote caught in the text
+cdc-11-0373,text,Ladizlai regis,text,,
+cdc-11-0383,text,¹ Detrico.,footnotes,,footnote caught in the text
+cdc-11-0383,text,"uoluerint, et si",text,,
+cdc-11-0394,text,Pribces?,footnotes,,footnote caught in the text
+cdc-11-0394,text,pienti clapos,text,join,
+cdc-11-0399,text,Original na papiru u kr. zem.,source_note,,source note was left at the end of the text
+cdc-11-0399,text,COD. DIPL. Xl.,drop,,COD. DIPL. sheet mark

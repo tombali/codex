@@ -3,6 +3,30 @@
 Newest first.
 
 ## 2026-12-22
+- Vol. XI stage 3: `summaries_vol11.csv` (487), 1,000 `place_mentions.csv` rows, 22 `places.csv` rows (pl-1342–1363),
+  32 `issue_place_ids.csv` rows, printed forms Zagreba, Avignonn, Bu dimu, Lastovo in `issue_places.csv`, 65 `prices.csv`
+  rows, 2 `charter_links.csv` rows, Vol. XI `classification_overrides.csv` rows, Halász–Miljan cited for XI/91.
+- `classify.py`: archive rules for Clement VI supplications, »E/Is reg. an.«, M. O. D. L., »kr. ug. drž. arkiv«,
+  »Lib. stat. capit. Zagrab.«, Acta cap. antiqua, Zichy, Senj, Krapina, Pag, Ozalj; tradition rules for supplication
+  registers, Testamenta Notariae, Diversa notariae, »Diver sa«, Descr. della mensa, Ruić, Bartoli Zbornik, »Doslovni
+  izvadak«, »prepisa«; printed works Bremond, Bullarium, Cod. dipl., vármegye, »Farlat«.
+- Vol. XI Hungaricana: the other 65 DL numbers looked up; 64 `charter_images.csv` rows (72 for XI in all), XI/253
+  flagged doubtful in `date_checks.csv` (archive 1356, edition 1346); user task 16 done.
+- Vol. XI stage 2: 23 date overrides, 37 `date_checks.csv` rows, 55 `dates_read.csv` rows, 46 `charter_links.csv`
+  rows (XI/31 = CDC IV no. 162), 8 `charter_images.csv` rows, Porčić 2017 texts for 9 charters (`editions.csv`,
+  `edition_texts/`, `charter_literature.csv`), Kekez 2011 cited for XI/31; user task 16.
+- `check_dates.py`: quinquagesimo and other 1340s–50s forms, more feasts, »Datum feria …« no longer dropped,
+  »decima tercia« indictions.
+- `01_split.py`: a date range is stored by its first date; days written »29 oktobra«, »9, oktobra«, »10- decembra«,
+  »octobra« are read (VIII–X: only stored dates changed, as their overrides already had them).
+- `porcic.py`: glyph 102 decoded as І.
+- Vol. XI stage 1: split (487 charters), 244 field moves, 3 date overrides, 47 parser flags closed, 169 text restored,
+  8,072 words read on the scan (`ocr_corrections_vol11.csv`), 8 charters in `non_latin.csv`.
+- `02_build_db.py`: Vol. XI in `VOLUMES`; OCR corrections are applied to footnotes too.
+- `01_split.py`: skips the upper-case »DODATAK« heading, blank pages (`BLANK_PAGES`, XI p. 645) and accepts a
+  bracketed year in the heading (XI/417).
+- Internet Archive full text works but answers only after about a minute; user task 12 closed, skill note changed.
+- X/474: Antunica 2020 added to the literature and cited; »Punte« linked to Pelješac (still doubtful); user task 15 closed.
 - Search log: Porčić 2018 read for X/222 (imperial documents only; nothing to cite).
 - Search log: X/474 Ston and Rât leads read (nothing to cite); user task 15 (Antunica 2020 thesis) added.
 - Search log: Scholar run for the last 11 blocked Vol. X charters (nothing new); user task 11 closed.

@@ -32,29 +32,29 @@ ACTIONS = [
 # names the issuer of a transcript, not the archive; "Vjesnik kr. zem. arkiva" is a journal (X/265, X/287).
 ARCHIVES = [
     ("Zadar", r"u Za[dä]r|ti Zadru|zadarsk\w+ ark"),
-    ("Zagreb", r"Liber stat\w*[.,]? cap\w*\.? Zagrab|u -?Zagreb|Zagrebu|eppatus\.? ?Zagr|(?<!listine )kaptola zagreba|jugoslavensk\w+ akademij|(?<!Vjesnik )(?<!Vjesnik kr\. )zem\w*\.? arkiv|grada Zagreba|ark\.? Zagreb|arkivi*u? zagr|arkivu kaptola zagr|ark\. nadb"),
-    ("Budapest", r"Budim ?[pb]e|u Budi\b|ugar\w*\.? (?:narod\w*\.? |dr.avn\w+ )(?:muzej|arkiv)"),
-    ("Dubrovnik", r"dubrova[čc]k|Reformationes|Diversa cancellariae"), ("Trogir", r"u Trogiru|trogirsk"),
+    ("Zagreb", r"Lib(?:er)?\.? stat\w*[.,]? cap\w*\.? Zagrab|Statuta capituli Zagrab|Acta cap\.? antiqua|arkivu kapt\. fasc|jugo\w*\.? akademij|u -?Zagreb|Zagrebu|eppatus\.? ?Zagr|(?<!listine )kaptola zagreba|jugoslavensk\w+ akademij|(?<!Vjesnik )(?<!Vjesnik kr\. )zem\w*\.? arkiv|grada Zagreba|ark\.? Zagreb|arkivi*u? zagr|arkivu kaptola zagr|ark\. nadb"),
+    ("Budapest", r"Budim ?[pb]e|u Budi\b|ug(?:ar)?\w*\.? (?:narod\w*\.? |dr.\w*[.,]? )(?:muzej|arkiv)|M\. ?O\. ?D\. ?L\."),
+    ("Dubrovnik", r"dubrova[čc]k|Dubrovnik|Reformationes|Diversa cancellariae"), ("Trogir", r"u Trogiru|trogirsk"),
     ("Split", r"Splje|spljetsk"),
     ("Vatican or Rome", r"Bibl\w*\.? ?Vatic|Biblioteka [Vv]atik|Arch(?:iv|ivum)?\.? ?Vatic|[Cc]od(?:ex|ice)?\.? (?:[Vv]atic|[Vv]atik|no\. ?[34]\d{3})"
-                        r"|vatikansk|u Rimu|Reg(?:istr)?\.? ?Vat|Papi Avignonesi|arhiv\w* apost|archiva apost|[Ii]z [Rr]eg\.|reg\. orig|[Ii]z [Aa]rm|Collectoria"),
+                        r"|vatikansk|u Rimu|Reg\.? ?[Ss]uppl|\b[Ee] reg\. ann|\b[Ii]s reg\. an|Reg(?:istr)?\.? ?Vat|Papi Avignonesi|arhiv\w* apost|archiva apost|[Ii]z [Rr]eg\.|reg\. orig|[Ii]z [Aa]rm|Collectoria"),
     ("Venice", r"u Mlecima|u Veneciji|mleta[čc]k\w+ dr.avn"), ("Vienna", r"arkiv\w* u Be[čc]u"),
     ("Naples (Angevin registers)", r"Reg\.? ?Ang|Regist?ri Angioini|reg\. Siclae|magnae curiae regiae Neapol|napuljsk\w+ ark"),
     ("Posedarje (Begna family)", r"Po ?se ?dar|grofova Begna"), ("Körmend (Batthyány family)", r"K[öo]rmend"),
-    ("Eisenstadt (Esterházy family)", r"[ŽZ]eljeznom"), ("Hvar", r"u Hvaru"), ("Šibenik", r"u [ŠS]ibeniku"),
-    ("Varaždin", r"Vara.dinu|grada Vara"), ("Other", r"Koprivnic|Trsatu|grada[čc]kom|po.unsk|arkivu (?:grof|knez)(?![^.:;]*(?:Begna|K[öo]rmend|[ŽZ]eljeznom))|obitelji|ljubljansk|[Tt]uropolj|Feri[ćc]a|Festeti|trako[šs]"),
+    ("Eisenstadt (Esterházy family)", r"[ŽZ]el[jy]eznom"), ("Hvar", r"u Hvaru"), ("Šibenik", r"u [ŠS]ibeniku"),
+    ("Varaždin", r"Vara.dinu|grada Vara"), ("Other", r"Koprivnic|Trsatu|grada[čc]kom|po.unsk|arkivu (?:grof|knez)(?![^.:;]*(?:Begna|K[öo]rmend|[ŽZ]eljeznom))|obitelji|ljubljansk|[Tt]uropolj|Feri[ćc]a|Festeti|trako[šs]|Zichy u|Zs[ée]ly|u Senju|Krapin|Trgu kod Ozlja|u Pagu|pa[šs]k\w+\)?$|op[ćc]ine pa[šs]k|Marcalt|Bornemis"),
 ]
 # What the printed text rests on. Statements about a manuscript come first; a printed work only if none.
 TRADITIONS = [
-    ("Copy or transcript", r"\b[Pp]rijepis|I[zs] (?:originaln\w+ )?(?:potvrd|listin)|[Kk]opi[jay]|prepisu|E transumpto"),
+    ("Copy or transcript", r"\b[Pp]rijepis|\b[Pp]repis[au]\b|[Dd]oslovni izvadak|[Ii]zvadak iz|[Ss]avremena potvrda|I[zs] (?:originaln\w+ )?(?:potvrd|listin)|[Kk]opi[jay]|prepisu|E transumpto"),
     ("Original", r"\bOri[gq]i?nal(?!\w* (?:not\. |ovjerovljenog |\w+\. )?(?:prijepis|potvrde ))|\boriginala u\b"),
     ("From a register", r"Reg\.? ?Ang|Regist?ri Angioini|[Ii]z [Rr]eg\b|[Rr]eg\. (?:orig|an\.)|reg\. Siclae|Registr\. bullarum"
-                        r"|Papi Avignonesi|[Ee]x [Rr]egistro|Reformationes|Libri reformationum|Diversa cancellariae"),
+                        r"|Papi Avignonesi|Reg\.? ?[Ss]uppl|\b[Ee] reg\. ann|\b[Ii]s reg\. an|Testamenta Notari|[Ee]x [Rr]egistro|Reformationes|Libri reformationum|Diver ?sa cancellariae|Diver ?sa notariae"),
     ("From a manuscript book", r"Liber priv|Liber stat|[Ii]z kodeksa|Privileg\.?,? monaster|Liber acclavatus|[Cc]od(?:ex|ice|\.)? (?:[Vv]atic|[Vv]atik|no\. ?\d{4})"
-                               r"|rukopis|Notae Joannis Lucii|Zbornik Bar ?toli|Bibl\w*\.? ?Vatic"),
+                               r"|rukopis|Notae Joannis Lucii|Bartoli Zbornik|Ru[iy][ćc]:? Rif+lessioni|Descr?\.? della mensa|notar\w*[.,]? knjig|knjiga \d+\. br|Zbornik Bar ?toli|Bibl\w*\.? ?Vatic"),
 ]
-PRINTED = (r"Luci|Farlati|Fej|Theiner|Wenzel|Tkal[čc]|Thall|Miklosich|Koller|Eubel|G[ée]res|Kukulj|Monum?\.|Monn?um|"
-           r"Nagy|Laszowski|Ljubi|Raynald|Sbaralea|Batthy|Kerc?selich|Muratori|Statuta|Wadding|Pray|Katona|Pu[čc]i|Starine|Smi[čc]iklas")
+PRINTED = (r"Luci|Farlati?|Fej|Theiner|Wenzel|Tkal[čc]|Thall|Miklosich|Koller|Eubel|G[ée]res|Kukulj|Monum?\.|Monn?um|"
+           r"Nagy|Laszowski|Ljubi|Raynald|Sbaralea|Batthy|Kerc?selich|Muratori|Statuta|Wadding|Bremond|Bullarium|Cod\.? dipl|v[áa]rmegye|Pray|Katona|Pu[čc]i|Starine|Smi[čc]iklas")
 EDITIONS = [
     ("Fejér", r"Fej"), ("Wenzel", r"Wenzel"), ("Tkalčić", r"Tkal[čc]"),
     ("Lučić (Lucius)", r"Luci"), ("Farlati", r"Farlati"), ("Theiner", r"Theiner"),

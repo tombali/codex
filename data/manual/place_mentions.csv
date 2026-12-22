@@ -2681,6 +2681,7 @@ cdc-10-0311,Veliuerch,property,,unreviewed,,text
 cdc-10-0311,Kamarcha,property,,doubtful,,text
 cdc-10-0312,Topolchascengurg,property,,unreviewed,,text
 cdc-10-0312,Mochricha,property,,unreviewed,,text
+cdc-10-0312,Bypouch,property,pl-1218,doubtful,"castle below which Ban Mikac's army stayed before 6 October 1338; the edition's index reads »Bypovac? (fortasse Lipovac)« and Kekez 2011, 120 and 389, takes it for Lipovac near Samobor, a Babonić castle (»Lypouch« 1283, »Lypowch« 1327); the B- is unexplained, and Dickenmann 1939, 51, records a stream Bipovac near Kostajnica on the Una",text
 cdc-10-0313,Camignanum,property,,doubtful,,text
 cdc-10-0313,Trececi,property,,doubtful,,text
 cdc-10-0313,Cotopagna,origin,,doubtful,may be a family byname,text
@@ -2902,6 +2903,8 @@ cdc-10-0395,Vasca,property,pl-1023,doubtful,,text
 cdc-10-0399,Garigh,origin,pl-1018,doubtful,,text
 cdc-10-0404,sanctam Sophiam,property,,unreviewed,,text
 cdc-10-0404,Cerno,origin,,doubtful,,text
+cdc-10-0405,Polana,property,,unreviewed,,text
+cdc-10-0405,Dubowch,property,,unreviewed,,text
 cdc-10-0406,Kernyn,property,,unreviewed,,text
 cdc-10-0406,Kamarcha,property,,doubtful,,text
 cdc-10-0407,Bossiglina,property,,unreviewed,,text
@@ -3070,8 +3073,1005 @@ cdc-10-0471,Cadra,origin,pl-0001,doubtful,reading of Zadar uncertain,text
 cdc-10-0472,Riucha,origin,,unreviewed,county of Rojc,text
 cdc-10-0473,Traguriensis,property,pl-0003,unreviewed,church and diocese of Trogir,text
 cdc-10-0473,Traguriensium,origin,pl-0003,unreviewed,,text
-cdc-10-0474,Punte,property,,doubtful,"tribute of Punta, identification unsure",text
+cdc-10-0474,Punte,property,pl-1068,doubtful,"Punta (Stagni) = Stonski Rat, the Ston peninsula: the ban's yearly tribute of 500 perpera for it (Ćirković 1964, 92; Antunica 2020, 2, 5–6); project's own identification",text
 cdc-10-0474,Ragusii,origin,pl-0008,unreviewed,,text
-cdc-10-0405,Polana,property,,unreviewed,,text
-cdc-10-0405,Dubowch,property,,unreviewed,,text
-cdc-10-0312,Bypouch,property,pl-1218,doubtful,"castle below which Ban Mikac's army stayed before 6 October 1338; the edition's index reads »Bypovac? (fortasse Lipovac)« and Kekez 2011, 120 and 389, takes it for Lipovac near Samobor, a Babonić castle (»Lypouch« 1283, »Lypowch« 1327); the B- is unexplained, and Dickenmann 1939, 51, records a stream Bipovac near Kostajnica on the Una",text
+cdc-11-0001,sanctum Clementum,property,,unreviewed,,text
+cdc-11-0001,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0002,Almisiensem,property,pl-1064,unreviewed,,text
+cdc-11-0002,Mucarensis,property,pl-1342,unreviewed,,text
+cdc-11-0003,Stoneuch,property,,doubtful,,text
+cdc-11-0003,Dolch,property,,unreviewed,,text
+cdc-11-0003,Stulbicha,property,,unreviewed,,text
+cdc-11-0003,Doblinech,property,,unreviewed,,text
+cdc-11-0003,Stekenateluke,property,,unreviewed,,text
+cdc-11-0003,Dobrizdenech,property,,unreviewed,,text
+cdc-11-0003,Modraspotok,property,,unreviewed,,text
+cdc-11-0003,Tibinch,property,,unreviewed,,text
+cdc-11-0003,Zancha,property,,unreviewed,,text
+cdc-11-0003,Zlanipotok,property,,unreviewed,,text
+cdc-11-0003,Churnech,property,,unreviewed,,text
+cdc-11-0003,Horoguiche,property,,unreviewed,,text
+cdc-11-0003,Poliche,property,,unreviewed,,text
+cdc-11-0003,sancti Mathey,property,,unreviewed,,text
+cdc-11-0003,Trechlanch,property,,unreviewed,,text
+cdc-11-0003,Vintorouch,property,,unreviewed,,text
+cdc-11-0003,Stulbichafeu,property,,unreviewed,,text
+cdc-11-0003,Iuanch,property,,unreviewed,,text
+cdc-11-0003,Golobouech,property,,unreviewed,,text
+cdc-11-0003,Reka,property,,unreviewed,,text
+cdc-11-0003,Biztra,property,,unreviewed,,text
+cdc-11-0003,Polanicha,property,,unreviewed,,text
+cdc-11-0003,Dobouch,property,,unreviewed,,text
+cdc-11-0003,Lubenik,property,,unreviewed,,text
+cdc-11-0003,Denche,property,,unreviewed,,text
+cdc-11-0003,Cladno,property,,unreviewed,,text
+cdc-11-0003,Scent Jakou,property,,unreviewed,,text
+cdc-11-0003,Scernouazela,property,,unreviewed,,text
+cdc-11-0004,sancti Petri noui de platea,property,,unreviewed,church site in Zadar,text
+cdc-11-0004,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0005,Apulie,property,pl-1143,unreviewed,,text
+cdc-11-0005,Ragusie,origin,pl-0008,unreviewed,,text
+cdc-11-0006,Spaleti,property,pl-0006,unreviewed,cathedral of St Domnius,text
+cdc-11-0007,Petriçanum,property,pl-1077,unreviewed,,text
+cdc-11-0007,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0008,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0009,Ragusii,origin,pl-0008,unreviewed,,text
+cdc-11-0009,Çenta,property,pl-1361,unreviewed,the markets of Zeta,text
+cdc-11-0009,Priseren,property,pl-1346,unreviewed,the market of Prizren,text
+cdc-11-0009,Nerodimle,origin,pl-1307,unreviewed,where the king's charter was given,text
+cdc-11-0010,Ragusii,origin,pl-0008,unreviewed,,text
+cdc-11-0010,Priseren,property,pl-1346,unreviewed,customs of Prizren; also where the charter was written,text
+cdc-11-0010,Çenta,property,pl-1361,unreviewed,customs of Zeta,text
+cdc-11-0011,Chehy,property,pl-1115,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0011,Rakonuk,origin,pl-1032,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0012,Nonę,origin,pl-0023,unreviewed,,text
+cdc-11-0013,sancti Siluestri,property,,unreviewed,church area in Zadar,text
+cdc-11-0013,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0014,Semelnico,origin,,unreviewed,,text
+cdc-11-0014,Ancona,property,pl-1079,unreviewed,,text
+cdc-11-0014,Flumine,property,pl-1282,unreviewed,,text
+cdc-11-0014,Segnia,property,pl-0012,unreviewed,,text
+cdc-11-0014,Sibenico,property,pl-0030,unreviewed,,text
+cdc-11-0014,Obroueç,property,pl-1075,unreviewed,,text
+cdc-11-0015,Podcholmec,property,,unreviewed,,text
+cdc-11-0015,Laguste,property,pl-0028,unreviewed,,text
+cdc-11-0015,Ragusio,origin,pl-0008,unreviewed,,text
+cdc-11-0016,Thoplica,property,,doubtful,river and church of St George; not identified (a river: not linked),text
+cdc-11-0017,Nauglovi,property,,unreviewed,,text
+cdc-11-0017,Veglae,origin,pl-0014,unreviewed,,text
+cdc-11-0019,Medvey,property,pl-1029,unreviewed,,text
+cdc-11-0021,Bibano,property,pl-1126,doubtful,identification uncertain,text
+cdc-11-0021,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0022,monte Grecensi,property,pl-0004,unreviewed,,text
+cdc-11-0023,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0024,insula sancti Michaelis,property,pl-1080,doubtful,"island of St Michael de Monte, not identified; same spelling as identified in earlier volumes",text
+cdc-11-0024,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0025,Riui,property,,doubtful,"district in Zadar, reading Riui/Riva",text
+cdc-11-0025,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0026,Prydissinch,property,,unreviewed,,text
+cdc-11-0027,Kaneuicha,property,,unreviewed,,text
+cdc-11-0028,Ancone,property,pl-1079,unreviewed,,text
+cdc-11-0028,Hobrouaç,property,pl-1075,unreviewed,,text
+cdc-11-0028,Jadrenses,origin,pl-0001,unreviewed,,text
+cdc-11-0029,Trebesyn,property,,unreviewed,,text
+cdc-11-0030,Sytomeryafew,property,,unreviewed,,text
+cdc-11-0031,Scenyensibus,origin,pl-0012,unreviewed,,text
+cdc-11-0032,Bibano,property,pl-1126,doubtful,identification uncertain,text
+cdc-11-0035,Medwey,property,pl-1029,unreviewed,,text
+cdc-11-0035,castro Grecensi,property,pl-0004,unreviewed,,text
+cdc-11-0036,Petricanum,property,pl-1077,unreviewed,,text
+cdc-11-0036,valle sancti Vigilii,property,,unreviewed,,text
+cdc-11-0036,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0037,Zagabriensem,property,pl-0004,unreviewed,,text
+cdc-11-0037,Cenadiensi,property,pl-1174,unreviewed,,text
+cdc-11-0037,Colocensem,property,pl-0047,unreviewed,,text
+cdc-11-0038,Hobrouaç,property,pl-1075,doubtful,which Obrovac is uncertain,text
+cdc-11-0038,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0039,monte beate Katherine,property,,unreviewed,,text
+cdc-11-0040,Lucorani,property,pl-1072,doubtful,island name as written; identification uncertain,text
+cdc-11-0040,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0041,Podchomeç,property,,unreviewed,,text
+cdc-11-0041,Lagusta,property,pl-0028,unreviewed,,text
+cdc-11-0042,Vodichan,property,,unreviewed,,text
+cdc-11-0043,Draginich,property,,unreviewed,,text
+cdc-11-0043,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0044,Garyghfeu,property,,unreviewed,,text
+cdc-11-0044,Gerzenche,property,,unreviewed,,text
+cdc-11-0044,Wynodol,property,,unreviewed,,text
+cdc-11-0044,Jelenoch,property,,unreviewed,,text
+cdc-11-0044,vico Latinorum,property,,doubtful,toll location; identification uncertain,text
+cdc-11-0045,Petrecane,property,pl-1077,unreviewed,,text
+cdc-11-0045,Cerodolum,origin,,unreviewed,,text
+cdc-11-0045,sanctam Sophiam,origin,,unreviewed,,text
+cdc-11-0046,Segniam,property,pl-0012,unreviewed,,text
+cdc-11-0046,Apulia,property,pl-1143,unreviewed,,text
+cdc-11-0046,Jadrae,origin,pl-0001,unreviewed,,text
+cdc-11-0047,Sclauonie,property,pl-1206,unreviewed,the land between the Drava and the Gozd,text
+cdc-11-0048,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0049,Pagi,property,pl-1007,unreviewed,salt pans at Pag,text
+cdc-11-0050,Stopna,property,,unreviewed,,text
+cdc-11-0050,Gersenche,property,,unreviewed,,text
+cdc-11-0051,Ozol,property,pl-0042,unreviewed,free village under the castle of Ozalj,text
+cdc-11-0052,Zagrabia,origin,pl-0004,unreviewed,,text
+cdc-11-0053,Wruzy,property,,unreviewed,,text
+cdc-11-0053,Wolkow,property,pl-1043,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0054,Zagrabiam,property,pl-0004,unreviewed,,text
+cdc-11-0055,Morouch,origin,,unreviewed,,text
+cdc-11-0055,Eng,origin,,unreviewed,,text
+cdc-11-0057,Toplica,property,pl-0019,doubtful,not identified; same spelling as identified in earlier volumes,text
+cdc-11-0058,Zagrabiam,property,pl-0004,unreviewed,,text
+cdc-11-0059,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0060,Grecensi,origin,pl-0004,unreviewed,,text
+cdc-11-0061,Apulie,property,pl-1143,unreviewed,,text
+cdc-11-0061,Ragusio,origin,pl-0008,unreviewed,,text
+cdc-11-0062,Tragurii,origin,pl-0003,unreviewed,,text
+cdc-11-0063,Nouoselci,origin,,unreviewed,,text
+cdc-11-0063,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0064,Ztoydrasa,property,,unreviewed,,text
+cdc-11-0064,Wereuche,property,pl-1024,unreviewed,,text
+cdc-11-0065,Scincha,property,,unreviewed,,text
+cdc-11-0065,Zirch,property,,unreviewed,,text
+cdc-11-0065,Janorya,property,,unreviewed,,text
+cdc-11-0065,Zauersa,property,,unreviewed,,text
+cdc-11-0065,Belavowch,property,,unreviewed,,text
+cdc-11-0065,Cosech,property,,unreviewed,,text
+cdc-11-0065,Cyrkuenicha,property,,unreviewed,,text
+cdc-11-0065,Cozyrit,property,,unreviewed,mountain before the castle,text
+cdc-11-0065,Thomasinteleke,property,,unreviewed,,text
+cdc-11-0065,Marizlowteleke,property,,unreviewed,,text
+cdc-11-0065,Damyanteleki,property,,unreviewed,,text
+cdc-11-0065,Thomethteleke,property,,unreviewed,,text
+cdc-11-0066,sanctum Ireneum,property,,doubtful,not identified,text
+cdc-11-0067,Gradech,property,,unreviewed,,text
+cdc-11-0068,Zagrabiensi,property,pl-0004,unreviewed,the diocese in which tithes are due,text
+cdc-11-0069,Stennichnak,property,pl-0049,doubtful,castle; identification uncertain,text
+cdc-11-0070,Moroucha,property,,unreviewed,,text
+cdc-11-0070,Glaunicha,property,pl-1118,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0070,Sytomeriam,property,,unreviewed,,text
+cdc-11-0070,Zlathopasnam,property,,unreviewed,,text
+cdc-11-0070,Venerkoucy,property,,unreviewed,,text
+cdc-11-0070,Benkwelge,property,,unreviewed,,text
+cdc-11-0070,Gurgeucy,property,,unreviewed,,text
+cdc-11-0070,Terezthenik,property,,unreviewed,,text
+cdc-11-0070,Ludbreg,origin,pl-1033,unreviewed,,text
+cdc-11-0071,Zelina,property,pl-1275,unreviewed,,text
+cdc-11-0071,Pousateleke,property,,unreviewed,,text
+cdc-11-0071,Palustelek,property,,unreviewed,,text
+cdc-11-0071,Globochech,property,pl-1251,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0071,Megurechye,property,,unreviewed,,text
+cdc-11-0071,Olsopzerie,property,,unreviewed,,text
+cdc-11-0071,Bozynawlge,property,,unreviewed,,text
+cdc-11-0071,Nezpesa,property,,unreviewed,,text
+cdc-11-0071,Moroucha,property,,unreviewed,,text
+cdc-11-0071,Ludbreg,origin,pl-1033,unreviewed,,text
+cdc-11-0072,Morocha,property,pl-1073,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0072,Glawnicha,property,,unreviewed,,text
+cdc-11-0072,Ludbreg,origin,pl-1033,unreviewed,,text
+cdc-11-0073,Catharensem,property,pl-0025,unreviewed,,text
+cdc-11-0074,Catharensis,property,pl-0025,unreviewed,,text
+cdc-11-0075,Clissie,property,pl-0024,unreviewed,castle where the men are to be handed over,text
+cdc-11-0076,Placentia,origin,pl-1231,unreviewed,,text
+cdc-11-0077,Milglaccicham,property,,unreviewed,,text
+cdc-11-0077,Cauallariam,property,,unreviewed,,text
+cdc-11-0077,insula Magna,property,pl-1004,doubtful,island not identified; same spelling as identified in earlier volumes,text
+cdc-11-0077,insula Pagi,property,pl-1007,unreviewed,salt pans,text
+cdc-11-0077,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0079,Thoplica,property,pl-1339,doubtful,not identified; same spelling as identified in earlier volumes,text
+cdc-11-0079,Moroucha,property,,unreviewed,,text
+cdc-11-0079,Ludbreeg,origin,pl-1033,unreviewed,,text
+cdc-11-0080,Treçci,property,,unreviewed,,text
+cdc-11-0080,Breberio,origin,pl-0053,doubtful,home village not identified; same spelling as identified in earlier volumes,text
+cdc-11-0080,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0081,Segnie,property,pl-0012,unreviewed,,text
+cdc-11-0082,Jadre,property,pl-0001,unreviewed,,text
+cdc-11-0083,Bocagn,property,,doubtful,"field name, partly bracketed in text",text
+cdc-11-0083,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0084,Sibenicensis,property,pl-0030,unreviewed,,text
+cdc-11-0084,Tribuniensem,property,pl-1343,doubtful,Tribuniensis taken as Trebinje,text
+cdc-11-0085,Bibanum,property,pl-1126,unreviewed,,text
+cdc-11-0085,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0086,Hothkow,property,,doubtful,,text
+cdc-11-0086,Scenthgyurgh,property,,doubtful,,text
+cdc-11-0086,Rakonuk,property,pl-1032,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0086,Zagrabiensis,property,pl-0004,unreviewed,,text
+cdc-11-0086,Medue,property,pl-1029,doubtful,castle Medue near Zagreb,text
+cdc-11-0087,Lagusta,origin,pl-0028,unreviewed,,text
+cdc-11-0087,Dubroua,property,pl-0008,unreviewed,vineyard in the field of Dubrovnik,text
+cdc-11-0088,Ragusine,origin,pl-0008,unreviewed,,text
+cdc-11-0088,Stangnensem,property,pl-1069,unreviewed,,text
+cdc-11-0088,Corzula,property,pl-1188,unreviewed,,text
+cdc-11-0089,Semelnich,property,,doubtful,,text
+cdc-11-0089,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0089,Ancona,property,pl-1079,unreviewed,,text
+cdc-11-0089,Flumine,property,pl-1282,unreviewed,,text
+cdc-11-0089,Segnia,property,pl-0012,unreviewed,,text
+cdc-11-0089,Sibenico,property,pl-0030,unreviewed,,text
+cdc-11-0089,Obrouaç,property,pl-1075,doubtful,,text
+cdc-11-0090,Ragusiensis,origin,pl-0008,unreviewed,,text
+cdc-11-0090,Stagnensem,property,pl-1069,unreviewed,,text
+cdc-11-0091,Alsech,property,,doubtful,,text
+cdc-11-0092,Segnie,origin,pl-0012,unreviewed,,text
+cdc-11-0092,Obolniça,property,,doubtful,,text
+cdc-11-0093,Eçci,property,,doubtful,island not identified with certainty,text
+cdc-11-0093,Barsane,property,,doubtful,,text
+cdc-11-0093,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0094,vicus Latinorum,property,,doubtful,village of the Latins in Zagreb,text
+cdc-11-0094,Zagrabie,property,pl-0004,unreviewed,,text
+cdc-11-0095,Zelna,property,,doubtful,,text
+cdc-11-0095,Moroucha,property,,doubtful,,text
+cdc-11-0096,Gradisca,property,pl-1093,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0096,Karasa,property,,doubtful,river,text
+cdc-11-0096,Bara,property,,doubtful,text reads Bara[na],text
+cdc-11-0097,Almissiensis,origin,pl-1064,unreviewed,,text
+cdc-11-0097,Stagnine,property,,doubtful,,text
+cdc-11-0097,Macarensem,origin,pl-1342,unreviewed,,text
+cdc-11-0098,Faffona,origin,,doubtful,,text
+cdc-11-0098,insula Magna,origin,pl-1004,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0098,Ancone,property,pl-1079,unreviewed,,text
+cdc-11-0098,Hobrouaç,property,pl-1075,doubtful,,text
+cdc-11-0100,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0101,Bozna,property,pl-1084,unreviewed,,text
+cdc-11-0102,Tragurii,property,pl-0003,unreviewed,church of St Lawrence in Trogir,text
+cdc-11-0104,Garyg,origin,pl-1018,unreviewed,,text
+cdc-11-0105,Gresenche,property,pl-1030,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0105,Garygh,origin,pl-1018,unreviewed,,text
+cdc-11-0106,Thopolchazengurg,property,,doubtful,,text
+cdc-11-0107,Eçci,property,,doubtful,island not identified with certainty,text
+cdc-11-0107,Eco,origin,,doubtful,,text
+cdc-11-0108,Tragurio,origin,pl-0003,unreviewed,,text
+cdc-11-0109,Breztowicza,property,,doubtful,,text
+cdc-11-0110,Buccari,property,pl-1344,unreviewed,,text
+cdc-11-0110,Segne,property,pl-0012,unreviewed,,text
+cdc-11-0110,Bari,property,pl-0031,unreviewed,,text
+cdc-11-0110,Baroli,property,pl-0055,unreviewed,,text
+cdc-11-0111,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0112,Tragurii,origin,pl-0003,unreviewed,,text
+cdc-11-0113,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0114,Bokoucha,property,,doubtful,,text
+cdc-11-0115,Blyna,property,pl-1159,doubtful,identification uncertain,text
+cdc-11-0115,Zagrabiensi,property,pl-0004,unreviewed,county,text
+cdc-11-0116,Neuiglane,property,,doubtful,,text
+cdc-11-0116,Fafogna,origin,,doubtful,,text
+cdc-11-0117,Jadra,origin,pl-0001,unreviewed,,text
+cdc-11-0117,Rogoue,property,,doubtful,tithe of Rogoue and its villages,text
+cdc-11-0118,Blyna,property,pl-1159,doubtful,identification uncertain,text
+cdc-11-0118,Zela,property,,doubtful,,text
+cdc-11-0118,Benyn,property,,doubtful,,text
+cdc-11-0118,Trebozyl,property,,doubtful,,text
+cdc-11-0119,Almisium,property,pl-1064,unreviewed,,text
+cdc-11-0120,Mucarensem,property,pl-1342,doubtful,"see of the bishop, lying in the ban's land",text
+cdc-11-0121,Colocensis,property,pl-0047,unreviewed,,text
+cdc-11-0121,Bachiensis,property,pl-0026,unreviewed,,text
+cdc-11-0121,Varadini Petri,property,pl-0060,unreviewed,,text
+cdc-11-0121,Belefontis,property,pl-1356,unreviewed,,text
+cdc-11-0122,promontorio Zagrabiensi,origin,,doubtful,,text
+cdc-11-0123,Patiana,property,,doubtful,near the river of Kotor,text
+cdc-11-0123,Cathari,origin,pl-0025,unreviewed,,text
+cdc-11-0124,Peschimano,property,pl-1001,unreviewed,,text
+cdc-11-0124,Magna,property,pl-1004,doubtful,village on the island; same spelling as identified in earlier volumes,text
+cdc-11-0124,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0125,Sclauoniam,property,,unreviewed,Slavonia,text
+cdc-11-0125,Grecensi,origin,pl-0004,doubtful,,text
+cdc-11-0125,Kapruncha,origin,pl-1076,doubtful,,text
+cdc-11-0126,Zagrabiensis,property,pl-0004,unreviewed,,text
+cdc-11-0127,Sibenicensis,property,pl-0030,unreviewed,,text
+cdc-11-0128,Zaua,property,,unreviewed,river,text
+cdc-11-0128,Rakithouech,property,,doubtful,,text
+cdc-11-0129,Vmbla,property,pl-1355,doubtful,Umbla taken as the Dubrovnik river district,text
+cdc-11-0130,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0131,Vmbla,property,pl-1355,doubtful,Umbla taken as the Dubrovnik river district,text
+cdc-11-0132,Gostouich,property,,doubtful,,text
+cdc-11-0132,Ludbreg,origin,pl-1033,unreviewed,,text
+cdc-11-0133,Florencia,origin,pl-0065,unreviewed,,text
+cdc-11-0134,Catharensi,property,pl-0025,unreviewed,diocese,text
+cdc-11-0134,Buduanensis,property,pl-1345,unreviewed,,text
+cdc-11-0134,Petraniza,property,,doubtful,,text
+cdc-11-0134,Chertale,property,,doubtful,,text
+cdc-11-0134,Tombe,property,,doubtful,,text
+cdc-11-0134,Gradez,property,,doubtful,,text
+cdc-11-0134,Resson,property,pl-1347,doubtful,,text
+cdc-11-0134,Pinta,property,,doubtful,,text
+cdc-11-0134,Zeptat,property,,doubtful,,text
+cdc-11-0134,Canal,property,pl-1360,doubtful,,text
+cdc-11-0134,Prisren,property,pl-1346,doubtful,,text
+cdc-11-0134,Beruenich,property,,doubtful,,text
+cdc-11-0134,Gergoniste,property,,doubtful,,text
+cdc-11-0134,Malont,property,,doubtful,,text
+cdc-11-0135,Thoplica sancti Georgii,property,,doubtful,,text
+cdc-11-0137,Blyzna,property,,doubtful,,text
+cdc-11-0137,Dracta,property,,doubtful,,text
+cdc-11-0137,Wyuar,property,pl-1312,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0137,Medwe,property,pl-1029,doubtful,,text
+cdc-11-0138,Sumus,property,,doubtful,,text
+cdc-11-0138,Wolkow,property,pl-1043,doubtful,county; same spelling as identified in earlier volumes,text
+cdc-11-0138,Dywanfolua,property,,doubtful,,text
+cdc-11-0138,Zelenzad,property,,doubtful,,text
+cdc-11-0138,Morouth,origin,,doubtful,,text
+cdc-11-0139,Gerech,property,pl-0004,doubtful,,text
+cdc-11-0140,Thoplica,property,pl-1339,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0141,Peschimanum,origin,pl-1001,unreviewed,,text
+cdc-11-0142,Lagusta,property,pl-0028,unreviewed,,text
+cdc-11-0143,Gresenczha,origin,,doubtful,,text
+cdc-11-0144,Gresencha,origin,,doubtful,,text
+cdc-11-0145,Chasmensis,property,pl-0002,unreviewed,,text
+cdc-11-0146,Nadesibidole,property,,doubtful,,text
+cdc-11-0146,Potstenie,property,,doubtful,,text
+cdc-11-0146,Prodasa,origin,,doubtful,,text
+cdc-11-0147,Struga,property,pl-1256,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0148,Stu pna,property,,doubtful,text reads Stu pna,text
+cdc-11-0148,Gresencha,property,,doubtful,county,text
+cdc-11-0148,Garig,origin,pl-1018,unreviewed,,text
+cdc-11-0149,Rogh,property,,doubtful,castle,text
+cdc-11-0149,Berberio,origin,pl-0053,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0150,Hobrouaç,property,,doubtful,,text
+cdc-11-0153,Brisceuo,origin,,doubtful,,text
+cdc-11-0153,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0154,Babindub,property,pl-1127,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0154,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0155,Jadrae,origin,pl-0001,unreviewed,,text
+cdc-11-0156,Segnie,property,pl-0012,unreviewed,,text
+cdc-11-0157,Pochitel,property,,doubtful,,text
+cdc-11-0157,Scerb,property,,doubtful,,text
+cdc-11-0157,Stog,property,,doubtful,,text
+cdc-11-0157,Vnch,property,,doubtful,,text
+cdc-11-0157,Tininii,property,pl-1137,unreviewed,,text
+cdc-11-0157,Brechow,property,,doubtful,,text
+cdc-11-0157,Cetina,property,pl-1296,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0157,Cliscia,property,pl-0024,unreviewed,,text
+cdc-11-0158,Vnaz,property,,doubtful,,text
+cdc-11-0158,Potçitel,property,,doubtful,,text
+cdc-11-0158,Serb,property,pl-1194,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0158,Stok,property,,doubtful,,text
+cdc-11-0158,Tign,property,pl-1137,unreviewed,,text
+cdc-11-0158,Breç,property,,doubtful,,text
+cdc-11-0158,Cethina,property,pl-1296,doubtful,,text
+cdc-11-0158,Clissia,property,pl-0024,unreviewed,,text
+cdc-11-0159,Grecensis,origin,pl-0004,doubtful,,text
+cdc-11-0160,Sclavoniae,property,pl-1206,doubtful,"Slavonia, region where provveditors are sent; same spelling as identified in earlier volumes",text
+cdc-11-0161,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0162,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0163,Posterna,property,pl-1259,unreviewed,,text
+cdc-11-0163,Dolo,origin,pl-1298,doubtful,Dol on Brač,text
+cdc-11-0164,Dolo,origin,pl-1298,doubtful,island of Brač implied by the Brač officials; not stated for Dolo itself,text
+cdc-11-0164,Posterna,property,,unreviewed,,text
+cdc-11-0165,Jadrae,origin,pl-0001,unreviewed,,text
+cdc-11-0166,Jadrae,origin,pl-0001,unreviewed,,text
+cdc-11-0167,Lapuch,origin,pl-1058,doubtful,identification uncertain; same spelling as identified in earlier volumes,text
+cdc-11-0168,Jadrae,origin,pl-0001,unreviewed,,text
+cdc-11-0169,Jadra,origin,pl-0001,unreviewed,,text
+cdc-11-0170,Zumzed,property,,unreviewed,,text
+cdc-11-0171,Zumzed,property,,unreviewed,,text
+cdc-11-0172,Pergoue Podubrelie,property,,unreviewed,,text
+cdc-11-0173,Maurocha,origin,,doubtful,"castle of Maurocha and Glaunicha, identification uncertain",text
+cdc-11-0173,Glaunicha,origin,pl-1118,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0174,Bokoucham,property,,doubtful,Bukoucha/Bokoucha in Križevci county,text
+cdc-11-0174,Zenthmiklous,property,,doubtful,,text
+cdc-11-0174,Mochnik,property,,doubtful,,text
+cdc-11-0174,Kechkonchon,property,,doubtful,,text
+cdc-11-0174,Dobrafolua,property,,doubtful,,text
+cdc-11-0174,Borschanch,property,,doubtful,,text
+cdc-11-0174,Gara,property,pl-1034,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0175,Garig,property,pl-1018,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0176,Jadrae,origin,pl-0001,unreviewed,,text
+cdc-11-0177,Gerech,property,pl-0004,unreviewed,,text
+cdc-11-0178,Blata,property,,doubtful,,text
+cdc-11-0178,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0179,Glonicha,property,,doubtful,,text
+cdc-11-0179,Morocha,property,pl-1073,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0179,Ludbreg,origin,pl-1033,unreviewed,,text
+cdc-11-0180,Melite,property,pl-1067,unreviewed,,text
+cdc-11-0182,Vrnepch,property,,doubtful,,text
+cdc-11-0182,Vgra,property,pl-1241,doubtful,"county/castle of Ugra, identification uncertain; same spelling as identified in earlier volumes",text
+cdc-11-0183,Cucliça,property,,doubtful,,text
+cdc-11-0183,Cali,property,,doubtful,,text
+cdc-11-0183,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0184,Botmonostura,property,pl-1357,doubtful,,text
+cdc-11-0185,Chanadiensem,property,pl-1174,doubtful,,text
+cdc-11-0185,Kaproncha,property,pl-1076,doubtful,,text
+cdc-11-0188,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0189,Zagrabia,origin,pl-0004,unreviewed,,text
+cdc-11-0190,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0190,Gliganum,property,,doubtful,,text
+cdc-11-0190,Peschimanum,property,,doubtful,,text
+cdc-11-0191,Predysynch,property,,doubtful,,text
+cdc-11-0191,Orboa,origin,,doubtful,,text
+cdc-11-0192,Zyn,property,pl-1195,doubtful,,text
+cdc-11-0192,Cetina,property,pl-1296,unreviewed,,text
+cdc-11-0192,Brechewo,property,,doubtful,,text
+cdc-11-0192,Pogle,property,,doubtful,,text
+cdc-11-0192,Chamichech,property,,doubtful,,text
+cdc-11-0192,Besenew,property,,doubtful,,text
+cdc-11-0192,Tininium,property,pl-1137,unreviewed,,text
+cdc-11-0192,Pachitel,property,,doubtful,,text
+cdc-11-0192,Szereb,property,,doubtful,,text
+cdc-11-0192,Vnach,property,,doubtful,,text
+cdc-11-0193,Methlica,property,pl-1268,unreviewed,,text
+cdc-11-0193,Chernomel,origin,pl-1280,unreviewed,,text
+cdc-11-0194,Chernilievecz,property,,doubtful,,text
+cdc-11-0194,Jazterbarzka,origin,pl-1161,unreviewed,,text
+cdc-11-0195,sancti Damiani de Monte,property,,doubtful,"church on Rab, site unidentified",text
+cdc-11-0196,Zagrabia,origin,pl-0004,unreviewed,,text
+cdc-11-0197,Kataro,property,pl-0025,unreviewed,,text
+cdc-11-0197,Scuteri,property,pl-0056,unreviewed,,text
+cdc-11-0198,Jadrae,origin,pl-0001,unreviewed,,text
+cdc-11-0199,Cottlaredol,property,,doubtful,,text
+cdc-11-0199,Gremica,property,,doubtful,,text
+cdc-11-0199,Sibinicho,origin,pl-0030,unreviewed,,text
+cdc-11-0200,Calidis aquis,property,,doubtful,,text
+cdc-11-0200,Tarsath,property,,doubtful,,text
+cdc-11-0200,Titulio,property,pl-1306,doubtful,,text
+cdc-11-0200,Ardutio,property,,doubtful,,text
+cdc-11-0201,Canal,property,pl-1360,doubtful,,text
+cdc-11-0201,Tribunia,property,pl-1343,doubtful,,text
+cdc-11-0201,Drazaviza,property,,doubtful,,text
+cdc-11-0201,Resson,property,pl-1347,doubtful,,text
+cdc-11-0201,Budua,property,pl-1345,unreviewed,,text
+cdc-11-0201,Lastua,property,,doubtful,,text
+cdc-11-0201,Prisren,property,pl-1346,unreviewed,,text
+cdc-11-0201,Novaberda,property,pl-1129,unreviewed,,text
+cdc-11-0201,Trepte,property,,doubtful,,text
+cdc-11-0201,laneva,property,,doubtful,,text
+cdc-11-0201,Coporich,property,,doubtful,,text
+cdc-11-0201,Plane,property,,doubtful,,text
+cdc-11-0201,Ostacia,property,,doubtful,,text
+cdc-11-0201,Berschova,property,,doubtful,,text
+cdc-11-0201,Rudnich,property,,doubtful,,text
+cdc-11-0201,Lipnich,property,,doubtful,,text
+cdc-11-0201,Chelminia,property,,doubtful,,text
+cdc-11-0201,Save,property,,doubtful,,text
+cdc-11-0201,Mazovia,property,pl-1362,doubtful,,text
+cdc-11-0201,Golubezi,property,pl-1349,doubtful,,text
+cdc-11-0201,Belgard,property,pl-1348,unreviewed,,text
+cdc-11-0202,Chelmia,property,,doubtful,,text
+cdc-11-0202,Save,property,,doubtful,,text
+cdc-11-0202,Lipinch,property,,doubtful,,text
+cdc-11-0203,Mazonia,property,pl-1362,doubtful,,text
+cdc-11-0203,Golubezi,property,pl-1349,doubtful,,text
+cdc-11-0203,Relgard,property,pl-1348,doubtful,misprint for Belgard,text
+cdc-11-0204,Greben,origin,pl-1121,doubtful,"castle of Greben, identification uncertain; same spelling as identified in earlier volumes",text
+cdc-11-0205,Ludbreg,origin,pl-1033,unreviewed,,text
+cdc-11-0205,Kamarcha,origin,pl-1244,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0205,Kemluk,origin,,doubtful,,text
+cdc-11-0205,Guerche,origin,,doubtful,,text
+cdc-11-0205,Crisio,origin,pl-0022,unreviewed,,text
+cdc-11-0205,Struga,origin,pl-1256,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0206,Kapruncha,origin,pl-1076,unreviewed,,text
+cdc-11-0207,Sumus,property,,doubtful,,text
+cdc-11-0207,Gyanfolua,property,,doubtful,,text
+cdc-11-0207,Zelenzad,property,,doubtful,,text
+cdc-11-0207,Morouth,origin,,doubtful,,text
+cdc-11-0208,Jadrae,origin,pl-0001,unreviewed,,text
+cdc-11-0210,Glogoncha,property,,doubtful,,text
+cdc-11-0210,Guordak,property,,doubtful,,text
+cdc-11-0210,Ivangh,property,pl-1106,doubtful,,text
+cdc-11-0211,Vinichna,property,,doubtful,,text
+cdc-11-0212,Gelani,property,,doubtful,,text
+cdc-11-0212,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0213,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0214,Zumzed,property,,unreviewed,,text
+cdc-11-0215,Crisiensium,origin,pl-0022,unreviewed,,text
+cdc-11-0217,montis Grecensis,property,pl-0004,unreviewed,,text
+cdc-11-0218,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0219,Kamen,property,,doubtful,,text
+cdc-11-0219,Zana,origin,pl-1038,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0220,Kasina,property,,doubtful,,text
+cdc-11-0220,Cobilia,property,,doubtful,,text
+cdc-11-0220,Scyuibla,property,,doubtful,,text
+cdc-11-0220,Grech,origin,pl-0004,unreviewed,,text
+cdc-11-0221,Nizlonyn,property,,doubtful,,text
+cdc-11-0223,Celsano,property,,doubtful,,text
+cdc-11-0223,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0225,Garig,property,pl-1018,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0225,Gersenche,property,,doubtful,,text
+cdc-11-0226,Peousouch,property,,doubtful,,text
+cdc-11-0226,Rakitouch,property,,doubtful,,text
+cdc-11-0228,Gelani,origin,,doubtful,,text
+cdc-11-0228,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0229,Berda,property,,doubtful,,text
+cdc-11-0229,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0231,Crisiensis,origin,pl-0022,unreviewed,,text
+cdc-11-0231,Jadram,property,pl-0001,unreviewed,,text
+cdc-11-0232,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0233,Cobilia,property,,doubtful,,text
+cdc-11-0233,Scuiblan,property,,doubtful,,text
+cdc-11-0233,Grecensibus,origin,pl-0004,unreviewed,,text
+cdc-11-0234,Sibenicensi,property,pl-0030,unreviewed,,text
+cdc-11-0235,Oztrozech,origin,,doubtful,,text
+cdc-11-0236,Almisiense,property,pl-1064,unreviewed,,text
+cdc-11-0236,Mucarensis,property,pl-1342,doubtful,,text
+cdc-11-0237,Brezencha,property,,doubtful,,text
+cdc-11-0237,Noogh Kemluk,property,,doubtful,,text
+cdc-11-0239,Ragusio,origin,pl-0008,unreviewed,,text
+cdc-11-0240,Zelnycha,property,,unreviewed,,text
+cdc-11-0240,Kanizka,origin,,doubtful,several places of this name,text
+cdc-11-0240,Belch,property,pl-1354,doubtful,castle named only as the seizer's base,text
+cdc-11-0241,Kapruncha,property,pl-1076,unreviewed,,text
+cdc-11-0242,Zeweybok,origin,,doubtful,,text
+cdc-11-0243,Sospotok,property,,unreviewed,,text
+cdc-11-0243,Stobicha,property,,unreviewed,,text
+cdc-11-0243,Medue,property,pl-1029,doubtful,"mountain, identification uncertain; same spelling as identified in earlier volumes",text
+cdc-11-0243,Zagrabiensi,property,pl-1054,unreviewed,,text
+cdc-11-0244,Jalez,property,,unreviewed,,text
+cdc-11-0246,Colocensis,property,pl-0047,unreviewed,archdiocese,text
+cdc-11-0246,Sirmiensis,property,pl-1048,doubtful,diocese of Srijem/Sirmium; same spelling as identified in earlier volumes,text
+cdc-11-0247,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0248,Laguste,origin,pl-0028,unreviewed,,text
+cdc-11-0248,Solcen,property,,unreviewed,,text
+cdc-11-0248,Dubraua,property,,unreviewed,,text
+cdc-11-0249,Segusd,property,,doubtful,,text
+cdc-11-0249,Wylak,property,pl-0046,doubtful,text garbled (bad Wylak); same spelling as identified in earlier volumes,text
+cdc-11-0249,Chukunya,property,,doubtful,,text
+cdc-11-0250,Ialez,property,,unreviewed,,text
+cdc-11-0251,Mraczlin,origin,,doubtful,,text
+cdc-11-0251,Rakythowecz,property,,doubtful,,text
+cdc-11-0252,Komar,property,,unreviewed,,text
+cdc-11-0252,Denth,property,,doubtful,,text
+cdc-11-0252,Chakan,origin,,doubtful,,text
+cdc-11-0253,Ludbreg,origin,pl-1033,unreviewed,,text
+cdc-11-0253,Kamarcha,origin,pl-1244,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0253,Prodauicz,origin,,doubtful,,text
+cdc-11-0253,Struga,origin,pl-1256,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0253,Ryuche,origin,pl-0069,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0253,Crisio,origin,pl-0022,unreviewed,,text
+cdc-11-0253,Kemluk,origin,,doubtful,,text
+cdc-11-0254,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0255,Catharo,property,pl-0025,unreviewed,,text
+cdc-11-0255,Scutari,property,pl-0056,unreviewed,,text
+cdc-11-0256,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0257,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0258,Jadra,origin,pl-0001,unreviewed,,text
+cdc-11-0258,Mocro,property,,unreviewed,,text
+cdc-11-0258,Pestman,property,,unreviewed,"vineyards, also spelt Pistuman",text
+cdc-11-0259,Dyako,property,pl-0016,unreviewed,,text
+cdc-11-0260,Predysynch,property,,unreviewed,,text
+cdc-11-0260,Orboua,origin,,doubtful,,text
+cdc-11-0261,Crapina,property,pl-1020,unreviewed,,text
+cdc-11-0262,Zomobur,origin,pl-1056,unreviewed,,text
+cdc-11-0263,Vesprimiensem,property,pl-1170,unreviewed,,text
+cdc-11-0263,Zagrabiensis,origin,pl-0004,unreviewed,,text
+cdc-11-0264,Campo,property,pl-1066,doubtful,the Field of Zagreb,text
+cdc-11-0265,Osrignum,property,,unreviewed,,text
+cdc-11-0265,Jadra,origin,pl-0001,unreviewed,,text
+cdc-11-0265,Babindub,origin,pl-1127,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0266,Gillanum,property,,unreviewed,,text
+cdc-11-0266,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0267,Petreçanum,property,pl-1077,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0267,Blatta,origin,,doubtful,,text
+cdc-11-0267,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0268,Obrezina,property,,unreviewed,,text
+cdc-11-0268,Preulaka,property,,unreviewed,,text
+cdc-11-0268,Stitaria,property,,doubtful,church of St Martin,text
+cdc-11-0268,Glaunicha,origin,pl-1118,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0269,Almissensi,property,pl-1064,unreviewed,,text
+cdc-11-0269,Macarensi,property,pl-1342,unreviewed,,text
+cdc-11-0269,Pustam Wrulam,property,,doubtful,,text
+cdc-11-0269,Sibinicensem,origin,pl-0030,unreviewed,,text
+cdc-11-0270,Almissiense,property,pl-1064,unreviewed,,text
+cdc-11-0270,Macarensis,property,pl-1342,unreviewed,diocese,text
+cdc-11-0270,Wrula,property,,doubtful,"Pusta Wrula, diocesan boundary",text
+cdc-11-0270,Pelago,property,,doubtful,monastery of St Andrew,text
+cdc-11-0271,Jadra,origin,pl-0001,unreviewed,,text
+cdc-11-0272,Stagnensi,property,pl-1069,unreviewed,,text
+cdc-11-0272,Diaco,property,pl-0016,unreviewed,,text
+cdc-11-0273,Jadrensis,origin,pl-0001,unreviewed,diocese of the abbot,text
+cdc-11-0274,Meduednica,property,pl-1029,unreviewed,,text
+cdc-11-0274,Grechensem,origin,pl-0004,unreviewed,,text
+cdc-11-0275,Zombothel,property,,doubtful,,text
+cdc-11-0275,Kaproncha,origin,pl-1076,unreviewed,,text
+cdc-11-0275,Chanow,origin,pl-1025,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0276,Posthumani,property,pl-1001,unreviewed,,text
+cdc-11-0276,Draga,property,,unreviewed,,text
+cdc-11-0276,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0277,Meçane,property,,unreviewed,,text
+cdc-11-0277,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0278,Mecane,property,,unreviewed,,text
+cdc-11-0278,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0279,Meçane,property,,unreviewed,,text
+cdc-11-0279,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0280,sancto Demetrio,property,pl-1301,unreviewed,,text
+cdc-11-0280,Wylak,origin,pl-0046,unreviewed,,text
+cdc-11-0281,Wolcouize,property,,unreviewed,river in Vukovar county,text
+cdc-11-0281,Wolkou,property,pl-1043,unreviewed,,text
+cdc-11-0282,Ragusii,origin,pl-0008,unreviewed,,text
+cdc-11-0282,Draceviça,origin,,doubtful,"home of the envoy Vladoje Koprenić; the župa of Dračevica (Herceg Novi), not mapped",text
+cdc-11-0282,Sopotniça,origin,,doubtful,where the apovelja was written; Sopotnica not identified,text
+cdc-11-0285,Lendua,property,pl-1265,unreviewed,,text
+cdc-11-0285,Nympthi,property,,doubtful,,text
+cdc-11-0287,Jalez,property,,unreviewed,,text
+cdc-11-0287,Maroucha,property,,doubtful,county of Marča,text
+cdc-11-0288,Oztrouicha,property,,doubtful,"Ostrovica, which one is uncertain",text
+cdc-11-0289,Zryn,property,pl-0050,unreviewed,,text
+cdc-11-0289,Stupnicha,property,,doubtful,,text
+cdc-11-0289,Oztrovicha,property,,doubtful,"Ostrovica, surrendered by the grantees",text
+cdc-11-0290,Ragusa,origin,pl-0008,unreviewed,,text
+cdc-11-0290,Draçeuiça,origin,,doubtful,home of the envoy Pulko; Dračevica not mapped,text
+cdc-11-0290,Rudenicho,property,pl-1140,unreviewed,the market of Rudnik,text
+cdc-11-0290,Çenta,property,pl-1361,unreviewed,the markets of Zeta,text
+cdc-11-0290,Presarin,property,pl-1346,unreviewed,the markets of Prizren; the apovelja was given there,text
+cdc-11-0290,Vallona,property,pl-1351,unreviewed,the market of Vlorë,text
+cdc-11-0292,Ragusa,origin,pl-0008,unreviewed,,text
+cdc-11-0292,Draçeviçça,origin,,doubtful,home of the envoy Pulko; Dračevica not mapped,text
+cdc-11-0292,Vallona,property,pl-1351,unreviewed,"the market of Vlorë, held two years",text
+cdc-11-0294,Predysynch,property,,unreviewed,,text
+cdc-11-0294,Orboa,origin,,doubtful,,text
+cdc-11-0295,Scennapolana,property,,unreviewed,,text
+cdc-11-0295,Gay,property,,unreviewed,forest,text
+cdc-11-0295,Obrou,property,,unreviewed,,text
+cdc-11-0295,Bruchina,property,,unreviewed,,text
+cdc-11-0295,Vodicha,origin,,doubtful,,text
+cdc-11-0296,Magyarmezew,property,,unreviewed,,text
+cdc-11-0296,Konizka,property,,unreviewed,,text
+cdc-11-0296,Moroth,origin,,doubtful,,text
+cdc-11-0296,Wolkow,origin,pl-1303,doubtful,,text
+cdc-11-0297,Kapruncha,property,pl-1076,unreviewed,,text
+cdc-11-0298,Kapruncha,property,pl-1076,unreviewed,,text
+cdc-11-0300,Zelnyche,property,,unreviewed,,text
+cdc-11-0300,Zagoria,property,pl-1061,unreviewed,,text
+cdc-11-0300,Warosdiensi,property,pl-1293,unreviewed,,text
+cdc-11-0301,Prenegniczou,property,,unreviewed,,text
+cdc-11-0301,Cheresneuicha,property,,unreviewed,,text
+cdc-11-0301,Chresneuch,property,,unreviewed,,text
+cdc-11-0302,Thoplica sancti Georgii,property,,unreviewed,,text
+cdc-11-0302,Demeskfewldy,property,,unreviewed,,text
+cdc-11-0303,Cerne,property,,doubtful,"village near Zadar, not identified",text
+cdc-11-0303,Jadra,origin,pl-0001,unreviewed,,text
+cdc-11-0304,Diclum seu Petriçanum,property,,unreviewed,,text
+cdc-11-0304,Jadra,origin,pl-0001,unreviewed,,text
+cdc-11-0305,Radouan,property,,doubtful,,text
+cdc-11-0305,Korocha,property,,doubtful,,text
+cdc-11-0306,Pago,property,pl-1007,unreviewed,,text
+cdc-11-0307,None,property,pl-0023,unreviewed,,text
+cdc-11-0308,Nona,property,pl-0023,unreviewed,,text
+cdc-11-0309,Spalato,origin,pl-0006,unreviewed,,text
+cdc-11-0309,Sibenico,origin,pl-0030,unreviewed,,text
+cdc-11-0310,Grechensis,origin,pl-0004,unreviewed,,text
+cdc-11-0311,Zelnyche,property,,unreviewed,,text
+cdc-11-0311,Zagoria,property,pl-1061,unreviewed,,text
+cdc-11-0311,Warasdiensi,property,pl-1293,unreviewed,,text
+cdc-11-0312,Zelnicha,property,,unreviewed,,text
+cdc-11-0312,Warosdiensi,property,pl-1293,unreviewed,,text
+cdc-11-0313,Busan,property,,doubtful,county; identification uncertain,text
+cdc-11-0314,Myketeluke,property,,doubtful,,text
+cdc-11-0314,Radoan,origin,,doubtful,,text
+cdc-11-0314,Baranya,property,pl-1044,unreviewed,,text
+cdc-11-0315,Chalad,property,,unreviewed,,text
+cdc-11-0315,Chapred,property,,unreviewed,,text
+cdc-11-0315,Supruniensi,property,,unreviewed,,text
+cdc-11-0316,Zagrabia,property,pl-0004,unreviewed,,text
+cdc-11-0317,Napergoue Potpogagnichelmes,property,,doubtful,"field name, reading uncertain",text
+cdc-11-0317,Lagusta,origin,pl-0028,unreviewed,,text
+cdc-11-0317,Prodassa,origin,,doubtful,,text
+cdc-11-0318,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0319,Nona,property,pl-0023,unreviewed,,text
+cdc-11-0320,Chasma,property,pl-0002,unreviewed,,text
+cdc-11-0322,Petrecano,origin,,doubtful,,text
+cdc-11-0322,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0323,Nona,property,pl-0023,unreviewed,,text
+cdc-11-0324,Zwynnycza,property,,unreviewed,,text
+cdc-11-0324,Greda,origin,,unreviewed,,text
+cdc-11-0324,Dubicensi,origin,pl-0043,doubtful,"district of Dubica, identification uncertain",text
+cdc-11-0324,Vodycha,origin,,unreviewed,,text
+cdc-11-0325,Gelani,property,,doubtful,island name uncertain,text
+cdc-11-0325,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0326,Camnicha,property,pl-1134,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0326,Goricha,origin,,doubtful,several places called Gorica,text
+cdc-11-0328,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0329,Spalati,origin,pl-0006,unreviewed,,text
+cdc-11-0330,Leznicha,property,,unreviewed,,text
+cdc-11-0330,Zyringh,property,pl-0050,doubtful,castle near which Leznicha lies,text
+cdc-11-0331,Tyniensis,property,pl-1137,unreviewed,see of Knin,text
+cdc-11-0331,Spalatensis,origin,pl-0006,unreviewed,,text
+cdc-11-0332,Draghinich,property,,unreviewed,,text
+cdc-11-0333,Clissi,origin,pl-0024,unreviewed,,text
+cdc-11-0334,Tragurio,origin,pl-0003,unreviewed,,text
+cdc-11-0334,Clissi,origin,pl-0024,unreviewed,,text
+cdc-11-0335,Tragurii,property,pl-0003,unreviewed,,text
+cdc-11-0336,Scardone,property,pl-0011,unreviewed,,text
+cdc-11-0336,Clissi,property,pl-0024,unreviewed,,text
+cdc-11-0337,Possederie,property,pl-1074,unreviewed,,text
+cdc-11-0337,Jadre,property,pl-0001,unreviewed,,text
+cdc-11-0338,Jadra,origin,pl-0001,unreviewed,,text
+cdc-11-0340,Zakrapina,property,,unreviewed,,text
+cdc-11-0341,Ibran,property,,unreviewed,,text
+cdc-11-0341,Dethmar,property,,unreviewed,,text
+cdc-11-0341,Iama,property,,unreviewed,,text
+cdc-11-0341,Wlko,property,pl-1303,doubtful,Valkó county,text
+cdc-11-0341,Maroth,origin,,unreviewed,,text
+cdc-11-0343,Vsceuid,property,,unreviewed,,text
+cdc-11-0343,Breberio,origin,pl-0053,doubtful,"Brebir, which one uncertain; same spelling as identified in earlier volumes",text
+cdc-11-0344,Lacroma,property,pl-1350,unreviewed,,text
+cdc-11-0344,Ragusio,origin,pl-0008,unreviewed,,text
+cdc-11-0345,Breberio,property,pl-0053,doubtful,which Brebir uncertain; same spelling as identified in earlier volumes,text
+cdc-11-0345,Doberçich,property,,unreviewed,,text
+cdc-11-0345,Bylicha,property,,unreviewed,,text
+cdc-11-0345,Planichnich,property,,unreviewed,,text
+cdc-11-0345,Scardone,origin,pl-0011,unreviewed,,text
+cdc-11-0346,Grauossia,property,pl-1261,unreviewed,,text
+cdc-11-0346,Cuppana,property,,doubtful,possibly Kupari or Kupane near Dubrovnik,text
+cdc-11-0346,Ragusi,origin,pl-0008,unreviewed,,text
+cdc-11-0347,Dobra,property,,unreviewed,,text
+cdc-11-0347,Dolech,property,,unreviewed,,text
+cdc-11-0347,Ztonowch,property,,unreviewed,,text
+cdc-11-0348,Clissium,origin,pl-0024,unreviewed,,text
+cdc-11-0349,Tragurii,origin,pl-0003,unreviewed,,text
+cdc-11-0350,Spalatensem,property,pl-0006,unreviewed,archdiocese,text
+cdc-11-0350,Segnensi,property,pl-0012,unreviewed,diocese left by John,text
+cdc-11-0351,Dobicha,property,pl-0043,unreviewed,,text
+cdc-11-0351,Vodicha,origin,,unreviewed,,text
+cdc-11-0352,Gelani,property,,doubtful,island name uncertain,text
+cdc-11-0352,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0353,Obrauazio,origin,pl-1075,unreviewed,,text
+cdc-11-0353,Camegnane,property,,unreviewed,,text
+cdc-11-0353,Bochan Studenez,property,,unreviewed,,text
+cdc-11-0353,Isi,property,pl-1003,unreviewed,,text
+cdc-11-0353,Jadra,property,pl-0001,unreviewed,,text
+cdc-11-0354,Gyelekewch,property,,unreviewed,,text
+cdc-11-0354,Kanysa,origin,,unreviewed,,text
+cdc-11-0354,Posega,origin,pl-0010,unreviewed,,text
+cdc-11-0355,Stagno,property,pl-1069,unreviewed,,text
+cdc-11-0355,Lichigna,property,,doubtful,"spelled Lichigna, Lichngana, Lichiganna",text
+cdc-11-0355,Churila,property,,doubtful,,text
+cdc-11-0355,Ragusa,origin,pl-0008,unreviewed,,text
+cdc-11-0356,Colocensis,property,pl-0047,unreviewed,archdiocese,text
+cdc-11-0356,Dumbo,property,,doubtful,monastery of St George de Dumbo,text
+cdc-11-0357,Dulcineo,property,pl-1276,unreviewed,,text
+cdc-11-0357,Cataro,property,pl-0025,unreviewed,,text
+cdc-11-0358,Parisouch,property,,unreviewed,,text
+cdc-11-0358,Dombro,property,pl-1104,unreviewed,county of Dubrava (Zagreb bishop),text
+cdc-11-0359,Vegla,origin,pl-0014,unreviewed,,text
+cdc-11-0359,Pizzuli,property,,unreviewed,vineyard district,text
+cdc-11-0359,Vignol,property,,unreviewed,garden district,text
+cdc-11-0360,Catharensi,property,pl-0025,unreviewed,see of Kotor,text
+cdc-11-0361,Crisiensi,property,pl-0022,unreviewed,,text
+cdc-11-0362,Zameta,property,,doubtful,"salt pans, location uncertain",text
+cdc-11-0362,Pago,origin,pl-1007,unreviewed,,text
+cdc-11-0363,Tragurio,origin,pl-0003,unreviewed,,text
+cdc-11-0364,Ludbregh,origin,pl-1033,unreviewed,,text
+cdc-11-0365,Takach,property,,unreviewed,,text
+cdc-11-0366,Cladussa,property,,doubtful,,text
+cdc-11-0366,Gradech,property,,doubtful,,text
+cdc-11-0366,Chezta,property,,doubtful,,text
+cdc-11-0366,Premisel,property,,doubtful,,text
+cdc-11-0366,Mozth,property,,doubtful,,text
+cdc-11-0366,Hebethca,property,,doubtful,,text
+cdc-11-0366,Moztische,property,,doubtful,,text
+cdc-11-0367,Crisiensis,property,pl-0022,unreviewed,,text
+cdc-11-0368,Takachfeulde,property,,unreviewed,,text
+cdc-11-0369,Farensi,property,pl-0018,unreviewed,see of Hvar,text
+cdc-11-0370,Cristolfeulde,property,,unreviewed,,text
+cdc-11-0370,Thopolcha,property,,unreviewed,alternative name of Cristolfeulde,text
+cdc-11-0370,Gersencha,origin,,doubtful,,text
+cdc-11-0371,Kanysa,origin,,unreviewed,,text
+cdc-11-0371,Posoga,origin,pl-0010,unreviewed,,text
+cdc-11-0373,Konizka,property,,unreviewed,,text
+cdc-11-0373,Ryuche,property,pl-0069,doubtful,"county, identification uncertain; same spelling as identified in earlier volumes",text
+cdc-11-0374,Zelnyche,property,,unreviewed,,text
+cdc-11-0374,Varasdiensi,property,pl-1277,unreviewed,county,text
+cdc-11-0376,Lagusta,property,pl-0028,unreviewed,,text
+cdc-11-0376,Passeca,property,,unreviewed,,text
+cdc-11-0376,Curçula,origin,pl-1188,unreviewed,,text
+cdc-11-0377,Lipye,property,,unreviewed,,text
+cdc-11-0377,Vrbaz,origin,pl-1040,doubtful,"Vrbas or Vrbovec, uncertain; same spelling as identified in earlier volumes",text
+cdc-11-0378,Ragusi,property,pl-0008,unreviewed,,text
+cdc-11-0379,Spalatensis,property,pl-0006,unreviewed,archdiocese,text
+cdc-11-0381,Bukowa,origin,,doubtful,,text
+cdc-11-0381,Garig,origin,pl-1018,doubtful,Garić monastery; same spelling as identified in earlier volumes,text
+cdc-11-0382,Traguriensi,property,pl-0003,unreviewed,see,text
+cdc-11-0382,Catherensem,property,pl-0025,unreviewed,see he leaves,text
+cdc-11-0383,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0384,Ragusii,origin,pl-0008,unreviewed,,text
+cdc-11-0384,Novoberda,property,pl-1129,unreviewed,the market of Novo Brdo,text
+cdc-11-0384,Preseri,property,pl-1346,unreviewed,the market of Prizren,text
+cdc-11-0385,Garigh,origin,pl-1018,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0386,Podgoria,property,,unreviewed,,text
+cdc-11-0386,Kiskocennicha,property,,unreviewed,,text
+cdc-11-0386,Grisencha,property,,doubtful,district name,text
+cdc-11-0387,Ragusii,origin,pl-0008,unreviewed,,text
+cdc-11-0387,Rudnich,property,pl-1140,unreviewed,the market of Rudnik,text
+cdc-11-0387,Tribigne,origin,pl-1343,unreviewed,"Nenada, voivode of Trebinje and Konavle",text
+cdc-11-0387,Chanalis,origin,pl-1360,unreviewed,"Nenada, voivode of Trebinje and Konavle",text
+cdc-11-0388,Kaprinna,property,,unreviewed,,text
+cdc-11-0388,Zelna,property,,unreviewed,,text
+cdc-11-0388,Rudyna,origin,,unreviewed,,text
+cdc-11-0389,Arbo,origin,pl-1008,unreviewed,,text
+cdc-11-0389,Jadra,origin,pl-0001,unreviewed,,text
+cdc-11-0393,Prelaka,property,,unreviewed,,text
+cdc-11-0393,Otok,property,,unreviewed,,text
+cdc-11-0393,Coznycha,property,,unreviewed,,text
+cdc-11-0393,Zaue,property,,doubtful,"port on the Sava, name as written",text
+cdc-11-0394,Bibani,property,pl-1126,doubtful,"village near Zadar, not certain",text
+cdc-11-0395,Schmolofzi,property,,unreviewed,,text
+cdc-11-0395,Bilsane,property,,unreviewed,,text
+cdc-11-0395,Sichieuo,property,,unreviewed,,text
+cdc-11-0395,Grebenari,property,,unreviewed,,text
+cdc-11-0395,Brochinane,property,,unreviewed,,text
+cdc-11-0395,Lyka,property,pl-1094,unreviewed,,text
+cdc-11-0397,Spalatensis,property,pl-0006,unreviewed,archdiocese,text
+cdc-11-0398,Gezteneuch,property,,unreviewed,,text
+cdc-11-0399,Kamarcha,property,pl-1244,doubtful,place of the nobles' assembly (Jakowzeredahel); same spelling as identified in earlier volumes,text
+cdc-11-0399,Rakonuk,property,pl-1032,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0399,Poroztoch,property,,unreviewed,,text
+cdc-11-0399,Bukoya,property,,unreviewed,,text
+cdc-11-0399,Sabnycha,property,,unreviewed,,text
+cdc-11-0399,Hraschyna,property,,unreviewed,,text
+cdc-11-0399,Breznycha,property,,unreviewed,,text
+cdc-11-0399,Racha,property,,unreviewed,,text
+cdc-11-0399,Zobochyna,property,,unreviewed,,text
+cdc-11-0399,Zybouch,property,,unreviewed,,text
+cdc-11-0399,Megeriucha,property,,unreviewed,,text
+cdc-11-0399,Borsonouch,property,,unreviewed,,text
+cdc-11-0399,Gersencha,property,,unreviewed,,text
+cdc-11-0399,Garygh,property,,unreviewed,,text
+cdc-11-0399,Polosnycha,property,,unreviewed,,text
+cdc-11-0399,Velyka,property,,doubtful,,text
+cdc-11-0399,Pukur,property,pl-1055,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0399,Gordoa,property,,unreviewed,,text
+cdc-11-0399,Zdench,property,,unreviewed,,text
+cdc-11-0399,Decha,property,,unreviewed,,text
+cdc-11-0399,Gorbonokfeu,property,,unreviewed,,text
+cdc-11-0399,Cereborda,property,,unreviewed,,text
+cdc-11-0400,Sibinici,origin,pl-0030,unreviewed,,text
+cdc-11-0400,Jadra,origin,pl-0001,unreviewed,,text
+cdc-11-0401,Dubicha,origin,pl-0043,doubtful,,text
+cdc-11-0401,Garig,origin,pl-1018,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0402,Seymouch,property,,unreviewed,,text
+cdc-11-0402,Varosdiensi,property,pl-1277,unreviewed,county,text
+cdc-11-0402,Losan,origin,,doubtful,,text
+cdc-11-0404,Viduscheuich,property,,unreviewed,,text
+cdc-11-0404,Suoynino,property,,unreviewed,,text
+cdc-11-0404,Duorischa,property,,unreviewed,,text
+cdc-11-0404,Toplica,origin,pl-0019,doubtful,Cistercian abbey of Toplica; same spelling as identified in earlier volumes,text
+cdc-11-0405,Konzka,property,,unreviewed,,text
+cdc-11-0405,Izkyrfelde,property,,unreviewed,,text
+cdc-11-0405,Zelnycha,property,,unreviewed,,text
+cdc-11-0405,Chanow,property,pl-1025,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0406,Glynicha,property,,unreviewed,,text
+cdc-11-0406,Dubicensi,property,pl-0043,doubtful,district of Dubica,text
+cdc-11-0406,Tolztouh,origin,,doubtful,,text
+cdc-11-0407,Pethrusouch,property,,unreviewed,,text
+cdc-11-0407,Rakytouch,property,,unreviewed,,text
+cdc-11-0408,Rakytowch,property,,unreviewed,,text
+cdc-11-0409,Rakythowch,property,,unreviewed,,text
+cdc-11-0409,Natop,property,,unreviewed,,text
+cdc-11-0410,Belogado,property,,doubtful,identification uncertain,text
+cdc-11-0410,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0411,Veneciis,origin,pl-0009,unreviewed,,text
+cdc-11-0411,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0414,Damasa,property,,unreviewed,,text
+cdc-11-0414,Zaladiensi,property,pl-1088,doubtful,county where the estate lies; same spelling as identified in earlier volumes,text
+cdc-11-0415,Scenth-Margyta-azzun,property,,unreviewed,,text
+cdc-11-0415,Syrmiensi,property,pl-1048,doubtful,county; same spelling as identified in earlier volumes,text
+cdc-11-0416,Posaga,property,pl-0010,unreviewed,county where the tax was collected,text
+cdc-11-0416,Gucha,origin,,unreviewed,,text
+cdc-11-0418,дубровчькому,origin,pl-0008,unreviewed,,text
+cdc-11-0418,новоѡбрьд,property,pl-1129,unreviewed,the market of Novo Brdo,text
+cdc-11-0418,призрен,property,pl-1346,unreviewed,the market of Prizren,text
+cdc-11-0419,Dubicensis,origin,pl-0043,doubtful,identification of Dubica uncertain,text
+cdc-11-0419,Bichcha,property,,unreviewed,,text
+cdc-11-0420,Vinopole Nauarpolle,property,,unreviewed,,text
+cdc-11-0420,Curculla,origin,pl-1188,unreviewed,,text
+cdc-11-0421,Scardonensis,property,pl-0011,unreviewed,the see being filled,text
+cdc-11-0422,Pryzawya,property,,unreviewed,,text
+cdc-11-0422,Orbaz,property,,unreviewed,county,text
+cdc-11-0422,Voyzka,origin,,unreviewed,,text
+cdc-11-0424,Zredna,property,,unreviewed,,text
+cdc-11-0424,Izdench,origin,pl-1124,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0425,monte Grecensi,property,pl-0004,unreviewed,,text
+cdc-11-0426,Paghi,property,pl-1007,unreviewed,,text
+cdc-11-0426,Venetiarum,origin,pl-0009,unreviewed,,text
+cdc-11-0427,Jadrensis,origin,pl-0001,unreviewed,,text
+cdc-11-0428,Zagrabiensem,property,pl-0004,unreviewed,the see being filled,text
+cdc-11-0429,Glaunycha,property,,unreviewed,,text
+cdc-11-0429,Wyoduor,property,,unreviewed,,text
+cdc-11-0429,Kenegench,property,,unreviewed,,text
+cdc-11-0429,Zelne,property,,unreviewed,,text
+cdc-11-0429,Chehtelke,property,,unreviewed,,text
+cdc-11-0429,Trebeuch,property,,unreviewed,,text
+cdc-11-0429,Casina,property,pl-1027,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0429,Bensafeulde,property,,unreviewed,,text
+cdc-11-0429,Gyanfeulde,property,,unreviewed,,text
+cdc-11-0429,Obroua,property,,unreviewed,,text
+cdc-11-0430,Draginichi,property,,unreviewed,,text
+cdc-11-0430,Quirino,origin,,doubtful,home of several guarantors; modern place uncertain,text
+cdc-11-0430,Jadra,origin,pl-0001,unreviewed,,text
+cdc-11-0432,Zentlazlou,property,,unreviewed,,text
+cdc-11-0432,Luka,property,,unreviewed,,text
+cdc-11-0432,Jagodna,property,,unreviewed,,text
+cdc-11-0432,Ledenyk,property,,unreviewed,,text
+cdc-11-0432,Lychaan,property,,unreviewed,,text
+cdc-11-0432,Zombathel,property,,unreviewed,Philip's estate to which he says the villages belong,text
+cdc-11-0432,Baranya,property,pl-1044,unreviewed,county,text
+cdc-11-0432,Nehche,origin,,unreviewed,,text
+cdc-11-0432,Korog,origin,,unreviewed,,text
+cdc-11-0434,Zagrabiensis,property,pl-0004,unreviewed,canonry in the church of Zagreb,text
+cdc-11-0435,Bednic,property,,unreviewed,,text
+cdc-11-0435,Chanouch,origin,,unreviewed,,text
+cdc-11-0436,Blagay,origin,,unreviewed,,text
+cdc-11-0437,Zuuynna,origin,,unreviewed,,text
+cdc-11-0439,Wegla,origin,pl-0014,unreviewed,,text
+cdc-11-0440,Segnie,property,pl-0012,unreviewed,the house lies in the town,text
+cdc-11-0440,Bescha,origin,pl-1011,doubtful,identification uncertain,text
+cdc-11-0441,Felseuwynadal,property,,unreviewed,,text
+cdc-11-0442,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0443,Takachfeulde,property,,unreviewed,,text
+cdc-11-0444,Segnia,property,pl-0012,unreviewed,the house lies in the town,text
+cdc-11-0445,Toplica,property,pl-0019,unreviewed,,text
+cdc-11-0447,Viuodina,property,pl-1353,doubtful,,text
+cdc-11-0447,Methlika,property,pl-1268,unreviewed,,text
+cdc-11-0447,Foro,property,,doubtful,church of St Peter de Foro; place uncertain,text
+cdc-11-0447,Chernomel,property,pl-1280,unreviewed,,text
+cdc-11-0447,Zemch,property,pl-1271,doubtful,,text
+cdc-11-0447,Syhenstan,property,,doubtful,,text
+cdc-11-0447,Vinnicha,property,pl-1305,doubtful,,text
+cdc-11-0447,Syhembergh,property,pl-1053,doubtful,,text
+cdc-11-0448,Zagrabiensi,property,pl-0004,unreviewed,diocese,text
+cdc-11-0449,Kulch,property,,unreviewed,,text
+cdc-11-0450,Hrychen,property,,unreviewed,,text
+cdc-11-0450,Prelaka,property,,unreviewed,,text
+cdc-11-0451,Ziuuynna,origin,,unreviewed,,text
+cdc-11-0452,Ragusii,origin,pl-0008,unreviewed,,text
+cdc-11-0452,Avallone,origin,pl-1351,doubtful,the despot »of Valona«; the place is the edition's,text
+cdc-11-0453,Zuuynna,origin,,unreviewed,,text
+cdc-11-0454,Jadra,origin,pl-0001,unreviewed,,text
+cdc-11-0454,insula sancti Michaelis,property,pl-1080,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0455,Cupana,property,,doubtful,vineyard; modern place uncertain,text
+cdc-11-0455,Sorento,origin,pl-1352,unreviewed,,text
+cdc-11-0456,Marceltw,origin,pl-1358,unreviewed,,text
+cdc-11-0457,Zuuynna,origin,,unreviewed,,text
+cdc-11-0458,Vorsan,property,,unreviewed,,text
+cdc-11-0459,Abraam,origin,,unreviewed,,text
+cdc-11-0459,Rendes,origin,,unreviewed,,text
+cdc-11-0461,Gladussa,property,,unreviewed,village whose villagers owed the debt,text
+cdc-11-0461,Jadre,origin,pl-0001,unreviewed,,text
+cdc-11-0462,Dumbo,property,,unreviewed,,text
+cdc-11-0462,Hedreez,property,,unreviewed,,text
+cdc-11-0462,Vodokul,property,,unreviewed,,text
+cdc-11-0462,Varasy,property,,unreviewed,,text
+cdc-11-0462,Wolkouar,origin,pl-1303,unreviewed,,text
+cdc-11-0462,Wolkou,origin,,unreviewed,home of Laurence son of Phyla,text
+cdc-11-0463,Burs,property,pl-1359,doubtful,identification uncertain,text
+cdc-11-0464,Breztouch,property,,unreviewed,,text
+cdc-11-0465,Grech,property,pl-0004,unreviewed,,text
+cdc-11-0466,Grech,property,pl-0004,unreviewed,church where the proclamation was made,text
+cdc-11-0467,Metlika,property,pl-1268,unreviewed,,text
+cdc-11-0467,Grecz,property,pl-0004,unreviewed,church where the proclamation was made,text
+cdc-11-0468,Valfer,property,,unreviewed,,text
+cdc-11-0468,Azunfalua,property,,unreviewed,,text
+cdc-11-0468,Abulma,origin,,unreviewed,,text
+cdc-11-0469,Zuuynna,origin,,unreviewed,,text
+cdc-11-0470,Gresencha,origin,,unreviewed,,text
+cdc-11-0471,Vathka,property,,unreviewed,,text
+cdc-11-0472,Botono,origin,,unreviewed,,text
+cdc-11-0473,Zela,property,,unreviewed,,text
+cdc-11-0473,Blyna,property,pl-1159,doubtful,district; identification uncertain,text
+cdc-11-0473,Bechey,origin,,unreviewed,,text
+cdc-11-0473,Sornow,origin,,unreviewed,,text
+cdc-11-0474,gurgus Ascipi,property,,unreviewed,,text
+cdc-11-0474,Javillus,property,,unreviewed,,text
+cdc-11-0474,Carsagno,origin,,unreviewed,,text
+cdc-11-0475,Sibenicensibus,origin,pl-0030,unreviewed,,text
+cdc-11-0475,Cetinam,property,pl-1296,unreviewed,,text
+cdc-11-0477,Oztrogo,property,,doubtful,castle between Drava and Mura; modern place uncertain,text
+cdc-11-0477,Chaakturnya,property,pl-1279,unreviewed,,text
+cdc-11-0478,capitis de valle,property,,unreviewed,district of the vineyard,text
+cdc-11-0479,Chehy,property,pl-1115,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0480,Maonis,property,pl-1005,unreviewed,,text
+cdc-11-0481,Sibinicensis,origin,pl-0030,unreviewed,,text
+cdc-11-0482,Predisynch,property,,unreviewed,,text
+cdc-11-0482,Orboua,origin,,unreviewed,,text
+cdc-11-0483,Draginygy,property,,unreviewed,,text
+cdc-11-0483,Luca,property,,unreviewed,,text
+cdc-11-0483,Jadra,origin,pl-0001,unreviewed,,text
+cdc-11-0484,Gara,origin,pl-1034,doubtful,same spelling as identified in earlier volumes,text
+cdc-11-0485,Seymoch,origin,,unreviewed,,text
+cdc-11-0486,Podbursana,property,,unreviewed,,text
+cdc-11-0486,Luka,property,,unreviewed,district,text
+cdc-11-0487,Rastigh,property,,unreviewed,,text
+cdc-11-0487,Ezeek,property,,unreviewed,,text
+cdc-11-0487,Kopeel,property,,unreviewed,,text
+cdc-11-0487,Laaz,property,,unreviewed,,text
+cdc-11-0487,Polyna,property,,unreviewed,,text
+cdc-11-0487,Tharnowcz,property,,unreviewed,,text
+cdc-11-0487,Kwchyan,property,,unreviewed,,text
+cdc-11-0487,Orbaz,property,,unreviewed,county,text
+cdc-11-0487,Zenth Jakab,origin,,unreviewed,,text

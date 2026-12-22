@@ -23,6 +23,9 @@ VOLUMES = {
     "cdc-10": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. X (1912)",
                1332, 1342, "Public Domain Mark (HAZU DiZbi)",
                "https://dizbi.hazu.hr/?pr=i&id=197006"),
+    "cdc-11": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. XI (1913)",
+               1342, 1350, "Public Domain Mark (HAZU DiZbi)",
+               "https://dizbi.hazu.hr/?pr=i&id=197007"),
 }
 # "M. O. D. L. no. 1971" = Hungarian National Archives, Diplomatic Archive (DL)
 DL_NUMBER = re.compile(r"[DĐ]\s?[.,]?\s?[LI]\s?[.,*]{0,2}\s*(?:no|br)?\s?\.?\s*(\d{1,3}\.\d{3}|\d{3,6})")
@@ -228,7 +231,7 @@ def main():
                 if doc_id == d["id"] and field != "document" and r["decision"] == "fixed":
                     raw = d[field].split()[int(position)]
                     fixes.setdefault((doc_id, field), {})[int(position)] = (raw, r["new"])
-            for field in ("date_text", "regest_hr", "text", "source_note"):
+            for field in ("date_text", "regest_hr", "text", "source_note", "footnotes"):
                 changes = fixes.get((d["id"], field))
                 if changes:
                     d[field] = correct(d[field], changes)

@@ -119,3 +119,29 @@ cdc-08-0109,1291,6,6,"1306, 6. juna. U Napulju.","printed twice: = VII/28 (6 Jun
 cdc-09-0088,1322,10,14,1322.,day from the original DL 49620 (Hungaricana image): secundo Idus Octobris; Szeberényi 2012 agrees; edition (from Fejér) has the year only
 cdc-09-0437,1324,,,(1330.) U Trogiru.,"officials named (count Marino Morosini, judges Dessa Bastiani and Federicus Matthaei, councillors Baron Silvestri, Vitalis Martini, Maurus Mirce) are the curia of March–May 1324; Bećir 2022, 296 n. 938 (May 1324)"
 cdc-10-0181,1303,12,23,"1335,* 23. decembra. U Lateranu.","edition date wrong, see date_checks.csv"
+cdc-11-0135,1345,1,6,"1345, 6. januara.",checked on scan; date line was left in the text (OCR read the bold 3 as 8)
+cdc-11-0163,1345,7,10,"1345, 10. jula. U Dolu na Braču.",checked on scan; date line was left in the text (OCR read the bold 3 as 8)
+cdc-11-0470,1350,8,13,"1350, 13. augusta. U Čazmi.",checked on scan; date line was left in the text
+cdc-11-0002,1342,7,26,"1342, 25. jula. U Avignonu.",septimo kalendas augusti is 26 July; see date_checks.csv
+cdc-11-0019,1342,12,14,"1342, 14. decembra. U Višegradu.",day and month lost by the splitter (OCR »deeembra«)
+cdc-11-0031,1243,2,,"1343, mjeseca februara.","the year printed in the text, MCCXLIII; see date_checks.csv"
+cdc-11-0065,1343,9,13,"1343, 12. septembra. U Požegi.",Saturday before the Exaltation of the Cross 1343; see date_checks.csv
+cdc-11-0071,1343,10,26,"1343, 26. oktobra. U Zagrebu.",OCR read the bold 3 of the date line as 8
+cdc-11-0077,1343,11,7,"1343, 17. novembra. U Zadru.","die septimo mensis nouembris, seen on the scan; see date_checks.csv"
+cdc-11-0084,1344,2,6,"1344, 7. februara. U Avignonu.",VIII. Idus februarii is 6 February; see date_checks.csv
+cdc-11-0093,1344,3,12,"1344, 12. aprila. U Zadru.","die duodecimo mensis martii, seen on the scan; see date_checks.csv"
+cdc-11-0101,1344,6,13,"1343, 13. juna. U Avignonu.",third pontifical year of Clement VI; see date_checks.csv
+cdc-11-0125,1344,11,11,"1344, 11. novembra. U Zagrebu.",day lost by the splitter (OCR »li.«)
+cdc-11-0126,1343,11,12,"1344, 12. novembra. U Avignonu.",second pontifical year of Clement VI; see date_checks.csv
+cdc-11-0134,1346,1,6,"1345, 6. januara. U Avignonu.",fourth pontifical year of Clement VI; see date_checks.csv
+cdc-11-0137,1345,1,17,"1345, 18. januara. U Zagrebu.",Monday after the octave of Epiphany 1345; see date_checks.csv
+cdc-11-0246,1346,9,10,"1346, 11. septembra. U Avignonu.",IIII idus septembris is 10 September; see date_checks.csv
+cdc-11-0255,1345,12,17,"1346, 17. decembra. U Avignonu.",fourth pontifical year of Clement VI; see date_checks.csv
+cdc-11-0290,1347,8,1,"1347, 1. i 28. augusta. U Prizrenu.",a range is stored by its first day
+cdc-11-0356,1348,7,1,"1348, 19. juna. U Avignonu.","kalendis iulii, seen on the scan; see date_checks.csv"
+cdc-11-0397,1349,5,14,"1349, 30. aprila. U Avignonn.","II. idus maii, seen on the scan; see date_checks.csv"
+cdc-11-0420,1349,10,4,"1349, 12. oktobra. U Lastovu.",the act copied is of 4 October 1349; see date_checks.csv
+cdc-11-0421,1350,11,3,"1349, 3. novembra. U Avignonu.",ninth pontifical year of Clement VI; see date_checks.csv
+cdc-11-0422,1349,11,11,"1349, 11. novembra. U Požegi.",day lost by the splitter (OCR »U.«)
+cdc-11-0443,1350,2,24,"1350, 24. januara. U Križevcima.",quindene of Ash Wednesday 1350; see date_checks.csv
+cdc-11-0418,1348,9,,"1349, mjeseca septembra.",the letter is copied in the register under 23 February 1349 (XI/384); Porčić 2017 dates it September [1348]; see date_checks.csv

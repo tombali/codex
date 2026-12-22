@@ -89,6 +89,16 @@ Check each of these before the text is used. Corrections go in `data/manual/`, n
   `parser:no_date_line` and `no_regest` flags; move them and put the date in `document_overrides.csv`.
   Bold 3 is read as 8 (1833, 1883 for 1333). Close the parser flags in `review_decisions.csv`.
 
+## Problems added by Vol. XI
+- An upper-case heading (»DODATAK«) can stop the split early; a blank page can carry a hidden text layer that repeats
+  another page (`BLANK_PAGES`); a date line can start with a bracketed year »(1349), 20. septembra.«.
+- A `field_moves.csv` pair is »move out« first, then »resume«: a resume row placed before its footnote row sends the
+  rest of the text to the footnotes (`validate.py` then lists »footnotes with a run of Latin«).
+- `scan_check.py record` turns Cyrillic look-alike letters into Latin when nothing else in the word is Cyrillic: in
+  Cyrillic texts, check the stored readings (се, су) against the answers.
+- When a reader gives a whole word that the moves also join (`at=join`), drop the join.
+- Footnote readings are applied by the build (since XI); a field-move phrase in footnotes is matched on the corrected words.
+
 ## Checks every new volume gets (learned rechecking VIII and IX)
 In this order, after splitting and before anything is built on the text:
 1. **Notes inside charter texts.** Searching for a few phrases is not enough. Also search the Latin

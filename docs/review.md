@@ -126,6 +126,22 @@ Still open:
   them in printed order (`SWAPPED_PAGES` in `01_split.py`); X/102–104 re-split and their 54 corrections
   carried over. Other volumes were not checked for swapped pages.
 
+### Vol. XI (2026-12-22)
+All strong word flags were read on the scan sheets (`ocr_corrections_vol11.csv`), by ten agents, one batch each,
+including the Cyrillic of 290 and 292 and the footnotes. Still open:
+- Unreadable or cut off: XI/326 source note, a Glagolitic date and word (3 words); 410 »infras<«, »condil« (PDF
+  p. 551 is cut off at the right margin, as is p. 403, which affects 298/299).
+- 91 strong flags in 68 Latin charters, mostly words not found on the scan by the text layer that read as
+  good Latin; doubtful: 184 »sic dimtam« (dirutam?), 194 »per girrum«, 234 »est reperoperis effectu«.
+- All weak flags (4,203); the eight charters in `non_latin.csv` (290, 292, 326, 384, 387, 417, 418, 452).
+- Readings kept as printed, though they look odd: 169 »licteraium(!)« (damaged letter); 397 »Avignonn.«; »kastelan«
+  without the háček throughout the summaries; 347 source note »1318.« with a damaged third digit read 1348.
+- The text layer filed a line of 417 (PDF p. 559) among 415's footnotes; it was dropped there, and 417's text does
+  not have it. Worth adding when 417's Cyrillic is read.
+- The agents could not tell č from ć in a few summaries (tičuću, Baća, Nelipićem, garičkoj, garičkih, izvješćuje):
+  chosen by the usual form.
+- Texts with a note mark but no footnotes (above) not checked for XI.
+
 ## Dates
 `pipeline/check_dates.py` writes `data/review/dates_volNN.csv`. Every `differs` is flagged until a row
 in `data/manual/date_checks.csv` settles it (`corrected`, `confirmed` or `doubtful`). A corrected
@@ -155,6 +171,37 @@ Benedict XII), X/371–373 (29 February 1340, the Roman leap-year count). 66 dat
   374, 396, 419, 437, 461. Not read: the Cyrillic X/29, 44, 108, 174, 204, 222. X/225: year lost in the
   damaged opening.
 
+**Vol. XI (2026-12-22).** `check_dates.py` now also reads quinquagesimo (1350), »XL, tercio«, »CCC.mo«, »XLVIto«,
+»Mmo CCCmo«, »die XVIII, iunii«, »die penultimo«, »decima tercia« indictions, more feasts (Beheading of St John,
+Demetrius, Gregory, Gall, Scholastica, Ladislaus, Vincent, Cecilia, Cosmas and Damian, Maurus, Vitus, Finding of
+St Stephen), and »Datum feria …« (it used to take »Datum« as the weekday and give up: many VIII–X dates are now
+read too, with no new differences). The splitter now stores a range by its first date and reads »29 oktobra«,
+»9, oktobra«, »10- decembra«, »octobra«; it agrees with every hand override made for VIII–X.
+Settled in `date_checks.csv`: 18 corrected, 10 confirmed, 9 doubtful; 23 overrides (5 of them splitter or OCR
+faults: XI/19, 71, 125, 290, 422). 55 dates read by hand.
+- **Five letters of Clement VI were a year off** (his years run from 19 May 1342): XI/101 → 1344, 126 → 1343,
+  134 → 1346, 255 → 1345, 421 → 1350. Days or months corrected from the clause: 2, 65, 77, 84, 93, 137, 246, 356,
+  397, 420, 443.
+- **XI/31 is a charter of 1243**, not 1343: MCCXLIII in the text, Templars among the witnesses; the same peace as
+  CDC IV no. 162 (Kekez 2011). Year style (Feb. 1243 or 1244) not settled.
+- **Doubtful:** XI/34 (the text prints MCCCL tercio, 1353), 40 (units of the year missing; 1343 or 1344), 89
+  (indiction XI against Zadar-style 1344), 193 (process dated 5 Feb. 1349 but reports an arrival on 16 Feb.), 216
+  (octave of mid-Lent: 29 March or 5 April 1346), 343 (indiction XV in 1348), 452 (see below), 481 (regnal year 8 fits
+  16 Dec. 1349).
+- **From Porčić 2017** (newer edition for XI/9, 10, 282, 290, 292, 384, 387, 418, 452): XI/418 → September 1348
+  (copied in the register under 23 Feb. 1349, XI/384). XI/9 and 10 stay under their Dubrovnik copies (2 Oct. 1342);
+  the royal charters copied are of 10 Sept. 1340 and 30 Sept. 1341 (the CDC's »MCCCXL(II)« is its own addition).
+  XI/452: doubtful (15 April is not in the text; Porčić: before 27 April 1350). XI/384, 387: the September letters
+  name charters of 12 Oct. and 8 Dec. [1348] (Porčić: later final versions).
+- **XI/417 is also in Porčić (no. 74, pp. 249–256)** but not yet taken: `porcic.py list` misses entries written
+  »Diplomatički zbornik ХI 547–550« without a comma.
+- XI/353: the second date (presentation in Zadar, March 1349) may be 1350 in the Zadar style.
+- **Rest on the edition alone (16):** XI/5, 61, 110, 121, 200, 269, 309, 321, 329, 333, 334, 336, 348, 426,
+  455, 475. Not read: the Cyrillic XI/417; XI/469 year lost.
+- XI/18 and 20 share their wording (twins check) but are two acts: Louis's grant to the bishop of Zagreb
+  (14 Dec. 1342) and his order to Ban Mikcs on the same matter (18 Dec.). No link kind fits; the check keeps
+  showing the pair.
+
 ## Charter images
 `data/manual/charter_images.csv`: `charter` = record of the cited DL number with the same date;
 `source` = later document carrying the text; `probable` = not certain. Set `checked` after comparing
@@ -163,6 +210,20 @@ Vol. X (2026-12-08): 55 charters with a DL number looked up in the browser, seve
 Not matched: X/470 (DL 852 holds 13th-century charters: misprint?), X/236, 239, 241, 242 (the edition
 puts the transcript of 18 April 1337 under DL 33583, the archive has X/238 there). Catalogue dates that
 differ: X/27, 146, 155 (the text supports the edition), X/405 (the archive is right), X/319 (probable).
+Vol. XI (2026-12-22): 73 charters with a DL number, all looked up in the browser one search at a time (8 first, the
+other 65 at the user's request). 72 rows: 53 the charter itself, 15 a later transcript or copy (`source`), 4 `probable`.
+Not found: XI/484 (DL 33740: none of its five records is of 1350). Numbers below 2000 have to be searched in the
+»Reference code« field (`?query=JELZ%3D(1437)`), because a plain number is read as a year.
+- Catalogue dates that the dating clause refutes (the edition's date kept): XI/50 (1 July for 1 June 1343), 179 (23 for
+  22 September 1345, quindene counted inclusively), 222 (7 for 21 April 1346), 326 (25 for 3 December 1347: »22nd day
+  before Christmas«), 390 (9 for 23 March 1349), 406 (5 June 1369 for 2 June 1349: Pentecost 1369 was 20 May).
+- **XI/253, doubtful:** the archive dates the original (DL 33741, record 48725, same old signature) 18 November 1356, the
+  edition 17 November 1346; Friday after St Martin fits both years, and the year on the image could not be read for
+  certain. Flagged in `date_checks.csv`; »Nicolaus quondam banus« may settle it.
+- **DL misprints in the edition (our inference):** XI/409 DL 35589 (a charter of 1449) is DL 33589, which holds a
+  16th-century copy of the same report of 19 June 1349; XI/457 DL 35963 (a charter of 1443) is probably DL 33963,
+  a charter of the Požega župan of about 30 April 1350 in the same suit as XI/469 (same old signature). Both `probable`.
+- XI/469: the archive gives July 1350 without a day (the edition: 8 July, with a footnote).
 
 ## For later: Cyrillic charters
 Nos. 18, 22, 66, 78, 79, 90, 284, 439, 469. Need Cyrillic OCR or a person who reads them.
@@ -178,6 +239,9 @@ land given for planting vines (counted as lease).
 All are unreviewed; rows marked `doubtful` say why in the note.
 Vol. X (2026-12-08): 60 links from the source notes, footnotes and summaries (2 doubtful: X/120, 206).
 No earlier citation pointed into 1332–1342.
+Vol. XI (2026-12-22): 46 links from the summaries and texts (XI/79 and 364 doubtful: two charters of the same
+day; XI/227 → 128 doubtful); XI/31 = CDC IV no. 162 (`same`). No earlier citation pointed into 1342–1350.
+Sums for XI are left for the stage-3 reading, as for X.
 Vol. X sums (2026-12-09): 99 rows from the stage-3 reading, each quote checked in the text; currencies as
 written (marks of Buda, Vienna and Verona under `mk`, with a note; gold ducats `du`). Doubtful: X/101
 (pledge made over for good, counted as a sale), X/156 (redeemed with goods worth 100 marks), X/237
@@ -416,6 +480,42 @@ as an order), X/281 (the earlier 16,000-pound sale is quoted, not counted as a p
   X/282 *Bichigio* = Bihać is doubtful. X/117 *Wyheluara*: see the literature search below (now Újhely).
 - Coordinates entered by hand (not OpenStreetMap): counties, islands, Nagykanizsa, Zvolen, Nerodimlje,
   Dobrušta (approximate), Drijeva.
+
+## Vol. XI readings (2026-12-22, machine, unreviewed)
+- 487 summaries (478 by six Sonnet agents; the nine Porčić 2017 charters XI/9, 10, 282, 290, 292, 384, 387, 418, 452
+  by hand from his texts); 92 carry a doubt. The readers judged the editor's regest wrong, or to name what the text
+  does not show, in 71: XI/2, 5, 12, 16, 17, 26, 33, 37, 40, 42, 48, 50, 61, 62, 72, 79, 99, 102, 103, 104, 109, 110,
+  112, 114, 122, 142, 143, 144, 149, 154, 157, 158, 162, 167, 169, 190, 205, 209, 222, 242, 245, 275, 296, 309, 318
+  (500 pounds, not 200), 331, 351, 356, 364, 381, 385, 397, 406, 411, 412, 413, 414, 416, 422, 435, 436, 439, 441,
+  444, 447, 456, 463, 474, 476, 477, 481. Not reread against the Latin.
+- Texts that show only the frame of a transcript or a fragment (the summary says so): XI/5, 99, 103, 104, 122,
+  143, 144, 169, 216, 222, 227, 230, 235, 364, 381, 385, 413, 436, 439, 476, 481, 485. XI/417 (Cyrillic, OCR
+  corrupt) has a partial summary and no places.
+- Places: 1,000 mentions, 501 linked. 67 were linked as `doubtful` because the same spelling was identified in
+  VIII–X; three such matches were left out (XI/55 Morouch, 287 Maroucha, 296 Moroth: Morović, Moravče or Marča).
+  XI/16 *Thoplica* is a river and stays unlinked. 22 places added (Makarska, Trebinje, Bakar, Budva, Prizren,
+  Risan, Belgrade, Golubac, Lokrum, Vlorë, Sorrento, Vivodina, Belec, Rijeka Dubrovačka, Bélakút, Bátmonostor,
+  Marcaltő, Borsmonostor, Konavle, Zeta, Mačva, Vrana). Prizren, Vlorë, Konavle, Zeta and Mačva have coordinates
+  entered by hand (the last three are areas). Dračevica, Sopotnica and Trepča are left unlinked (several places
+  of the name). Doubtful: XI/84 *Tribuniensem* = Trebinje, 129 and 131 *Vmbla* = Rijeka Dubrovačka, 463 *Burs* =
+  Borsmonostor, 240 *Belch* = Belec, 274 *Meduednica* = Medvedgrad, 419 *Dubicensis* = Dubica.
+- Places of writing: 440 of 487 mapped; 32 set by hand in `issue_place_ids.csv` (Pag, Varaždin, Vrana, Modruš and
+  others; XI/95 Kamarča, 204 Hrašćina, 314 Mitrovica, 34 »Pod Kalnikom« and 452 Valona doubtful); 17 unmapped
+  (Četvrtak, Zabad, Brezovica, Topolovac, Sopotnica, Olvincz, Kolkatfeu, Damaš and others).
+- Prices: 65 rows. Left out: XI/50 and 194 (an earlier pledge or purchase quoted), 71 (earlier purchase), 258
+  (a will's terms for giving back earlier purchases), 328 (a court claim sold), 426 (a salt rate per hundred
+  modi), 172 (30 »solidi« of unknown coin). XI/221 counts: a pledge of 28 marks turned into a sale for 58.
+- Links: two new (XI/326 confirms VIII/243; XI/399 answers XI/396); the other cited documents matched were
+  linked in stage 2, and the dated notarial instruments cited in Zadar texts are not entered (as in X).
+- Categories: the act underneath given to 24 confirmations and transcripts; five forms corrected (XI/60, 179
+  Confirmation; 235, 302, 445 Transcript). Supplications take the petitioner as issuer (XI/200 a cardinal,
+  259 the queen's secretary); XI/481, a fragment, stays unclassified. `classify.py` rules widened (see the
+  changelog); in VIII–X this moved VIII/350 and IX/108 to Zagreb and VIII/439, X/337, 357, 369 (Dubrovnik
+  »Diversa notariae«) to »From a register«. 63 Vol. XI charters printed from editions alone have no archive.
+- Halász–Miljan 2014 edits XI/91 (no. 7, p. 155) from the original: regest agrees, issuer added to the summary,
+  cited. Its text is not taken as a newer edition yet (stage 2 work). Its study cites other XI charters
+  (`cites.py` lists 17 candidates, many of them page-or-number ambiguities; not read).
+- XI/280: the text has »com puti« (computi), a word split in the text; the price quote avoids it.
 
 ## Vol. X literature search, batch 1 (2026-12-09, 20 charters)
 Doubts found or sharpened by the literature; none changed in the edition's text.

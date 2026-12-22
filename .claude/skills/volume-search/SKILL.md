@@ -76,8 +76,8 @@ start: try the Latin name forms, and Croatian and Hungarian ones.
   this). RI-OPAC has no OR at all (`OR`, `|`, `oder` all give 0): one word a query, and it searches titles of
   literature, so modern subject words work (place, family, institution: »Garić«, »Požeški kaptol«, »Babonić«), Latin
   name forms do not. JSTOR handles grouped OR. Google Scholar shows a robot check after about 90–100 queries in a
-  session: split a long Scholar list over sessions (≤ 80 each). Internet Archive full text did not answer from
-  2026-12-21; try one query before a whole list.
+  session: split a long Scholar list over sessions (≤ 80 each). The Internet Archive full text is slow:
+  »Searching…« for about a minute before the results (2026-12-22). Wait 60–90 s before calling it `blocked`.
 - **Browser, a few at a time.** No scripts that query the sites. A CAPTCHA or a block means stop on that site
   and log `blocked`; never get round it. Finish the batch on the other sites. At the start of a session run
   `searches.py blocked` and retry each blocked site once for all its charters (spaced out, as for Google).

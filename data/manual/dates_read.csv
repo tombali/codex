@@ -240,3 +240,58 @@ cdc-10-0455,agrees,"Zadar, 1341, indiction 10, last day of October"
 cdc-10-0461,no_date_in_text,copy breaks off; rests on the edition
 cdc-10-0474,day_agrees,Die XI. iulii; the year rests on the edition
 cdc-10-0405,agrees,"MCCCXL, in termino prenotato: Saturday after St Matthew, 23 September 1340"
+cdc-11-0005,no_date_in_text,a notice of a Naples register entry; rests on the edition
+cdc-11-0006,year_agrees,"1342, indiction X, »regiae maiestatis sede Ungariae vacante« (after 16 July 1342); the day rests on the edition, which queries it"
+cdc-11-0008,year_agrees,"»anno incarnationis 1342«, indiction XI, under Doge Bartolomeo Gradenigo (died 28 December 1342): 24 September – 28 December 1342, as the edition argues"
+cdc-11-0012,agrees,"12 October 1342, indiction XI (the notarial copy); the copied charter is of July 1272"
+cdc-11-0031,not_readable,"see date_checks.csv: MCCXLIII, the charter of 1243 (CDC IV no. 162)"
+cdc-11-0035,agrees,tercio idus mensis marcii 1343: 13 March
+cdc-11-0040,not_readable,"»millesimo trecentesimo quadragesimo«, units missing; 19 April; see date_checks.csv"
+cdc-11-0061,no_date_in_text,a notice of a Naples register entry; rests on the edition
+cdc-11-0075,day_agrees,»Die primo nouembris« in a notarial book; the year rests on the edition
+cdc-11-0087,agrees,"1344, die uigesima intrante februario, indiction XII: 20 February 1344"
+cdc-11-0097,agrees,"MCCCXLIIII, indiction XII, die X mensis madii, Clement VI anno secundo: 10 May 1344"
+cdc-11-0103,agrees,"1344, on the feast of SS Peter and Paul: 29 June"
+cdc-11-0110,no_date_in_text,"a notice of a Naples register entry; the edition's note: Makušev has 1343, the indiction XII gives 1344"
+cdc-11-0112,year_agrees,"»Anno MCCCXLIV., die augusti«: the day is missing; rests on the edition"
+cdc-11-0117,agrees,"IX. kalendas octo[bris], anno tercio (Clement VI): 23 September 1344"
+cdc-11-0118,day_agrees,"second day of the feast of St Michael, »anno domini supradicto«: 30 September"
+cdc-11-0121,no_date_in_text,a supplication without its date; the register is of year III
+cdc-11-0146,agrees,"1345, die decimo quinto mensis marcii: 15 March"
+cdc-11-0169,agrees,"25 July 1345, indiction XIII; »anno tercio« of Clement VI does not fit (see date_checks.csv)"
+cdc-11-0199,year_agrees,1345; the day and month are lost in the damaged opening
+cdc-11-0200,no_date_in_text,supplications without dates; the register is of year IV (1345–1346)
+cdc-11-0224,agrees,feast of SS Philip and James 1346: 1 May
+cdc-11-0269,no_date_in_text,"rests on the edition (before the sentence of 17 March 1347, no. 270)"
+cdc-11-0270,agrees,»1347. die 17. martii« (Farlati)
+cdc-11-0290,agrees,"the Dubrovnik copy is of 28 August 1347, indiction XV; the charter of 1 August, indiction XV, with the year »se millia siecento [cinquanta] cinque« (Porčić reads 6655, a slip)"
+cdc-11-0292,agrees,"the Dubrovnik copy is of 28 August 1347; the charter of 6 August »6656«, a slip (see date_checks.csv)"
+cdc-11-0309,no_date_in_text,Lucius's notes of the Trogir council; rests on the edition
+cdc-11-0311,day_agrees,"»die et anno supradictis«: Thursday, the feast of St Luke, 18 October (1347)"
+cdc-11-0321,no_date_in_text,Lucius's notes of the Trogir council; rests on the edition
+cdc-11-0326,agrees,"1347, the twenty-second day before Christmas: 3 December"
+cdc-11-0329,no_date_in_text,Lucius's notes; rests on the edition
+cdc-11-0331,agrees,"»Anno 1348., die Jovis 7. februarii«: 7 February 1348 was a Thursday"
+cdc-11-0333,no_date_in_text,Lucius's notes; rests on the edition
+cdc-11-0334,no_date_in_text,Lucius's notes; »IX. iunii« for the second entry; the first rests on the edition
+cdc-11-0336,no_date_in_text,Lucius's notes; rests on the edition
+cdc-11-0344,agrees,"1348, mese aprilis die X. intrante: 10 April"
+cdc-11-0348,no_date_in_text,Lucius's notes; rests on the edition
+cdc-11-0353,agrees,"the will: 10 June 1348, indiction I; the presentation of March 1349 (see date_checks.csv)"
+cdc-11-0378,day_agrees,the mortality began »nel predeto milesimo die XV. de dezembrio«; the year rests on the edition
+cdc-11-0380,day_agrees,»Datum in Portis VII. septembris«: no year (the edition gives 1348–1350 with a query)
+cdc-11-0384,agrees,"MCCCXLVIIII, indiction II, die XXIII februarii: 23 February 1349 (the copy)"
+cdc-11-0387,agrees,"MCCCXLVIIII, indiction II, die VIIII mensis marcii: 9 March 1349 (the copy)"
+cdc-11-0402,agrees,in festo ascensionis domini 1349: 21 May
+cdc-11-0410,agrees,"»anno ab incarnatione [millesimo] trecentesimo quadragesimo nono«, indiction II, die vigesi[mo] iunii: 20 June 1349"
+cdc-11-0417,not_readable,"Cyrillic, not read; the year is the edition's, in brackets"
+cdc-11-0418,agrees,"Cyrillic, read through Porčić 2017 (no. 72): September; the year from the register copy in XI/384 (23 February 1349), see date_checks.csv"
+cdc-11-0426,no_date_in_text,rests on the edition (Ruić)
+cdc-11-0429,day_agrees,"Friday after the octave of Epiphany, »anno eiusdem prenotato« (1350): 15 January"
+cdc-11-0433,agrees,"»Anno domini millesimo quin quagesimo« (trecentesimo left out), indiction III, 26 January 1350"
+cdc-11-0452,not_readable,Cyrillic letter in an Italian copy; not read
+cdc-11-0455,no_date_in_text,a will in Italian without its date; rests on the edition (Kovač's transcript)
+cdc-11-0469,not_readable,"»feria quinta supradicta, anno [domini …« : the year is lost"
+cdc-11-0475,no_date_in_text,Lucius's notes; rests on the edition
+cdc-11-0480,agrees,»Die XIII. decembris 1350.«
+cdc-11-0282,agrees,"Porčić 2017 (nos. 63–64): Sopotnica, 14 June 1347; the Dubrovnik copy of 28 June 1347"

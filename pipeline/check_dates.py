@@ -23,10 +23,12 @@ UNITS = {"prim": 1, "secund": 2, "terti": 3, "terci": 3, "quart": 4, "quint": 5,
          "duodecim": 12, "tredecim": 13, "quartodecim": 14, "quintodecim": 15, "quindecim": 15, "sextodecim": 16,
          "septimodecim": 17, "vigesim": 20, "vigessim": 20, "uigesim": 20, "vigesm": 20, "trigessim": 30, "tricešism": 30, "vicesim": 20, "tricesim": 30, "trigesim": 30,
          "tricesym": 30, "trigesym": 30, "trigesin": 30, "tricesin": 30, "tricessim": 30, "trecesim": 30, "tregesim": 30, "quardecim": 14,
-         "quadragesim": 40, "quadragessim": 40, "quatragesim": 40, "second": 2}
+         "quadragesim": 40, "quadragessim": 40, "quatragesim": 40, "second": 2,
+         "quinquagesim": 50, "vicessim": 20, "quinquagessim": 50, "quinquagesm": 50}
 WORD = r"(?:%s)(?:o|a|um|am)(?!s)" % "|".join(sorted(UNITS, key=len, reverse=True))
 ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50}
 FIXED = {   # feast days, as "month, day"; the more particular name comes first
+    r"decolla[ct]ionis": (8, 29),
     r"appari[ct]ionis (?:beati|sancti) m[iy]chaelis": (5, 8),
     r"epi?phani|epyphani": (1, 6), r"pur[ie]ficacion|purification": (2, 2), r"annuncia|annuntia": (3, 25),
     r"(?:beati|sancti) georg": (4, 24), r"philippi et iacobi|philippi et jacobi": (5, 1), r"inven[ct]ionis sancte crucis": (5, 3),
@@ -41,13 +43,16 @@ FIXED = {   # feast days, as "month, day"; the more particular name comes first
     r"appari[ct]ionis (?:beati|sancti) m[iy]chaelis": (5, 8), r"johannis et pauli|iohannis et pauli": (6, 26),
     r"brictii|briccii": (11, 13), r"(?:beati|sancti) dion[iy]s": (10, 9), r"(?:beati|sancti) egidii": (9, 1),
     r"urbani pape": (5, 25), r"el[iy]e prophete": (7, 20),
-    r"thome apostoli": (12, 21),
+    r"thome apostoli": (12, 21), r"mauri (?:abbatis|confessoris)": (1, 15), r"inuen[ct]ionis corporis|inven[ct]ionis corporis": (8, 3),
+    r"(?:sancti|beati) reg\w* (?:ste)?phani": (8, 20), r"viti martiris|uiti martiris": (6, 15),
+    r"demetrii martiris|demetrii martyris": (10, 26), r"gregor[iy]?i? pape": (3, 12), r"(?:beati|sancti) galli": (10, 16), r"scolastic|scholastic": (2, 10),
+    r"(?:beati|sancti) (?:regis )?(?:ladislai|ladizlai)\b(?! fil)|(?:ladislai|ladizlai) regis": (6, 27), r"vincen[ct]ii": (1, 22), r"cecilie": (11, 22), r"cosme et damiani": (9, 27),
 }
 MOVABLE = {  # days from Easter Sunday
     # medium quadragesime is the Wednesday after Laetare (X/265 says so); the edition took the one before
     r"medi(?:i|e|um|ane?) quadrag": -18,
     r"reminiscere": -35, r"oculi": -28, r"l[ae]?etare": -21, r"iudica|judica": -14, r"ramis ?palmarum": -7,
-    r"ascensionis": 39, r"pentecost": 49, r"corporis christi": 60, r"trinitatis": 56,
+    r"as+cension\w*": 39, r"pentecost": 49, r"corporis christi": 60, r"trinitatis": 56,
     r"resurr?ec[ct]ion|pas[cs]h?[ae]\b|passce": 0, r"quasi ?modo": 7,
     r"circumdederunt": -63, r"exsurge|exurge": -56, r"esto michi|esto mihi": -49, r"cinerum": -46,
     r"inuocauit|invocavit": -42, r"misericordias? domini": 14, r"iubilate|jubilate": 21,
@@ -111,18 +116,21 @@ def year_of(clause):
     clean = re.sub(r"(?<=[CX])[0-9⁰°º^()]+", " ", clean)           # superscript o read as a figure
     clean = re.sub(r"[⁰°º\"*'\[\]|^]+", " ", clean).replace("-", "").replace("G", "C")
     clean = re.sub(r"(?<=[VI])L\b", "I", clean)                  # OCR: "VIIL" for "VIII" (XL is 40)
-    found = re.search(r"(?:\bM[\s.,]?\s?CCC|millesimo\W+(?:trecentesimo|tricentesimo|CCC)|\bM\.?\s+trecentesimo)", clean)
+    found = re.search(r"(?:\bM(?:mo)?[\s.,]{0,3}CCC|millesimo\W+(?:trecentess?imo|tricentesimo|CCC)|\bM\.?\s+trecentesimo"
+                      r"|\banno ab incarnatione eiusdem trecentesimo)", clean)
     if found:
         rest, total, words = clean[found.end():], 0, False
         while True:
             # number words in any case: "M°CCC°XXXmo Septimo" (X/236)
-            piece = re.match(r"(?:mo)?[\s.,0]*(?:([XLVI]+)(?:mo|o)?(?![a-z])|((?i:%s)))" % WORD.replace("(?!s)", ""), rest)
+            piece = re.match(r"[\s.,]*(?:mo)?[\s.,0]*(?:([XLVI]+)(?:mo|o|to)?(?![a-z])|((?i:%s)))" % WORD.replace("(?!s)", ""), rest)
             if not piece:
                 break
             value = number(piece.group(1) or piece.group(2))
             # tens may be followed by units ("XX. V.", "MCCCX nono"); after units the date is over
             if total and "," in piece.group(0):               # "tricesimo, quinto idus": the day
-                break
+                after = rest[piece.end():].lstrip(" .")
+                if total % 10 or re.match(r"(?i)(?:idus|kal|non|die|mens|feria)", after) or not after[:1] in ("", "."):
+                    break
             teen = words and (piece.group(2) or "").lower().startswith("decim")        # "quarto decimo"
             if value is None or (total % 10 and not teen):
                 break
@@ -134,12 +142,17 @@ def year_of(clause):
 
 def day_of(clause, year):
     """(month, day) from the clause, or None."""
-    low = re.sub(r"[⁰°º\[\]]", "", clause).lower()
+    low = re.sub(r"[⁰°º\[\]|]", "", clause).lower()
     low = low.replace("villi", "viiii").replace("viil", "viii").replace("antefest", "ante fest")
     low = re.sub(r"\bcalend", "kalend", low)
     low = low.replace("idibus", "idus").replace("kalendis", "kalendas").replace("nonis ", "nonas ")
     low = re.sub(r"(?<=[xvi])l\b(?=[.,]? (?:kal|id|non))", "i", low)
     low = re.sub(r"(?<=[ivx\d]), (?=kal|idus|nonas)", " ", low)
+    low = re.sub(r"(\bdie [ivxl]{1,6}), (?=%s)" % MONTH, r"\1 ", low)           # "die XVIII, iunii" (XI/155)
+    low = re.sub(r"\bdie penultimo (?:mensis )?(%s)" % MONTH, lambda m: "die %s %s" % (
+        {1: "trigesimo", 2: "vigesimo septimo", 3: "trigesimo", 4: "vigesimo nono", 5: "trigesimo", 6: "vigesimo nono",
+         7: "trigesimo", 8: "trigesimo", 9: "vigesimo nono", 10: "trigesimo", 11: "vigesimo nono", 12: "trigesimo"}[month_of(m.group(1))],
+        m.group(1)), low)
     n = r"([ivxl]+(?![a-z])\.?|\d{1,2}\.?|(?:%s\s?){1,2})" % WORD
     figure = lambda s: number(s.upper() if re.fullmatch(r"[ivxl]+\.?", s) else s)
 
@@ -196,7 +209,7 @@ def day_of(clause, year):
     later = re.search(r"\b((?:%s\s?){1,2}) die (?:festi|quinden|octav|octau)" % WORD, low)
     if later:
         base += datetime.timedelta(days=number(later.group(1)) - 1)
-    near = re.search(r"(?:feria\s+(\w+)|(\w+)\s+feria|(sabbato)|(dominic[ao]))[\w\s]*?\b(ante|post)\b", low)
+    near = re.search(r"(?:feria\s+(\w+)|(secunda|tercia|tertia|quarta|quinta|sexta)\s+feria|(sabbato)|(dominic[ao]))[\w\s]*?\b(ante|post)\b", low)
     if near:
         named = near.group(1) or near.group(2)
         target = 5 if near.group(3) else 6 if near.group(4) else FERIA.get(named)
@@ -274,9 +287,13 @@ def indiction_misfit(text, year, month):
     Only the opening and the end are read, so that indictions of documents quoted inside are left out.
     """
     for part in (text[:350], text[-300:]):
-        hit = re.search(r"\bin?di[ct]\w*\.?[ ,]+(\w+(?: ?deci ?m\w)?)", part.lower())
+        low = re.sub(r"[\[\]]", "", part.lower())                      # "quarta [deci ma" (XI/190)
+        hit = re.search(r"\bin?di[ct]\w*\.?[ ,]+(\w+(?: ?deci ?m\w)?)", low)
         if hit:
             word = hit.group(1).replace(" ", "")
+            after = re.match(r" (prima|secunda|tercia|tertia|quarta|quinta)\b", low[hit.end():])
+            if word == "decima" and after:                             # "decima tercia" (XI/172)
+                word = after.group(1) + "decima"
             stated = INDICTIONS.get(word) or (int(word) if word.isdigit() else None)
             if stated and stated <= 15:
                 from_january = (year + 2) % 15 + 1
