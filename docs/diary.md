@@ -1573,3 +1573,46 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
   is Begonja 2017, already local (`begonja_thesis/`; my duplicate removed) and cited for X/441. Read now for all of
   Vol. X: newly cited for X/023, 052, 060, 281, 382, 388, 436.
 - X/190–201 »Gergus«: George or Gregory. Leads not read, listed in `docs/review.md`. Nothing committed.
+
+## 2026-12-22: process improvements (the user's request)
+**Done**
+- `manual.py set` guard (no silent overwrite; `--replace`), `searches.py have` (duplicate check before downloads),
+  `pipeline/cites.py` (which charters a local PDF cites), `pdfgrep.py` OCRs a second kind of garbled text layer.
+- `volume-search` skill: new tools, »read a work once for the whole volume«, query rules learned today, and »one job per
+  session, then `/clear`« (the other stage skills already end so). CLAUDE.md tools list updated.
+- First use of `cites.py` on today's works: Halász 2009 appendices (+14 charters), Kampuš 1993 (+7), Nekić 2015 (X/170).
+
+**Decided**
+- Skills cannot run `/clear`; they end by telling the user when to clear.
+- Ambiguous references (bare numbers, page boundaries) are listed with every reading; the passage decides.
+
+**Open**
+- Run `cites.py` over the other local works already cited for Vol. X (and VIII, IX) to catch charters they cite but we
+  do not. Nekić 2015 »no. 156« doubtful (`docs/review.md`). Nothing committed.
+
+## 2026-12-22: Vols VIII–X, the cited works read for every charter they refer to
+**Done**
+- `cites.py --volume 8 9 10 --cited` (new): 94 of the 247 works cited for Vols VIII–X have a local PDF named by their
+  key; each was read for references to all three volumes. About 1,200 candidates, read in eight packets by readers
+  (petrovic2021; the Academy inventory, Stipišić 2002, Novak 1954; Kekez 2011, Kampuš 1993; Hungarian works; Dalmatian
+  works; 22 smaller works; Nekić's thesis; list references) and the leftovers by me. **790 citation rows** for 572
+  charters (VIII 303, IX 330, X 157) from 41 works; the X/368 inventory row corrected on the scan.
+- `cites.py` reads much more now (see CHANGELOG); its false readings fell from ~1,560 to the rejected ones. The key
+  `nekic2015` is the thesis (`nekic2015_thesis/`), not the article in `nekic2015/`.
+- Flags: date doubts from the literature in `date_checks.csv` (VIII/023, 109, IX/088, 247, 248, 437, X/182; IX/010 checked
+  and confirmed, 12 May); VIII/422 place (Vasvár?) and IX/165 summary (Colossae/Rhodes, not Kalocsa) doubtful.
+  Everything else the readers noticed is in `docs/review.md` (section »Vols VIII–X: charters that works already cited
+  refer to«).
+- Skill `volume-search` and CLAUDE.md: `--cited` documented.
+
+**Decided**
+- A wrong number in an inventory entry whose page, date and place all fit (VIII/230, 463) is cited with the slip stated;
+  a slip that points to another charter by content alone (Halász »CD IX. 362«, Kekez »dok. 340«, Nekić »no. 156«) is not.
+- Process notes (»not in the list«) never go into `used_en/used_hr`, which are public.
+- The volume-dates checks of the doubts above are left for that stage; nothing was redated.
+
+**Open**
+- 153 cited works have no local PDF named by their key (some may be local under another name): not swept.
+- `review.md` lists the leads: Halász appendix II/III entries missing from existing X rows, Bećir 2022 appendix tables,
+  Nekić n. 191, the inventory's transumpt dates (09-0033, 0285, 10-0166, 0013, 0420), VIII/457 summary (Novak), X/414
+  place, VIII/109 against VII/28. Nothing committed.

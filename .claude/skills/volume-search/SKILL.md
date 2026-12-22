@@ -19,12 +19,27 @@ python -I pipeline/zip_pdf.py FILE.zip --key KEY --delete   # only the PDFs out 
 python -I pipeline/pdfgrep.py "Wyhel|Cossia" [--in anjou18]   # search the local PDFs (cached text)
 python pipeline/anjou.py match --volume NN [--new]  # charters matched to the local Anjou regests
 python pipeline/anjou.py show 18 608                # the text of one regest
+python pipeline/searches.py have Begonja plemstva   # BEFORE downloading or citing a work: already in literature.csv,
+                                                    # in sources/ (name or first pages) or in the search log?
+python -I pipeline/cites.py --volume NN --in FOLDER --key KEY   # every charter of the volume a local PDF cites,
+                                                    # marked CITED or new (page refs turned into charters)
+python -I pipeline/cites.py --volume NN [MM ...] --cited   # every work already cited that has a local PDF (folder or
+                                                    # file named by its key): only charters it refers to but is
+                                                    # not cited for. Run once a volume's search is done.
+python pipeline/manual.py set charter_literature --key document_id,key ...   # refuses to overwrite a filled
+                                                    # field: merge the old text into the new, then --replace
 ```
 Run `known` before searching a batch, then `anjou.py match` (its CSV, `data/review/anjou_volNN.csv`, lists
 the batch's Anjou leads: »cited« = the regest cites the CDC number, the strongest; »page«, »archive« and »date«
 are weaker), and search the local PDFs (Anjou volumes, theses) with `pdfgrep` before the browser. A lead is
 read with `show` and on the page before it is cited. Anjou volumes not in `sources/` are still searched on the
 Hungaricana Library.
+**A work found once is read once, for the whole volume.** When a book or thesis is downloaded or found locally,
+run `cites.py` on it and cite every charter it refers to, not only the one being searched; check each passage
+(and, for OCR'd pages, the number on the page image) before citing. `cites.py` lists every reading of an ambiguous
+reference (a bare »CD X, 55« may be a page or a number; a page may hold the end of the previous charter): keep the
+one the passage confirms, and put unresolved ones in `docs/review.md`. If `manual.py set` refuses because a row
+exists, the work was read before: merge, do not replace blindly.
 Check each charter against every site in `SITES` (15 since 2026-12-21, list in `searches.py status`). Log every site, also
 when there is nothing. Charters of one day and issuer are searched once. The suggested words are only a
 start: try the Latin name forms, and Croatian and Hungarian ones.
@@ -56,6 +71,13 @@ start: try the Latin name forms, and Croatian and Hungarian ones.
   rarest name of each charter that is spelt so in its Latin text and occurs in at most 3 texts. Drop a word that
   is also an ordinary word (»Frane«: 48,810 hits). Most hits are the CDC's own sources: check the CDC's source
   note before counting a find.
+- **Query rules learned (2026-12-22):** Google returns *nothing* for `site:X (A B) OR (C D)` when one group has no
+  hits, so the Google-based grouped sites (CEEOL, ResearchGate) get single rare names joined with OR (`next` does
+  this). RI-OPAC has no OR at all (`OR`, `|`, `oder` all give 0): one word a query, and it searches titles of
+  literature, so modern subject words work (place, family, institution: »Garić«, »Požeški kaptol«, »Babonić«), Latin
+  name forms do not. JSTOR handles grouped OR. Google Scholar shows a robot check after about 90–100 queries in a
+  session: split a long Scholar list over sessions (≤ 80 each). Internet Archive full text did not answer from
+  2026-12-21; try one query before a whole list.
 - **Browser, a few at a time.** No scripts that query the sites. A CAPTCHA or a block means stop on that site
   and log `blocked`; never get round it. Finish the batch on the other sites. At the start of a session run
   `searches.py blocked` and retry each blocked site once for all its charters (spaced out, as for Google).
@@ -71,4 +93,5 @@ start: try the Latin name forms, and Croatian and Hungarian ones.
 
 ## When done
 Write the counts from `searches.py status` and what is open under "Literature search" in the book's file in
-`docs/volumes/`.
+`docs/volumes/`, the diary and the changelog. One job per session: one batch of `next`, or one retry of the blocked
+sites. Then tell the user the record is written and the next batch should start in a fresh session with `/clear`.

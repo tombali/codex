@@ -13,6 +13,8 @@
     python pipeline/searches.py todo                   what only the user can do (robot checks, hand downloads)
     python pipeline/searches.py todo add "TASK" [--url U] [--note 10-206,10-207]
     python pipeline/searches.py todo done 3
+    python pipeline/searches.py have WORDS|URL           before downloading or citing: is the work already in literature.csv,
+                                                         in sources/ (folder, file name or first pages) or in the search log?
 
 SITE is one of SITES below. The log is data/manual/charter_searches.csv.
 Charters of one day and one issuer are listed together: search for them once, log them all.
@@ -305,6 +307,50 @@ def todo(values, url, note):
         raise SystemExit(__doc__)
 
 
+def fold(text):
+    """Lower case without diacritics, for matching titles and names."""
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFKD", text.lower().replace("đ", "d")) if not unicodedata.combining(c))
+
+
+def have(words):
+    """Is a work already known? Matches every word (or the URL) in literature.csv, sources/ and the search log."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from pdfgrep import SOURCES, pages
+    query = " ".join(words)
+    url = re.sub(r"^https?://(www\.)?", "", query).rstrip("/") if "://" in query or query.startswith("www.") else None
+    terms = [fold(w) for w in words if len(w) > 2] if not url else []
+    match = (lambda text: url in fold(text)) if url else (lambda text: all(t in fold(text) for t in terms))
+    manual = LOG.parent
+    with open(manual / "literature.csv", encoding="utf-8-sig", newline="") as f:
+        lit = [r for r in csv.DictReader(f) if match(" ".join(r.values()))]
+    with open(manual / "charter_literature.csv", encoding="utf-8-sig", newline="") as f:
+        cited = collections.Counter(r["key"] for r in csv.DictReader(f))
+    print(f"literature.csv: {len(lit)}")
+    for r in lit:
+        print(f"  {r['key']}  (cited for {cited[r['key']]} charters)  {r['citation'][:150]}")
+    keys = {fold(r["key"]) for r in lit}
+    files = []
+    for pdf in sorted(SOURCES.rglob("*.pdf")):
+        rel = str(pdf.relative_to(SOURCES))
+        if match(rel) or any(k in fold(rel) for k in keys):
+            files.append((rel, "name"))
+        elif not url:
+            texts, _ = pages(pdf, ocr=False)
+            if match(" ".join(texts[:3])):
+                files.append((rel, "first pages"))
+    print(f"sources/: {len(files)}")
+    for rel, how in files:
+        print(f"  {rel}  ({how})")
+    with open(LOG, encoding="utf-8-sig", newline="") as f:
+        notes = [r for r in csv.DictReader(f) if match(r["note"] + " " + r["url"])]
+    print(f"search log: {len(notes)} lines" + (f", charters {', '.join(sorted({r['document_id'][4:] for r in notes})[:30])}" if notes else ""))
+    for r in notes[-3:]:
+        print(f"  {r['date']} {r['document_id']} {r['site']}: {r['note'][:140]}")
+    if not (lit or files or notes):
+        print("not known: download it, then add it with manual.py set literature")
+
+
 def status(volume):
     con = database()
     keys = [k for k, in con.execute("SELECT document_id FROM document") if not volume or int(k[4:6]) == volume]
@@ -316,7 +362,7 @@ def status(volume):
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("command", choices=("next", "log", "status", "known", "batch", "blocked", "todo"))
+    p.add_argument("command", choices=("next", "log", "status", "known", "batch", "blocked", "todo", "have"))
     p.add_argument("values", nargs="*")
     p.add_argument("--volume", type=int)
     p.add_argument("--url")
@@ -337,6 +383,8 @@ def main():
         blocked(a.volume, a.values[0] if a.values else None)
     elif a.command == "todo":
         todo(a.values, a.url, a.note)
+    elif a.command == "have" and a.values:
+        have(a.values)
     else:
         raise SystemExit(__doc__)
 

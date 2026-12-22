@@ -3,6 +3,23 @@
 Newest first.
 
 ## 2026-12-22
+- `cites.py --cited`: reads every work already cited for the given volumes that has a local PDF (folder or file named by
+  its key; nekic2015 → its thesis) and lists only charters it refers to without a row. References now also read: a page
+  without »str.« before »nr.«, page ranges and numbers beyond the volume as pages, every charter starting on a cited page,
+  lists and ranges after a number (»dok. 62, 64–65, 123–129«, »dok. 31, str. 33–34 (1302.); dok. 34«), a page after the
+  number (»no. 384, 466«), »ibid. vol. 8, no.«, and OCR commas (»vol,«, »no,«).
+- Vols VIII–X: 790 citation rows from 41 works already cited (VIII 303, IX 330, X 157; 572 charters), each passage read; the
+  X/368 inventory row corrected (»Or. mancum« belongs to the entry before). Date doubts from the literature in
+  `date_checks.csv` (VIII/023, 109, IX/088, 247, 248, 437, X/182; IX/010 confirmed); VIII/422 place and IX/165 summary
+  flagged doubtful.
+- `manual.py set` no longer overwrites a filled field silently: it shows old and new and needs `--replace`.
+- `searches.py have WORDS|URL`: is a work already in `literature.csv`, `sources/` or the search log (before downloading).
+- New `pipeline/cites.py`: the charters of a volume a local PDF cites (numbers, pages, ibid.), marked cited or new.
+- `pdfgrep.py`: pages of Latin Extended garble (»ŗřǯȱ«) are also read by OCR.
+- Skills: `volume-search` gets the new tools, »read a work once for the whole volume«, the query rules (Google grouped
+  OR, RI-OPAC, Scholar's robot check) and »one job per session, then /clear«; CLAUDE.md tools list updated.
+- Vol. X: `cites.py` run on the works read today: Halász 2009 appendices cited for 14 more charters (X/467 date doubt
+  resolved: her n. 148 means no. 468), Kampuš 1993 for 7 more, Nekić 2015 for X/170.
 - `searches.py`: `blocked SITE` prints that site's search addresses for its blocked charters; CEEOL, ResearchGate and
   RI-OPAC queries use the rarest single name of each charter (Google finds nothing for `(A B) OR (C D)` when one group
   has no hits; RI-OPAC has no OR).

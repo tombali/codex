@@ -1,11 +1,15 @@
 """Read and change rows of the hand-made tables in data/manual/ without disturbing the rest.
 
     python pipeline/manual.py get TABLE col=value ...
-    python pipeline/manual.py set TABLE --key col[,col] col=value ...   change the matching row, or add it
+    python pipeline/manual.py set TABLE --key col[,col] col=value ...   add the row, or fill empty fields of the matching one
+    python pipeline/manual.py set TABLE --key ... --replace col=value   also overwrite fields that already have a value
     python pipeline/manual.py rm TABLE col=value ...
     python pipeline/manual.py override 08-0073 action "Sale or purchase"     (issuer, action, form, ...)
 
 TABLE is a file name with or without .csv. Only the touched record is rewritten; line endings are kept.
+`set` never overwrites a filled field silently: without --replace it shows the old and new values and stops
+(a matching row may already hold an earlier reading, e.g. a citation from another session); with --replace it
+prints what it changed.
 """
 import csv
 import io
@@ -68,6 +72,14 @@ class Table:
         self.records.append(self.line(values))
         return "added"
 
+    def differences(self, values, keys):
+        """Fields of the row matching `keys` that already hold a different, non-empty value: {col: (old, new)}."""
+        hits = self.find({k: values[k] for k in keys})
+        if len(hits) != 1:
+            return {}
+        old = self.row(self.records[hits[0]])
+        return {c: (old[c], v) for c, v in values.items() if old.get(c) and old[c] != v}
+
     def remove(self, wanted):
         hits = set(self.find(wanted))
         self.records = [r for i, r in enumerate(self.records) if i not in hits]
@@ -103,7 +115,16 @@ def main():
     if command == "set":
         keys = args[args.index("--key") + 1].split(",")
         del args[args.index("--key"):args.index("--key") + 2]
-        print(table.upsert(pairs(args), keys))
+        replace = "--replace" in args
+        args = [a for a in args if a != "--replace"]
+        values = pairs(args)
+        diff = table.differences(values, keys)
+        for col, (old, new) in diff.items():
+            print(f"  {col}:\n    old: {old}\n    new: {new}")
+        if diff and not replace:
+            raise SystemExit(f"not changed: the row {', '.join(values[k] for k in keys)} already has other values "
+                             f"(above). Merge them into the new text, or repeat with --replace.")
+        print(table.upsert(values, keys) + (" (replaced the old values above)" if diff else ""))
         table.save()
     elif command == "get":
         hits = table.find(pairs(args))

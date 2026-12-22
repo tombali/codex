@@ -39,7 +39,8 @@ def unusable(text):
     chars = text.replace(" ", "")
     letters = [c for c in chars if c.isalpha()]
     return (len(chars) < EMPTY or len(letters) < 0.5 * len(chars)
-            or len(letters) >= 300 and sum(c.isupper() for c in letters) > 0.6 * len(letters))
+            or len(letters) >= 300 and sum(c.isupper() for c in letters) > 0.6 * len(letters)
+            or len(letters) >= 300 and sum(c.isascii() for c in letters) < 0.5 * len(letters))   # »ŗřǯȱ«: same fault
 
 
 def ocr_page(pdf, index):

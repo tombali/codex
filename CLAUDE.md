@@ -51,7 +51,8 @@ Croatian translations. Design: `docs/architecture.md`.
 ## Tools (use these; do not write one-off scripts for the same jobs)
 - `python pipeline/build.py [--no-web]`: rebuild, all checks, short report.
 - `python pipeline/show.py 08-301` | `--find REGEX` | `--sheet --volume 8` | `--sql "..."`: look.
-- `python pipeline/manual.py get|set|rm TABLE ...` | `override 08-73 action "..."`: edit `data/manual/`.
+- `python pipeline/manual.py get|set|rm TABLE ...` | `override 08-73 action "..."`: edit `data/manual/`. `set` will not
+  overwrite a filled field without `--replace` (it shows old and new): merge, don't replace blindly.
 - `python pipeline/page.py show|fix 09-449 WORD [NEW]`: a word on the scan; record the reading.
 - `python pipeline/text_checks.py [--volume 10]`: notes inside texts, cut-off endings, misreadings.
 - `python pipeline/gazetteer.py open|suggest|osm|add|link`: identify place names.
@@ -59,7 +60,10 @@ Croatian translations. Design: `docs/architecture.md`.
 - `python pipeline/anjou.py match --volume 10 [--new]` | `show 18 608` | `list`: CDC charters matched to the regests
   of the local Anjou-kori oklevéltár PDFs (CDC citation, DL/DF number, date); leads in `data/review/anjou_volNN.csv`.
 - `python -I pipeline/porcic.py list|text 25.1`: Porčić 2017 (Serbian rulers' charters in Dubrovnik): CDC charters in it, decoded texts.
-- `python pipeline/searches.py next|log|batch|known|status|blocked|todo`: the literature search (skill `volume-search`).
+- `python pipeline/searches.py next|log|batch|known|status|blocked|todo|have`: the literature search (skill `volume-search`).
+  `have WORDS|URL` before any download: is the work already in `literature.csv`, `sources/` or the search log?
+- `python -I pipeline/cites.py --volume 10 --in FOLDER --key KEY`: which charters of a volume a local PDF cites, and
+  which are already cited from it. `--volume 8 9 10 --cited`: every cited work with a local PDF, new references only.
 - `python -I pipeline/zip_pdf.py FILE.zip --key KEY [--delete]`: take only the PDFs out of a downloaded zip.
 - A job that repeats often becomes a script here (local work only, never one that queries the search sites).
 
