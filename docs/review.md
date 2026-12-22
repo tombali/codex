@@ -1279,3 +1279,42 @@ robot check (user task 10). Nothing beyond the CDC was found for X/407, 409, 416
   Splitu…« (X/473, Dessa's family).
 - **Bibliography:** `piti2007` and `anjou26` are the same book (Anjou XXVI), each used once; to merge.
 
+
+## Vol. X: retry of the blocked searches (2026-12-22)
+- **Search method (fixed):** Google returns nothing for `site:X (A B) OR (C D)` when one group has no hits, and
+  RI-OPAC has no OR at all (quick search and query form). The 2026-12-21 combined queries for CEEOL and ResearchGate
+  (X/326–373, 21 charters) were run again with single names; 14 of them have only common names and were not
+  searched separately (logged so). The RI-OPAC batch logged »4 grouped queries: 0 matches« (X/407–450) was searched
+  again with subject words. `searches.py` now gives these sites single names (see CHANGELOG).
+- **X/190, 198, 200, 201, fourth culprit:** the Latin has »Gergus(!) filius Alexandri« (X/198 also »Gegus(!)«).
+  Our summaries say George; the CDC regest (»Grgu«) and Gulin 1983, 64, read Gregory (Hung. Gergely). X/397 has
+  »Georgius filius Alexandri«. Not changed: to decide which name the form stands for.
+- **X/079:** Petrović 2021, 140 n. 702, cites this act for a border dispute between Split and Trogir; it concerns
+  Trogir and Šibenik.
+- **Leads not read:** Cepetić Rogić 2018, roads of the episcopal estates of Dubrava, Ivanić and Čazma (JSTOR,
+  paywalled; X/190, 197, 198, 200, 201); Pisk 2015, »Pauline monasteries in medieval Croatia … Garić«, *Annales
+  Universitatis Apulensis* 19 (X/076); `pisk2011b` on the Garić monastery's privileges, already in the bibliography
+  but not checked for X/076; Babić 2012, 16th-century description of Trogir (Bosiljina = Marina; X/407, 409).
+- **X/321, date in the literature:** Kampuš 1993, 9 n. 46, dates the settlement between the Zagreb chapter and Gradec
+  (CD X 456) to September 1339; the edition has 28 April 1339 and voivode Thomas confirmed it on 11 May 1339 (X/323).
+  Probably Kampuš's slip; not changed (MCZ I, 151–152 not checked).
+- **Read since (2026-12-22):** `pisk2011b` (Hrčak) cites X/076 (CD 10, 117) and X/419 (CD 10, 592) for the roads to
+  the Garić monastery, p. 154 n. 25: cited. Kampuš 1993 and Novak 2008 (Hrčak) cited for X/278, 321, 323, 353.
+- **X/187, date in the literature:** Halász 2009, 54 n. 121, cites the chapter's charter for Andrew son of Nicholas,
+  Ban Mikac's protonotary, as »14. veljače 1336«; the edition has 24 February (our date 25 February). Not changed.
+- **X/467, date in the literature:** Halász 2009, 58 n. 148, cites it as Mikac's charter of »13. travnja 1342«; the edition
+  has 12 March 1342. Not checked with `volume-dates`; not changed.
+- **Halász 2009, OCR:** the PDF's text layer is unusable (shifted font codes), so it was read by OCR. Pages and dates
+  were checked on the page images only for nn. 121 and 143–150; other note numbers are not given in the citations.
+  Her p. 58 n. 150 cites »CD 10, dok. 120« for a charter of Nicholas Hahót of 1353: a slip, not used for X/120.
+- **Radovan 1978:** »CD, X, 55« (p. 50 of the OCR, Kosnica in 1333) falls inside the Zagreb tithe register X/034, whose
+  text as we have it does not name Kosnica. Not cited; the reference is unresolved.
+- **More leads not read:** Škreblin 2024, »Difficult Neighbours in Late Medieval Zagreb« (Academia; X/062, 064);
+  Maléth 2019, the ambassadors of Charles I in the curia (X/111, Donch); Harris 2006, *Dubrovnik: a history* (X/108);
+  Isailović 2026, »Bosnia« (X/029); Halász 2017, »Generalis congregatiók Szlavóniában« (Történelmi Szemle 59), cited
+  by Nekić 2021, likely useful for the ban's assemblies (X/235 and others); Romhányi 2019 (tithe registers, X/034,
+  035, 314) and Chłopocka 1970 (Gaillard de Carceribus, X/314) from RI-OPAC. The darhiv leads for X/441–442 were read
+  (the user's yes): Novosel 2018 is on 17th-century Zadar (nothing for Vol. X); the second thesis is Begonja 2017, not
+  Benyovsky, already local and already cited for X/441; nothing in it for X/442. Begonja's »CD 10, str. 467, isp. 229«
+  is X/329, and her »CD 10« for isp. 79 and 136 (1350) is another volume.
+- **Scholar:** a robot check stopped the retry after about 95 queries; 11 charters still blocked (todo 11).

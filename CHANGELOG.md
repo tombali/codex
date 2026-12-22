@@ -3,6 +3,14 @@
 Newest first.
 
 ## 2026-12-22
+- `searches.py`: `blocked SITE` prints that site's search addresses for its blocked charters; CEEOL, ResearchGate and
+  RI-OPAC queries use the rarest single name of each charter (Google finds nothing for `(A B) OR (C D)` when one group
+  has no hits; RI-OPAC has no OR).
+- `pdfgrep.py`: pages whose text layer is mostly capitals (shifted font codes) are read by OCR.
+- Vol. X retry of the blocked searches (JSTOR, CEEOL, ResearchGate, RI-OPAC, Hrčak, repositories, full view, Scholar):
+  new literature `novak2008`, `halasz2009b`, `nekic2015`, `nekic2021`; new citations of `petrovic2021`, `gulin1983`,
+  `kampus1993`, `pisk2011b`, `karbic2008`, `skrinjar2015`; Kampuš rows for X/057, 062, 064, 065 rewritten with notes.
+  Begonja 2017 newly cited for X/023, 052, 060, 281, 382, 388, 436 (rows for X/207, 329, 332, 370 rewritten).
 - Vol. X literature search, batch 25 (X/451–473, the last 15 charters, 15 sites): Anjou XXVI regests for X/464, 470,
   472 and Anjou XXV for X/452; Hungaricana links for X/451, 452, 470; new literature `klaic1904`, `fraknoi1863`,
   `fejer8_7`; new place Marija Bistrica (pl-1341), X/470 Raphanoch linked (doubtful); X/470 and X/451 flagged.

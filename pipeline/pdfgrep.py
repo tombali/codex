@@ -34,9 +34,12 @@ EMPTY = 20          # a page with fewer characters than this has no usable text 
 
 
 def unusable(text):
-    """No usable text layer: almost empty, or mostly non-letters (a font without a Unicode map)."""
+    """No usable text layer: almost empty, mostly non-letters (a font without a Unicode map), or a long page
+    of mostly capitals (a font whose codes are shifted: »Primljeno« comes out as »-NEIHFAJK«, Halász 2009)."""
     chars = text.replace(" ", "")
-    return len(chars) < EMPTY or sum(c.isalpha() for c in chars) < 0.5 * len(chars)
+    letters = [c for c in chars if c.isalpha()]
+    return (len(chars) < EMPTY or len(letters) < 0.5 * len(chars)
+            or len(letters) >= 300 and sum(c.isupper() for c in letters) > 0.6 * len(letters))
 
 
 def ocr_page(pdf, index):

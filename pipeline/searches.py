@@ -9,7 +9,8 @@
                                                          ids,site,result,url,note (ids may be 10-1,10-2; "-" = stdin)
     python pipeline/searches.py blocked [--volume 10]    sites logged blocked and not done since, by site: retry
                                                          each site once for all its charters
-    python pipeline/searches.py todo                     what only the user can do (robot checks, hand downloads)
+    python pipeline/searches.py blocked SITE [--volume 10]   that site's search addresses for its blocked charters
+    python pipeline/searches.py todo                   what only the user can do (robot checks, hand downloads)
     python pipeline/searches.py todo add "TASK" [--url U] [--note 10-206,10-207]
     python pipeline/searches.py todo done 3
 
@@ -104,9 +105,8 @@ def urls(english, croatian):
             "mdz": f"https://www.digitale-sammlungen.de/en/search?query={q}"}
 
 
-def upcoming(count, volume, fresh=False):
-    con = database()
-    done, weight = logged(), doubtful(con)
+def search_words(con):
+    """The charters' rows and the word pickers the queries are made from."""
     rows = con.execute("""SELECT d.document_id, d.year, d.month, d.day, d.date_text,
         (SELECT value FROM classification c WHERE c.document_id=d.document_id AND kind='issuer'),
         (SELECT body FROM text t WHERE t.document_id=d.document_id AND kind='summary_en'),
@@ -120,12 +120,41 @@ def upcoming(count, volume, fresh=False):
     # in its Latin text (old editions have only the Latin forms) and rare there (in at most 3 texts)
     rarest = lambda key, text: next((w for w in sorted(names_all(text), key=lambda w: (common[w], -len(w)))
                                      if len(w) >= 5 and in_texts[w] <= 3 and re.search(rf"\b{re.escape(w)}\b", latin.get(key) or "")), "")
+    # Google finds nothing at all for (A B) OR (C D) when one group has no hits (2026-12-22), and these names
+    # are rare: the Google-based GROUPED sites get the rarest single name of each charter joined with OR
+    plain = {w for r in rows for w in re.findall(r"\b[a-zčćšžđ]\w+", r[6] or "")}     # ordinary words
+    # a name is also in the Croatian summary or the Latin text; translated words (Saints, Slavonian) are not
+    single = lambda key, text, hr: next((w for w in sorted(names_all(text), key=lambda w: (common[w], -len(w)))
+                                    if len(w) >= 5 and common[w] <= 3 and in_texts[w] <= 3 and w.lower() not in plain
+                                    and re.search(rf"\b{re.escape(w)}\b", (hr or "") + " " + (latin.get(key) or ""))), "")
+    return rows, rare, rarest, single
+
+
+GOOGLE = ("ceeol", "researchgate")      # GROUPED sites searched through Google
+SINGLE = GOOGLE + ("regesta",)          # their queries use the rarest single name of each charter
+
+
+def grouped_links(site, en, hr, words, singles=()):
+    """The combined queries of a batch for one GROUPED site: a few charters per query."""
+    if site == "regesta":             # RI-OPAC has no OR at all (2026-12-22): one name per query
+        return [urls(w, w)[site] for w in dict.fromkeys(w for w in singles if w)]
+    if site == "mdz" or site in GOOGLE:
+        words = list(dict.fromkeys(w for w in (words if site == "mdz" else singles) if w))
+        return [urls(" OR ".join(words[i:i + 8]), " OR ".join(words[i:i + 8]))[site] for i in range(0, len(words), 8)]
+    return [urls(" OR ".join(f"({x})" for x in en[i:i + 5] if x),
+                 " OR ".join(f"({x})" for x in hr[i:i + 5] if x))[site] for i in range(0, len(en), 5)]
+
+
+def upcoming(count, volume, fresh=False):
+    con = database()
+    done, weight = logged(), doubtful(con)
+    rows, rare, rarest, single = search_words(con)
     groups = collections.defaultdict(list)
     for r in rows:
         if (not volume or int(r[0][4:6]) == volume) and done[r[0]] != set(SITES) and not (fresh and done[r[0]]):
             groups[(r[1], r[2], r[3], r[5]) if r[3] else r[0]].append(r)
     order = sorted(groups.values(), key=lambda g: (-max(weight[r[0]] for r in g), g[0][0]))
-    shown, batch_ids, batch_en, batch_hr, batch_word = 0, [], [], [], []
+    shown, batch_ids, batch_en, batch_hr, batch_word, batch_single = 0, [], [], [], [], []
     for group in order:
         if shown >= count:
             break
@@ -145,17 +174,15 @@ def upcoming(count, volume, fresh=False):
             batch_en.append(rare(en))
             batch_hr.append(rare(hr))
             batch_word.append(rarest(key, en))
+            batch_single.append(single(key, en, hr))
     if batch_ids:
         print(f"== once for the batch ({', '.join(GROUPED)}): {','.join(batch_ids)}")
-        for i in range(0, len(batch_en), 5):               # a few charters per query: long queries find nothing
-            english = " OR ".join(f"({x})" for x in batch_en[i:i + 5] if x)
-            links = urls(english, " OR ".join(f"({x})" for x in batch_hr[i:i + 5] if x))
-            for site in GROUPED:
-                if site != "mdz":
-                    print(f"   {site:13}{links[site]}")
-        words = list(dict.fromkeys(w for w in batch_word if w))
-        for i in range(0, len(words), 8):
-            print(f"   {'mdz':13}{urls(' OR '.join(words[i:i + 8]), '')['mdz']}")
+        for site in GROUPED:                                # a few charters per query: long queries find nothing
+            for link in grouped_links(site, batch_en, batch_hr, batch_word, batch_single):
+                print(f"   {site:13}{link}")
+        none = [k for k, w in zip(batch_ids, batch_single) if not w]
+        if none:
+            print(f"   no rare name for {', '.join(SINGLE)} (only common names): {','.join(none)}")
     print(f"{sum(map(len, order))} charters still to search")
 
 
@@ -216,8 +243,9 @@ def batch(path):
         log(r["ids"], r["site"], r["result"], r.get("url"), r.get("note"))
 
 
-def blocked(volume):
-    """Sites whose last word for a charter is `blocked`: one retry per site covers all of them."""
+def blocked(volume, site=None):
+    """Sites whose last word for a charter is `blocked`: one retry per site covers all of them.
+    With a SITE: that site's search addresses for its blocked charters (combined queries for GROUPED sites)."""
     done, waiting = logged(), collections.defaultdict(list)
     with LOG.open(encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f):
@@ -225,6 +253,27 @@ def blocked(volume):
             if r["result"] == "blocked" and r["site"] not in done[key] and (not volume or int(key[4:6]) == volume):
                 if key[4:] not in waiting[r["site"]]:
                     waiting[r["site"]].append(key[4:])
+    if site:
+        rows, rare, rarest, single = search_words(database())
+        rows = [r for r in rows if r[0][4:] in waiting.get(site, [])]
+        if site in GROUPED:
+            print(f"== {site}, once for: {','.join(r[0][4:] for r in rows)}")
+            for link in grouped_links(site, [rare(r[6]) for r in rows], [rare(r[7]) for r in rows],
+                                      [rarest(r[0], r[6]) for r in rows], [single(r[0], r[6], r[7]) for r in rows]):
+                print(f"   {link}")
+            if site in SINGLE:
+                none = [r[0][4:] for r in rows if not single(r[0], r[6], r[7])]
+                print(f"   no rare name (only common names): {','.join(none) or '-'}")
+        else:
+            seen = {}                                       # one day and one issuer: one search
+            for r in rows:
+                seen.setdefault((r[1], r[2], r[3], r[5]) if r[3] else r[0], []).append(r)
+            for group in seen.values():
+                r = group[0]
+                link = urls(f"{names(r[6])} {r[1]}", f"{names(r[7])} {r[1]}")[site]
+                print(f"   {','.join(x[0][4:] for x in group):20}{link}")
+        print(f"{len(rows)} charters")
+        return
     for site, keys in sorted(waiting.items(), key=lambda kv: -len(kv[1])):
         print(f"{site:13}{len(keys):4}  {','.join(keys)}")
     if not waiting:
@@ -285,7 +334,7 @@ def main():
     elif a.command == "status":
         status(a.volume)
     elif a.command == "blocked":
-        blocked(a.volume)
+        blocked(a.volume, a.values[0] if a.values else None)
     elif a.command == "todo":
         todo(a.values, a.url, a.note)
     else:

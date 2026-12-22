@@ -1550,3 +1550,26 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - Internet Archive full text still not answering (batches 21–25). Retry the blocked sites (`searches.py blocked`).
 - Leads not read and the duplicate key `piti2007`/`anjou26`: see `docs/review.md`. Nothing committed.
 
+
+## 2026-12-22: Vol. X, retry of the blocked searches
+**Done**
+- `searches.py blocked --volume 10`, each blocked site retried once in the browser: JSTOR (20), CEEOL and ResearchGate (20),
+  RI-OPAC (40 + 20), Hrčak (25), repositories (13), Google Books full view (17), Scholar (110 of 121). All logged.
+- Search fault found and fixed: Google returns nothing for `site:X (A B) OR (C D)` when one group has no hits, and RI-OPAC
+  has no OR. `searches.py` now gives CEEOL, ResearchGate and RI-OPAC single rare names, and `blocked SITE` prints a
+  site's addresses. The CEEOL/ResearchGate searches of X/326–373 and RI-OPAC of X/407–450 were redone.
+- `pdfgrep.py` now OCRs pages whose text layer is shifted capitals (Halász 2009).
+- Downloaded from Hrčak (allowed): Kampuš 1993, Novak 2008, Pisk 2011b, Halász 2009 (bans' charters), Nekić 2021,
+  Ančić 2013, Radovan 1978. Cited: Halász 2009 (18 charters), Nekić 2015 thesis (8, local), Gulin 1983 (10), Petrović
+  2021 (4), Kampuš 1993, Novak 2008, Pisk 2011b, Karbić 2008, Nekić 2021, Škrinjar 2015 (X/033, 212).
+
+**Decided**
+- Dates given differently in the literature (Halász for X/187 and X/467, Kampuš for X/321) are flagged, not followed.
+- Halász's p. 58 n. 150 (»CD 10, dok. 120« for a charter of 1353) is a slip and not used.
+
+**Open**
+- Internet Archive (117 charters) still not answering, Scholar (11) behind a robot check: user tasks 11 and 12.
+- Darhiv leads for X/441–442 downloaded on the user's yes: Novosel 2018 (17th-century Zadar, not cited); the other
+  is Begonja 2017, already local (`begonja_thesis/`; my duplicate removed) and cited for X/441. Read now for all of
+  Vol. X: newly cited for X/023, 052, 060, 281, 382, 388, 436.
+- X/190–201 »Gergus«: George or Gregory. Leads not read, listed in `docs/review.md`. Nothing committed.
