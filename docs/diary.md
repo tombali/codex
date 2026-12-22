@@ -1743,3 +1743,49 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 **Open**
 - Benedict XI's register (Grandjean) and Ostojić 1966 not seen locally. The list from the earlier pass is done.
   Nothing committed.
+
+## 2026-12-22: Vol. X, blocked sites retried again
+**Done**
+- One test query on each blocked site. Google Scholar: robot check on the first query (11 charters). Internet Archive
+  full text: still »Searching…« after 30 s (117 charters). Neither list run; both logged `blocked` (128 lines).
+
+**Decided**
+- No further retries until the user has done tasks 11 (Scholar robot check) and 12 (does archive.org full text work in
+  their browser).
+
+**Open**
+- User tasks 1–4, 7, 9, 11, 12, 13. Nothing committed.
+
+## 2026-12-22: Vol. X, the last 11 Scholar searches
+**Done**
+- The user cleared the Scholar robot check; X/060, 079, 089, 222, 339, 385, 457, 460, 467, 471, 474 searched (16
+  queries, English and Croatian), logged `nothing`: only works already cited, or local works (Kampuš 1993, Vručina
+  2023, Nekić 2015 thesis, Nikolić Jakus 2026, Brković 1990) that `cites.py`/`pdfgrep` show do not cite them.
+  User task 11 done.
+
+**Open**
+- Leads not read: Porčić 2018 (X/222); Krešić 2016, Miroslavić 2020, Antunica 2020 on Ston and Rat (X/474, whose
+  »Punte« is flagged doubtful). Internet Archive still blocked for 117 charters (user task 12). Nothing committed.
+
+## 2026-12-22: X/474, the Ston and Rât leads
+**Done**
+- Krešić 2016 (local, hrcak247028, printed p. 81, n. 66) and Miroslavić 2020 (local) read: both give the 1333 grants of
+  Ston and Rât (Serbian king, then Ban Stephen II) with a yearly tribute of 500 perpera, after Ćirković 1964 p. 92,
+  which is already cited for X/474. Neither mentions the 1342 payment: no new rows.
+- Antunica 2020 thesis (Dabar, hrstud:2434): robot check; user task 15 (task 14 replaced: it carried a guessed first name).
+
+**Open**
+- »Punte« in X/474 stays flagged doubtful; the identification with Stonski Rât rests on Ćirković. Porčić 2018 (X/222)
+  not read. Nothing committed.
+
+## 2026-12-22: X/222, Porčić 2018
+**Done**
+- Scholar showed its robot check again; the user cleared it. Porčić, »The Dubrovnik Corpus of Serbian Imperial
+  Documents as a Source for Chancery Research«, Initial 6 (2018) 73–99, downloaded from REFF (reff.f.bg.ac.rs) with the
+  user's yes to `sources/secondary/porcic2018/`. It covers only Porčić 2017 nos. #62–#90 (1346–1371); X/222 (no. 48)
+  is not mentioned, and `cites.py` finds no Vol. X charter. Logged `nothing`; no literature row.
+- On the way, DuckDuckGo also showed a challenge and the REFF repository shows a human check on its landing pages
+  (the direct PDF link worked).
+
+**Open**
+- Useful later only for charters of 1346–1371 (a future volume). Nothing committed.

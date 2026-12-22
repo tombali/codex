@@ -3,6 +3,10 @@
 Newest first.
 
 ## 2026-12-22
+- Search log: Porčić 2018 read for X/222 (imperial documents only; nothing to cite).
+- Search log: X/474 Ston and Rât leads read (nothing to cite); user task 15 (Antunica 2020 thesis) added.
+- Search log: Scholar run for the last 11 blocked Vol. X charters (nothing new); user task 11 closed.
+- Search log: second retry of the blocked Vol. X sites; Scholar (11) and the Internet Archive (117) still blocked, logged.
 - X/181 redated to 23 December 1303 (Benedict XI, the same letter as VIII/59); link made certain, summary corrected.
 - IX/315 (20 March 1329) and VIII/121 (22 April 1307) dates checked again and kept; the Petrović 2021 rows say that he
   follows the edition's dates.
