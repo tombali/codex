@@ -1908,3 +1908,69 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 **Open**
 - See »3. Readings« in `docs/volumes/cdc_vol11_1342-1350.md`. Stage 4 (`volume-verify`) next, in a fresh session.
   Nothing committed.
+
+## 2026-12-23: Vol. XI verification (stage 4)
+**Done**
+- Blind second reading of 50 Vol. XI charters by one fresh agent (about 136k tokens). Agreement between the two machine
+  readings: date 48, issuer 47, action 40, form 48, tradition 48, archive 47 of 50; summaries 48 in substance.
+- Every difference settled against the Latin and the source notes. Two rule faults fixed for all volumes (register
+  copies at Dubrovnik; transcripts that survive only in a cartulary, 19 charters). Four acts, two summaries (both
+  languages), two places corrected; XI/380 and 482 dates flagged doubtful. Build passed.
+
+**Decided**
+- A Dubrovnik register entry dated and placed by its registration is the commune's transcript (issuer Town or commune,
+  form Transcript), as X/97; one the edition dates by the ruler's charter keeps the king as issuer (XI/282, 290, 292).
+- Protests before a chapter or county court are »Dispute or settlement«.
+
+**Open**
+- XI/482 Christmas style; XI/380 year, »Curdig[ra]n«, »in Portis«. Stage 5 (`volume-publish`) next, in a fresh session.
+  Nothing committed.
+
+
+## 2026-12-23: Vol. XI publication (stage 5)
+**Done**
+- `build.py`: checks passed; the site now holds 1,910 charters (VIII–XI), 434 places, 12.0 MB.
+- No web code or data shape changed, and every Vol. XI price unit already has its Croatian forms, so no browser check.
+
+**Decided**
+- Nothing new.
+
+**Open**
+- Commit when asked (Vol. XI stages 1–4 after fc7cf43, and this one). Stage 6 (`volume-search`) next, in a fresh session.
+
+## 2026-12-23: Vol. XI literature search, batch 1 (stage 6)
+**Done**
+- The first batch of `searches.py next 20 --volume 11` (20 charters, plus XI/205 with 253) was searched on 14 sites and every result
+  was logged. Google Scholar showed a robot check on the first query and was logged `blocked` for all of them.
+- A new technique for the Hungaricana Library: search »Smič. XI. PAGE« (printed page = PDF page − 11), or the DL number written
+  with a space (»Dl. 33 741«). It found the Anjou XXVII–XXXIV regest for nine batch charters.
+- Read for the whole volume:
+  - downloaded from Hrčak: Lupis–Shala 2023, Isailović 2016, Birin 2016, Isailović–Jakovljević 2012 (Brečevo), Laszlo Klemar 2016;
+  - already local: Mirnik 2020, Strukić 2025, Brkanić 2026, Halász 2014, Pálosfalvi 2014 (174 only).
+- Acta Albaniae I no. 70 (Google Books full view) dates XI/452 to March 1350.
+- Dates:
+  - 205 = 253, dated 17 Nov 1346 (double printing);
+  - 138 → 19 Jan 1345;
+  - 200 → 12 Oct 1345;
+  - 253 confirmed;
+  - 34 and 452 still doubtful, with fuller notes.
+- `cites.py` now reads Mirnik's »11/1913: p, No. n« and Strukić's »Smičiklas 1913, p, br. n«.
+- Build: checks passed.
+- With the user's yes, three free Academia.edu downloads were saved to `sources/secondary/` and read:
+  - Ternovácz 2025 (cited for XI/203);
+  - Vojvodić–Pirivatrić 2023 (XI/134, 201–203);
+  - Lala 2008 (no Vol. XI reference).
+  Paid offers were declined, and the installer in the zip was neither opened nor kept.
+
+**Decided**
+- The CDC's 15 April for XI/452 is taken to come from Jireček's »ante 15 aprilis« (the project's reading). The stored date is not
+  changed until it is settled.
+- Mirnik's no. 94 is XI/125 (his CDC reference is a slip). Strukić's »1913 … br. 74« and »br. 78« are other volumes, so they are rejected.
+
+**Open**
+- Scholar for the 21 charters: retry first next session.
+- `searches.py todo` 17, 19–21: downloads that need approval or must be saved by hand.
+- Pálosfalvi's 26 page references to Vol. XI are not yet read.
+- Reeve »Sergen« (CDC) or »Gergen« (Strukić) in XI/95.
+- Brečevo and Bokoucha (Bukovica) are left for the gazetteer step.
+- See docs/review.md, »Vol. XI literature search, batch 1«, and the volume file.

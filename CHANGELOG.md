@@ -2,6 +2,21 @@
 
 Newest first.
 
+## 2026-12-23
+- Vol. XI stage 6, batch 1 (20 charters, 14 of 15 sites; Scholar blocked): `charter_literature.csv` +58 rows (Anjou XXVII–XXXIV,
+  Halász 2014, Mirnik 2020, Strukić 2025, Isailović 2016, Birin 2016, Isailović–Jakovljević 2012, Brkanić 2026, Pálosfalvi 2014,
+  Lupis–Shala 2023, Acta Albaniae I); `literature.csv` +10 works; `document_overrides.csv` XI/205, 200, 138; `date_checks.csv` XI/205,
+  200, 138 corrected, 253 confirmed, 34 and 452 notes extended; `charter_links.csv` XI/205 = 253; `charter_images.csv` 8 Hungaricana records.
+- Academia.edu downloads read: `literature.csv` ternovacz2025, vojvodic2023, lala2008; `charter_literature.csv` +5 rows (XI/134, 201–203);
+  `cites.py` also reads the prefix »CDCr«.
+- `cites.py` reads »Codex diplomaticus, 11/1913: 46, No. 34« and the author-date »Smičiklas 1913, 129, br. 95«.
+- Vol. XI stage 5: site rebuilt with VIII–XI (1,910 charters, 434 places); no code change.
+- Vol. XI stage 4 (blind second reading of 50 charters): `classification_overrides.csv` rows for XI/9, 10, 97, 132, 368,
+  384, 387, 463, IX/249, X/97 (Dubrovnik register copies: Town or commune, Transcript); `date_checks.csv` XI/380 and 482
+  doubtful; `summaries_vol11.csv` XI/154 and 380; `place_mentions.csv` XI/432 P[re]lacha, XI/380 Curdig[ra]n.
+- `classify.py`: a transcript or confirmation read from a cartulary (»iz kodeksa«, »u Liber priv.«) is »From a manuscript
+  book« (19 charters, VIII–XI).
+
 ## 2026-12-22
 - Vol. XI stage 3: `summaries_vol11.csv` (487), 1,000 `place_mentions.csv` rows, 22 `places.csv` rows (pl-1342–1363),
   32 `issue_place_ids.csv` rows, printed forms Zagreba, Avignonn, Bu dimu, Lastovo in `issue_places.csv`, 65 `prices.csv`

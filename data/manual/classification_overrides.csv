@@ -2801,7 +2801,7 @@ cdc-11-0092,issuer,Private persons,machine
 cdc-11-0093,issuer,Private persons,machine
 cdc-11-0094,action,Privilege or permission,machine
 cdc-11-0097,issuer,Bishop or archbishop,machine
-cdc-11-0097,action,Council decision,machine
+cdc-11-0097,action,Dispute or settlement,machine
 cdc-11-0098,issuer,Private persons,machine
 cdc-11-0098,action,Debt or payment,machine
 cdc-11-0100,issuer,Private persons,machine
@@ -2842,7 +2842,7 @@ cdc-11-0130,action,Appointment or election,machine
 cdc-11-0131,issuer,Private persons,machine
 cdc-11-0131,action,Lease or pledge,machine
 cdc-11-0132,issuer,Chapter,machine
-cdc-11-0132,action,Boundaries or possession,machine
+cdc-11-0132,action,Dispute or settlement,machine
 cdc-11-0133,issuer,Private persons,machine
 cdc-11-0133,action,Debt or payment,machine
 cdc-11-0134,action,Order or mandate,machine
@@ -3123,7 +3123,7 @@ cdc-11-0365,action,Dispute or settlement,machine
 cdc-11-0366,action,Dispute or settlement,machine
 cdc-11-0367,issuer,County or court official,machine
 cdc-11-0368,issuer,County or court official,machine
-cdc-11-0368,action,Boundaries or possession,machine
+cdc-11-0368,action,Dispute or settlement,machine
 cdc-11-0369,action,Appointment or election,machine
 cdc-11-0371,issuer,King or queen,machine
 cdc-11-0371,action,Debt or payment,machine
@@ -3240,7 +3240,7 @@ cdc-11-0461,issuer,Town or commune,machine
 cdc-11-0461,action,Dispute or settlement,machine
 cdc-11-0462,action,Dispute or settlement,machine
 cdc-11-0463,issuer,Ban or magnate,machine
-cdc-11-0463,action,Order or mandate,machine
+cdc-11-0463,action,Privilege or permission,machine
 cdc-11-0464,issuer,County or court official,machine
 cdc-11-0465,issuer,Ban or magnate,machine
 cdc-11-0465,action,Order or mandate,machine
@@ -3275,13 +3275,13 @@ cdc-11-0485,issuer,County or court official,machine
 cdc-11-0486,issuer,Ban or magnate,machine
 cdc-11-0486,action,Privilege or permission,machine
 cdc-11-0487,issuer,Ban or magnate,machine
-cdc-11-0009,issuer,King or queen,machine
-cdc-11-0010,issuer,King or queen,machine
+cdc-11-0009,issuer,Town or commune,machine
+cdc-11-0010,issuer,Town or commune,machine
 cdc-11-0282,issuer,King or queen,machine
 cdc-11-0290,issuer,King or queen,machine
 cdc-11-0292,issuer,King or queen,machine
-cdc-11-0384,issuer,King or queen,machine
-cdc-11-0387,issuer,King or queen,machine
+cdc-11-0384,issuer,Town or commune,machine
+cdc-11-0387,issuer,Town or commune,machine
 cdc-11-0418,issuer,King or queen,machine
 cdc-11-0452,issuer,Ban or magnate,machine
 cdc-11-0009,action,Debt or payment,machine
@@ -3321,3 +3321,9 @@ cdc-11-0445,form,Transcript,machine
 cdc-11-0110,issuer,King or queen,machine
 cdc-11-0200,issuer,Bishop or archbishop,machine
 cdc-11-0259,issuer,County or court official,machine
+cdc-09-0249,form,Transcript,machine
+cdc-10-0097,form,Transcript,machine
+cdc-11-0009,form,Transcript,machine
+cdc-11-0010,form,Transcript,machine
+cdc-11-0384,form,Transcript,machine
+cdc-11-0387,form,Transcript,machine

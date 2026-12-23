@@ -86,7 +86,10 @@ def classify(regest, source_note):
         yield "form", "Confirmation"
     else:
         yield "form", "New act"
-    yield "tradition", (earliest(TRADITIONS, source_note)
+    # a transcript or confirmation that survives only in a cartulary: the text is read from the codex
+    in_codex = (re.search(r"\b(?:[Ii]z|u) (?:kodeks\w*|Liber priv)", source_note)
+                and not re.search(TRADITIONS[1][1], source_note))
+    yield "tradition", (("From a manuscript book" if in_codex else earliest(TRADITIONS, source_note))
                         or ("From a printed work" if re.search(PRINTED, source_note) else "unknown"))
     yield "archive", earliest(ARCHIVES, source_note, re.I) or "unknown"
     for label, pattern in EDITIONS:

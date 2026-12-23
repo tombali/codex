@@ -4,7 +4,8 @@
     python -I pipeline/cites.py --volume 8 9 10 --cited      (every cited work with a local PDF: new references only)
 
 Finds references such as »CD 10, dok. 115«, »CD vol. 10, no. 14, 16«, »CD X, doc. 9, pp. 10-11«,
-»CD 10, str. 376, isp. 281«, »Ibid., no. 169« (after a reference to the same volume) and bare numbers
+»CD 10, str. 376, isp. 281«, »Codex diplomaticus, 11/1913: 46, No. 34«, »Smičiklas 1913, 129, br. 95«
+(the volume's year for its number), »Ibid., no. 169« (after a reference to the same volume) and bare numbers
 (»CD, X, 55«, »CD X. 235«). Authors use a bare number for a page (Radovan, Kampuš) or for the charter number
 (Halász's appendix), so both readings are listed unless --bare page|number says which this work uses. When a reference gives both
 a page and a number that disagree, both charters are listed and the line says so (an author's slip, or a
@@ -27,8 +28,8 @@ from pdfgrep import SOURCES, pages  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 ROMAN = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6, "VII": 7, "VIII": 8, "IX": 9, "X": 10, "XI": 11,
          "XII": 12, "XIII": 13, "XIV": 14, "XV": 15, "XVI": 16, "XVII": 17, "XVIII": 18}
-PREFIX = r"(?:\bCDC?|\bCod\.\s*dipl\.|\bCodex\s+diplomaticus(?:\s+regni[^,;]{0,70})?|\bSmičiklas|\bSm\.)"
-VOL = r"(?:vol[.,]\s*|sv\.\s*|knj\.\s*|tom\.\s*)?(\d{1,2}|[IVX]{1,6})\b"
+PREFIX = r"(?:\bCDC?r?|\bCod\.\s*dipl\.|\bCodex\s+diplomaticus(?:\s+regni[^,;]{0,70})?|\bSmičiklas|\bSm\.)"
+VOL = r"(?:vol[.,]\s*|sv\.\s*|knj\.\s*|tom\.\s*)?(\d{1,2}|[IVX]{1,6})\b(?:\s*/\s*\d{4}\b)?"   # »11/1913«
 MARK = r"(?:dok|doc|no|nr|br|isp|n)[.,]?\s*(\d{1,3})(?!\d)"   # »no, 383«: an OCR comma
 PAGE = r"(?:str|pp?|s)\.?\s*(\d{1,3})(?:\s*[-–—]\s*\d+)?"
 RANGE = r"(?:\s*[-–—]\s*\d+)?"
@@ -42,6 +43,12 @@ NUMBER_RANGE = re.compile(r"\s*[-–—]\s*(\d{1,3})(?!\d)")
 TAIL = re.compile(r"(?:\s*,\s*" + PAGE + r")?(?:\s*\([^)]{0,30}\))?", re.I)
 IBID = re.compile(r"\b(?:ibid|isto|ibidem)\.?,?\s*(?:vol[.,]\s*(\d{1,2})\s*,\s*)?" + MARK, re.I)   # »ibid. vol. 8, no. 467«
 MORE = re.compile(r"\s*[;,]\s*(?:(?:ibid|isto)\.?,?\s*)?(?:" + PAGE + r"\s*,\s*)?" + MARK + r"(?:\s*,\s*" + PAGE + r")?", re.I)
+
+
+# author-date citations (»Smičiklas 1913, 129, br. 95«): the year of a CDC volume stands for its number
+CDC_YEARS = {"1904": 2, "1905": 3, "1906": 4, "1907": 5, "1908": 6, "1909": 7, "1910": 8, "1911": 9, "1912": 10,
+             "1913": 11, "1914": 12}
+AUTHOR_DATE = re.compile(r"(\bSmičiklas,?\s*)(19(?:0[4-9]|1[0-4]))(?=\s*,\s*\d)")
 
 
 def volume_pages(volume):
@@ -82,6 +89,7 @@ def vol_number(token):
 def references(text, volume, table, bare="both"):
     """(charter number, how it was found, offset) for each reference to `volume` in one page's text."""
     found, last, pos = [], None, 0
+    text = AUTHOR_DATE.sub(lambda m: m.group(1) + str(CDC_YEARS[m.group(2)]).ljust(4), text)   # same length: offsets hold
     events = sorted([(m.start(), "ref", m) for m in REF.finditer(text)] + [(m.start(), "ibid", m) for m in IBID.finditer(text)],
                     key=lambda e: e[0])
     for start, kind, m in events:

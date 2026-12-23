@@ -378,6 +378,52 @@ as an order), X/281 (the earlier 16,000-pound sale is quoted, not counted as a p
 **Open**
 - X/120: the chapter statute printed before the ban's mandate is part of our text; the second reader
   read only the mandate. Not separated.
+
+### Blind second reading, Vol. XI (2026-12-23)
+50 charters of Vol. XI (`second_reading.py prepare --volume 11`), read by a fresh agent from the Latin and
+the source notes only (about 136k tokens). Agreement between two machine readings, **not** accuracy.
+
+| Field | Same | Differed | Second reader gave none |
+|---|---|---|---|
+| date | 48 | 1 | 1 |
+| issuer | 47 | 3 | 0 |
+| action | 40 | 10 | 0 |
+| form | 48 | 2 | 0 |
+| text rests on | 48 | 2 | 0 |
+| archive | 47 | 1 | 2 |
+| prices | 7 charters | 1 | 0 |
+
+Summaries agreed in substance in 48 of 50; places named and links compared by eye.
+
+Settled against the text:
+- **Dubrovnik register copies of Serbian royal charters (rule, every volume).** Where the edition dates and places
+  the entry by its registration in Dubrovnik, the record is the commune's copy: issuer Town or commune, form
+  Transcript, act Debt or payment (the quittance underneath). XI/9, 10, 384, 387 and IX/249 changed to match X/97
+  (settled in the Vol. X reading); IX/249 and X/97 also to Transcript. Where the edition dates them by the ruler's
+  charter (XI/282, 290, 292: Prizren, Sopotnica), the issuer stays King or queen. XI/290's date stays 1 August 1347
+  (the charter; the copy is of 28 August), as the edition and as 282 and 292.
+- **Text rests on (rule, every volume):** a transcript or confirmation that survives only in a cartulary
+  (»Prijepis kao i ova listina iz kodeksa: Liber privileg. …«) is read from the codex: `classify.py` now gives
+  »From a manuscript book«. 19 charters moved from »Copy or transcript« (VIII/23, 180, 285, 330, 373, 409; IX/156,
+  157; X/162, 179, 180, 189, 197, 349, 396; XI/181, 206, 237, 291).
+- **Act:** protests before a chapter or a county court (XI/132, 368) to Dispute or settlement, as their twin XI/443;
+  the Split synod judges' sentence (XI/97) to Dispute or settlement; Duke Stephen's protection of Borsmonostor
+  (XI/463) to Privilege or permission.
+- **Dates flagged doubtful** (`date_checks.csv`): XI/482 (Wednesday after Christmas »1350«: 29 December 1350, or
+  30 December 1349 if the chapter of Požega began the year at Christmas; no other late-December charter of
+  VIII–XI dated by Christmas); XI/380 (no year in the letter; 1348–1350 is the museum's dating).
+- **Summaries and places:** XI/154 (Damian is son of Jacob called Batsa; John is the villein of Volcigna son of the
+  late Peter de Sloradis), XI/380 (husband lord of »Curdig[ra]n«, damaged and unidentified; place added as
+  doubtful). XI/432: the disputed village P[re]lacha added to the places.
+
+Kept as they were (judgement calls): XI/62 (court leave to sell as a dispute), XI/133 (sale of a debt claim as a
+payment, no price), XI/171 (royal restitution with a mandate for statute), XI/217 (inquest on the toll as possession),
+XI/289 (Zrin given as a reward; the exchanges are the king's with Laurence and Oliver), XI/459 (restitution as
+possession), XI/380 (a count's wife as a private person), XI/132 tradition and archive (original from Ferić's archive,
+copied by Kukuljević: Original, Other, as IX/139, 182, 412), XI/250 and 287 archive (Ferić's archive: Other).
+
+**Open**
+- XI/482 and XI/380 dates (above). »Curdig[ra]n« and the »in Portis« of XI/380 not identified.
 - X/166: the source note's signature says "a. 1321", the text 1335 (archive filing, not a date doubt).
 
 ## Places identified (2026-12-08, project conclusions, unreviewed)
@@ -1745,3 +1791,27 @@ sweep still lists 547 references: the readings rejected below.
 - rilovic2026 (convention): »CD X, dok. N, P–Q«, N the charter number, confirmed on every page listed (PDF pp. 16, 17, 21, 26, 34, 35, 37, 41, 49, 51, 56, 60, 62, 66). All 19 candidates are page parts of references to dok. 82, 127, 137, 148, 224, 225, 264, 271, 286, 442 (all already cited); none came from an »Isto« reference. All rejected.
 - vrucina2022 (convention): »CD 8, dok. N, str. P (year)«. In n. 138 (p. 270) the doc numbers 34, 94, 204, 231, 289, 314, 339 all fit (years and pages match the edition); cited. 08-0530/0531 (»dok. 431, 530–531«) and 10-0564 (»dok. 395, 564«) are pages; rejected.
 - vrucina2022, cdc-08-0409: n. 52 (p. 257) cites »dok. 408–409, str. 505–507«; only 08-0408 was in cites.py's list. 08-0409 (Charles confirms Béla II's and Emeric's privileges, same day) fits the passage equally and has no vrucina2022 row — the coordinator may add one at »257 n. 52«.
+
+## Vol. XI literature search, batch 1 (2026-12-23, 20 charters, 15 sites)
+Batch: 11-0201–0203, 0134, 0253 (with 0205), 0452, 0034, 0192, 0089, 0174, 0366, 0040, 0157–0158, 0343, 0380, 0447–0448, 0095, 0138.
+- cdc-11-0205 / cdc-11-0253: one document printed twice. 253 is the original (DL 33741, »post festum beati Martini«); 205 is Kukuljević's copy, which reads »Mauri«. Halász 2014 and Anjou XXX no. 809 both treat them as one. Both are now dated 17 Nov 1346; linked `same`. The archive's 1356 for DL 33741 is judged a catalogue error (the project's conclusion).
+- cdc-11-0034: still doubtful. The text has »MCCCL tercio«. Halász's lists of officials favour 1343, and Anjou XXVII no. 100 takes 1343 from the CDC (the date is hidden under the seals and plica), so it is not a second witness. To be read under the plica on AHAZU D-IV-11.
+- cdc-11-0138: corrected to 19 Jan 1345 (»duodecimo die octavarum diei strennarum«; Anjou XXIX no. 52; transcript DL 41058).
+- cdc-11-0200: dated 12 Oct 1345 after Anjou XXIX nos. 700–704.
+- cdc-11-0452: the 15 April 1350 is not in the text. Acta Albaniae I no. 70 dates the despot's letter »1350, mense martii«, and it was registered in Dubrovnik on 27 April. Porčić gives »before 27 April«. Jireček's »ante 15 aprilis« (Spomenik XI 29) is probably where the CDC's day comes from. The stored date (15 April) is still to be settled; the date check note says so.
+- cdc-11-0174: the archive (DL 33594) dates it 1 Sep 1345; the dating clause gives 23 Aug. Not changed.
+- cdc-11-0095: Strukić (2025, p. 67 n. 261) names the reeve »Gergen villicus de foro Zelina in Moroucha«. The CDC prints »Sergen villicus de Zelna in Moroucha« (scan checked: Sergen). He may have read the 1408 transcript (DF 230476, Hungaricana record 34187). Not changed.
+- cdc-11-0203: Anjou XXX no. 19 is a parallel papal letter to the ban of Mačva (Reg. Vat. 168, fol. 213, no. 256) that the CDC does not print. Acta Clementis VI (Tăutu 1960), pp. 108–109, is a newer edition of the papal letters (not local).
+- cdc-11-0158 (and 157, 192): Isailović 2019, »Povelja bana Stjepana II Kotromanića knezu Ivanu Nelipčiću« (Istorijski institut Beograd), is probably a newer edition of 158. Not downloaded (needs approval); see `searches.py todo`.
+- Brechow / Breç (157, 158, 192): Isailović and Jakovljević 2012 locate Brečevo in the field of Kanjane (Petrovo polje), with Kamičac in Promina. The place rows stay doubtful until the gazetteer step weighs it.
+- cdc-11-0174, Bokoucha: Pálosfalvi (2014, 15, 56–57) identifies Bakolca with (Donja) Bukovica in Körös county and cites CD XI 225–226 for Egidius. That the CDC's Bokoucha is Bakolca is the project's reading (Anjou XVIII no. 543 also has »Bakolcha-i Egyed«). Gazetteer step.
+- mirnik2020: his catalogue no. 94 (the 1344 mint lease) gives the CDC reference »11/1913: 124, No. 91«, which is his no. 93. The quoted text is XI/125, and XI/125 is cited (the project's identification).
+- strukic2025: »Smičiklas 1913, 84, br. 74« (1209, King Andrew) is CDC III no. 74, and »1913, 119–120, br. 78« is CDC X no. 78 (cited elsewhere as 1912). Both slips are rejected for Vol. XI. »1913, 546, br. 415« is given in n. 137 for Topusko in 1326 and does not fit XI/415; not cited.
+- brkanic2026: in n. 480 »CD XI, str. 508–570« is a misprint for 568–570 (XI/432, DL 4108).
+- `cites.py` did not read »Codex diplomaticus, 11/1913: 46, No. 34« (Mirnik) or the author-date form »Smičiklas 1913, 129, br. 95« (Strukić). It reads both now. Strukić's and Mirnik's Vols. VIII–X references in these forms are still to be read: the `--cited` run at the end of a volume will list them.
+- palosfalvi2014 cites Vol. XI by page only (»vol. XI, 225–26«). 26 further page references are listed by `cites.py --in THE_NOBLE_ELITE_IN_THE_COUNTY_OF_KOROS_K.pdf` and are not yet read (only 174 done). The file is not named by its key, so `--cited` does not find it.
+- Academia.edu downloads (2026-12-23, user's yes): ternovacz2025 cites »CDCr XI, 266–267« for Louis's letter (XI/203); `cites.py`'s
+  alternative reading XI/202 (»the end of no. 202«) is rejected. He gives Acta Clementis VI 110–111 for the parallel letter to the ban of
+  Mačva (= Anjou XXX no. 19). vojvodic2023 cites the 1346 letters through Theiner; its numbers agree with the CDC's source notes (201 =
+  Mon. Hung. I no. 1061, 202 = Mon. Slav. no. 282, 203 = no. 281). XI/201 alone comes from the register of year III, the others from year IV:
+  not checked. lala2008 (CEU thesis) has no Vol. XI reference. Ternovácz 2025: the volume's editors and place are still to be filled in literature.csv.
