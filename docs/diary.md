@@ -1974,3 +1974,55 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - Reeve »Sergen« (CDC) or »Gergen« (Strukić) in XI/95.
 - Brečevo and Bokoucha (Bukovica) are left for the gazetteer step.
 - See docs/review.md, »Vol. XI literature search, batch 1«, and the volume file.
+
+## 2026-12-23 (Vol. XI literature search, batch 2)
+**Done**
+- Anjou-kori oklevéltár XXIX (1345) saved from REAL-MTAK (user's yes for XXVI–XXXIV) to `sources/secondary/anjou29/` and read for
+  the whole volume: 42 charters cited. Chrome blocked further automatic downloads; the rest went to `searches.py todo` 22.
+- `anjou.py`: XXIX added; a page match whose date lies within 3 days is now »page+date«.
+- Batch 2 (20 charters) searched on all 15 sites and logged; the Scholar searches for batch 1's 21 charters were retried after the
+  user cleared the robot check (nothing new). `searches.py status --volume 11`: 41 charters done on all the sites asked for.
+- Works read for the whole volume: Vručina 2023, Ternovácz 2019, Novak 2011, Pajur 2011, 2016 and 2024, Petrić 1996, Pavleš 2010;
+  Anjou XXVI, XXVIII, XXX, XXXI, XXXIII and XXXIV read on the Hungaricana Library for the batch. 119 citation rows, 5 new works,
+  8 Hungaricana links.
+- Downloaded from Hrčak (approved): Pajur 2011 (hrcak112643), Pajur 2024 (hrcak468992), Regan 2020 (hrcak376092; no Vol. XI reference).
+- Dates: XI/193 confirmed; XI/249 doubtful (the text gives 13 Oct); XI/216 note extended with Anjou XXX and the archive; XI/137
+  carries a summary doubt (authenticity).
+- Build: checks passed.
+
+**Decided**
+- The user's decision: the Internet Archive is searched only for doubtful (date or place of issue), papal and Dalmatian charters
+  (24 finds in 515 searches, many of them the CDC's own sources; it is slow and ignores OR). `searches.py` asks for it only there
+  (226 of 487 Vol. XI charters). Written into CLAUDE.md and the `volume-search` skill.
+- Stipišić's 12 June for XI/204 and Novak's months for XI/115 and 473 are taken as slips (the project's conclusions).
+- The user's decision: Anjou-kori oklevéltár XXXIV (1350) is not saved; it is read on the Hungaricana Library, like the other
+  Anjou volumes not in `sources/`. Removed from `searches.py todo` 22.
+
+**Open**
+- `searches.py todo` 22–24 and the older 17, 20, 21.
+- Halász 2009b (115 candidates), Škrinjar 2015 (41) and Pálosfalvi 2014 (26) to read for Vol. XI.
+- XI/11 Hungaricana record; XI/249 Pécs transcript.
+- See docs/review.md, »Vol. XI literature search, batch 2«.
+
+## 2026-12-23 (Vol. XI: Anjou XXX and Piti's additions)
+
+**Done**
+- The user saved Anjou-kori oklevéltár XXX (1346, the whole volume, 712 pp.) and Piti's two articles of additions by hand;
+  moved to `sources/secondary/anjou30/` and `piti2017/`. The 2022 article was already in `piti2022/` (saved 2026-12-21,
+  never entered in `literature.csv`): the new copy went back to Downloads. Task 22 done.
+- `anjou.py`: XXX added to FILES. `match --volume 11`: 93 leads for 44 charters, every one read; 37 new `anjou30`
+  citations (XI/206–254); the rest were already cited or are neighbours on the same CDC page. Nine are Zadar notarial
+  acts that Anjou registers only for their dating by King Louis. Every Smič. XI reference in the volume is now cited.
+- Piti 2017 (papal letters of 1343, no CDC references): XI/126 (register entry, 12 Nov 1343, supports the project's
+  correction from 1344) and XI/76 (the letter granting Bishop Jacob's petition for two notaries; the project's reading).
+- Piti 2022: XI/255 is Anjou XXIX no. 888, printed under 1346; XI/197 is the same letter. Recorded as `same` in
+  `charter_links.csv`; `anjou29` and `piti2022` cited for XI/255. Both articles added to `literature.csv`.
+- Build: checks passed.
+
+**Decided**
+- The user's decision: Anjou XXXIV (1350) is not saved; it is read on the Hungaricana Library.
+
+**Open**
+- Anjou XXX gives DL/DF numbers for many of these charters (e.g. DL 3828, 33322, 35174, 33660, 35853, 66508, 66509;
+  DF 256333, 256336, 230405, 282333, 255431, 219384): Hungaricana record links still to be looked up, a few at a time.
+- I did not run `searches.py have` before asking for the 2022 article: run it before every request.

@@ -21,6 +21,9 @@ Charters of one day and one issuer are listed together: search for them once, lo
 This only keeps the list; the searches are made in the browser (skill volume-search).
 The sites in GROUPED (few finds: 2-6% of searches up to 2026-12-21) are searched once for the whole batch,
 with the combined queries `next` prints at the end, and the result is logged for every charter of the batch.
+The Internet Archive (`archive`) is searched only for doubtful, papal and Dalmatian charters (user's decision,
+2026-12-23: 24 finds in 515 searches, most of them the CDC's own sources; a query takes about a minute and its
+full-text search ignores OR, so it cannot be grouped). For the other charters it is not asked for.
 """
 import argparse
 import collections
@@ -48,6 +51,24 @@ SITES = ("google", "books", "scholar", "academia", "hrcak", "hungaricana",
 RESULTS = ("found", "nothing", "blocked")
 GROUPED = ("ceeol", "jstor", "researchgate", "regesta", "mdz")    # one combined search per batch
 TASKS = LOG.parent / "user_tasks.csv"
+SELECTIVE = "archive"           # only for the charters archive_wanted() returns
+DALMATIA = {"Zadar", "Trogir", "Dubrovnik", "Split", "Lastovo", "Hvar", "Krk", "Skradin", "Nin", "Kotor",
+            "Pag (island)", "Dol (Brač)", "Šibenik", "Vrana", "Vis", "Knin", "Klis", "Bribir", "Brač (island)",
+            "Korčula", "Omiš", "Rab", "Cres", "Osor", "Makarska", "Ston", "Budva", "Bar", "Ulcinj", "Venice"}
+
+
+def archive_wanted(con, weight):
+    """Charters still searched on the Internet Archive: doubtful date or place of issue, issued by a pope or legate, or issued in Dalmatia
+    (Venice included, for its acts on Dalmatia)."""
+    papal = {k for k, in con.execute("SELECT document_id FROM classification WHERE kind = 'issuer' "
+                                    "AND value = 'Pope or papal legate'")}
+    places = {k for k, n in con.execute("SELECT d.document_id, p.name FROM document d "
+                                       "JOIN place p ON p.place_id = d.issue_place_id") if n in DALMATIA}
+    return papal | places | {k for k, w in weight.items() if w >= 3}   # a doubtful date (5) or place of issue (3)
+
+
+def needed(key, wanted):
+    return set(SITES) if key in wanted else set(SITES) - {SELECTIVE}
 
 
 def logged():
@@ -151,9 +172,10 @@ def upcoming(count, volume, fresh=False):
     con = database()
     done, weight = logged(), doubtful(con)
     rows, rare, rarest, single = search_words(con)
+    wanted = archive_wanted(con, weight)
     groups = collections.defaultdict(list)
     for r in rows:
-        if (not volume or int(r[0][4:6]) == volume) and done[r[0]] != set(SITES) and not (fresh and done[r[0]]):
+        if (not volume or int(r[0][4:6]) == volume) and not done[r[0]] >= needed(r[0], wanted) and not (fresh and done[r[0]]):
             groups[(r[1], r[2], r[3], r[5]) if r[3] else r[0]].append(r)
     order = sorted(groups.values(), key=lambda g: (-max(weight[r[0]] for r in g), g[0][0]))
     shown, batch_ids, batch_en, batch_hr, batch_word, batch_single = 0, [], [], [], [], []
@@ -165,7 +187,7 @@ def upcoming(count, volume, fresh=False):
         print(f"== {','.join(r[0][4:] for r in group)}  {date_text}  [{issuer}]  doubt {weight[key]}")
         for r in group:
             print(f"   {r[0][4:]} {(r[6] or '')[:200]}")
-        left = [s for s in SITES if any(s not in done[r[0]] for r in group)]
+        left = [s for s in SITES if any(s in needed(r[0], wanted) - done[r[0]] for r in group)]
         english, croatian = f"{names(en)} {year}", f"{names(hr)} {year}"
         links = urls(english, croatian)
         for site in left:
@@ -354,8 +376,9 @@ def have(words):
 def status(volume):
     con = database()
     keys = [k for k, in con.execute("SELECT document_id FROM document") if not volume or int(k[4:6]) == volume]
-    done = logged()
-    print(f"{len(keys)} charters; all {len(SITES)} sites done: {sum(done[k] == set(SITES) for k in keys)}; "
+    done, wanted = logged(), archive_wanted(con, doubtful(con))
+    print(f"{len(keys)} charters; all sites asked for done: {sum(done[k] >= needed(k, wanted) for k in keys)} "
+          f"({SELECTIVE} asked for {sum(k in wanted for k in keys)}); "
           + ", ".join(f"{s} {sum(s in done[k] for k in keys)}" for s in SITES))
 
 

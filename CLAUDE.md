@@ -45,7 +45,8 @@ Croatian translations. Design: `docs/architecture.md`.
   RI-OPAC and MDZ (digitale-sammlungen.de) (skill `volume-search`, which also says how articles are downloaded
   from the user's Academia.edu account). CEEOL, JSTOR, ResearchGate/CORE, RI-OPAC (2–6% finds) and MDZ are searched
   once per batch with the combined queries `searches.py next` prints, and logged for every charter (user's
-  decisions, 2026-12-21).
+  decisions, 2026-12-21). The Internet Archive is searched only for doubtful (date or place of issue), papal and
+  Dalmatian charters; `next` asks for it only there (user's decision, 2026-12-23: 24 finds in 515 searches).
 - What only the user can do (robot checks, downloads by hand) goes in `searches.py todo`, not only in the diary.
 
 ## Tools (use these; do not write one-off scripts for the same jobs)

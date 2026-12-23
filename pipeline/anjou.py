@@ -19,6 +19,7 @@ Anjou volumes not in sources/ (most of them: Hungaricana Library) are not covere
 import argparse
 import collections
 import csv
+import datetime
 import re
 import sys
 from pathlib import Path
@@ -33,7 +34,9 @@ OUT = ROOT / "data" / "review"
 # corrections to earlier volumes; it has no key in literature.csv yet.
 # The third value is the largest step between two regest numbers read as headers (Supplementum II skips).
 FILES = {"AnjouXVIII1334": ("anjou18", "18", 8), "sebok2005_anjou25": ("sebok2005", "25", 8),
-         "AnjouSupplementumII": ("anjou_supp2", "S2", 12), "piti_aoklt24": ("piti2000", "24", 8)}
+         "AnjouSupplementumII": ("anjou_supp2", "S2", 12), "piti_aoklt24": ("piti2000", "24", 8),
+         "AnjouXXIX1345": ("anjou29", "29", 8),
+         "AOkl_XXX_1346": ("anjou30", "30", 8)}
 ANJOU_KEYS = re.compile(r"^(anjou\d+|anjou_supp\d|piti2000|piti2007|sebok2005)$")
 MONTHS = {"jan": 1, "febr": 2, "márc": 3, "ápr": 4, "máj": 5, "jún": 6, "júl": 7, "aug": 8,
           "szept": 9, "okt": 10, "nov": 11, "dec": 12}
@@ -106,6 +109,18 @@ def on_page(docs, page):
     return before + here
 
 
+def near_date(date, r, days=3):
+    """'same' or '±N days' when a charter's stored date is within a few days of the regest's (the edition
+    misdates by a day or two: XI/137 prints 18 for 17 January), else ''."""
+    try:
+        a = datetime.date(*date)
+        b = datetime.date(r["year"], r["month"], r["day"])
+    except (TypeError, ValueError):
+        return ""
+    gap = abs((a - b).days)
+    return "" if gap > days else ("same" if gap == 0 else f"±{gap} days")
+
+
 def cited(con):
     done = collections.defaultdict(set)
     for doc, key in con.execute("SELECT document_id, key FROM charter_literature"):
@@ -138,7 +153,9 @@ def match(a):
                         rows.append((doc, key, vol, r, "cited", f"Smič. {v} no. {no}"))
                 else:
                     for doc in on_page(docs, int(page)):
-                        rows.append((doc, key, vol, r, "page", f"Smič. {v} p. {page}, no number"))
+                        near = near_date(docs[doc]["date"], r)
+                        rows.append((doc, key, vol, r, "page+date" if near else "page",
+                                     f"Smič. {v} p. {page}, no number" + (f"; date {near}" if near else "")))
             nums = {digits(x) for x in ARCHIVE.findall(text)}
             names = set(NAME.findall(text))
             for doc, c in docs.items():
@@ -154,7 +171,7 @@ def match(a):
                     if len(shared) >= (1 if a.all else 2):
                         rows.append((doc, key, vol, r, f"date {len(shared)}", ", ".join(shared[:8])))
     best = {}
-    rank = {"cited": 0, "page": 1, "archive": 2, "archive+date": 2}
+    rank = {"cited": 0, "page+date": 0, "page": 1, "archive": 2, "archive+date": 2}
     for doc, key, vol, r, kind, why in rows:          # one line per charter and regest, the strongest kind
         k = (doc, key, r["number"])
         score = (rank.get(kind, 3), -int(kind.split()[-1]) if kind.startswith("date") else 0)
@@ -175,7 +192,7 @@ def match(a):
     count = collections.Counter(x[4].split()[0] for x in lines)
     docs_hit = {x[0] for x in lines}
     print(f"Vol. {a.volume}: {len(lines)} candidates for {len(docs_hit)} charters "
-          f"(cited {count['cited']}, page only {count['page']}, archive {count['archive'] + count['archive+date']}, date {count['date']}); "
+          f"(cited {count['cited']}, page and date {count['page+date']}, page only {count['page']}, archive {count['archive'] + count['archive+date']}, date {count['date']}); "
           f"{sum(1 for d in docs_hit if not have[d])} of these charters cite no Anjou volume yet. -> {path.relative_to(ROOT)}")
     for doc, key, vol, r, kind, why in lines:
         mark = "" if not have[doc] else "  [cites " + ",".join(sorted(have[doc])) + "]"

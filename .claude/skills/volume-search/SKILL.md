@@ -78,6 +78,12 @@ start: try the Latin name forms, and Croatian and Hungarian ones.
   name forms do not. JSTOR handles grouped OR. Google Scholar shows a robot check after about 90–100 queries in a
   session: split a long Scholar list over sessions (≤ 80 each). The Internet Archive full text is slow:
   »Searching…« for about a minute before the results (2026-12-22). Wait 60–90 s before calling it `blocked`.
+  Its full-text search ignores OR (a grouped query gave 0 hits for words the CDC contains, 2026-12-23): one word a query.
+- **Internet Archive only for some charters (user's decision, 2026-12-23):** doubtful (date or place of issue), papal
+  (issuer »Pope or papal legate«) and Dalmatian (issued in Dalmatia or Venice) charters; `searches.py` (`archive_wanted`)
+  asks for it only there and counts the other charters done without it. Up to then: 24 finds in 515 searches, all in
+  Vol. X, many of them the CDC's own sources (Theiner, Nagy, Tkalčić); the new works were old books (Ostojić, Skok,
+  Brozović, Eubel, Fermendžin) on papal and Dalmatian charters.
 - **Browser, a few at a time.** No scripts that query the sites. A CAPTCHA or a block means stop on that site
   and log `blocked`; never get round it. Finish the batch on the other sites. At the start of a session run
   `searches.py blocked` and retry each blocked site once for all its charters (spaced out, as for Google).

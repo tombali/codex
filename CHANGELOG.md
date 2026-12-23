@@ -3,6 +3,17 @@
 Newest first.
 
 ## 2026-12-23
+- Vol. XI: Anjou XXX read locally (`anjou.py` FILES): 37 new citations; Piti 2017 and 2022 added to `literature.csv` and
+  cited for XI/76, 126, 255; XI/197 = XI/255 (`charter_links.csv`, same); user task 22 done.
+- User task 22: Anjou XXXIV is no longer to be saved by hand; it is read on the Hungaricana Library; Piti's two articles given in full with their file links.
+- Vol. XI stage 6, batch 2 (20 charters, 15 sites) and the Scholar retry for batch 1: `charter_literature.csv` +119 rows (Anjou
+  XXVI, XXVIII–XXXI, XXXIII–XXXIV, Ternovácz 2019, Novak 2011, Vručina 2023, Pajur 2011, 2016 and 2024, Petrić 1996, Pavleš 2010,
+  Nagy AO IV, Stipišić–Šamšalović 1959); `literature.csv` +5 (anjou31, anjou33, pajur2011, pajur2023, pavles2010); `charter_images.csv`
+  +8; `date_checks.csv` XI/193 confirmed, XI/249 doubtful, XI/216 note extended; `summaries_vol11.csv` doubt for XI/137;
+  `user_tasks.csv` task 22 corrected, 23–24 added.
+- `anjou.py`: Anjou XXIX (1345) added; new match kind »page+date«.
+- `searches.py`: the Internet Archive is asked for only for doubtful, papal and Dalmatian charters (`archive_wanted`); `status` counts
+  the sites asked for. Rule added to CLAUDE.md and the `volume-search` skill.
 - Vol. XI stage 6, batch 1 (20 charters, 14 of 15 sites; Scholar blocked): `charter_literature.csv` +58 rows (Anjou XXVII–XXXIV,
   Halász 2014, Mirnik 2020, Strukić 2025, Isailović 2016, Birin 2016, Isailović–Jakovljević 2012, Brkanić 2026, Pálosfalvi 2014,
   Lupis–Shala 2023, Acta Albaniae I); `literature.csv` +10 works; `document_overrides.csv` XI/205, 200, 138; `date_checks.csv` XI/205,

@@ -1815,3 +1815,33 @@ Batch: 11-0201–0203, 0134, 0253 (with 0205), 0452, 0034, 0192, 0089, 0174, 036
   Mačva (= Anjou XXX no. 19). vojvodic2023 cites the 1346 letters through Theiner; its numbers agree with the CDC's source notes (201 =
   Mon. Hung. I no. 1061, 202 = Mon. Slav. no. 282, 203 = no. 281). XI/201 alone comes from the register of year III, the others from year IV:
   not checked. lala2008 (CEU thesis) has no Vol. XI reference. Ternovácz 2025: the volume's editors and place are still to be filled in literature.csv.
+
+## Vol. XI literature search, batch 2 (2026-12-23, 20 charters, 15 sites)
+Batch: 11-0193, 0216, 0314, 0481, 0482, 0086, 0118, 0137, 0200, 0204, 0207, 0399, 0096, 0098, 0146, 0210, 0220, 0249, 0011, 0093.
+- Anjou XXIX (1345, local since this session) was read for the whole volume: 42 charters cited. `anjou.py` merged regest 44 into 43
+  (header missed): no. 44 was cited by hand.
+- cdc-11-0137: Anjou XXIX no. 44 doubts the charter (»egregius«, Medvevár in the ban's honour; known only from a transcript of 1377).
+  Recorded as a summary doubt; not judged here.
+- cdc-11-0193: the process of 5 Feb 1349 is quoted inside the later act of ≥16 Feb 1349, as Anjou XXIX no. 846 reads it; date confirmed.
+- cdc-11-0249: the text has »feria quinta proxima post octauas … Mychaelis« (scan checked) = 13 Oct 1346; the edition has 12 Oct and
+  Anjou XXX no. 739 reads »f. IV.« (11 Oct). Doubtful until the Pécs transcript of 16 Nov 1346 is read.
+- cdc-11-0216: Anjou XXX nos. 242–243 and the Hungaricana record (DF 230398) support 29 March; left doubtful (see date_checks).
+- cdc-11-0204: Stipišić–Šamšalović 1959 (D-IV-31) date it 12 June; the text's »beati Antoni abbatis« is 16 Jan 1346, and Anjou XXX
+  no. 37 and the archive (DF 230402) give 16 Jan. Their 12 June is taken as a misreading (the project's conclusion). Anjou XXX places
+  the land at Breznica.
+- cdc-11-0118: Anjou XXVIII no. 657 calls the Kő chapter's report a draft. Novak 2011 identifies Zela, Benyn (Biednik/Bjelnik) and
+  Trebozyl (Terbuzil/Trebočel): leads for the gazetteer, not yet weighed.
+- novak2011: in n. 837 (XI/115) she has 9 Nov and 30 Nov for the CDC's 9 Sep and 30 Sep, and for XI/473 5 Dec for 5 Oct. Her months
+  are taken as slips.
+- anjou29, cdc-11-0159: Anjou's »Smič. XI. 178–179« is taken as a slip for pp. 209–210.
+- ternovacz2019 is stored under the folder `elte_aoklt1340`. For XI/101 Smičiklas has 1343; the regnal year III gives 1344, which agrees
+  with the project's correction.
+- pajur2023, cdc-11-0095: he cites »CD XI, doc. 95, p. 170«; the charter is on pp. 129–130 (page taken as a slip).
+- pajur2011, cdc-11-0132, and pavles2010, cdc-11-0250: the reference falls on a page where one charter ends and the next begins; the
+  passage decided it (the project's reading; Pavleš is an OCR text).
+- Gazetteer leads: Jakowzeredahel (Heller, Comitatus Zagrabiensis 28, snippet), Trebozyl/Benyn/Zela (Novak), Gradisca/Karasa (Csánki),
+  Predisynch (Bösendorfer), Bikzad/Bykzad near Zelina (Pajur 2024).
+- Not yet read, found by `cites.py` in works already cited: Halász 2009b, 115 page or number candidates for Vol. XI (OCR, ambiguous
+  page/number); Škrinjar 2015, 41 candidates. These need the same passage-by-passage reading.
+- cdc-11-0011: DF 233098 holds many Hungaricana records; the one for 9 Oct 1342 was not found among the first hits.
+- Internet Archive: its full-text search ignores OR. From now on it is searched only for doubtful, papal and Dalmatian charters (user's decision).
