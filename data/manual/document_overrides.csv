@@ -196,4 +196,20 @@ cdc-13-0254,1364,3,15,1364. 5. marta. U Hvaru. (Farre).,protocol »die quinto de
 cdc-14-0010,1367,4,30,"1367, 30. aprila. U Zadru. (Jadre).",checked on scan; the »1« after the year is a footnote mark
 cdc-14-0078,1368,3,13,"1368, 13. marta. U Zadru. (Jadre).",checked on scan; the »1« after the year is a footnote mark
 cdc-14-0100,1368,7,21,"1368, 21. jula. Montfaucon. (Apud Montem Flasconum).",checked on scan; the »2« after the year is a footnote mark
-cdc-14-0197,1370,7,8,"1370, 8. jula. U Križevcima. (In Crisio).",checked on scan (OCR »8..«)
+cdc-14-0197,1370,7,9,"1370, 8. jula. U Križevcima. (In Crisio).",second day of the term (Monday after the octave of St John); the OCR read »8..«; see date_checks.csv
+cdc-14-0045,1367,8,3,1367. 3. augusta. U Hvaru. (In Farra).,the text layer splits »aug-usta«; date line as printed
+cdc-14-0107,1368,8,28,1368. 28. augusta. Montfaucon. (Apud Montem Flasconem).,the text layer splits »aug-usta«; date line as printed
+cdc-14-0003,1368,1,31,1367. 31. januara. U Rimu. (Rome).,"sixth year of Urban V, in Rome (as no. 71); see date_checks.csv"
+cdc-14-0008,1367,4,29,1367. 15. aprila. U Križevcima (In Crisio).,Thursday before the octave of St George; see date_checks.csv
+cdc-14-0082,1368,4,12,1368. 21. aprila. U Višegradu. (In Vissegrad).,fourth day of Easter 1368; see date_checks.csv
+cdc-14-0096,1368,7,4,1368. 3. jula. U Križevcima. (In Crisio).,second day of the term (Monday after the octave of St John); see date_checks.csv
+cdc-14-0218,1369,11,13,1370. 13. novembra. U Rimu. (Romae).,eighth year of Urban V; the same letter as no. 156; see date_checks.csv
+cdc-14-0295,1372,2,16,1372. 15. februara. U Budimu. (Bude).,Monday after Invocavit 1372; see date_checks.csv
+cdc-14-0300,1372,3,4,1372. 5. marta. (U Križevcima).,"third day of the term (Tuesday after Oculi); so also Halász and Miljan 2014, no. 15; see date_checks.csv"
+cdc-14-0319,1372,8,22,1372. 20. augusta. U Višegradu. (In Vissegrad).,tenth day of the term (Friday before the Assumption); see date_checks.csv
+cdc-14-0363,1373,1,15,1373. 13. januara.,third day of the octave of Epiphany; see date_checks.csv
+cdc-14-0372,1373,2,25,1373. 24. februara. Avignon. (Avinione).,V kal. martii 1373; see date_checks.csv
+cdc-14-0390,1373,4,2,1373. 6. aprila. (U Požegi).,third day of the oath sworn on the second day of the octave of mid-Lent; see date_checks.csv
+cdc-14-0391,1373,6,8,1373. 8. aprila. Avignon (Auinione).,VI idus iunii; the same letter as no. 406; see date_checks.csv
+cdc-14-0433,1372,12,31,1373. 31. decembra. U Ninu (None).,"nativity style, indiction 11; see date_checks.csv"
+cdc-14-0435,1273,,,1373.,Hungarian archive (DL 844) and the persons named: 1273; see date_checks.csv

@@ -2100,7 +2100,7 @@ writing of 94, 173, 316, 394, 395, 414; the Cyrillic 46, 205, 219, 288, 344 read
 
 ## Vol. XIII, stage 2: dates and apparatus (2026-12-24)
 Settled in `date_checks.csv` (51 rows: 7 corrected, 35 confirmed, 9 doubtful); 9 overrides; 63 links; 87 Hungaricana rows; 4 newer texts.
-- **Doubtful dates:** 10 (1360 with regnal year 19, which began in July 1360: 1361?; archive 1 Apr. 1362); 160 (»die XI. instantis
+- **Doubtful dates:** 10 (settled in Vol. XIV, stage 2: 1360); 160 (»die XI. instantis
   mensis aprilis«: written in April, edition 7 May); 219 (»in festo beate Magdalene virginis et martiris«: 22 July, edition 13 July =
   Margaret; our reading of the edition's choice); 246, 303 (Zadar incarnation years whose indiction fits the same modern year: 1364/
   1365, 1365/1366); 250 (V kal. mart. 1364, leap year: 25 or 26 Feb.; archive and XI/170's note 27 Feb.); 283 (»deposicionis
@@ -2207,3 +2207,20 @@ the non-Latin 113, 271 (Glagolitic endorsements) and 287 (Cyrillic) not checked.
 - 37 half-words were joined with a second half that was not itself seen on the sheet.
 - 14/37 and 13/93 »dilecti!«: raw OCR, not checked on the scan.
 - XI/233 and 234: the first line of a page had been lost and is restored.
+
+## Vol. XIV, stage 2: dates and apparatus (2026-12-24)
+Settled in `date_checks.csv` (46 rows: 15 corrected, 25 confirmed, 6 doubtful); 17 overrides; 84 links; 72 Hungaricana rows; 8 newer texts.
+- **Doubtful dates:** 78 (Zadar, Sunday 13 March: the weekday fits neither 1367 nor 1368); 143 (25th day of a report term: 27 June or 4 July
+  1369, text damaged); 157 (register: 1364, indiction I; edition 1369); 208 (register 8, edition 9 Sept.); 221 (»5. nonas(!) ianuarii« 1371,
+  regnal year 29 = 1370, no Polish title: January 1370?); 258 (text 20, heading 22 May).
+- **Our conclusions that change the edition:** 433 (31 Dec. 1372: Christmas style and indiction XI agree; if the notary began the year on
+  1 January it would be 1373), 390 (2 Apr. 1373: mid-Lent is the Wednesday), 319 (22 Aug. 1372; the archive has 21), 8 (29 Apr. 1367; the
+  archive has 15 Apr., as the edition), 96. 197, 363 and 435 agree with the archive, 300 with Halász–Miljan.
+- **King Louis's regnal years:** 26 of 28 charters of 1 Jan.–20 July in XI–XIV count 1342 as year 1; XIII/66 and XIV/221 do not. XIII/10
+  changed from doubtful to confirmed. Own finding; no literature looked up for it.
+- **Hungaricana:** archive dates the clauses refute: 128, 256, 322, 382. 211: the archive names Szécsi, the edition the king (probable).
+  159: two records of the same date. 49: the archive dates the two charters copied 1320 and 1270 in one DL, 1325 and 1273 in DL 35153.
+  The Óvári regesta pages were not opened.
+- **Links:** 345 → 18: the copy dates the charter 1 Oct. 1367, the original 14 May (perhaps »apparicionis« dropped out). 281 → 272 doubtful.
+- **Slips of the edition's notes:** 280 (copy of 1379, not 1371), 346 (28 May, not 4 June 1370), 88 (1368), 165 (1275, not 1375), 17.
+- **195:** the letter goes to the vicar of Senj and the admiral, not to the people of Trogir (address in Popić–Bećir). For stage 3.

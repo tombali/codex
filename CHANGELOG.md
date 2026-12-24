@@ -3,6 +3,8 @@
 Newest first.
 
 ## 2026-12-24
+- Vol. XIV stage 2: 46 date checks (15 dates corrected, 6 doubtful), 84 links, 72 Hungaricana rows, 8 newer texts (Popić–Bećir 2022, Halász–Miljan 2014).
+- XIII/10: date 1360 confirmed (King Louis's chancery counted regnal years by calendar years); `volume-dates` skill: that rule, mid-Lent, double printings.
 - `README.md`: Vols. X–XIV, newer editions used, stages and current build commands.
 - Vol. XIV stage 1: split into 434 charters (nos. 1–433, 435); 7,936 words read on the scan (3,692 changed); 117 field moves; 4 dates read on the scan; 95 dating clauses judged by hand (`dates_read.csv`); 11 Cyrillic charters listed.
 - `01_split.py`: from Vol. XIV number and date lines read on the scan (`READ_LINES`), a printed gap in the numbers (`SKIPPED_NUMBERS`), and running heads told by their shape, not their height; XI–XIII unchanged.

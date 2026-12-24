@@ -2412,3 +2412,16 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - Stage 2 (`volume-dates`) for Vol. XIV: start with `/clear`, then `/new-volume cdc_vol14_1367-1373.pdf`. 22 differing dates and 157, 208, 258.
 - The nine readers cost about 1.02M tokens and were started without giving the user the figure first, as had been promised.
 - Nothing committed.
+
+## 2026-12-24 — Vol. XIV, stage 2 (dates and apparatus)
+**Done**
+- All differing dates and court terms judged: 15 corrected (3, 218, 433 and 435 to another year; 435 is of 1273), 25 confirmed, 6 doubtful.
+- 84 links; three letters printed twice. Eight newer texts (Popić–Bećir 2022, Halász–Miljan 2014), checked against an OCR of their pages.
+- Hungaricana: 72 charters by one agent (about 0.16M tokens), no block; one misprinted DL (101).
+- Build and checks run; stage 3's summaries are the only thing missing for XIV.
+**Decided**
+- King Louis I's regnal years count 1342 as year 1 (own finding, 26 of 28 charters); XIII/10 is confirmed as 1360. In `volume-dates`.
+- 435 keeps its number in Vol. XIV and is stored under 1273.
+**Open**
+- Stage 3 (`volume-read`) for Vol. XIV: start with `/clear`, then `/new-volume cdc_vol14_1367-1373.pdf`. Six doubtful dates in docs/review.md.
+  Nothing committed.

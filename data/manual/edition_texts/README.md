@@ -54,6 +54,14 @@ on condition that the edition is referenced. Cite the edition whenever a text is
 | `cdc-13-0125.txt` | Popić and Bećir 2022 (as for `cdc-10-0387.txt`), doc. 57, pp. 171–172 |
 | `cdc-13-0130.txt` | Popić and Bećir 2022 (as for `cdc-10-0387.txt`), doc. 58, pp. 173–174 |
 | `cdc-13-0145.txt` | Halász and Miljan 2014 (as for `cdc-09-0421.txt`), no. 11, pp. 160–161 |
+| `cdc-14-0120.txt` | Popić and Bećir 2022 (as for `cdc-10-0387.txt`), doc. 63, pp. 183 |
+| `cdc-14-0160.txt` | Popić and Bećir 2022 (as for `cdc-10-0387.txt`), doc. 64, pp. 183–185 |
+| `cdc-14-0195.txt` | Popić and Bećir 2022 (as for `cdc-10-0387.txt`), doc. 65, pp. 185–186 |
+| `cdc-14-0198.txt` | Popić and Bećir 2022 (as for `cdc-10-0387.txt`), doc. 65, pp. 185–186 |
+| `cdc-14-0236.txt` | Popić and Bećir 2022 (as for `cdc-10-0387.txt`), doc. 67, pp. 190 |
+| `cdc-14-0380.txt` | Popić and Bećir 2022 (as for `cdc-10-0387.txt`), doc. 71, pp. 193–194 |
+| `cdc-14-0398.txt` | Popić and Bećir 2022 (as for `cdc-10-0387.txt`), doc. 72, pp. 194–195 |
+| `cdc-14-0300.txt` | Halász and Miljan 2014 (as for `cdc-09-0421.txt`), no. 15, pp. 163–164 |
 | `cdc-10-0337.txt` | Nebojša Porčić, *Dokumenti srpskih srednjovekovnih vladara u dubrovačkim zbirkama: doba Nemanjića* (Belgrade: Balkanološki institut SANU, 2017), no. 55, pp. 220–221 |
 | `cdc-10-0119.txt` | Josip Lučić, "Miscellanea saeculi XIV ex Archivio Ragusii (Dubrovnik): Lastovo, II. dio", *Arhivski vjesnik* 19–20 (1976–1977), no. 15, p. 243 |
 | `cdc-10-0427.txt` | the same article, no. 18, pp. 244–245 |
