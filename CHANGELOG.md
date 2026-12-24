@@ -3,6 +3,26 @@
 Newest first.
 
 ## 2026-12-24
+- Vol. XIII stage 1: split into 425 charters; 1,673 OCR corrections proposed and 7,317 words read on the scan (2,858 changed); 73 field moves; 8 dates read on the scan; 92 dating clauses read by hand (`dates_read.csv`); 4 non-Latin charters listed.
+- `01_split.py`: from Vol. XIII a footnote also starts at a footnote mark after a gap (the text layer gives footnotes the body's size); VIII–XII unchanged.
+- `check_dates.py`: »sexagesimo« (60) added; `validate.py` finds the misread Summarium headings of XI–XIII.
+- `02_build_db.py`: Vol. XIII added to `VOLUMES`.
+- Vol. XII stage 5: site rebuilt with 499 charters of Vol. XII (2,409 in all); all checks passed.
+- Vol. XII stage 4: blind second reading of 50 charters; 41 confirmations and transcripts given their underlying act; XII/32 dated 1 October 1351 (place doubtful), date checks for 290, 482 (confirmed) and 443 (doubtful); XII/102 written at Križevci; summaries of 22, 165, 379 corrected, price note on 379.
+- `classify.py`: a transcribing chapter of Zagreb is not the archive; »Libri di Spalato« and Split notarial books in the Zadar archive are Zadar; »Nalazi se u listini …« is a copy (12 charters in VIII–XII change).
+- `volume-read` skill: check confirmations left without their underlying act.
+- Vol. XII stage 3: 499 summaries (491 by seven reader agents, 8 by hand from Porčić 2017 and Halász–Miljan 2014), 1,048 place mentions (455 linked), 54 prices, 701 classification overrides (issuer, act, form), 35 places of writing in `issue_place_ids.csv`.
+- Gazetteer: 13 places added (Voćin, Blagaj (Slunj), Karin, Skopje, Priština, Montefiascone, Cesena, Visoko, Bobovac, Brinje, Turda, Alba Iulia, Cazin); printed forms for Venice (»Mlecima« and OCR variants), Pécs, Avignon, Šibenik.
+- `classify.py`: archive and tradition rules for Dubrovnik »Lettere e commissioni«, Innocent VI's »Beneficiorum collatio« / »Reg. stippl.«, Archivio di Stato in Venice, Križevci archives, »Libri di Spalato«, Bullettino, Zichy, Collectio Hevenessiana, Ruich, »Rukopis«, »Testamenta notariae«; changes 08-0388 and 11-0367 outside Vol. XII (09-0105 kept by an override).
+- Vol. XII stage 2: 26 date overrides, 52 date checks (18 corrected, 27 confirmed, 7 doubtful), 90 charter links, 88 Hungaricana links (`charter_images.csv`), newer editions for 8 charters (Porčić 2017: 59, 209, 240, 245, 287, 303, 304; Halász–Miljan 2014: 235), XII/38 DL read 4229 on the page, XII/369 »VII.«.
+- `check_dates.py`: popes Innocent VI to Martin V (regnal years from their coronations), »decolacionis«, »secundo die diei cinerum«, the Circumcision.
+- `porcic.py`: CDC citations without a comma are listed (finds no. 74 = XI/417); glyphs 105 = ѕ, 106 = ѩ.
+- Vol. XII: scan readings (3,403 words changed, 6,696 confirmed), 82 dating clauses read by hand (`dates_read.csv`), notes of 73, 391, 465 moved; stage 1 done.
+- `scan_check.py`: skips the texts of charters in `non_latin.csv`; searches up to eight pages after a charter's first page; joins words divided over a page break.
+- Vol. XII: split (499 charters; `cdc-12` in `VOLUMES`), OCR corrections, word flags, 125 field moves, 92 scan readings, 5 dates by hand, 12 charters in `non_latin.csv`.
+- `01_split.py` (from Vol. XII only; VIII–XI unchanged): small charter numbers in sequence, Summarium heading from 15 pt, `LOST_HEADINGS`, footnotes follow their page after lost numbers, footnotes only as the run of small lines ending a page (sheet marks go with them).
+- Order changed: all CDC volumes (I–XVIII, Supplementa I–II) through stages 1–5 before the literature search resumes (CLAUDE.md, `new-volume`, `volume-search`).
+- Literature: N. Klaić, Srednjovjekovna Bosna (1994), 51 citations for Vols VIII–XI; 44 more from the `cites.py --cited` candidates (Kampuš 1993 28, Ostojić 1987 5, Lučić 1974 4, Antoljak 1962 3, others 4).
 - `cites.py`: page lists read in full, dates skipped in lists, mismatched »Isto« pages flagged, CDS/CDCDS/DZ forms; Majnarić 2021 added (no Vol. VIII–XI references).
 - Literature: Obsidio Iadrensis (2007), 56 citations for Vols IX–XI; N. Klaić, Povijest Hrvata u ranom srednjem vijeku (1975), 2.
 - `searches.py`: new site `citeform` (CDC citation form, by page or charter number; queries in `next` and `blocked citeform`);

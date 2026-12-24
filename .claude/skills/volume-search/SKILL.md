@@ -4,7 +4,8 @@ description: Look each charter up outside the edition (Google, Books, Scholar, A
 ---
 
 # Stage 6: every charter looked up outside
-Runs in batches (about 20 charters a session) and never blocks publication.
+Runs in batches (about 20 charters a session) and never blocks publication. **Paused** until stages 1–5 are done for every CDC
+volume, I–XVIII and Supplementa I–II (user's decision, 2026-12-24); then `cites.py` and the searches run over all volumes at once.
 
 ```
 python pipeline/searches.py next 20 --volume NN [--fresh]   # doubtful first, with search addresses

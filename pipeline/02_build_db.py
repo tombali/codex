@@ -26,6 +26,12 @@ VOLUMES = {
     "cdc-11": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. XI (1913)",
                1342, 1350, "Public Domain Mark (HAZU DiZbi)",
                "https://dizbi.hazu.hr/?pr=i&id=197007"),
+    "cdc-12": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. XII (1914)",
+               1351, 1359, "Public Domain Mark (HAZU DiZbi)",
+               "https://dizbi.hazu.hr/?pr=i&id=197008"),
+    "cdc-13": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. XIII (1915)",
+               1360, 1366, "Public Domain Mark (HAZU DiZbi)",
+               "https://dizbi.hazu.hr/?pr=i&id=197009"),
 }
 # "M. O. D. L. no. 1971" = Hungarian National Archives, Diplomatic Archive (DL)
 DL_NUMBER = re.compile(r"[DĐ]\s?[.,]?\s?[LI]\s?[.,*]{0,2}\s*(?:no|br)?\s?\.?\s*(\d{1,3}\.\d{3}|\d{3,6})")

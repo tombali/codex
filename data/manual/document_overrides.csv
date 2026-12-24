@@ -148,3 +148,38 @@ cdc-11-0418,1348,9,,"1349, mjeseca septembra.",the letter is copied in the regis
 cdc-11-0205,1346,11,17,"1346, 20. januara. U Križevcima.",copy of XI/253 (»Mauri« for »Martini«); see date_checks.csv
 cdc-11-0200,1345,10,12,1345.—1346.,date of the register entry (Anjou XXIX nos. 700–704); see date_checks.csv
 cdc-11-0138,1345,1,19,"1345, 20. januara. U Višegradu.","»12. die oct. Strennarum«, counted from 8 January (Anjou XXIX no. 52); see date_checks.csv"
+cdc-12-0100,1352,12,22,"1352, 22. decembra. U Zagrebu.",checked on scan; the page prints »352« (the 1 is missing)
+cdc-12-0159,1353,12,2,"1353, 2. decembra. U Monte Flasconeu.",checked on scan (OCR »1853«)
+cdc-12-0189,1354,8,13,"1354, 13. augusta. U Spljetu.",checked on scan; the page prints »354« (the 1 is missing)
+cdc-12-0410,1358,10,14,1358. U Spljetu.,"checked on scan; the edition gives the year only, the text has »Die XIIII. mensis octobris«; the year rests on the edition"
+cdc-12-0475,1359,10,1,"1359, 1. oktobra. U Ninu.",checked on scan
+cdc-12-0025,1351,7,12,"1351, 11. jula. U Avignonu.",IIII. idus iulii; see date_checks.csv
+cdc-12-0055,1353,2,26,"1352, 26. februara. U Avignonu.",first pontifical year of Innocent VI (source note: Reg. Suppl. an. 1); see date_checks.csv
+cdc-12-0061,1352,4,7,"1352, 24. aprila. U Pagu.",»die vigesimo quarto exeunte mensis aprilis«; see date_checks.csv
+cdc-12-0063,1354,5,12,"1352, 12. maja. U Avignonu.",second pontifical year of Innocent VI (source note: Reg. Suppl. an. II); see date_checks.csv
+cdc-12-0093,1353,11,4,"1352, 4. novembra. U Avignonu.",first pontifical year of Innocent VI; see date_checks.csv
+cdc-12-0131,1353,1,6,"1353, 6. juna. U Čazmi.",»in festo epiphaniarum domini«; see date_checks.csv
+cdc-12-0139,1353,7,24,"1353, 25. jula.",Wednesday after St Mary Magdalene (Monday 22 July 1353); see date_checks.csv
+cdc-12-0142,1353,8,15,"1355, 15. augusta. U Budimu.",text has 1353 and the edition files it under 1353; see date_checks.csv
+cdc-12-0170,1354,2,21,"1354, 20. februara. U Avignonu.",VIIII. kalendas marcii; see date_checks.csv
+cdc-12-0310,1357,5,25,"1357, 15. maja. U Avignonu.",VIII. kalendas iunii; see date_checks.csv
+cdc-12-0342,1358,1,8,"1358, 18. januara. U Senju.",»die octauo mensis ianuarii«; see date_checks.csv
+cdc-12-0355,1358,3,10,"1358, 15. marta. U Avignonu.",VI. idus marcii (seen on the scan); see date_checks.csv
+cdc-12-0367,1358,5,8,"1358, 15. maja. U Zagrebu.",Tuesday before Ascension (Thursday 10 May 1358); see date_checks.csv
+cdc-12-0429,1359,4,30,"1359, 31. aprila.",secundo kalendas maii; the edition prints the impossible 31 April
+cdc-12-0463,1359,8,31,"1359 1359, 31. augusta. U Dubrovniku.","»Data ultima augusti«, as the date line; the day was not read from the line"
+cdc-12-0467,1359,8,,"1359, mjeseca aug'usta. U Dubrovniku.","the date line says August 1359 (OCR »aug'usta«); undated commission, rests on the edition"
+cdc-12-0338,1357,3,23,1357.,"the same act as no. 497 (23 March 1357), which the edition prints in place of this regest"
+cdc-12-0001,1351,1,4,"1351, 5. januara. U Čazmi.",Tuesday after the Circumcision (1 January 1351 a Saturday); see date_checks.csv
+cdc-12-0245,1356,1,1,"1356, mjeseca januara. U Dubrovniku,","the register entry reads »mensis ianuarii. Kalendis« (Porčić 2017, no. 79); see date_checks.csv"
+cdc-12-0240,1356,1,,"1356, 10. januara.","January 6864; the »10« is the indiction (Porčić 2017, no. 80); see date_checks.csv"
+cdc-12-0287,1357,1,,1356.—1367.,"dated after Porčić 2017, no. 81; see date_checks.csv"
+cdc-12-0032,1351,10,1,"1351, 24. septembra. U Baču.",sixth day of the Srijem congregation (Monday before Michaelmas); see date_checks.csv
+cdc-13-0010,1360,3,21,"1360, 21. marta.",checked on scan (OCR »2 i.«)
+cdc-13-0067,1361,1,12,"1361, 12. januara. U Zadru (Jadre).",checked on scan; the »2« after the year is a footnote mark
+cdc-13-0074,1361,2,10,"1361, 10. februara. U Zadru (Jadre).",the »2« after the year is a footnote mark (OCR and Summarium agree on the day)
+cdc-13-0076,1361,2,19,"1361, 19. februara. U Zadru. (Jadre).",checked on scan; »1« and »2« are footnote marks; the text has sexto decimo februarii (stage 2)
+cdc-13-0085,1361,4,17,"1361, 17. aprila. (U Dubrovniku).",checked on scan; the »1« after the year is a footnote mark
+cdc-13-0198,1363,2,19,"1363, 19. februara. (U Zagrebu).",checked on scan
+cdc-13-0268,1364,5,5,"1364, 5. maja.",checked on scan (OCR »5. ј .«)
+cdc-13-0132,,,,1361. U Zadru. (Jadre).,checked on scan; the »1« after the year is a footnote mark; year only in the edition

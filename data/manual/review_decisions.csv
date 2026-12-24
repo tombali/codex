@@ -239,3 +239,80 @@ cdc-11-0467,document,,parser:no_source_note,fixed,,source note was left in the t
 cdc-11-0470,document,,parser:no_date_line,fixed,,"date line and summary were left in the text; moved (field_moves.csv), date read on scan (document_overrides.csv)"
 cdc-11-0470,document,,parser:no_regest,fixed,,"date line and summary were left in the text; moved (field_moves.csv), date read on scan (document_overrides.csv)"
 cdc-11-0470,document,,parser:no_year,fixed,,"date line and summary were left in the text; moved (field_moves.csv), date read on scan (document_overrides.csv)"
+cdc-12-0100,document,,parser:no_date_line,fixed,,date checked on scan; see document_overrides.csv
+cdc-12-0100,document,,parser:no_year,fixed,,date checked on scan; see document_overrides.csv
+cdc-12-0100,document,,parser:no_regest,fixed,,checked on scan; see field_moves.csv / field_text.csv
+cdc-12-0159,document,,parser:no_date_line,fixed,,date checked on scan; see document_overrides.csv
+cdc-12-0159,document,,parser:no_year,fixed,,date checked on scan; see document_overrides.csv
+cdc-12-0159,document,,parser:no_regest,fixed,,checked on scan; see field_moves.csv / field_text.csv
+cdc-12-0189,document,,parser:no_date_line,fixed,,date checked on scan; see document_overrides.csv
+cdc-12-0189,document,,parser:no_year,fixed,,date checked on scan; see document_overrides.csv
+cdc-12-0189,document,,parser:no_regest,fixed,,checked on scan; see field_moves.csv / field_text.csv
+cdc-12-0410,document,,parser:no_date_line,fixed,,date checked on scan; see document_overrides.csv
+cdc-12-0410,document,,parser:no_year,fixed,,date checked on scan; see document_overrides.csv
+cdc-12-0410,document,,parser:no_regest,fixed,,checked on scan; see field_moves.csv / field_text.csv
+cdc-12-0475,document,,parser:no_date_line,fixed,,date checked on scan; see document_overrides.csv
+cdc-12-0475,document,,parser:no_year,fixed,,date checked on scan; see document_overrides.csv
+cdc-12-0475,document,,parser:no_regest,fixed,,checked on scan; see field_moves.csv / field_text.csv
+cdc-12-0036,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0055,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0066,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0091,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0108,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0130,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0135,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0148,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0150,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0153,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0179,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0192,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0212,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0231,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0255,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0263,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0272,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0284,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0292,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0302,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0321,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0345,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0356,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0357,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0359,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0374,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0376,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0379,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0381,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0395,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0397,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0407,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0421,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0440,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0458,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-12-0477,document,,parser:no_source_note,fixed,,source note moved into place; see field_moves.csv
+cdc-13-0017,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0052,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0057,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0084,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0133,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0136,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0140,document,,year_differs_from_summarium:1361,confirmed,,"the Summarium entry printed as 140 is no. 130 (15 December 1361, Trogir), misread number"
+cdc-13-0185,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0216,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0226,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0241,document,,possible_second_document_inside,confirmed,,the dates found are cited dates; no number is missing
+cdc-13-0244,document,,year_differs_from_summarium:1363,confirmed,,"the Summarium entry printed as 244 is no. 234 (6 November 1363, Višegrad), misread number"
+cdc-13-0271,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0285,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0287,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0291,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0298,document,,possible_second_document_inside,confirmed,,the dates found are cited dates; no number is missing
+cdc-13-0302,document,,possible_second_document_inside,confirmed,,the dates found are cited dates; no number is missing
+cdc-13-0313,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0315,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0342,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0343,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0355,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0357,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0395,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-13-0396,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)

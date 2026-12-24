@@ -9,6 +9,7 @@ on condition that the edition is referenced. Cite the edition whenever a text is
 | `cdc-08-0448.txt` | the same article, appendix 1, pp. 86–87 |
 | `cdc-09-0421.txt` | Éva B. Halász and Suzana Miljan, eds., *Diplomatarium comitum terrestrium Crisiensium (1274–1439)* (Budapest–Zagreb, 2014), no. 3, pp. 150–151 |
 | `cdc-10-0405.txt` | the same edition, no. 6, pp. 153–155 |
+| `cdc-12-0235.txt` | the same edition (Halász and Miljan 2014), no. 8, pp. 156–158 |
 | `cdc-08-0018.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 25, text #25.1, pp. 178–179 |
 | `cdc-08-0019.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 25, text #25.2, pp. 179–180 |
 | `cdc-08-0066.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 26, p. 181 |
@@ -42,6 +43,13 @@ on condition that the edition is referenced. Cite the edition whenever a text is
 | `cdc-11-0384.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), nos. 73 and 72, texts #73.2, #73.1 and #72.2, pp. 246–249 |
 | `cdc-11-0418.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 72, text #72.1, pp. 246–247 |
 | `cdc-11-0452.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 214, pp. 298–299 |
+| `cdc-12-0059.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 77, texts #77 and #215 with the Italian and Latin notes, pp. 255–256 (the register notes are Porčić's text too; the CDC gave the tsar's letter only in a footnote) |
+| `cdc-12-0209.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 78, pp. 257–258 (the Italian register note is Porčić's text too) |
+| `cdc-12-0245.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 79, pp. 258–259 (the Italian register note is Porčić's text too) |
+| `cdc-12-0240.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 80, pp. 259–260 |
+| `cdc-12-0287.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 81, pp. 260–262 |
+| `cdc-12-0303.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 82, text #82.1, pp. 263–264 (#82.2 and #82.3, not in the CDC, are not given) |
+| `cdc-12-0304.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 83, pp. 267–268 |
 | `cdc-10-0337.txt` | Nebojša Porčić, *Dokumenti srpskih srednjovekovnih vladara u dubrovačkim zbirkama: doba Nemanjića* (Belgrade: Balkanološki institut SANU, 2017), no. 55, pp. 220–221 |
 | `cdc-10-0119.txt` | Josip Lučić, "Miscellanea saeculi XIV ex Archivio Ragusii (Dubrovnik): Lastovo, II. dio", *Arhivski vjesnik* 19–20 (1976–1977), no. 15, p. 243 |
 | `cdc-10-0427.txt` | the same article, no. 18, pp. 244–245 |

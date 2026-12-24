@@ -108,5 +108,7 @@ The [user guide](https://www.abtk.hu/images/2021/Hirek/Tortenettudomanyi-Intezet
 All 18 volumes are [digitised](https://dizbi.hazu.hr/?pr=i&id=196996): 14 marked public domain, 4 in copyright.
 Check each volume's mark before using it. Public-domain items may be reused with the source credited
 ([terms](https://dizbi.hazu.hr/?ct=&key=terms)).
+Marks checked 2026-12-24: PDM for Vols II–XV; InC for Vol. I, XVI–XVIII and Supplementa I–II. The user decided (2026-12-24)
+that the full texts of the InC volumes are shown too, credited to the edition.
 
 Sources: [Engel renewal announcement](https://tti.abtk.hu/cikkek/egyeb-hirek/megujult-engel-pal-adatbazisa-a-kozepkori-magyarorszag-digitalis-atlasza), the local `Engel2021.pdf`, [MNL medieval collection](https://adatbazisokonline.mnl.gov.hu/gyujtemeny/oklevelek).

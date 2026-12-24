@@ -2190,3 +2190,138 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - Majnarić 2021 (supplied by the user) stored and added to literature.csv: nothing for Vols VIII–XI.
 **Open**
 - Read the new `--cited` candidates (about 130 lines, mostly Vols VIII–IX) as one job.
+
+## 2026-12-24 — Srednjovjekovna Bosna and the cites.py candidates read
+**Done**
+- N. Klaić, *Srednjovjekovna Bosna* (Zagreb: Eminex, 1994), local PDF moved to `sources/secondary/klaic1994/`, added to
+  literature.csv as `klaic1994`: 51 citations (VIII 25, IX 16, X 7, XI 3), each matched to the charter; her volume slips
+  (»CD IX« for VIII, X and XI charters) resolved by content.
+- The new candidates of the fixed `cites.py --cited` sweep read: 44 cited (Kampuš 1993 28, all his Vol. XI ones new; Ostojić 1987
+  5; Lučić 1974 4; Antoljak 1962 3; Hunyadi 2010, Lučić 1969, Novak 1954, Matijević 2008 1 each). Rejections and doubts in
+  docs/review.md.
+**Open**
+- Unresolved references (Antoljak X 122, Lučić 1974 XI 459, Ostojić X 79/81, 333/761, XI 731; Klaić n. 69) in docs/review.md.
+- Still to read for Vols VIII–XI: Margetić and Ančić 2013 (as one job each); OCR Klaić 1967.
+
+## 2026-12-24 — New order: all CDC volumes first, then the literature search
+**Decided**
+- User: download and process every CDC volume (I–XVIII, Supplementa I–II) through stages 1–5 before any more literature search.
+  Written into CLAUDE.md, `new-volume` and `volume-search`.
+- User: the InC volumes' full texts are shown on the site as for the others, credited to the edition (CLAUDE.md, architecture.md).
+**Done**
+- HAZU DiZbi checked (collection id 196996): 18 volumes and Supplementa I (1020–1270) and II (1271–1309). Licence marks: PDM
+  (public domain) for Vols II–XV; InC (in copyright) for Vol. I (1967), XVI–XVIII and both Supplementa. The 15 missing PDFs
+  were downloaded into `sources/primary/` (Vol. I is already local, as a rar). DiZbi's `?pr=v.pdf` address returns a viewer
+  page; the PDF itself is the iframe's `src` (`/d17b118n/main/…pdf`). All 15 checked: real PDFs (440–828 pages, 32–64 MB),
+  each with a text layer, title pages matching the file names.
+**Open**
+- The splitter handles the Smičiklas layout (Vols II–XV); Vol. I, XVI–XVIII and the Supplementa need a survey first.
+
+## 2026-12-24 — Vol. XII, stage 1 (text), first part
+**Done**
+- Survey (stage 0) and split: 499 charters, nos. 1–499, in step with the Summarium. Splitter changes for XII (VIII–XI
+  re-split byte for byte identical): small charter numbers taken in sequence, Summarium from 15 pt, `LOST_HEADINGS` (102),
+  footnotes of lost-number parts follow their page, and footnotes only as the run of small lines ending a page (relative
+  size, at most 9.5 pt; sheet marks, sheet numbers and specks do not break the run). The last change put back text lines
+  that italic remarks had sent to the footnotes, and took the sheet marks out of the texts.
+- OCR corrections, word flags and the OCR check (7.8% of words disputed; see the volume file). 125 field moves, 92 readings
+  on the scan, 5 date lines dated by hand, 12 Cyrillic charters listed. `text_checks.py`: notes, apparatus, open brackets,
+  lower-case notes all 0.
+**Decided**
+- The 19 Q-for-Ç words are recorded only after each is read on the page: they go with the scan sheets.
+**Open**
+- Stage 1 check 5 (scan sheets, about 14,300 strong flags, about 16 agents), then checks 6–7. Items in docs/review.md.
+
+## 2026-12-24 — Vol. XII, stage 1 finished (scan sheets, checks 6–7)
+**Done**
+- Scan sheets: 147 sheets, 9,506 words, ten reader agents (about 0.95M tokens): 3,372 changed, 6,119 right, 15 unreadable;
+  a second round of 12 sheets (622 words, two agents) after `scan_check.py` learnt to search further pages and to join words
+  divided over a page break. Strong flags of Vol. XII 14,314 -> 4,534 (4,426 in the 12 Cyrillic charters).
+- `scan_check.py`: the charters in `non_latin.csv` are left out of the text and footnote sheets (their Cyrillic was read as
+  Latin letters, so flag_uncertain did not mark it).
+- Fixed after recording: half-words to »?«, six doubled words, 15 move phrases; 73, 391, 465 notes moved; 36 parser flags closed.
+- 82 dating clauses the program cannot read: 70 read by an agent, 12 Cyrillic not readable (`dates_read.csv`).
+**Decided**
+- 125 kept at 25 May (the clause names Boniface the pope); the conflict with no. 130's summary goes to stage 2.
+**Open**
+- Stage 2 (dates) for Vol. XII: start with `/clear`, then `/new-volume cdc_vol12_1351-1359.pdf`. Items in docs/review.md.
+
+
+## 2026-12-24 — Vol. XII, stage 2 (dates and apparatus)
+**Done**
+- `check_dates.py`: popes Innocent VI to Martin V, three more feast forms. `differs` 72 -> 22, all settled: 18 corrected (three
+  letters of Innocent VI a year or two off: 55, 63, 93; 61 by *exeunte*; 131 Epiphany, not June; 429 »31 April«), 27 confirmed,
+  7 doubtful. 26 overrides.
+- 90 links (inside XII and back to VIII–XI), every reference from VIII–XI into 1351–1359 matched; cited dates that differ noted.
+- Hungaricana: 89 DL numbers looked up by an agent in its own tab, one search page at a time, no block: 88 rows; two misprinted
+  DL numbers (38, 246), one not found (279).
+- Newer editions: Porčić 2017 for seven Cyrillic charters (agent; texts checked against the page images), Halász–Miljan 2014 for
+  235. `porcic.py` lists citations without a comma (XI/417 found) and knows two more glyphs.
+- Agents: two (Hungaricana about 0.21M tokens, Porčić about 0.22M).
+**Decided**
+- Doubtful dates stay as the edition has them (257, 283, 327, 494, 495); 240 stored January 1356 with the 1357 case noted;
+  245 and 287 dated after Porčić (1 January 1356, January 1357).
+- Weekdays for feria dates are Julian: `check_dates.weekday()`, not Python's calendar (an early slip of mine, caught).
+**Open**
+- Stage 3 (`volume-read`) for Vol. XII: start with `/clear`, then `/new-volume cdc_vol12_1351-1359.pdf`. Open items in the volume
+  file and docs/review.md. Nothing committed.
+
+## 2026-12-24 — Vol. XII, stage 3 (readings)
+**Done**
+- Seven `charter-reader` agents (about 1.32M tokens) read 491 charters; batch 02 skipped parts d–f at first and was sent back.
+  The eight newer-edition charters (Porčić: 59, 209, 240, 245, 287, 303, 304; Halász–Miljan: 235) summarised by hand.
+- 499 summaries (103 with a doubt), 1,048 place mentions (455 linked), 54 prices, places of writing 435/441 mapped, 13 places added.
+- `classify.py` widened for XII's source notes (Dubrovnik Lettere e commissioni, Innocent VI's registers, Libri di Spalato and
+  others); outside XII only 08-0388 and 11-0367 changed, both checked; 09-0105 kept as Original.
+- 23 forms and 6 issuers set by hand where the rule's guess and our summary disagreed.
+**Decided**
+- Cited documents from the reading give no new links: none of the dated ones is in the database. Outside acts are not added
+  as link rows (as in XI).
+- Supplications keep the petitioner as issuer (369, a cardinal), as in XI.
+**Open**
+- Stage 4 (`volume-verify`) for Vol. XII: start with `/clear`, then `/new-volume cdc_vol12_1351-1359.pdf`. 593 place mentions
+  still unidentified; Klaić 1972 not compared. Nothing committed.
+
+## 2026-12-24 — Vol. XII, stage 4 (verification)
+**Done**
+- Blind second reading of 50 charters (one fresh agent, about 141k tokens). Agreement between the two machine readings: date
+  37 (8 without a year in the text), issuer 47, action 37, form 47, tradition 49, archive 48, prices 4/4, summaries 47.
+- The action differences showed a volume-wide fault: 69 of 79 confirmations left at »Confirmation or transcript«; 41 set to
+  the underlying act from our summaries. `volume-read` now asks for this check.
+- `classify.py`: three source-note rules (transcribing chapter, Libri di Spalato, »Nalazi se u listini«); 12 charters change in
+  VIII–XII, all checked.
+- XII/32 to 1 October 1351 (sixth day of the Srijem congregation), place doubtful; 290, 482 confirmed; 443 flagged; 102 Križevci;
+  summaries of 22, 165, 379 corrected in both languages.
+**Decided**
+- One-day differences from counting court terms (120, 206) stay as the edition has them; listed as judgement calls.
+**Open**
+- Stage 5 (`volume-publish`) for Vol. XII: start with `/clear`, then `/new-volume cdc_vol12_1351-1359.pdf`. Nothing committed.
+
+## 2026-12-24 — Vol. XII, stage 5 (publication)
+**Done**
+- `build.py`: all checks passed; 2,409 charters on the site (499 of XII), 447 places, 378 links. Generated data checked: no
+  replacement characters, every place has `name_hr`. No site code changed, so no browser pass.
+**Decided**
+- Nothing new; 495/409 stays in the double-printing list (495's year doubtful).
+**Open**
+- Vol. XII stages 1–5 done; stage 6 waits for every CDC volume. Next: Vol. XIII with `/clear`, then
+  `/new-volume cdc_vol13_1360-1366.pdf` (survey first). Nothing committed.
+
+## 2026-12-24 — Vol. XIII, survey and stage 1 (text)
+**Done**
+- Survey: Vol. XIII (1915, ed. Kostrenčić and Laszowski after Smičiklas; DiZbi 197009, PDM), same layout as VIII–XII, 425
+  charters, Summarium, a new Index materiae and the index of names. Added to `VOLUMES`.
+- Split: 425 charters, in step with the Summarium. The text layer gives footnotes the body's size (9.9 pt), so `01_split.py`
+  now also starts footnotes at a footnote mark after a gap (`FOOTNOTE_MARKS_FROM = 13`); XII re-split byte for byte identical.
+- 1,673 corrections proposed; 73 field moves; 8 dates read on the scan; 4 non-Latin charters listed. OCR check 5.0% disputed.
+- Scan sheets: 114 sheets, 7,362 words, eight agents (about 0.85M tokens; five stopped by the usage limit and resumed):
+  2,858 changed, 4,459 right, 27 unreadable; doubled halves fixed by hand. Strong flags 7,537 -> 356 (309 non-Latin).
+- 92 dating clauses read by an agent (about 0.13M tokens): 4 differ from the edition (87, 160, 299, 300).
+- Fixed: `check_dates.py` had no »sexagesimo« (176 false »differs«); `validate.py` did not find the Summarium in XI–XIII.
+- `volume-text` skill: problems added by Vol. XIII.
+**Decided**
+- Hand readings that differ from the edition stay as `by_hand_differs` with the reason; the date is judged in stage 2.
+**Open**
+- Stage 2 (`volume-dates`) for Vol. XIII: start with `/clear`, then `/new-volume cdc_vol13_1360-1366.pdf`. Items in
+  docs/review.md. Nothing committed.
+

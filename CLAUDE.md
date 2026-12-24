@@ -78,6 +78,10 @@ Croatian translations. Design: `docs/architecture.md`.
 `/new-volume file-name.pdf` (a book in `sources/primary/`) runs the stages; each has its own skill
 (`volume-text`, `-dates`, `-read`, `-verify`, `-publish`, `-search`) and the state is in `docs/volumes/<file>.md`.
 One stage per session. The scripts so far handle only Codex diplomaticus; other books are surveyed first.
+**Order (user's decision, 2026-12-24):** all CDC volumes (I–XVIII and Supplementa I–II, from HAZU DiZbi) go through stages 1–5
+first; the literature search (stage 6) resumes only when every volume is done, so that each work is read once for all volumes.
+Full texts are shown for every volume, also those DiZbi marks in copyright (Vol. I, XVI–XVIII, Supplementa I–II; user's
+decision, 2026-12-24), with the edition and its editors credited on each charter page.
 Changing the splitter: corrections are tied to the raw word index; see `volume-text` first.
 
 ## Needs

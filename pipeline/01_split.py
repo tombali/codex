@@ -21,6 +21,17 @@ ROOT = Path(__file__).resolve().parent.parent
 SWAPPED_PAGES = {10: {168: 169, 169: 168}}
 # Blank on the scan, but the text layer repeats another page (XI p. 645: the end of no. 417).
 BLANK_PAGES = {11: {645}}
+# From Vol. XII on, numbers printed at body size are taken when they continue the sequence (see is_number_line);
+# VIII–XI are split without it, so that their corrections (tied to word positions) stay valid.
+SMALL_NUMBERS_FROM = 12
+# Headings on the scan that the text layer lacks: PDF page -> (number, date line), read on the page image.
+# They start a document before the page's first line. XII/102 (p. 155): »102.« and »1352.« are not in the layer.
+LOST_HEADINGS = {12: {155: ("102.", "1352.")}}
+# From Vol. XIII on, the text layer gives most footnotes the body's size (9.9 pt), some 9.0: a footnote is also a line
+# that starts with a footnote mark after a gap (body lines are 13.5 pt apart, the gap above a footnote 16-110 pt);
+# it and everything below it on the page are footnotes. The size limit is 0.5 pt under the body there.
+FOOTNOTE_MARKS_FROM = 13
+FOOTNOTE_MARK = re.compile(r"^[\d*'¹²³]{1,2}\s+\S")
 MONTHS = {
     "januar": 1, "sije": 1, "februar": 2, "velja": 2, "mart": 3, "ožuj": 3,
     "april": 4, "trav": 4, "maj": 5, "svib": 5, "jun": 6, "lip": 6,
@@ -63,11 +74,28 @@ def visual_lines(page):
         }
 
 
-def is_number_line(line, width):
+SHEET_MARK = re.compile(r"C\s*O\s*D\s*\.\s*D\s*I\s*P\s*L", re.I)   # printer's sheet mark »COD. DIPL. XII. 26«
+
+
+def is_sheet_mark(text):
+    """»COD. DIPL. XII.«, the bare sheet number printed beside it, or a speck with no letter or digit."""
+    return bool(SHEET_MARK.search(text) or re.fullmatch(r"\s*\d{1,2}\s*", text) or not re.search(r"\w", text))
+
+
+def is_number_line(line, width, last=None):
+    """`last`: the previous number read. In Vol. XII many numbers are printed (or OCR'd) at body size,
+    so a smaller centred number is taken only when it is one of the next few in the sequence."""
     centre = (line["x0"] + line["x1"]) / 2
+    if abs(centre - width / 2) >= width * 0.14:
+        return False
+    text = line["text"].strip()
     # Bold is lost on about half the pages, so rely on size, position and shape.
-    return (bool(re.fullmatch(r"[•·. ]*(?=.*\d)[\dlIiOoSBß ]{1,5}\s?[.,]?", line["text"].strip()))
-            and line["size"] > 11.5 and abs(centre - width / 2) < width * 0.14)
+    if line["size"] > 11.5 and re.fullmatch(r"[•·. ]*(?=.*\d)[\dlIiOoSBß ]{1,5}\s?[.,]?", text):
+        return True
+    # XII prints some at 8.5 pt (»246.«), without the full stop (»3 4 6«) or as »189- •«
+    digits = re.sub(r"\D", "", text)
+    return (last is not None and line["size"] > 8.0 and bool(digits) and 0 < int(digits) - last <= 5
+            and re.fullmatch(r"[\d ]+[.,\-]?\s*[•·]?", text) is not None)
 
 
 def join(lines):
@@ -102,25 +130,60 @@ def parse_date(line):
     return result
 
 
-def read_documents(pdf, swapped=None, blank=()):
+def read_documents(pdf, swapped=None, blank=(), small_numbers=False, lost=None, footnote_marks=False):
     """`swapped` maps PDF pages bound out of order to the page that should be read in their place;
     `blank` pages are skipped."""
     docs, current, offsets = [], None, Counter()
+    last = None  # the last document number read
     swapped = swapped or {}
     for index in (swapped.get(n, n) - 1 for n in range(1, len(pdf) + 1) if n not in blank):
         page = pdf[index]
         width, height = page.rect.width, page.rect.height
-        for line in visual_lines(page):
+        if lost and index + 1 in lost:
+            number, date_line = lost[index + 1]
+            last = int(re.sub(r"\D", "", number))
+            current = {"ocr_number": number, "pdf_page": index + 1, "footnotes": [],
+                       "lines": [{"text": date_line, "x0": 0, "x1": 0, "y": 0, "size": 10, "italic": False,
+                                  "bold": True, "page": index + 1}]}
+            docs.append(current)
+        page_lines = list(visual_lines(page))
+        # From XII: a footnote is at least 1 pt smaller than the page's body text (scans differ in scale:
+        # body text runs 9.0-9.8 pt, footnotes about 7.5); VIII-XI keep the fixed 9.5 pt limit.
+        body = sorted(l["size"] for l in page_lines if len(l["text"]) > 40)
+        small_limit = min(body[len(body) // 2] - 1.0, 9.5) if small_numbers and body else 9.5
+        if footnote_marks and body:
+            small_limit = body[len(body) // 2] - 0.5
+        # OCR sizes are noisy (XII p. 15: body lines from 8.7 to 11 pt), so from XII a footnote is only a small
+        # line in the run of small lines that ends the page: an italic remark mid-page is not taken for one.
+        tail_from = len(page_lines)
+        if small_numbers:
+            while tail_from and (page_lines[tail_from - 1]["size"] < small_limit
+                                 or is_sheet_mark(page_lines[tail_from - 1]["text"])):
+                tail_from -= 1
+        marked_from = len(page_lines)
+        if footnote_marks:
+            for k in range(1, len(page_lines)):
+                line = page_lines[k]
+                if (line["y"] > height * 0.5 and line["y"] - page_lines[k - 1]["y"] >= 16
+                        and FOOTNOTE_MARK.match(line["text"].strip())):
+                    marked_from = k
+                    break
+            tail_from = min(tail_from, marked_from)
+        for position, line in enumerate(page_lines):
             text = line["text"].strip()
             line["page"] = index + 1
-            if line["size"] > 18 and re.match(r"(?i)su[\w/]{4,}", text):  # SUMMARIUM (OCR varies)
+            # SUMMARIUM (OCR varies: »SUAAARIU/n.« in XII, at 15.7 pt there)
+            if line["size"] > 15 and re.match(r"(?i)su[\w/]{4,}", text):
                 return docs, offsets
             if line["y"] < 65 or (line["y"] < 90 and re.fullmatch(r"[—-]\s*\S{1,4}\s*[—-]", text)):
                 digits = re.sub(r"\D", "", text)  # running head
                 if digits:
                     offsets[index + 1 - int(digits)] += 1
                 continue
-            if is_number_line(line, width):
+            if is_number_line(line, width, last if small_numbers else None):
+                digits = re.sub(r"\D", "", text)
+                if digits and (last is None or 0 < int(digits) - last <= 20):
+                    last = int(digits)
                 current = {"ocr_number": text, "pdf_page": index + 1, "lines": [], "footnotes": []}
                 docs.append(current)
                 continue
@@ -130,14 +193,18 @@ def read_documents(pdf, swapped=None, blank=()):
                 return docs, offsets
             if re.match(r"^DODATAK\b", text) and line["size"] > 11.5:
                 continue  # heading of the additions (XI 485-487): their numbers go on in sequence
-            if line["size"] < 9.5 and line["y"] > height * 0.6:
+            if small_numbers and position >= tail_from and line["y"] > height * 0.6 and is_sheet_mark(text):
+                current["footnotes"].append(line)       # the sheet mark at the page foot, whatever its size
+            elif position >= marked_from:
+                current["footnotes"].append(line)
+            elif line["size"] < small_limit and line["y"] > height * 0.6 and (not small_numbers or position >= tail_from):
                 current["footnotes"].append(line)
             else:
                 current["lines"].append(line)
     return docs, offsets
 
 
-def split_at_lost_numbers(docs):
+def split_at_lost_numbers(docs, footnotes_follow=False):
     """Where the printed sequence skips a few numbers, their figures were garbled
     by OCR: split the preceding document at the date headings found inside it."""
     values = [int(re.sub(r"\D", "", d["ocr_number"]) or 0) for d in docs]
@@ -161,8 +228,18 @@ def split_at_lost_numbers(docs):
         if cuts:
             doc["lines"] = lines[:cuts[0][0]]
             ends = [c for c, _ in cuts[1:]] + [len(lines)]
-            out.extend({"ocr_number": "", "pdf_page": lines[k]["page"], "lines": lines[k:end], "footnotes": []}
-                       for (_, k), end in zip(cuts, ends))
+            parts = [{"ocr_number": "", "pdf_page": lines[k]["page"], "lines": lines[k:end], "footnotes": []}
+                     for (_, k), end in zip(cuts, ends)]
+            if footnotes_follow:    # from XII: a page's footnotes go with the part printed on that page
+                notes, doc["footnotes"] = doc["footnotes"], []
+                for note in notes:
+                    owner = doc
+                    for part in parts:
+                        start = part["lines"][0] if part["lines"] else None
+                        if start and (start["page"], start["y"]) < (note["page"], note["y"]):
+                            owner = part
+                    owner["footnotes"].append(note)
+            out.extend(parts)
     return out
 
 
@@ -218,10 +295,12 @@ def number_documents(docs):
 def main():
     volume, path = int(sys.argv[1]), Path(sys.argv[2])
     with fitz.open(path) as pdf:
-        docs, offsets = read_documents(pdf, SWAPPED_PAGES.get(volume), BLANK_PAGES.get(volume, ()))
+        docs, offsets = read_documents(pdf, SWAPPED_PAGES.get(volume), BLANK_PAGES.get(volume, ()),
+                                       volume >= SMALL_NUMBERS_FROM, LOST_HEADINGS.get(volume),
+                                       volume >= FOOTNOTE_MARKS_FROM)
     offset = offsets.most_common(1)[0][0]  # PDF page minus printed page
     records = [structure(d, n, volume, offset)
-               for n, d in number_documents(split_at_lost_numbers(docs))]
+               for n, d in number_documents(split_at_lost_numbers(docs, volume >= SMALL_NUMBERS_FROM))]
     out = ROOT / "data" / "documents" / f"cdc_vol{volume:02d}.jsonl"
     out.parent.mkdir(parents=True, exist_ok=True)
     with out.open("w", encoding="utf-8", newline="\n") as f:

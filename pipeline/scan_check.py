@@ -59,6 +59,9 @@ def candidates(volume, field, every=False):
     with (ROOT / "data" / "review" / f"uncertain_vol{volume:02d}.csv").open(encoding="utf-8", newline="") as f:
         flags = list(csv.DictReader(f))
     cyrillic = {r["id"] for r in flags if r["reason"] == "cyrillic_text_unreliable"}
+    if field in ("text", "footnotes"):   # Cyrillic the OCR read as Latin letters (XII): not detected, but listed
+        with (ROOT / "data" / "manual" / "non_latin.csv").open(encoding="utf-8", newline="") as f:
+            cyrillic |= {r["id"] for r in csv.DictReader(f)}
     frequency = collections.Counter(key(w) for d in docs.values() if d["id"] not in cyrillic
                                     for w in d[field].split())
     with (ROOT / "data" / "manual" / f"ocr_corrections_vol{volume:02d}.csv").open(encoding="utf-8", newline="") as f:
@@ -99,7 +102,8 @@ def locate(item, tokens, pages):
     raw, before, after = item["raw"], item["before"], item["after"]
     best, score = None, 0
     first = item["page"]
-    for number in (first, first - 1, *range(first + 1, first + item.get("span", 2) + 1)):
+    # a long charter (XII/499) runs on for several pages after its first one
+    for number in (first, first - 1, *range(first + 1, first + item.get("span", 8) + 1)):
         words = pages(number)
         for i, w in enumerate(words):
             text, boxes = w[4], [w]
@@ -110,6 +114,13 @@ def locate(item, tokens, pages):
                 if i + 1 < len(words) and raw.startswith(text.rstrip("-­¬")) and len(text) > 1 \
                         and text.rstrip("-­¬") + words[i + 1][4] == raw:
                     boxes = [w, words[i + 1]]
+                # or at the foot of the page: the rest is among the first words of the next one
+                # (block number -1 marks a box on the next page)
+                elif i + 1 == len(words) and re.search(r"[-­¬]$", text) and len(text) > 2 \
+                        and raw.startswith(text.rstrip("-­¬")) and any(
+                            text.rstrip("-­¬") + n[4] == raw for n in pages(number + 1)[:15]):
+                    rest = next(n for n in pages(number + 1)[:15] if text.rstrip("-­¬") + n[4] == raw)
+                    boxes = [w, (*rest[:5], -1)]
                 else:
                     continue
             near = {x[4] for x in words[max(0, i - 6):i]}, {x[4] for x in words[i + 1:i + 8]}
@@ -139,7 +150,7 @@ def sheets(volume, pdf_path, field, out, every=False):
         found = locate(item, tokens, pages)
         if found:
             item["found"], boxes = found
-            item["boxes"] = [list(b[:4]) for b in boxes]
+            item["boxes"] = [list(b[:4]) + [item["found"] + (1 if b[5] == -1 else 0)] for b in boxes]
             items.append(item)
         else:
             missing.append(item)
@@ -152,8 +163,8 @@ def sheets(volume, pdf_path, field, out, every=False):
         for n, item in enumerate(items[sheet * per:(sheet + 1) * per]):
             col, row = n // ROWS, n % ROWS
             x, y = col * CELL_W, row * CELL_H
-            scan = pdf[item["found"] - 1]
-            boxes = [pymupdf.Rect(b) for b in item["boxes"]]
+            scans = [pdf[b[4] - 1] for b in item["boxes"]]
+            boxes = [pymupdf.Rect(b[:4]) for b in item["boxes"]]
             if len(boxes) == 1 and re.search(r"[-­¬]$", item["raw"]) is None:
                 half = max(boxes[0].width / 2 + 38, 80)
                 middle = (boxes[0].x0 + boxes[0].x1) / 2
@@ -163,7 +174,7 @@ def sheets(volume, pdf_path, field, out, every=False):
                          for i, bx in enumerate(boxes)]
             scale = min((CELL_W - 195) / sum(c.width + 4 for c in clips), (CELL_H - 6) / max(c.height for c in clips))
             left = x + 34
-            for clip, box in zip(clips, boxes):
+            for clip, box, scan in zip(clips, boxes, scans):
                 pix = scan.get_pixmap(matrix=pymupdf.Matrix(scale * 1.6, scale * 1.6), clip=clip, colorspace=pymupdf.csGRAY)
                 place = pymupdf.Rect(left, y + 3, left + clip.width * scale, y + 3 + clip.height * scale)
                 page.insert_image(place, pixmap=pix)

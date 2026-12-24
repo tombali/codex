@@ -99,6 +99,34 @@ Check each of these before the text is used. Corrections go in `data/manual/`, n
 - When a reader gives a whole word that the moves also join (`at=join`), drop the join.
 - Footnote readings are applied by the build (since XI); a field-move phrase in footnotes is matched on the corrected words.
 
+## Problems added by Vol. XII
+- Charter numbers printed or OCR'd at body size (8.5–10.5 pt) and a smaller Summarium heading (15.7 pt): from XII the
+  splitter takes a centred small number only when it is one of the next five (`SMALL_NUMBERS_FROM`); a heading missing
+  from the text layer goes in `LOST_HEADINGS` (read on the scan).
+- OCR line sizes are noisy (8.7–11 pt for body lines on one page): from XII footnotes are only the run of small lines that
+  ends a page. Otherwise an italic remark low on a page takes the rest of the page to the footnotes.
+- The year of a dating clause set with superscripts (»M°CCC°L° tercio«) is read as a separate line and interleaved with
+  the words after it (»confes0 C C C ° L ° secundo. soris, anno domini M«): search for `\S*0 (C ?){2,3}` and record the
+  clause read on the scan (an empty reading deletes a word).
+- A remark in lower case (»(slijedi obično …:)«) or without its closing bracket in print is not taken out by the build.
+- The page can print a year without its first digit (»352«): date by hand and note it.
+- Scan sheets: readers answer half a divided word (»comparen-«) when the rest is not shown: turn these into »?« before
+  `record`; and two fragments of one word can each get the whole word in different batches: search the texts for doubled
+  words after recording. Words not found on the scan get a second round of sheets after `record` (only unread words come).
+- A reading is recorded as `checked_on_scan` only when that word was seen on the page; a pattern seen on a few
+  (Q for Ç) goes to the scan sheets for the rest.
+
+## Problems added by Vol. XIII
+- The text layer can give footnotes the body's size (XIII: 9.9 pt on most pages). Look at the sizes on a few footnote pages
+  before trusting the split; from XIII (`FOOTNOTE_MARKS_FROM`) a line opening with a footnote mark after a gap of 16 pt or
+  more starts the footnotes. A footnote without its mark stays in the text (350, 355): `text_checks.py` finds it.
+- Source notes can open with the remark that ends the text (»(Signum not.)«, »(Slijedi …)«): move them back to the text.
+- A new decade needs its number word in `check_dates.py` (»sexagesimo« was missing: every 1360s year read as 1300).
+- Scan sheets: when the OCR split one word in two, readers give the whole word to both cells (»per gam.« -> »pergam.
+  pergam.«). After `record`, look for neighbouring rows of `ocr_corrections` with the same new reading and blank the second.
+- `field_moves.csv` phrases written before the sheets stop matching: write them short (»Original na«, »Na hrptu:«); only
+  the last word is matched by its beginning.
+
 ## Checks every new volume gets (learned rechecking VIII and IX)
 In this order, after splitting and before anything is built on the text:
 1. **Notes inside charter texts.** Searching for a few phrases is not enough. Also search the Latin

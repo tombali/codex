@@ -295,3 +295,177 @@ cdc-11-0469,not_readable,"»feria quinta supradicta, anno [domini …« : the ye
 cdc-11-0475,no_date_in_text,Lucius's notes; rests on the edition
 cdc-11-0480,agrees,»Die XIII. decembris 1350.«
 cdc-11-0282,agrees,"Porčić 2017 (nos. 63–64): Sopotnica, 14 June 1347; the Dubrovnik copy of 28 June 1347"
+cdc-12-0017,no_date_in_text,"Dubrovnik chancery entry; only »facta eadem die, mense et anno et indictione« referring to a heading not in the text; rests on the edition"
+cdc-12-0019,agrees,"»anno domini M° CCC° quinquagesimo primo, in crastino die festi pentecostes« (day of exhibition); Easter 1351 = 17 Apr, Pentecost 5 June, so 6 June 1351. The final datum is not in the printed text (insertions omitted), so this is the exhibition date"
+cdc-12-0020,agrees,"»anno domini M°CCC°L primo, in crastina die festi penthecosten« (exhibition); Pentecost 1351 = 5 June, so 6 June 1351. Final datum not in the printed text"
+cdc-12-0044,no_date_in_text,"Short extract (»donat ... terras etc.«), no dating clause; rests on the edition"
+cdc-12-0045,year_agrees,Italian translation ends »Anno domini 1351«; no day or month
+cdc-12-0056,no_date_in_text,"Register note (»Quod pro treuga firmata ...«), no dating clause; rests on the edition"
+cdc-12-0079,agrees,"»sabato proximo post festum invencionis sancti Stephani prothomartiris«, »Datum ... die prenotato, anno ... quinquagesimo secundo«; Inventio s. Stephani 3 Aug 1352 = Friday, so Saturday 4 Aug 1352"
+cdc-12-0089,agrees,"»Anno MCCCLIL [=1352], indictione VI., die XVIIII. mensis octobris«; ind. VI fits Oct 1352 with the indiction changed on 1 Sept (Venetian/Dalmatian style)"
+cdc-12-0090,day_agrees,"»Datum in festo beatorum Simonis et Jude apostolorum, anno domini supradicto« = 28 Oct; the year stood in the inserted royal mandate, not printed"
+cdc-12-0095,agrees,"Congregation »feria secunda proxima post festum beati Martini« (11 Nov 1352 = Sunday, so Monday 12 Nov); »Datum ... tercio die congregacionis« = 14 Nov; year written »millesimo quinquagesimo secundo« (trecentesimo missing in text/OCR)"
+cdc-12-0108,agrees,"»anno incarnationis ... currente M°CCC°LII, indictione VI., die martis duodecimo mensis martii«: incarnation year begun 25 March, so 12 March 1353 modern; ind. VI = 1353 and 12 Mar 1353 is a Tuesday (»die martis«) – both confirm"
+cdc-12-0114,agrees,"»millesimo trecentesimo quinquagesimo tercio, indicione VI., die tercio exeunte mensis aprillis«: April 30, 29, 28 → 28 April 1353; ind. VI = 1353"
+cdc-12-0123,day_agrees,"»Datum feria tertia proxima post festum sancte Trinitatis, anno domini supradicto«; Easter 1353 = 24 Mar, Trinity 19 May, Tuesday 21 May. Year only in the inserted (unprinted) mandate; the day fits 1353"
+cdc-12-0125,agrees,"»in festo beati Bonifacii pape« = Boniface IV, 25 May 1353, as the edition dates it; but the edition's summary of no. 130 calls this charter »od 14. maja« (Boniface the martyr, 14 May): see docs/review.md"
+cdc-12-0127,agrees,"»feria tercia proxima post festum corporis Christi, anno ... MCCC quinquagesimo tercio«, »Loco, die et anno supradictis, ducatus anno primo«; Easter 1353 = 24 Mar, Corpus Christi 23 May, Tuesday 28 May 1353"
+cdc-12-0130,day_agrees,"»Datum Zagrabie ... tercio nonas mensis iunii, anno dominice incarnacionis antedicto, ducatus autem nostri anno primo« = 3 June; year only by reference (antedicto, inserted text not printed); duke Stephen's first year fits 1353"
+cdc-12-0143,agrees,"»Datum apud Villam novam Avinionensis diocesis, II. kalendis septembris anno primo« = 31 Aug, Innocent VI year 1 (30 Dec 1352 – 29 Dec 1353) → 31 Aug 1353"
+cdc-12-0151,agrees,"»1353., die 5. mensis octobris, Pagi« (notarial heading, abbreviated in the edition)"
+cdc-12-0165,agrees,"»Datum Auinione, XV. kalendas februarii, anno secundo« = 18 Jan, Innocent VI year 2 (30 Dec 1353 – 29 Dec 1354) → 18 Jan 1354"
+cdc-12-0166,agrees,"»Datum Auinione, VII. kalendas februarii, anno secundo« = 26 Jan, Innocent VI year 2 → 26 Jan 1354"
+cdc-12-0176,year_agrees,"Damaged: »[Anno eiusdem] natiuitatis millesimo [trecentessimo] quinquagessimo [quarto] ........ [mensis] marcii«; the day is lost, and the units of the year (»quarto«) are the editor's restoration in brackets – year only conjectural"
+cdc-12-0189,no_date_in_text,"Council note »Mittatur ambassiata ad banum ...«, no dating clause; rests on the edition"
+cdc-12-0225,agrees,"»millesimo trecentesimo quinquagesimo quinto, indictione VIII., die decimo septimo mensis augusti, pontificatus ... Innocentii ... VI. anno tercio«; ind. VIII = 1355 and pontifical year 3 (30 Dec 1354 – 29 Dec 1355) both confirm 17 Aug 1355"
+cdc-12-0238,agrees,"Regest: »anno MCCCLV. Zagrabiae in vigilia sancti Thomae« = vigil of St Thomas apostle (21 Dec) = 20 Dec 1355 (if Thomas Becket were meant, 28 Dec)"
+cdc-12-0253,agrees,"»[Anno millesimo] trecentesimo quinquagesimo sexto, indictione nona, die quarto m[ensis aprilis]«; ind. IX = 1356; the month name is a bracketed restoration of the editor"
+cdc-12-0256,agrees,"»anno domini millesimo trecentisimo quinquagesimo sexto, quarto decimo kalendas mensis may« = 18 Apr 1356. »regni autem nostri anno quintodecimo« is one too high (Louis I year 15 begins 21 July 1356; April 1356 is year 14) – a common inconsistency, noted"
+cdc-12-0263,agrees,"»millesimotrecentesimo quinquagesimo sexto, indictione nona, die [nono mensis] maii«; ind. IX = 1356; the day »nono« is a bracketed restoration (added outside the line?), so the day rests partly on the editor"
+cdc-12-0264,agrees,"»millesimo trecentesimo quinquagesimo sexto, indicione nona, die undecimo mensis maii, pontificatus ... Innocencii pape sexti anno quarto«; ind. IX and pontifical year 4 (30 Dec 1355 – 29 Dec 1356) confirm 11 May 1356"
+cdc-12-0285,no_date_in_text,"Note (»Bilješka«) of a confirmation, no dating clause; rests on the edition"
+cdc-12-0320,agrees,"»1357., indictione X., die sabbato 8. mensis iulii«; ind. X = 1357 and 8 July 1357 is a Saturday"
+cdc-12-0327,day_agrees,"»Datum secundo die post festum omnium sanctorum, anno domini supra dicto« = 2 Nov by inclusive counting (All Saints = 1st day); could be read 3 Nov if counted exclusively. Year only in the inserted mandate; internal dates fit 1357 (Luke 18 Oct 1357 = Wed, »feria secunda proxima post« = 23 Oct, perambulation 24–26 Oct)"
+cdc-12-0338,no_date_in_text,"Regest of a contract, no dating clause; rests on the edition"
+cdc-12-0339,no_date_in_text,Split council minute without date; rests on the edition
+cdc-12-0340,no_date_in_text,"Report (»Relationes fiende«), no dating clause; edition gives 1357–1358; rests on the edition"
+cdc-12-0349,day_agrees,"»Datum Jadre, XX. die mensis februari.« – the »(1358.)« after it is the editor's addition, not in the letter"
+cdc-12-0351,day_agrees,"Minutes dated »Die VIIII. februarii«, »Die XXVII. februarii« (twice) and »Die V. marcii«, no year; month agrees with STORED (which has no day; first sitting 9 Feb)"
+cdc-12-0358,day_agrees,"»Die VIII. aprilis«, no year"
+cdc-12-0361,agrees,"»millesimo trecentesimo quinquagesimo octauo, indiccione vndecima, die vigesimo quarto mensis aprilis, Jadre«; ind. XI = 1358"
+cdc-12-0363,agrees,"»millesimo trecentesimo quinquagesimo octavo, indictione undecima, die quinto mensis mai«; ind. XI = 1358"
+cdc-12-0364,no_date_in_text,"Regest (»Coram Hugolino archiepiscopo ...«), no date; rests on the edition"
+cdc-12-0380,day_agrees,"»Die XVIIII. iulii«, no year"
+cdc-12-0390,agrees,"»sub annis et indictione superius expressis, die vero 23. mensis augusti«; the years expressed above are the compromises of »1358., indictione XL [=XI], die 17./18. marcii«, so 23 Aug 1358 (ind. XI still valid before 1 Sept)"
+cdc-12-0400,day_agrees,"»Die quarto mensis nouembris«, no year"
+cdc-12-0409,day_agrees,"Several instructions dated »Die XXIII. iulii«, »Die primo augusti«, »Die XIII. augusti«, no year (the first, undated instruction to the king is the same text as no. 495, dated by the edition March 1356). Nothing contradicts 1358; STORED has no month/day"
+cdc-12-0410,day_agrees,"»Die XIIII. mensis octobris«, no year; STORED has no month/day (could be 1358-10-14)"
+cdc-12-0414,day_agrees,"»Data in Selesnich in Chugena, die III. de freuaro«, no year"
+cdc-12-0417,no_date_in_text,Council resolution without date; rests on the edition
+cdc-12-0423,agrees,"»Anno 1359., 6. mensis aprilis«"
+cdc-12-0432,agrees,"»Datum ... feria quarta, proxima ante festum translationis beati Dominici confessoris, anno uero supradicto« (1359 named above); Translatio s. Dominici 24 May 1359 = Friday, so Wednesday 22 May 1359"
+cdc-12-0439,day_agrees,"»Fatta a di XXIII. de luyo«, no year"
+cdc-12-0441,no_date_in_text,Commission without date; rests on the edition
+cdc-12-0446,no_date_in_text,"Letter without date (only »çoba de sera« = Thursday evening, »venere di« = Friday); rests on the edition"
+cdc-12-0449,no_date_in_text,Letter without date; rests on the edition
+cdc-12-0450,no_date_in_text,"Letter without date; mentions the raid of »die VI. mensis huius« (6th of this month), so written after the 6th; rests on the edition"
+cdc-12-0451,no_date_in_text,Letter without date; rests on the edition
+cdc-12-0452,no_date_in_text,Letter without date; rests on the edition
+cdc-12-0454,agrees,"»Anno 1359., die 20. augusti«"
+cdc-12-0457,no_date_in_text,»Datum ut supra« only (refers to the preceding register entry); rests on the edition
+cdc-12-0458,no_date_in_text,Letter without date; rests on the edition
+cdc-12-0462,no_date_in_text,Commission without date; rests on the edition
+cdc-12-0463,day_agrees,"»Data ultima augusti« = 31 Aug, no year; the date line also says 31 Aug but STORED has 1359-08-00 – STORED could be 1359-08-31"
+cdc-12-0465,no_date_in_text,Letter without date; rests on the edition
+cdc-12-0466,no_date_in_text,Commission without date; rests on the edition
+cdc-12-0467,no_date_in_text,Commission without date; rests on the edition (date line says August 1359 but STORED has 1359-00-00)
+cdc-12-0468,no_date_in_text,Letter without date; rests on the edition
+cdc-12-0469,no_date_in_text,Letter without date; rests on the edition
+cdc-12-0472,agrees,"»Datum Cesenis, die X. mensis septembris, pontificatus domini Innocentii pape sexti anno septimo«; year 7 = 30 Dec 1358 – 29 Dec 1359 → 10 Sept 1359"
+cdc-12-0494,day_agrees,"Minutes »Die XIIII. marcii«, »Die XXVI. martii«, »Die XVIIII. aprilis«, no year. DOUBT about the year 1356: potestas Gentilis de Calio is otherwise found 1357–1358 (nos. 339, 351, 358, 409, 498), Split was Venetian until 1357, and the minute refers to four men elected »pro honorando dominum regem« (Louis was in Dalmatia early 1358). Probably 1358 – project's own inference, to be flagged"
+cdc-12-0495,no_date_in_text,"Commission without date; rests on the edition. DOUBT: the same text is the first instruction in no. 409 (1358), and Gentilis de Callio as potestas of Split points to 1357–1358, not March 1356 – project's own inference, to be flagged"
+cdc-12-0498,day_agrees,"Minutes »Die XIIII. madii« and »Die XXV. augusti«, no year"
+cdc-12-0046,not_readable,Cyrillic text read as Latin letters by the OCR; the date rests on the edition
+cdc-12-0059,not_readable,Cyrillic text read as Latin letters by the OCR; the date rests on the edition
+cdc-12-0205,not_readable,Cyrillic text read as Latin letters by the OCR; the date rests on the edition
+cdc-12-0209,not_readable,Cyrillic text read as Latin letters by the OCR; the date rests on the edition
+cdc-12-0219,not_readable,Cyrillic text read as Latin letters by the OCR; the date rests on the edition
+cdc-12-0240,not_readable,Cyrillic text read as Latin letters by the OCR; the date rests on the edition
+cdc-12-0245,not_readable,Cyrillic text read as Latin letters by the OCR; the date rests on the edition
+cdc-12-0287,not_readable,Cyrillic text read as Latin letters by the OCR; the date rests on the edition
+cdc-12-0288,not_readable,Cyrillic text read as Latin letters by the OCR; the date rests on the edition
+cdc-12-0303,not_readable,Cyrillic text read as Latin letters by the OCR; the date rests on the edition
+cdc-12-0304,not_readable,Cyrillic text read as Latin letters by the OCR; the date rests on the edition
+cdc-12-0344,not_readable,Cyrillic text read as Latin letters by the OCR; the date rests on the edition
+cdc-13-0004,day_agrees,"»Datum in eadem Kazara, secundo die congregacionis prenotate, anno domini supradicto«; the assembly was called »ad diem dominicum proximum ante festum beate Scholastice«. St Scholastica (10 Feb) fell on a Monday in 1360, so the Sunday before is 9 Feb and the second day of the assembly 10 Feb; the year refers back to the king's mandate of 1360."
+cdc-13-0007,agrees,»MCCCLX. de mense februario« at the head of the register copy; month and year match (no day given).
+cdc-13-0028,no_date_in_text,No dating clause in the printed text: register copy of a commission (in Venetian) (Lettere e commissioni di Levante); rests on the edition.
+cdc-13-0035,agrees,"»Datum Ancone, die uicesima mensis augusti. Pontificatus … Innocentii pape sexti anno octauo«; Innocent VI was crowned 30 Dec 1352, so his 8th year runs 30 Dec 1359–29 Dec 1360: 20 Aug 1360."
+cdc-13-0042,no_date_in_text,"No dating clause in the printed text: register copy of a letter to Venice; it mentions only »de mense augusti proxime preteriti«, which fits autumn 1360; rests on the edition."
+cdc-13-0043,no_date_in_text,"No dating clause in the printed text: register copy of a letter to the envoys, which refers to »del mense d'agost proximo pasado« (after August); rests on the edition."
+cdc-13-0047,agrees,"»1360., die 3. nouembris … Die 13. nouembris … Die 19. dicti« (Trogir council entries); all three days match, stored date is the last."
+cdc-13-0048,no_date_in_text,No dating clause in the printed text: register copy of a commission (in Venetian) (Lettere e commissioni di Levante); rests on the edition.
+cdc-13-0065,not_readable,"The dating clause breaks off in a gap: »anno domini [millesimo trecentesimo …«; day and year are lost in the fragment (only the lower left part survives). The edition dates it 1360–1361 from the list of dignitaries (Ragusan and Krbava sees vacant, footnote 1); the day 15 Feb is not in the printed text."
+cdc-13-0071,agrees,"»Anno … natiuitatis millesimotrecentesimo sesagessimo primo, indicione quarta decima … die penultimo ianuarii«; 30 Jan 1361, and indiction XIV (Sept 1360–Aug 1361) fits. The extract itself was copied 28 July 1362 (»indicione quinta decima«)."
+cdc-13-0082,agrees,"»Datum Ancone, die ultima mensis martii, pontificatus … Innocentii pape VI. anno nono«; Innocent VI's 9th year runs 30 Dec 1360–29 Dec 1361: 31 Mar 1361."
+cdc-13-0086,day_agrees,"»destinate, die XX. mensis aprilis« (and »die XIX. mensis huius recepimus literas«); day and month match, no year in the text."
+cdc-13-0087,differs,The text has »Die XXI. madii (!)« (21 May); the edition moves it to 21 April (footnote 1) because the letter it accompanies is of April and the king's answer of 8 May. The text's own date is 21 May; the edition's April is a correction on context.
+cdc-13-0089,no_date_in_text,No dating clause in the printed text: register copy of a letter to the doge and a commission; it mentions only »usque ad X. dies mensis septembris proxime venturi«; the source note points to Libri reformationum III. 70; rests on the edition.
+cdc-13-0090,no_date_in_text,No dating clause in the printed text: register copy of a letter to the doge (Lettere e commissioni di Levante); rests on the edition.
+cdc-13-0093,agrees,"»Data in Caproniza, VIII. die mensis madii, anno LXI.«; 8 May 1361."
+cdc-13-0100,no_date_in_text,No dating clause in the printed text: register copy of a letter (in Venetian) (Lettere e commissioni di Levante); rests on the edition.
+cdc-13-0106,agrees,"»Anno a natiuitate … milesimo trecentesimo sexagesimo primo, indicione XIIII. … die tertio iulii« (will handed over); opened »die nono eiusdem mensis«; indiction XIV fits July 1361; the stored day is the opening, 9 July."
+cdc-13-0107,agrees,"»die XVIII. mensis iulii, XIIII. indictione«; indiction XIV runs Sept 1360–Aug 1361 under any style, so 18 July 1361."
+cdc-13-0109,no_date_in_text,No dating clause in the printed text: register copy of a commission (in Venetian); the source note says the date comes from Libri reformationum III. 298; rests on the edition.
+cdc-13-0110,no_date_in_text,No dating clause in the printed text: register copy of a commission (in Venetian) (Lettere e commissioni di Levante); rests on the edition. The edition itself gives only »late July or early August«.
+cdc-13-0113,agrees,"»anno domini M°CCC°LX° primo, feria secunda proxima post festum beati regis Stephani«; St Stephen the King (20 Aug) was a Friday in 1361, so the Monday after is 23 Aug 1361."
+cdc-13-0114,no_date_in_text,No dating clause in the printed text: register copy of a commission (in Venetian) (Lettere e commissioni di Levante); rests on the edition.
+cdc-13-0116,agrees,"»Datum Jadre, XXIIII. die mensis augusti, qua die f[esti] … beati Bartholomei, indicione quarta decima, pontificatus … Innocencii … pape sexti, anno nono«; 24 Aug is St Bartholomew, indiction XIV (to Aug 1361) and Innocent VI's 9th year (30 Dec 1360–29 Dec 1361) both give 1361."
+cdc-13-0117,day_agrees,»Die XXV. mensis vero augusti« at the head of the commission; no year in the text.
+cdc-13-0123,day_agrees,"»Facta di VII. de octobro, in Ragusa«; no year in the text."
+cdc-13-0125,agrees,»1361. die 23. octobris« (Trogir council); the body adds a provision of »Die 23. novembris« and a watch beginning »die I. X.bris proxime venturi«.
+cdc-13-0126,no_date_in_text,No dating clause in the printed text: register copy of a letter (in Venetian) (Lettere e commissioni di Levante); rests on the edition.
+cdc-13-0130,agrees,»1361. die 15. decembris. Convocato consilio«; matches.
+cdc-13-0132,year_agrees,"»[millesimo tre]centessimo sexsagesimo primo, indicione quinta decima, die [lost]«; day and month are lost in a gap. Indiction XV in 1361 fits only Sept–Dec 1361 (September/Bedan indiction), as the edition's footnote says; the edition gives only the year."
+cdc-13-0137,no_date_in_text,"No dating clause in the printed text: one-line council note from Lucio's Notae chronologiche, the date stood in Lucio's heading only; rests on the edition."
+cdc-13-0140,day_agrees,»Die primo mensis marcii«; the letter received »die ultima prope preteriti mensis februarii«; no year in the text.
+cdc-13-0141,no_date_in_text,No dating clause in the printed text: register copy of a letter (in Venetian) (Lettere e commissioni di Levante); rests on the edition.
+cdc-13-0143,no_date_in_text,"No dating clause in the printed text: the letter only says the envoys' letter was received »die sabati, XV. mensis huius«. Doubt: 15 March 1362 was a Tuesday (Julian), not a Saturday; in 1362 the 15th was a Saturday only in January and October, so either »sabati« or »XV.« is misread or the month is not March. Rests on the edition."
+cdc-13-0144,no_date_in_text,"No dating clause in the printed text: letter received »in hac die«; rests on the edition (register copy, next to the letter of 19 March)."
+cdc-13-0148,day_agrees,»Die XXVII. marcii«; no year in the text.
+cdc-13-0150,no_date_in_text,No dating clause in the printed text: register copy of a commission (in Venetian) (Lettere e commissioni di Levante); rests on the edition. The edition itself queries the day (»1. aprila?«).
+cdc-13-0156,no_date_in_text,No dating clause in the printed text: note in the Reformationes of 1362 of a royal ban on exports; rests on the edition.
+cdc-13-0160,differs,"»die XI. instantis mensis aprilis … magister Philippus … alias vestras presentauit litteras«: »instantis« (the current month) means the letter was written in April 1362 (after 11 April), not 7 May as the edition gives. The register entry may sit among May entries, but the text's own wording points to April."
+cdc-13-0161,day_agrees,»Die IX. madii«; no year in the text.
+cdc-13-0163,no_date_in_text,No dating clause in the printed text: register copy of a commission (in Venetian) (Lettere e commissioni di Levante); rests on the edition.
+cdc-13-0164,no_date_in_text,"No dating clause in the printed text: one-line council note from Lucio's Notae chronologiche, the date stood in Lucio's heading only; rests on the edition."
+cdc-13-0165,no_date_in_text,"No dating clause in the printed text: one-line council note from Lucio's Notae chronologiche, the date stood in Lucio's heading only; rests on the edition."
+cdc-13-0166,no_date_in_text,"No dating clause in the printed text: one-line council note from Lucio's Notae chronologiche, the date stood in Lucio's heading only; rests on the edition."
+cdc-13-0168,day_agrees,»Exemplum commissionis capitaneo Stagni die XX. may«; no year in the text.
+cdc-13-0171,no_date_in_text,"No dating clause in the printed text: one-line council note from Lucio's Notae chronologiche, the date stood in Lucio's heading only; rests on the edition."
+cdc-13-0174,no_date_in_text,No dating clause in the printed text: register copy of a commission (in Venetian) (Lettere e commissioni di Levante); rests on the edition.
+cdc-13-0175,no_date_in_text,No dating clause in the printed text: register copy of a commission (in Venetian) (Lettere e commissioni di Levante); rests on the edition.
+cdc-13-0176,day_agrees,»Die XXIII. iulii«; no year in the text.
+cdc-13-0177,day_agrees,»Die XXIIII. mensis iulii«; no year in the text.
+cdc-13-0180,not_readable,"Cyrillic charter of Stefan Uroš; the OCR is garbled throughout and the dating line at the end (»… MI;CCI|\ KIV … «, apparently »месеца …«) cannot be read from the printed text; the scan or Miklosich must be read."
+cdc-13-0185,no_date_in_text,No dating clause in the printed text: register copy of a commission (Lettere e commissioni di Levante); rests on the edition.
+cdc-13-0186,day_agrees,"»Die XV. octobris, XV. indictio«. Indiction XV fits Oct 1362 only if counted from 1 January; with a September indiction it would point to Oct 1361. The rector Vita de Sorgo is the same as in no. 185 (Oct 1362), while in Oct 1361 the rector was Nicola de Zavernicho (no. 123), so 1362 stands, but the indiction is a doubt."
+cdc-13-0191,no_date_in_text,"No dating clause in the printed text: one-line council note from Lucio's Notae chronologiche, the date stood in Lucio's heading only; rests on the edition."
+cdc-13-0201,agrees,"»Die XVII. marcii. In nomine domini amen. In MCCCLXIII.«; 17 March 1363 (Ragusan year, no sign of a March-25 style)."
+cdc-13-0206,agrees,"»Die II. mensis madii, I. indictione«; indiction I fits May 1363 under any style."
+cdc-13-0207,day_agrees,»Die X. madii«; no year in the text.
+cdc-13-0211,day_agrees,»Die V. iunii«; no year in the text.
+cdc-13-0213,no_date_in_text,"No dating clause in the printed text: one-line council note from Lucio's Notae chronologiche, the date stood in Lucio's heading only; rests on the edition."
+cdc-13-0214,day_agrees,»Die XVIII. dicti mensis iunii«; no year in the text.
+cdc-13-0218,agrees,"»Datae in Castro prope Zakol, feria secunda proxima ante festum beatae Margaretae virginis anno … sexagesimo tertio«; St Margaret (13 July in Hungary) was a Thursday in 1363, so the Monday before is 10 July 1363."
+cdc-13-0228,day_agrees,»Die XX. septembris«; no year in the text.
+cdc-13-0229,day_agrees,»Die XX. septembris«; no year in the text.
+cdc-13-0235,day_agrees,»Die XXIII. novembris«; no year in the text.
+cdc-13-0237,day_agrees,»Die XXVII. novembris«; no year in the text.
+cdc-13-0243,day_agrees,"»Datum nono die diei statucionis prenotate, anno domini supradicto«; the statutio was »quarto die predicti festi beate Lucie« (13 Dec + 3 = 16 Dec), and the 9th day from it is 24 Dec; the year refers back to the bishop's letter of 1363."
+cdc-13-0259,day_agrees,»Ibi datae quarto mensis aprilis« (after »die uigesimo octauo mensis martii nuper elapsi«); no year in the text.
+cdc-13-0271,agrees,"»tercio die festi pentecostes, anno domini M°CCC° sexagesimo quarto«; Easter 1364 was 24 March, Pentecost 12 May, its third day 14 May 1364."
+cdc-13-0276,day_agrees,»Die XL mensis iunii« (OCR for »XI.«); no year in the text.
+cdc-13-0281,day_agrees,»Die XX. mensis iunii«; no year in the text.
+cdc-13-0287,not_readable,"Cyrillic note of Nikola Bjelić; the printed text is OCR debris (18 characters) and the footnote equally garbled; the date cannot be read. Note: the source note cites the »Liber reformationum g. 1362«, which should be checked against the stored year 1364."
+cdc-13-0294,agrees,"»Datum feria secunda prenotata, anno domini M°CCC°LX° quarto«, i.e. »feriam secundam proximam ante festum sancti Galli«; St Gall (16 Oct) was a Wednesday in 1364, so the Monday before is 14 Oct 1364."
+cdc-13-0295,agrees,"»1364., indictione 2., die 15. novembris« (later summary of a Krk deed). Indiction 2 fits Nov 1364 only if counted from 1 January; with a September indiction it would point to Nov 1363, a small doubt."
+cdc-13-0296,day_agrees,»Die ultimo novembris«; no year in the text.
+cdc-13-0299,differs,"»Datum Jadre, XXIII. decembris«, no year; the address on the back is to »Johanni Delphino … duci Veneciarum«. Doge Giovanni Dolfin reigned 1356 – 12 July 1361, so the letter of ban Nikola Seč is 23 Dec 1358, 1359 or 1360, not »about 1364« (the project's own conclusion from the address)."
+cdc-13-0300,differs,"»Datum Jadre, XXIII. decembris«, no year; addressed to »Johanni Delphino … duci Veneciarum«, doge 1356 – 12 July 1361, so 23 Dec 1358–1360 rather than »about 1364« (the project's own conclusion from the address)."
+cdc-13-0315,agrees,"»Anno ab incarnatione … millessimo trecentessimo sexagessimo quinto, indictione tertia, die decimo septimo menssis aprilis«; after 25 March both styles give 1365, and indiction III (Sept 1364–Aug 1365) fits."
+cdc-13-0322,agrees,"»anno nativitatis eiusdem 1365., indictione 3. … die 14. mensis may«; indiction III fits May 1365."
+cdc-13-0338,agrees,"»Anno a natiuitate … millessimo trecentessimo sexagessimo quinto, inditione tertia, die vigessimo octauo menssis agusti; pontificatus … Vrbani … quinti, anno tertio«; Urban V crowned 6 Nov 1362, 3rd year 6 Nov 1364–5 Nov 1365; indiction III to Aug 1365: 28 Aug 1365."
+cdc-13-0341,day_agrees,"»Datum feria quarta proxima post predictum festum sancti Francisci confessoris, anno domini supradicto«; St Francis (4 Oct) was a Saturday in 1365, so the Wednesday after is 8 Oct; the year refers back to the bishop's letter of 3 Oct 1365."
+cdc-13-0351,no_date_in_text,No dating clause in the printed text: one-line Split council note from Lucio's Note chronologiche; rests on the edition.
+cdc-13-0364,agrees,"»MCCCLXVI., indictione IV., die IV. februarii«; indiction IV (Sept 1365–Aug 1366) fits."
+cdc-13-0365,agrees,"»Anno a natiuitate … millessimo trecentessimo sexagessimo sexto, indictione quarta, die sexto menssis februarii, pontificatus … Vrbani … pape V., anno quarto«; Urban V's 4th year (6 Nov 1365–5 Nov 1366) and indiction IV fit 6 Feb 1366."
+cdc-13-0375,agrees,"»1366., die 2 mensis aprilis«; matches."
+cdc-13-0379,agrees,"»Die ultimo aprilis, indictione quarta«; indiction IV (Sept 1365–Aug 1366) fits 30 April 1366."
+cdc-13-0392,agrees,"»Anno ab incarnatione … millessimo trecentessimo sexagessimo sexto, inditione quarta, die nono menssis iullii«; after 25 March both styles give 1366, indiction IV fits."
+cdc-13-0398,day_agrees,»Die XXVIII. mensis iulii«; no year in the text.
+cdc-13-0407,agrees,"»Anno a natiuitate … milleximo trecentesimo sexagesimo sexto, indictione quarta, die nona menssis octubris«; indiction IV fits Oct 1366 only if counted from 1 January (a September indiction would give V); the later subscription »MCCCLXVII°., indictione quinta, die IIII. augusti« is consistent with that. Small doubt on the indiction only."
+cdc-13-0410,agrees,"»Anno incarnationis … millessimo trecentesimo sexagessimo sexto, indictione quinta, die uigesimo octauo menssis octobris«; indiction V (from Sept 1366) fits."
+cdc-13-0416,agrees,"»sub anno incarnacionis Christi millesimo trecentesimo sexagessimo sexto, indiccione quinta, die decimo septimo menssis nouembris«; indiction V fits Nov 1366."
+cdc-13-0417,agrees,"»Anno ab incarnatione … millessimo trecentessimo sexagessimo sexto, inditione quinta, die decimo septimo menssis novembris«; indiction V fits Nov 1366."
+cdc-13-0421,no_date_in_text,"No dating clause in the printed text: one-line council note from Lucio's Notae chronologiche, the date stood in Lucio's heading only; rests on the edition."

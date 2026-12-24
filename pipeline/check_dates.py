@@ -24,13 +24,14 @@ UNITS = {"prim": 1, "secund": 2, "terti": 3, "terci": 3, "quart": 4, "quint": 5,
          "septimodecim": 17, "vigesim": 20, "vigessim": 20, "uigesim": 20, "vigesm": 20, "trigessim": 30, "tricešism": 30, "vicesim": 20, "tricesim": 30, "trigesim": 30,
          "tricesym": 30, "trigesym": 30, "trigesin": 30, "tricesin": 30, "tricessim": 30, "trecesim": 30, "tregesim": 30, "quardecim": 14,
          "quadragesim": 40, "quadragessim": 40, "quatragesim": 40, "second": 2,
-         "quinquagesim": 50, "vicessim": 20, "quinquagessim": 50, "quinquagesm": 50}
+         "quinquagesim": 50, "vicessim": 20, "quinquagessim": 50, "quinquagesm": 50,
+         "sexagesim": 60, "sexagessim": 60, "sexaiesim": 60, "sexagesym": 60}
 WORD = r"(?:%s)(?:o|a|um|am)(?!s)" % "|".join(sorted(UNITS, key=len, reverse=True))
 ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50}
 FIXED = {   # feast days, as "month, day"; the more particular name comes first
-    r"decolla[ct]ionis": (8, 29),
+    r"decoll?a[ct]ionis": (8, 29),               # »decolacionis« (XII/460)
     r"appari[ct]ionis (?:beati|sancti) m[iy]chaelis": (5, 8),
-    r"epi?phani|epyphani": (1, 6), r"pur[ie]ficacion|purification": (2, 2), r"annuncia|annuntia": (3, 25),
+    r"circumcision": (1, 1), r"epi?phani|epyphani": (1, 6), r"pur[ie]ficacion|purification": (2, 2), r"annuncia|annuntia": (3, 25),
     r"(?:beati|sancti) georg": (4, 24), r"philippi et iacobi|philippi et jacobi": (5, 1), r"inven[ct]ionis sancte crucis": (5, 3),
     r"ante portam latinam": (5, 6), r"(?:nativitatis|natiuitatis) beati (?:iohannis|johannis)|(?:iohannis|johannis) baptiste": (6, 24),
     r"petri et pauli": (6, 29), r"(?:beate|sancte) margar": (7, 13), r"magdalen": (7, 22), r"(?:iacobi|jacobi) apostoli": (7, 25),
@@ -62,7 +63,13 @@ FERIA = {"secunda": 0, "tercia": 1, "tertia": 1, "quarta": 2, "quinta": 3, "sext
 # coronations, from which regnal years are counted
 POPES = {"Boniface VIII": datetime.date(1295, 1, 23), "Benedict XI": datetime.date(1303, 10, 27),
          "Clement V": datetime.date(1305, 11, 14), "John XXII": datetime.date(1316, 9, 5),
-         "Benedict XII": datetime.date(1335, 1, 8), "Clement VI": datetime.date(1342, 5, 19)}
+         "Benedict XII": datetime.date(1335, 1, 8), "Clement VI": datetime.date(1342, 5, 19),
+         "Innocent VI": datetime.date(1352, 12, 30), "Urban V": datetime.date(1362, 11, 6),
+         "Gregory XI": datetime.date(1371, 1, 5), "Urban VI": datetime.date(1378, 4, 18),
+         "Clement VII (Avignon)": datetime.date(1378, 10, 31), "Boniface IX": datetime.date(1389, 11, 9),
+         "Benedict XIII (Avignon)": datetime.date(1394, 10, 11), "Innocent VII": datetime.date(1404, 11, 11),
+         "Gregory XII": datetime.date(1406, 12, 19), "Alexander V (Pisa)": datetime.date(1409, 7, 7),
+         "John XXIII (Pisa)": datetime.date(1410, 5, 25), "Martin V": datetime.date(1417, 11, 21)}
 
 
 def easter(year):
@@ -206,7 +213,7 @@ def day_of(clause, year):
         base += datetime.timedelta(days=7)
     elif re.search(r"\bquinden", low):
         base += datetime.timedelta(days=14)
-    later = re.search(r"\b((?:%s\s?){1,2}) die (?:festi|quinden|octav|octau)" % WORD, low)
+    later = re.search(r"\b((?:%s\s?){1,2}) die (?:festi|diei|quinden|octav|octau)" % WORD, low)
     if later:
         base += datetime.timedelta(days=number(later.group(1)) - 1)
     near = re.search(r"(?:feria\s+(\w+)|(secunda|tercia|tertia|quarta|quinta|sexta)\s+feria|(sabbato)|(dominic[ao]))[\w\s]*?\b(ante|post)\b", low)

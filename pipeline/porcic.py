@@ -31,6 +31,7 @@ GLYPH = {
     47: "Г", 49: "і", 50: "оу", 51: "ѥ", 52: "Х", 53: "Ѥ", 54: "П", 55: "Н", 56: "ѳ", 58: "ѕ", 75: "ђ",
     77: "У", 78: "ћ", 79: "ј", 80: "Ч", 82: "І", 83: "ѯ", 84: "њ", 85: "Ф", 86: "ъ", 87: "Ш", 88: "О",
     89: "Оу", 90: "Ю", 91: "І", 92: "ꙉ", 96: "Ц", 97: "љ", 101: "ѵ", 102: "І", 103: "я",
+    105: "ѕ", 106: "ѩ",          # added 2026-12-24 (Vol. XII: #79, #80; #82.2)
 }
 OFFSET = 1                       # printed page = pdf page - 1
 BODY = 10.5                      # body text is 11.5 pt, footnotes 9 pt, note markers 7.6 pt
@@ -156,7 +157,7 @@ def cmd_list(doc):
         stop = re.search(rf"(?<![\d.]){n + 1}\. [А-Я]", text)
         part = text[start.start() if start else 0:stop.start() if stop else len(text)]
         part = part.split("ЛИТЕРАТУРА")[0]
-        for m in re.finditer(r"Diplomati\w* zbornik\s+([IVXLХІ]+)\s*,\s*([^;]*)", part):
+        for m in re.finditer(r"Diplomati\w* zbornik\s+([IVXLХІ]+)\s*,?\s*(\d[^;]*)", part):
             print(f"no. {n}\tpdf {a}-{b}\tCDC {m.group(1).translate(roman)}, {m.group(2).strip().rstrip('.')[:60]}")
 
 

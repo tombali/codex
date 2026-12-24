@@ -443,3 +443,91 @@ cdc-11-0252,230404,https://archives.hungaricana.hu/en/charters/39963/,1346-11-15
 cdc-11-0305,230410,https://archives.hungaricana.hu/en/charters/41131/,1347-10-08,Eredeti,charter,"DF 230410 (AHA Diplomata), Bosnian chapter, as in Ternovácz 2019"
 cdc-11-0275,41039,https://archives.hungaricana.hu/en/charters/40517/,1347-04-24,Eredeti,charter,"Issuer Imre son of Paul of Zalaszeg; Anjou XXXI no. 342 gives the same DL (Museum, Ta. 1897.13)"
 cdc-11-0289,33099,https://archives.hungaricana.hu/en/charters/40935/,1347-07-31,Átírás 1451,charter,"Transcript by the Zagreb chapter, 3 May 1451 (Anjou XXXI no. 748); the transcript itself is a separate record under the same DL"
+cdc-12-0001,35166,https://archives.hungaricana.hu/en/charters/43893/,1351-01-04,Eredeti,charter,"the archive dates it 4 Jan; stored 5 Jan; the same DL also holds transcripts of 1319, 1323 and 1349 (records 18850, 21184, 42662); the clause (Tuesday after the Circumcision, 1 January 1351 a Saturday) gives 4 January: date corrected"
+cdc-12-0009,4153,https://archives.hungaricana.hu/en/charters/44047/,1351-03-27,Átírás 1351,charter,"catalogued as its own record inside Duke Stephen's confirmation of 1351 (record 44049); the same DL also holds Louis I, 1350-10-30 (record 43800)"
+cdc-12-0010,4153,https://archives.hungaricana.hu/en/charters/44049/,1351-03-28,Eredeti,charter,"the archive dates it 28 Mar; stored 1351-03-00 (edition: 28 (?) March); the clause has septimo kalendas aprilis (26 March), a day before the confirmed no. 9: see date_checks.csv"
+cdc-12-0014,33601,https://archives.hungaricana.hu/en/charters/44032/,1351-03-19,Eredeti,probable,"only record under this DL; the archive dates it 19 Mar 1351; stored 23 Apr; the clause (Saturday before St George) gives 23 April, as the edition"
+cdc-12-0015,33341,https://archives.hungaricana.hu/en/charters/44123/,1351-05-01,Eredeti,charter,
+cdc-12-0018,30654,https://archives.hungaricana.hu/en/charters/44227/,1351-05-24,Eredeti,charter,
+cdc-12-0019,35176,https://archives.hungaricana.hu/en/charters/44275/,1351-06-06,Eredeti,charter,"the transcribed grants of 1331 and 1338 have records 26914, 32279"
+cdc-12-0020,35183,https://archives.hungaricana.hu/en/charters/44276/,1351-06-06,Eredeti,charter,the transcribed act of 1340-12-21 has record 34287; no record seen for the act of 1332
+cdc-12-0023,33336,https://archives.hungaricana.hu/en/charters/18260/,1317-09-28,Eredeti,source,"no record for the 1351 transcript; the DL is catalogued as the 1317 original it transcribes (record 18260, with 1315 and 1317 acts inside: 17700, 18248)"
+cdc-12-0028,35180,https://archives.hungaricana.hu/en/charters/44479/,1351-08-06,Eredeti,charter,the transcribed act of 1340-01-20 has record 33615
+cdc-12-0035,35856,https://archives.hungaricana.hu/en/charters/44679/,1351-10-26,Eredeti,charter,
+cdc-12-0037,4596,https://archives.hungaricana.hu/en/charters/48219/,1356-02-06,Átírás 1359,source,"no record of its own for Ban Stephen's act of 1351 (first results page checked); it survives in Louis I's confirmation of 1356 (record 48219) inside the Zagreb chapter's transcript of 1359 (record 51159, archive date 1359-03-29)"
+cdc-12-0038,4229,https://archives.hungaricana.hu/en/charters/44708/,1351-11-14,Eredeti,charter,"the edition's number reads »422'9« (stored DL 422); DL 422 is Béla IV, 1255 (record 4196); the charter is DL 4229"
+cdc-12-0039,4232,https://archives.hungaricana.hu/en/charters/44750/,1351-12-05,Eredeti,charter,
+cdc-12-0041,34102,https://archives.hungaricana.hu/en/charters/44786/,1351-12-09,Átírás 1402,charter,"catalogued inside Frank Szécsényi's transcript of 1402-07-28 (record 92015); the same DL also holds Louis I, 1352-09-26 (record 45537), 1364, 1368 and 1382"
+cdc-12-0043,4240,https://archives.hungaricana.hu/en/charters/44826/,1351-12-15,Átírás 1362,charter,"catalogued inside Louis I's confirmation of 1362-01-12 (record 53928), confirmed again 1365-01-06 (record 56756)"
+cdc-12-0050,33966,https://archives.hungaricana.hu/en/charters/44984/,1352-02-08,Eredeti,charter,
+cdc-12-0064,33281,https://archives.hungaricana.hu/en/charters/45337/,1352-06-10,Eredeti,charter,
+cdc-12-0065,33597,https://archives.hungaricana.hu/en/charters/45350/,1352-06-14,Átírás 1373,charter,catalogued inside the Zagreb chapter's transcript of 1373-03-04 (record 64620)
+cdc-12-0068,33346,https://archives.hungaricana.hu/en/charters/64362/,1372-11-10,Eredeti,source,no record of its own; the DL is catalogued only as the Zagreb chapter's transcript of 1372-11-10
+cdc-12-0069,35196,https://archives.hungaricana.hu/en/charters/45368/,1352-06-26,Eredeti,charter,
+cdc-12-0071,35197,https://archives.hungaricana.hu/en/charters/45375/,1352-06-30,Eredeti,charter,
+cdc-12-0073,4290,https://archives.hungaricana.hu/en/charters/45379/,1352-07-03,Átírás 1353,charter,"catalogued inside the Bač chapter's transcript of 1353-07-01 (record 46179), itself in the Bač chapter's transcript of 1388-08-28 (record 78013)"
+cdc-12-0074,33590,https://archives.hungaricana.hu/en/charters/45401/,1352-07-13,Átírás 1352,charter,"catalogued inside the Zagreb chapter's report of 1352-10-28 (16th-c. copy, record 45597); the DL also holds Leustachius, vicar of Slavonia, 1349-06-15 (record 42628)"
+cdc-12-0078,35198,https://archives.hungaricana.hu/en/charters/45429/,1352-07-23,Eredeti,charter,
+cdc-12-0079,35199,https://archives.hungaricana.hu/en/charters/45445/,1352-08-04,Eredeti,charter,
+cdc-12-0086,34103,https://archives.hungaricana.hu/en/charters/45538/,1352-09-26,Eredeti,charter,the confirmation of 1364-07-13 written on it has record 56062; a 1402 transcript of the same 1352 charter is under DL 34102 (record 45537)
+cdc-12-0087,4310,https://archives.hungaricana.hu/en/charters/45562/,1352-10-12,Eredeti,charter,
+cdc-12-0088,4312,https://archives.hungaricana.hu/en/charters/45571/,1352-10-14,Eredeti,charter,
+cdc-12-0090,33590,https://archives.hungaricana.hu/en/charters/45597/,1352-10-28,Másolat 1501-1600,charter,the archive has only the 16th-c. copy (original in the Turopolje archive per the edition)
+cdc-12-0091,34104,https://archives.hungaricana.hu/en/charters/45599/,1352-10-29,Eredeti,charter,
+cdc-12-0094,4315,https://archives.hungaricana.hu/en/charters/45604/,1352-11-03,Eredeti,charter,the archive dates it 3 Nov; stored 5 Nov; the clause (sixth day of the assembly) cannot be checked
+cdc-12-0098,35201,https://archives.hungaricana.hu/en/charters/45684/,1352-12-15,Eredeti,charter,
+cdc-12-0100,35859,https://archives.hungaricana.hu/en/charters/45694/,1352-12-22,Átírás 1354,charter,"catalogued inside the transcript of Benedict, castellan of Nagykemlék, 1354-03-19 (record 46758)"
+cdc-12-0103,35202,https://archives.hungaricana.hu/en/charters/45760/,1353-01-13,Eredeti,charter,
+cdc-12-0129,33598,https://archives.hungaricana.hu/en/charters/46138/,1353-06-11,Eredeti,charter,"the archive dates it 11 Jun; stored 3 Jun; the clause (tercio nonas iunii) gives 3 June, as the edition"
+cdc-12-0131,30658,https://archives.hungaricana.hu/en/charters/45750/,1353-01-06,Átírás 1374,charter,"catalogued inside the Čazma chapter's transcripts of 1374-07-12 and 1374-09-08 (records 65851, 65978); the archive's 6 Jan agrees with the stored date, but the edition's date line reads 6 June"
+cdc-12-0136,35204,https://archives.hungaricana.hu/en/charters/46163/,1353-06-23,Eredeti,charter,
+cdc-12-0137,35207,https://archives.hungaricana.hu/en/charters/46192/,1353-07-05,Eredeti,charter,
+cdc-12-0139,33599,https://archives.hungaricana.hu/en/charters/46235/,1353-07-24,Átírás 1379,charter,"catalogued inside the Srijem chapter's transcript of 1379-10-09 (record 70379); the archive's 24 Jul agrees with the stored date, the edition's date line reads 25 July"
+cdc-12-0144,35858,https://archives.hungaricana.hu/en/charters/46342/,1353-09-16,Eredeti,charter,
+cdc-12-0145,4386,https://archives.hungaricana.hu/en/charters/46341/,1353-09-16,Átírás 1353,charter,catalogued inside the Požega chapter's report of 1353-10-23 (record 46427)
+cdc-12-0154,4386,https://archives.hungaricana.hu/en/charters/46427/,1353-10-23,Eredeti,charter,
+cdc-12-0153,33408,https://archives.hungaricana.hu/en/charters/46411/,1353-10-14,Eredeti,charter,"the archive dates it 14 Oct; stored 21 Oct; the clause (sixteenth day of the octave of Michaelmas) gives 21 October, as the edition"
+cdc-12-0155,4398,https://archives.hungaricana.hu/en/charters/46457/,1353-11-03,Eredeti,charter,
+cdc-12-0167,33407,https://archives.hungaricana.hu/en/charters/46674/,1354-02-01,Eredeti,charter,the archive dates it 1 Feb; stored 3 Feb; the DL also holds Queen Mary's (sic) act of 1352-11-15 in summary (record 45630); the clause (25th day of the term) cannot be checked
+cdc-12-0169,35140,https://archives.hungaricana.hu/en/charters/46696/,1354-02-20,Eredeti,charter,"the confirmed acts (Dubica citizens 1244, Stephen V 1270) have records 2994, 6971"
+cdc-12-0171,33600,https://archives.hungaricana.hu/en/charters/46743/,1354-03-08,Eredeti,charter,
+cdc-12-0174,33602,https://archives.hungaricana.hu/en/charters/46767/,1354-03-20,Eredeti,charter,
+cdc-12-0175,33591,https://archives.hungaricana.hu/en/charters/46766/,1354-03-20,Eredeti,charter,
+cdc-12-0194,35214,https://archives.hungaricana.hu/en/charters/47105/,1354-10-13,Átírás 1358,charter,"catalogued inside the Zagreb chapter's transcript of 1358-05-01 (record 50095), itself in Louis I's confirmation of 1363-03-21 (record 54691) under this DL (which also holds Louis I, 1364-05-30, record 55872); the original 1358 transcript is DL 35212 (records 47103, 50093); the original 1354 act is in Zagreb per the edition"
+cdc-12-0198,35215,https://archives.hungaricana.hu/en/charters/47166/,1354-12-06,Eredeti,charter,
+cdc-12-0200,33603,https://archives.hungaricana.hu/en/charters/47176/,1354-12-14,Átírás 1367,charter,"under DL 33603 catalogued inside Louis I's confirmation of 1367-11-21 (record 59723); the confirmation of 20 Nov 1357 the edition names is under DL 33604, which also holds this charter (record 47177, Átírás 1357)"
+cdc-12-0203,32990,https://archives.hungaricana.hu/en/charters/47303/,1355-02-02,Átírás 1372,charter,catalogued inside the Zagreb chapter's transcript of 1372-11-11 (record 64365); the confirmed Duke Stephen act 1353-11-27 is record 46497
+cdc-12-0220,4522,https://archives.hungaricana.hu/en/charters/47652/,1355-06-11,Eredeti,charter,
+cdc-12-0237,33604,https://archives.hungaricana.hu/en/charters/48063/,1355-12-02,Átírás 1367,charter,catalogued inside Louis I's confirmation of 1367-02-08 (record 58903)
+cdc-12-0243,4591,https://archives.hungaricana.hu/en/charters/48174/,1356-01-16,Átírás 1356,charter,catalogued inside Nicholas Szécsi's judgement of 1356-02-24 (record 48238)
+cdc-12-0246,4596,https://archives.hungaricana.hu/en/charters/48219/,1356-02-06,Átírás 1359,probable,"DL 4569 (edition, stored) is a misprint: DL 4569 is Nicholas Szécsi, 1355-12-19 (record 48093); the charter is under DL 4596, inside the Zagreb chapter's transcript of 1359-03-29 (record 51159), as the edition's source note (transcript of 23 Mar 1359, same old signature as no. 421) implies"
+cdc-12-0248,4591,https://archives.hungaricana.hu/en/charters/48238/,1356-02-24,Eredeti,charter,
+cdc-12-0254,33405,https://archives.hungaricana.hu/en/charters/48317/,1356-04-06,Eredeti,charter,the transcribed charter of Duke Coloman (archive: 1234) has record 2299
+cdc-12-0255,35862,https://archives.hungaricana.hu/en/charters/48350/,1356-04-14,Eredeti,charter,
+cdc-12-0269,431,https://archives.hungaricana.hu/en/charters/4571/,1256-06-12,Átírás 1357,probable,"DL 431 (Q 311 / 1531 18, as the edition) has three records: Béla IV 1256-03-24 Átírás 1256 (record 4540), »Béla IV 1256-06-12« Átírás 1357 (record 4571) and the Zagreb chapter 1356-04-09 Eredeti (record 48340); no record for Louis I; record 4571 looks like Louis I's 1356-06-12 confirmation catalogued under Béla IV with the year 1256 (stored 1356-06-12)"
+cdc-12-0296,431,https://archives.hungaricana.hu/en/charters/48340/,1356-04-09,Eredeti,probable,"the only Zagreb chapter record under DL 431 (old ref. Q 311 / 1531 18, as the edition); the archive dates it 1356-04-09; stored 1357-03-25 (a transcript of a 1356-06-12 act cannot be of April 1356)"
+cdc-12-0274,33740,https://archives.hungaricana.hu/en/charters/48630/,1356-09-17,Átírás 1384,charter,catalogued inside Queen Mary's confirmation of 1384-06-28; the DL also holds a Louis I act dated 1353-1358 (record 312538)
+cdc-12-0276,33606,https://archives.hungaricana.hu/en/charters/48635/,1356-09-26,Tartalmi átírás 1371,charter,catalogued as a summary transcript (tartalmi átírás) of 1371; the DL also holds a Požega chapter act of 1356-06-21 (record 48497)
+cdc-12-0277,1875,https://archives.hungaricana.hu/en/charters/48651/,1356-10-10,Eredeti,charter,the archive calls it an original; the edition a 17th-c. copy; the transcribed act of 1244 has record 3030
+cdc-12-0278,34011,https://archives.hungaricana.hu/en/charters/48655/,1356-10-13,Tartalmi átírás 1454,charter,catalogued as a summary transcript inside Ban Ulrich of Celje's charter of 1454-01-25 (record 167375)
+cdc-12-0281,35863,https://archives.hungaricana.hu/en/charters/48707/,1356-11-09,Átírás 1358,charter,catalogued inside the Zagreb chapter's transcript of 1358-03-20 (record 49962)
+cdc-12-0292,34372,https://archives.hungaricana.hu/en/charters/48941/,1357-02-23,Eredeti,charter,
+cdc-12-0293,4553,https://archives.hungaricana.hu/en/charters/48966/,1357-03-05,Eredeti,charter,"the confirmed charter of 1355-10-19 has record 47922; the DL also holds Louis I, 1364-12-27 (record 56644)"
+cdc-12-0300,33343,https://archives.hungaricana.hu/en/charters/49065/,1357-04-04,Eredeti,charter,
+cdc-12-0315,33849,https://archives.hungaricana.hu/en/charters/49314/,1357-06-13,Eredeti,charter,the transcribed act of 1268-09-23 has record 6607
+cdc-12-0329,4696,https://archives.hungaricana.hu/en/charters/49611/,1357-11-04,Eredeti,charter,
+cdc-12-0330,4918,https://archives.hungaricana.hu/en/charters/49612/,1357-11-04,Eredeti,charter,
+cdc-12-0333,33604,https://archives.hungaricana.hu/en/charters/49637/,1357-11-20,Átírás 1367,charter,catalogued inside Louis I's confirmation of 1367-02-08 (record 58903); the confirmed charter of 1354-12-14 is record 47177 here
+cdc-12-0356,35864,https://archives.hungaricana.hu/en/charters/49989/,1358-03-26,Eredeti,charter,"the transcribed act of Ban Mikcs is dated 1340-10-22 by the archive (edition: 21 Oct 1340; record 34124), with an act of 1340-09-23 inside (record 34075)"
+cdc-12-0362,35212,https://archives.hungaricana.hu/en/charters/50093/,1358-05-01,Eredeti,charter,"the transcribed act of 1354-10-13 is record 47103; Louis I's confirmation of 1363-03-21 with this transcript inside is under DL 35214 (records 54691, 50095)"
+cdc-12-0373,35865,https://archives.hungaricana.hu/en/charters/50241/,1358-06-11,Eredeti,charter,
+cdc-12-0374,33595,https://archives.hungaricana.hu/en/charters/50265/,1358-06-23,Eredeti,charter,"the archive dates it 23 Jun; stored 17 Jun; the confirmed charter of 1347-06-11 is record 40710; the clause (Sunday before the Nativity of St John, a Sunday in 1358) gives 17 June, as the edition"
+cdc-12-0379,35866,https://archives.hungaricana.hu/en/charters/50333/,1358-07-06,Eredeti,charter,
+cdc-12-0383,35868,https://archives.hungaricana.hu/en/charters/50463/,1358-08-11,Eredeti,charter,
+cdc-12-0385,35869,https://archives.hungaricana.hu/en/charters/50483/,1358-08-20,Eredeti,charter,
+cdc-12-0421,4596,https://archives.hungaricana.hu/en/charters/51159/,1359-03-29,Eredeti,charter,"the archive dates it 29 Mar; stored 23 Mar; the transcribed privilege of 1356-02-06 is record 48219; the clause (Saturday before Oculi 1359) gives 23 March, as the edition"
+cdc-12-0429,308,https://archives.hungaricana.hu/en/charters/3411/,1247-04-04,Átírás 1359,source,"no record of its own for Louis I's 1359 confirmation; DL 308 is catalogued only as the confirmed charter of Béla IV, 1247-04-04, in a transcript of 1359"
+cdc-12-0440,35216,https://archives.hungaricana.hu/en/charters/51529/,1359-07-23,Eredeti,charter,
+cdc-12-0459,35870,https://archives.hungaricana.hu/en/charters/51618/,1359-08-27,Eredeti,charter,
+cdc-12-0470,33217,https://archives.hungaricana.hu/en/charters/51662/,1359-09-09,Eredeti,charter,"the archive dates it 9 Sep; stored 6 Sep; the confirmation of 1364-09-06 written on it has record 56209 (same day and month as the stored date); the clause gives 6 September, as the edition"
+cdc-12-0489,34373,https://archives.hungaricana.hu/en/charters/51905/,1359-12-17,Eredeti,charter,catalogued under the notary as issuer (arbitrators' award in notarial form)

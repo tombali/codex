@@ -29,7 +29,10 @@ Then check `DIR/to_check.json` (sums for `prices.csv`, cited documents for `char
 
 ## Categories and translations
 - For every new volume: check what `classify.py` makes of the source notes (unknowns), read the
-  confirmations and transcripts, and record form and underlying act.
+  confirmations and transcripts, and record form and underlying act. The readers often leave the act at
+  »Confirmation or transcript« (Vol. XII: 69 of 79, found in stage 4): list the volume's confirmations and
+  transcripts with that act beside their summaries and set the underlying act wherever the summary shows it;
+  keep »Confirmation or transcript« only where the inserted text is not printed or not described.
 - The editor's summaries can be vague or wrong. Where a published translation or regest exists
   (N. Klaić 1972; Halász–Miljan 2014; others in `sources/secondary/`), compare it and note doubts.
 

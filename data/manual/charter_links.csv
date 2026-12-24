@@ -287,3 +287,93 @@ cdc-11-0326,confirms,cdc-08-0243,,,,certain,,
 cdc-11-0399,answers,cdc-11-0396,,,,certain,,
 cdc-11-0205,same,cdc-11-0253,,,,certain,"The same text printed twice: XI/205 from Kukuljević's copy of »N. R. A. fasc. 1538 no. 107«, which the editor could not find; XI/253 from the original, old signature N. R. A. fasc. 1536 no. 107 (DL 33741). The copy reads »post festum beati Mauri« for the original's »beati Martini«. Halász (2014, 31) cites both as one document","Isti tekst tiskan dvaput: XI/205 iz Kukuljevićeva prijepisa »N. R. A. fasc. 1538 no. 107«, koji izdavač nije našao; XI/253 iz izvornika, stara signatura N. R. A. fasc. 1536 no. 107 (DL 33741). Prijepis ima »post festum beati Mauri« umjesto »beati Martini« izvornika. Halász (2014, 31) navodi oba kao jednu ispravu"
 cdc-11-0197,same,cdc-11-0255,,,,certain,"The same letter printed twice: from the Bullarium ordinis Praedicatorum under 1345, and from Farlati under 1346 (Piti 2022, 117; Anjou XXIX no. 888)","Isto pismo tiskano dvaput: prema Bullarium ordinis Praedicatorum pod 1345. i prema Farlatiju pod 1346. (Piti 2022, 117; Anjou XXIX br. 888)"
+cdc-12-0001,copies,cdc-11-0412,,,,certain,,
+cdc-12-0009,confirms,cdc-11-0477,,,,certain,,
+cdc-12-0010,confirms,cdc-12-0009,,,,certain,,
+cdc-12-0013,confirms,,1346-08-16,,,certain,,
+cdc-12-0019,copies,cdc-09-0443,,,,certain,,
+cdc-12-0019,copies,,1331-04-26,Čazma chapter,čazmanski kaptol,certain,,
+cdc-12-0020,copies,cdc-10-0002,,,,certain,,
+cdc-12-0020,copies,cdc-10-0418,,,,certain,,
+cdc-12-0023,copies,cdc-08-0378,,,,certain,The edition's note to no. 23 says the copied charter contains one of 13 September 1317; VIII/378 has it as 10 September,Bilješka izdanja uz br. 23 kaže da prepisana isprava sadrži jednu od 13. rujna 1317.; VIII/378 je navodi kao 10. rujna
+cdc-12-0024,confirms,,1252-04-14,Ban Stephen,ban Stjepan,certain,,
+cdc-12-0028,copies,cdc-10-0366,,,,certain,,
+cdc-12-0031,answers,cdc-12-0027,,,,certain,,
+cdc-12-0042,confirms,,1222,King Andrew II,kralj Andrija II.,certain,,
+cdc-12-0051,confirms,cdc-12-0031,,,,certain,"The edition's summary dates the copied division 28 July 1351, the date of the king's order (no. 27) inside it","Sažetak izdanja prepisanu diobu datira 28. srpnja 1351., datumom kraljeva naloga (br. 27) u njoj"
+cdc-12-0052,confirms,cdc-10-0061,,,,certain,,
+cdc-12-0053,confirms,cdc-11-0019,,,,certain,,
+cdc-12-0054,confirms,,1218,King Andrew II,kralj Andrija II.,certain,,
+cdc-12-0058,confirms,cdc-10-0071,,,,certain,X/71's source note dates this confirmation 21 March 1352; its clause (Iudica Sunday 1352) gives 25 March,Bilješka o izvoru uz X/71 ovu potvrdu datira 21. ožujka 1352.; njezina datacija (nedjelja Iudica 1352.) daje 25. ožujka
+cdc-12-0081,answers,cdc-12-0080,,,,certain,,
+cdc-12-0090,answers,cdc-12-0074,,,,certain,,
+cdc-12-0095,copies,,1256-03-29,King Béla IV,kralj Bela IV.,certain,,
+cdc-12-0097,confirms,cdc-10-0057,,,,certain,,
+cdc-12-0111,confirms,cdc-12-0033,,,,certain,,
+cdc-12-0111,confirms,cdc-12-0034,,,,certain,,
+cdc-12-0120,confirms,cdc-10-0467,,,,certain,,
+cdc-12-0123,answers,cdc-12-0119,,,,certain,,
+cdc-12-0124,confirms,cdc-11-0095,,,,certain,,
+cdc-12-0125,answers,cdc-12-0122,,,,certain,"No. 122's source note names the confirmation of 3 June »1350«, a misprint for 1353 (no. 130)","Bilješka o izvoru uz br. 122 navodi potvrdu od 3. lipnja »1350.«, tiskarsku pogrešku za 1353. (br. 130)"
+cdc-12-0128,copies,cdc-12-0123,,,,certain,,
+cdc-12-0130,confirms,cdc-12-0125,,,,certain,The edition's summary and note call the confirmed report »of 14 May 1353«; it is no. 125 of 25 May (see date_checks.csv),Sažetak i bilješka izdanja potvrđeni izvještaj zovu »od 14. maja 1353.«; to je br. 125 od 25. svibnja (vidi date_checks.csv)
+cdc-12-0133,confirms,cdc-10-0380,,,,certain,,
+cdc-12-0154,answers,cdc-12-0145,,,,certain,,
+cdc-12-0158,confirms,cdc-11-0231,,,,certain,,
+cdc-12-0164,confirms,cdc-12-0137,,,,certain,,
+cdc-12-0169,confirms,,1270,King Stephen V,kralj Stjepan V.,certain,,
+cdc-12-0173,copies,cdc-12-0100,,,,certain,,
+cdc-12-0176,cites,cdc-12-0177,,,,certain,The edition fills gaps in this damaged charter from no. 177,Izdanje praznine u ovoj oštećenoj ispravi popunjava iz br. 177
+cdc-12-0180,copies,cdc-11-0367,,,,certain,,
+cdc-12-0183,copies,cdc-12-0159,,,,certain,,
+cdc-12-0184,copies,cdc-12-0093,,,,certain,The edition dates the bull 4 November 1352; it is of 4 November 1353 (see date_checks.csv),Izdanje bulu datira 4. studenoga 1352.; ona je od 4. studenoga 1353. (vidi date_checks.csv)
+cdc-12-0192,confirms,cdc-10-0361,,,,certain,,
+cdc-12-0193,confirms,cdc-11-0011,,,,certain,,
+cdc-12-0197,confirms,cdc-12-0058,,,,certain,,
+cdc-12-0201,confirms,cdc-12-0158,,,,certain,,
+cdc-12-0203,confirms,cdc-12-0158,,,,certain,"The edition's note calls the confirmed charter of duke Stephen »27 December 1353«; no. 158, with the same content, is of 27 November","Bilješka izdanja potvrđenu povelju hercega Stjepana zove »od 27. decembra 1353.«; br. 158, istoga sadržaja, je od 27. studenoga"
+cdc-12-0221,copies,cdc-12-0107,,,,certain,,
+cdc-12-0222,confirms,cdc-09-0351,,,,certain,"The edition's note dates ban Mikac's order 25 November 1328; IX/351 is dated Tuesday before SS Simon and Jude, 25 October 1328","Bilješka izdanja banov nalog datira 25. studenoga 1328.; IX/351 datiran je utorkom prije sv. Šimuna i Jude, 25. listopada 1328."
+cdc-12-0222,confirms,,1328,King Charles I,kralj Karlo I.,certain,,
+cdc-12-0224,confirms,cdc-11-0167,,,,certain,The edition's summary calls the confirmed charter »of 19 July 1345«; XI/167 is dated 20 July 1345,Sažetak izdanja potvrđenu povelju zove »od 19. jula 1345.«; XI/167 datiran je 20. srpnja 1345.
+cdc-12-0234,answers,cdc-12-0229,,,,certain,,
+cdc-12-0242,answers,cdc-12-0241,,,,certain,,
+cdc-12-0246,confirms,cdc-12-0037,,,,certain,"The edition's summary names ban Nicholas; the charter confirmed (no. 37, its note says) is ban Stephen's","Sažetak izdanja navodi bana Nikolu; potvrđena isprava (br. 37, prema bilješci) je bana Stjepana"
+cdc-12-0248,copies,cdc-12-0243,,,,certain,Both are printed from the same original (DL 4591): the chapter's report is inserted in the judgment. The edition's note calls it a letter of King Louis of 16 January 1356,Obje su tiskane s istoga izvornika (DL 4591): izvještaj kaptola umetnut je u presudu. Bilješka izdanja zove ga listinom kralja Ljudevita od 16. siječnja 1356.
+cdc-12-0248,cites,cdc-12-0237,,,,certain,The editor compares the seal with the same judge's charter of 2 December 1355,Urednik uspoređuje pečat s ispravom istoga suca od 2. prosinca 1355.
+cdc-12-0254,copies,,1234,Duke Coloman,herceg Koloman,certain,"The charter copied is Duke Coloman's (dated 1234 in the archive's catalogue, Hungaricana DL 33405), as the edition's summary says; the edition's note names a charter of King Ladislaus of 1279 (perhaps confused with no. 256, two charters on)","Prepisana je povelja hercega Kolomana (u arhivskom katalogu datirana 1234., Hungaricana DL 33405), kako kaže sažetak izdanja; bilješka izdanja navodi listinu kralja Ladislava od 1279. (možda zamijenjeno s br. 256, dvije isprave dalje)"
+cdc-12-0256,confirms,,1279,King Ladislaus IV,kralj Ladislav IV.,certain,,
+cdc-12-0258,confirms,cdc-11-0149,,,,certain,,
+cdc-12-0265,answers,cdc-12-0260,,,,certain,,
+cdc-12-0267,confirms,cdc-12-0265,,,,certain,,
+cdc-12-0269,confirms,,1256-03-24,King Béla IV,kralj Bela IV.,certain,,
+cdc-12-0273,copies,,1244-10-31,King Béla IV,kralj Bela IV.,certain,,
+cdc-12-0286,confirms,cdc-12-0242,,,,certain,,
+cdc-12-0291,confirms,,1337,King Charles I,kralj Karlo I.,certain,,
+cdc-12-0293,confirms,cdc-12-0233,,,,certain,,
+cdc-12-0296,copies,cdc-12-0269,,,,certain,,
+cdc-12-0315,copies,,1268-09-23,Zagreb chapter,zagrebački kaptol,certain,,
+cdc-12-0327,answers,cdc-12-0326,,,,certain,,
+cdc-12-0328,confirms,cdc-12-0256,,,,certain,"The edition's note calls the confirmed charter »of 8 April 1356«; no. 256, the same grant to the nobles of Rovišće (Fejér prints both on the same pages), is dated XIIII. kalendas maii, 18 April","Bilješka izdanja potvrđenu povelju zove »od 8. aprila 1356.«; br. 256, ista povlastica plemićima Rovišća (Fejér obje tiska na istim stranicama), datirana je XIIII. kalendas maii, 18. travnja"
+cdc-12-0331,confirms,cdc-12-0327,,,,certain,,
+cdc-12-0333,confirms,cdc-12-0200,,,,certain,,
+cdc-12-0341,copies,,1266,Čazma chapter,čazmanski kaptol,certain,,
+cdc-12-0356,copies,cdc-10-0410,,,,certain,,
+cdc-12-0362,copies,cdc-12-0194,,,,certain,,
+cdc-12-0374,confirms,cdc-11-0281,,,,certain,,
+cdc-12-0383,cites,cdc-12-0379,,,,certain,The edition refers to no. 379,Izdanje upućuje na br. 379
+cdc-12-0388,confirms,cdc-11-0395,,,,certain,,
+cdc-12-0393,confirms,,1242-03-18,King Béla IV,kralj Bela IV.,certain,The edition calls him Béla III,Izdanje ga zove Belom III.
+cdc-12-0406,confirms,cdc-12-0336,,,,certain,,
+cdc-12-0416,confirms,cdc-08-0312,,,,certain,,
+cdc-12-0419,confirms,,1244-11-07,King Béla IV,kralj Bela IV.,certain,,
+cdc-12-0419,confirms,,1245-03-22,King Béla IV,kralj Bela IV.,certain,,
+cdc-12-0421,copies,cdc-12-0246,,,,certain,,
+cdc-12-0427,confirms,cdc-09-0200,,,,certain,,
+cdc-12-0429,confirms,,1247-04-04,King Béla IV,kralj Bela IV.,certain,,
+cdc-12-0453,confirms,,1272,Székesfehérvár chapter,stolnobiogradski kaptol,certain,,
+cdc-12-0473,confirms,cdc-11-0159,,,,certain,,
+cdc-12-0480,copies,cdc-12-0412,,,,certain,,
+cdc-12-0492,cites,,1284,King Ladislaus IV,kralj Ladislav IV.,certain,,
+cdc-12-0495,same,cdc-12-0409,,,,certain,The commission is the same text as the first instruction in no. 409 (1358),Punomoć je isti tekst kao prva uputa u br. 409 (1358.)
+cdc-12-0497,same,cdc-12-0338,,,,certain,The edition prints no. 497 in place of the regest no. 338 (its own note),Izdanje br. 497 tiska umjesto regesta br. 338 (vlastita bilješka)

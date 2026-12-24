@@ -3327,3 +3327,746 @@ cdc-11-0009,form,Transcript,machine
 cdc-11-0010,form,Transcript,machine
 cdc-11-0384,form,Transcript,machine
 cdc-11-0387,form,Transcript,machine
+cdc-12-0059,issuer,Town or commune,machine
+cdc-12-0059,action,Lease or pledge,machine
+cdc-12-0059,form,Transcript,machine
+cdc-12-0209,issuer,Town or commune,machine
+cdc-12-0209,action,Debt or payment,machine
+cdc-12-0209,form,Transcript,machine
+cdc-12-0235,issuer,County or court official,machine
+cdc-12-0235,action,Sale or purchase,machine
+cdc-12-0240,issuer,King or queen,machine
+cdc-12-0240,action,Privilege or permission,machine
+cdc-12-0245,issuer,Town or commune,machine
+cdc-12-0245,action,Privilege or permission,machine
+cdc-12-0245,form,Transcript,machine
+cdc-12-0287,issuer,King or queen,machine
+cdc-12-0287,action,"Letter, report or note",machine
+cdc-12-0303,issuer,King or queen,machine
+cdc-12-0303,action,Donation or grant,machine
+cdc-12-0304,issuer,King or queen,machine
+cdc-12-0304,action,Privilege or permission,machine
+cdc-12-0002,issuer,Private persons,machine
+cdc-12-0002,action,Lease or pledge,machine
+cdc-12-0003,issuer,Private persons,machine
+cdc-12-0005,issuer,King or queen,machine
+cdc-12-0005,action,Donation or grant,machine
+cdc-12-0006,issuer,Pope or papal legate,machine
+cdc-12-0006,action,Debt or payment,machine
+cdc-12-0007,action,Appointment or election,machine
+cdc-12-0008,issuer,Private persons,machine
+cdc-12-0008,action,Donation or grant,machine
+cdc-12-0010,issuer,King or queen,machine
+cdc-12-0011,issuer,King or queen,machine
+cdc-12-0011,action,Donation or grant,machine
+cdc-12-0012,action,Exchange or division,machine
+cdc-12-0013,issuer,King or queen,machine
+cdc-12-0014,action,Sale or purchase,machine
+cdc-12-0016,action,Appointment or election,machine
+cdc-12-0017,issuer,Private persons,machine
+cdc-12-0017,action,Debt or payment,machine
+cdc-12-0018,issuer,King or queen,machine
+cdc-12-0018,action,Dispute or settlement,machine
+cdc-12-0021,action,Exchange or division,machine
+cdc-12-0022,action,Exchange or division,machine
+cdc-12-0025,issuer,Pope or papal legate,machine
+cdc-12-0025,action,Appointment or election,machine
+cdc-12-0026,issuer,Ban or magnate,machine
+cdc-12-0026,action,Boundaries or possession,machine
+cdc-12-0027,issuer,King or queen,machine
+cdc-12-0029,issuer,County or court official,machine
+cdc-12-0030,action,Order or mandate,machine
+cdc-12-0031,issuer,Town or commune,machine
+cdc-12-0031,action,Dispute or settlement,machine
+cdc-12-0032,issuer,Ban or magnate,machine
+cdc-12-0032,action,Dispute or settlement,machine
+cdc-12-0033,issuer,Monastery or friars,machine
+cdc-12-0033,action,Dispute or settlement,machine
+cdc-12-0034,issuer,Monastery or friars,machine
+cdc-12-0034,action,Dispute or settlement,machine
+cdc-12-0035,action,Boundaries or possession,machine
+cdc-12-0036,issuer,Private persons,machine
+cdc-12-0036,action,Appointment or election,machine
+cdc-12-0037,action,Privilege or permission,machine
+cdc-12-0038,issuer,County or court official,machine
+cdc-12-0038,action,Dispute or settlement,machine
+cdc-12-0040,issuer,King or queen,machine
+cdc-12-0041,issuer,King or queen,machine
+cdc-12-0042,issuer,King or queen,machine
+cdc-12-0043,issuer,King or queen,machine
+cdc-12-0044,issuer,Private persons,machine
+cdc-12-0045,issuer,King or queen,machine
+cdc-12-0045,action,Boundaries or possession,machine
+cdc-12-0046,issuer,King or queen,machine
+cdc-12-0046,action,Privilege or permission,machine
+cdc-12-0047,issuer,King or queen,machine
+cdc-12-0047,action,Privilege or permission,machine
+cdc-12-0048,issuer,Pope or papal legate,machine
+cdc-12-0048,action,Order or mandate,machine
+cdc-12-0049,action,"Family, dowry or will",machine
+cdc-12-0051,issuer,Town or commune,machine
+cdc-12-0052,issuer,King or queen,machine
+cdc-12-0053,issuer,King or queen,machine
+cdc-12-0054,issuer,King or queen,machine
+cdc-12-0055,action,Appointment or election,machine
+cdc-12-0056,issuer,Ban or magnate,machine
+cdc-12-0056,action,Agreement or oath,machine
+cdc-12-0057,action,Dispute or settlement,machine
+cdc-12-0058,issuer,King or queen,machine
+cdc-12-0060,issuer,Private persons,machine
+cdc-12-0061,issuer,Private persons,machine
+cdc-12-0061,action,Sale or purchase,machine
+cdc-12-0062,issuer,Town or commune,machine
+cdc-12-0062,action,Agreement or oath,machine
+cdc-12-0063,issuer,Pope or papal legate,machine
+cdc-12-0063,action,Appointment or election,machine
+cdc-12-0065,action,Exchange or division,machine
+cdc-12-0067,issuer,Bishop or archbishop,machine
+cdc-12-0067,action,Lease or pledge,machine
+cdc-12-0068,action,Exchange or division,machine
+cdc-12-0071,issuer,County or court official,machine
+cdc-12-0072,issuer,Pope or papal legate,machine
+cdc-12-0072,action,Privilege or permission,machine
+cdc-12-0073,action,Donation or grant,machine
+cdc-12-0074,issuer,King or queen,machine
+cdc-12-0076,issuer,Town or commune,machine
+cdc-12-0076,action,Dispute or settlement,machine
+cdc-12-0077,issuer,Ban or magnate,machine
+cdc-12-0079,issuer,County or court official,machine
+cdc-12-0080,issuer,County or court official,machine
+cdc-12-0081,action,"Letter, report or note",machine
+cdc-12-0082,issuer,Chapter,machine
+cdc-12-0082,action,Agreement or oath,machine
+cdc-12-0083,issuer,Private persons,machine
+cdc-12-0084,issuer,Private persons,machine
+cdc-12-0086,issuer,King or queen,machine
+cdc-12-0086,action,Donation or grant,machine
+cdc-12-0087,action,Sale or purchase,machine
+cdc-12-0088,issuer,Chapter,machine
+cdc-12-0089,issuer,Bishop or archbishop,machine
+cdc-12-0089,action,Dispute or settlement,machine
+cdc-12-0090,action,"Letter, report or note",machine
+cdc-12-0091,issuer,King or queen,machine
+cdc-12-0092,action,Appointment or election,machine
+cdc-12-0093,action,Order or mandate,machine
+cdc-12-0094,action,Dispute or settlement,machine
+cdc-12-0096,action,Privilege or permission,machine
+cdc-12-0098,issuer,County or court official,machine
+cdc-12-0099,issuer,Private persons,machine
+cdc-12-0099,action,Debt or payment,machine
+cdc-12-0100,issuer,Ban or magnate,machine
+cdc-12-0101,issuer,King or queen,machine
+cdc-12-0101,action,Donation or grant,machine
+cdc-12-0102,issuer,County or court official,machine
+cdc-12-0102,action,Lease or pledge,machine
+cdc-12-0103,issuer,Ban or magnate,machine
+cdc-12-0103,action,Dispute or settlement,machine
+cdc-12-0104,issuer,County or court official,machine
+cdc-12-0104,action,Dispute or settlement,machine
+cdc-12-0105,issuer,Private persons,machine
+cdc-12-0107,action,Privilege or permission,machine
+cdc-12-0108,issuer,Town or commune,machine
+cdc-12-0108,action,Dispute or settlement,machine
+cdc-12-0109,issuer,Ban or magnate,machine
+cdc-12-0110,issuer,Monastery or friars,machine
+cdc-12-0111,issuer,Monastery or friars,machine
+cdc-12-0111,action,Confirmation or transcript,machine
+cdc-12-0112,issuer,Pope or papal legate,machine
+cdc-12-0112,action,Privilege or permission,machine
+cdc-12-0113,issuer,Ban or magnate,machine
+cdc-12-0113,action,Exchange or division,machine
+cdc-12-0114,issuer,Private persons,machine
+cdc-12-0114,action,Donation or grant,machine
+cdc-12-0115,issuer,Monastery or friars,machine
+cdc-12-0116,issuer,Monastery or friars,machine
+cdc-12-0116,action,Donation or grant,machine
+cdc-12-0117,action,"Family, dowry or will",machine
+cdc-12-0118,issuer,Town or commune,machine
+cdc-12-0118,action,Dispute or settlement,machine
+cdc-12-0119,issuer,Ban or magnate,machine
+cdc-12-0119,action,Order or mandate,machine
+cdc-12-0121,issuer,Monastery or friars,machine
+cdc-12-0121,action,Donation or grant,machine
+cdc-12-0123,action,"Letter, report or note",machine
+cdc-12-0124,issuer,Ban or magnate,machine
+cdc-12-0125,action,"Letter, report or note",machine
+cdc-12-0126,action,Debt or payment,machine
+cdc-12-0127,issuer,Ban or magnate,machine
+cdc-12-0128,issuer,Ban or magnate,machine
+cdc-12-0128,action,Boundaries or possession,machine
+cdc-12-0129,issuer,Ban or magnate,machine
+cdc-12-0129,action,Privilege or permission,machine
+cdc-12-0130,issuer,Ban or magnate,machine
+cdc-12-0131,action,Exchange or division,machine
+cdc-12-0134,issuer,Pope or papal legate,machine
+cdc-12-0134,action,Appointment or election,machine
+cdc-12-0135,issuer,County or court official,machine
+cdc-12-0135,action,Boundaries or possession,machine
+cdc-12-0137,action,Boundaries or possession,machine
+cdc-12-0138,action,Dispute or settlement,machine
+cdc-12-0139,action,Boundaries or possession,machine
+cdc-12-0140,issuer,Private persons,machine
+cdc-12-0140,action,Debt or payment,machine
+cdc-12-0141,action,Dispute or settlement,machine
+cdc-12-0142,issuer,King or queen,machine
+cdc-12-0143,issuer,Pope or papal legate,machine
+cdc-12-0143,action,Privilege or permission,machine
+cdc-12-0144,action,"Letter, report or note",machine
+cdc-12-0145,issuer,Ban or magnate,machine
+cdc-12-0146,issuer,Ban or magnate,machine
+cdc-12-0146,action,Agreement or oath,machine
+cdc-12-0147,issuer,Private persons,machine
+cdc-12-0148,action,Donation or grant,machine
+cdc-12-0149,issuer,Pope or papal legate,machine
+cdc-12-0150,issuer,Pope or papal legate,machine
+cdc-12-0150,action,Appointment or election,machine
+cdc-12-0151,issuer,Private persons,machine
+cdc-12-0151,action,"Family, dowry or will",machine
+cdc-12-0152,issuer,Pope or papal legate,machine
+cdc-12-0152,action,Order or mandate,machine
+cdc-12-0153,action,Boundaries or possession,machine
+cdc-12-0154,action,Dispute or settlement,machine
+cdc-12-0156,issuer,Private persons,machine
+cdc-12-0156,action,Debt or payment,machine
+cdc-12-0157,issuer,Pope or papal legate,machine
+cdc-12-0158,issuer,King or queen,machine
+cdc-12-0159,action,Appointment or election,machine
+cdc-12-0160,issuer,Private persons,machine
+cdc-12-0160,action,Exchange or division,machine
+cdc-12-0161,issuer,King or queen,machine
+cdc-12-0161,action,Donation or grant,machine
+cdc-12-0162,issuer,Private persons,machine
+cdc-12-0162,action,Donation or grant,machine
+cdc-12-0163,issuer,King or queen,machine
+cdc-12-0163,action,Privilege or permission,machine
+cdc-12-0165,issuer,Private persons,machine
+cdc-12-0165,action,Appointment or election,machine
+cdc-12-0166,issuer,Bishop or archbishop,machine
+cdc-12-0166,action,Appointment or election,machine
+cdc-12-0167,action,Dispute or settlement,machine
+cdc-12-0168,issuer,Bishop or archbishop,machine
+cdc-12-0168,action,Appointment or election,machine
+cdc-12-0169,issuer,King or queen,machine
+cdc-12-0170,issuer,Pope or papal legate,machine
+cdc-12-0170,action,Appointment or election,machine
+cdc-12-0171,action,Dispute or settlement,machine
+cdc-12-0173,issuer,County or court official,machine
+cdc-12-0174,action,Boundaries or possession,machine
+cdc-12-0175,action,Dispute or settlement,machine
+cdc-12-0176,issuer,Bishop or archbishop,machine
+cdc-12-0176,action,Lease or pledge,machine
+cdc-12-0177,action,Lease or pledge,machine
+cdc-12-0178,action,Privilege or permission,machine
+cdc-12-0179,issuer,King or queen,machine
+cdc-12-0179,action,Donation or grant,machine
+cdc-12-0180,action,Confirmation or transcript,machine
+cdc-12-0181,issuer,King or queen,machine
+cdc-12-0181,action,Privilege or permission,machine
+cdc-12-0182,issuer,Private persons,machine
+cdc-12-0183,issuer,Pope or papal legate,machine
+cdc-12-0183,action,Debt or payment,machine
+cdc-12-0184,issuer,Pope or papal legate,machine
+cdc-12-0184,action,Order or mandate,machine
+cdc-12-0185,issuer,Private persons,machine
+cdc-12-0186,issuer,Private persons,machine
+cdc-12-0186,action,Debt or payment,machine
+cdc-12-0187,action,Privilege or permission,machine
+cdc-12-0188,action,Appointment or election,machine
+cdc-12-0189,action,Council decision,machine
+cdc-12-0190,action,Boundaries or possession,machine
+cdc-12-0192,issuer,King or queen,machine
+cdc-12-0193,issuer,King or queen,machine
+cdc-12-0194,issuer,County or court official,machine
+cdc-12-0194,action,Donation or grant,machine
+cdc-12-0195,issuer,King or queen,machine
+cdc-12-0196,issuer,Private persons,machine
+cdc-12-0196,action,Dispute or settlement,machine
+cdc-12-0197,issuer,King or queen,machine
+cdc-12-0199,issuer,King or queen,machine
+cdc-12-0199,action,Order or mandate,machine
+cdc-12-0200,issuer,King or queen,machine
+cdc-12-0201,issuer,King or queen,machine
+cdc-12-0202,action,Dispute or settlement,machine
+cdc-12-0203,issuer,King or queen,machine
+cdc-12-0204,action,Debt or payment,machine
+cdc-12-0205,issuer,Town or commune,machine
+cdc-12-0205,action,"Letter, report or note",machine
+cdc-12-0206,issuer,County or court official,machine
+cdc-12-0206,action,Dispute or settlement,machine
+cdc-12-0207,issuer,Town or commune,machine
+cdc-12-0207,action,Dispute or settlement,machine
+cdc-12-0208,action,Donation or grant,machine
+cdc-12-0210,action,Dispute or settlement,machine
+cdc-12-0211,issuer,King or queen,machine
+cdc-12-0211,action,Order or mandate,machine
+cdc-12-0212,issuer,King or queen,machine
+cdc-12-0212,action,Privilege or permission,machine
+cdc-12-0214,issuer,Private persons,machine
+cdc-12-0214,action,Debt or payment,machine
+cdc-12-0215,issuer,Pope or papal legate,machine
+cdc-12-0216,issuer,Private persons,machine
+cdc-12-0216,action,Debt or payment,machine
+cdc-12-0217,issuer,King or queen,machine
+cdc-12-0218,issuer,County or court official,machine
+cdc-12-0218,action,Donation or grant,machine
+cdc-12-0219,action,"Letter, report or note",machine
+cdc-12-0220,action,Debt or payment,machine
+cdc-12-0222,issuer,King or queen,machine
+cdc-12-0223,issuer,Private persons,machine
+cdc-12-0224,issuer,King or queen,machine
+cdc-12-0225,issuer,Bishop or archbishop,machine
+cdc-12-0225,action,Dispute or settlement,machine
+cdc-12-0226,issuer,County or court official,machine
+cdc-12-0227,action,Dispute or settlement,machine
+cdc-12-0228,action,Agreement or oath,machine
+cdc-12-0229,issuer,King or queen,machine
+cdc-12-0230,issuer,Ban or magnate,machine
+cdc-12-0230,action,Exchange or division,machine
+cdc-12-0231,issuer,Pope or papal legate,machine
+cdc-12-0231,action,Debt or payment,machine
+cdc-12-0233,issuer,King or queen,machine
+cdc-12-0233,action,Privilege or permission,machine
+cdc-12-0234,action,"Letter, report or note",machine
+cdc-12-0236,issuer,King or queen,machine
+cdc-12-0237,issuer,County or court official,machine
+cdc-12-0237,action,Dispute or settlement,machine
+cdc-12-0238,issuer,King or queen,machine
+cdc-12-0238,action,Boundaries or possession,machine
+cdc-12-0239,issuer,King or queen,machine
+cdc-12-0239,action,Privilege or permission,machine
+cdc-12-0241,issuer,King or queen,machine
+cdc-12-0241,action,Donation or grant,machine
+cdc-12-0242,action,Boundaries or possession,machine
+cdc-12-0243,action,Boundaries or possession,machine
+cdc-12-0244,issuer,Private persons,machine
+cdc-12-0244,action,Appointment or election,machine
+cdc-12-0246,issuer,King or queen,machine
+cdc-12-0247,issuer,Ban or magnate,machine
+cdc-12-0247,action,Donation or grant,machine
+cdc-12-0248,issuer,County or court official,machine
+cdc-12-0248,action,Dispute or settlement,machine
+cdc-12-0249,issuer,Pope or papal legate,machine
+cdc-12-0249,action,Appointment or election,machine
+cdc-12-0250,action,Agreement or oath,machine
+cdc-12-0251,issuer,Pope or papal legate,machine
+cdc-12-0251,action,Confirmation or transcript,machine
+cdc-12-0252,issuer,Private persons,machine
+cdc-12-0253,issuer,Pope or papal legate,machine
+cdc-12-0253,action,Debt or payment,machine
+cdc-12-0255,issuer,King or queen,machine
+cdc-12-0255,action,Boundaries or possession,machine
+cdc-12-0256,issuer,King or queen,machine
+cdc-12-0257,issuer,King or queen,machine
+cdc-12-0257,action,Boundaries or possession,machine
+cdc-12-0258,issuer,King or queen,machine
+cdc-12-0259,issuer,Pope or papal legate,machine
+cdc-12-0260,issuer,King or queen,machine
+cdc-12-0260,action,Donation or grant,machine
+cdc-12-0261,action,Debt or payment,machine
+cdc-12-0262,issuer,King or queen,machine
+cdc-12-0263,issuer,Private persons,machine
+cdc-12-0264,action,Debt or payment,machine
+cdc-12-0265,action,Boundaries or possession,machine
+cdc-12-0266,issuer,King or queen,machine
+cdc-12-0266,action,Privilege or permission,machine
+cdc-12-0267,issuer,King or queen,machine
+cdc-12-0268,issuer,King or queen,machine
+cdc-12-0268,action,Appointment or election,machine
+cdc-12-0269,issuer,King or queen,machine
+cdc-12-0270,issuer,Pope or papal legate,machine
+cdc-12-0270,action,Appointment or election,machine
+cdc-12-0271,issuer,Pope or papal legate,machine
+cdc-12-0271,action,Order or mandate,machine
+cdc-12-0272,issuer,Pope or papal legate,machine
+cdc-12-0272,action,Debt or payment,machine
+cdc-12-0274,issuer,King or queen,machine
+cdc-12-0274,action,Donation or grant,machine
+cdc-12-0275,issuer,King or queen,machine
+cdc-12-0275,action,Donation or grant,machine
+cdc-12-0276,issuer,County or court official,machine
+cdc-12-0276,action,Dispute or settlement,machine
+cdc-12-0277,action,Confirmation or transcript,machine
+cdc-12-0278,issuer,King or queen,machine
+cdc-12-0278,action,Privilege or permission,machine
+cdc-12-0280,issuer,King or queen,machine
+cdc-12-0280,action,Privilege or permission,machine
+cdc-12-0281,issuer,King or queen,machine
+cdc-12-0281,action,Exchange or division,machine
+cdc-12-0282,issuer,Pope or papal legate,machine
+cdc-12-0282,action,Privilege or permission,machine
+cdc-12-0283,issuer,Ban or magnate,machine
+cdc-12-0283,action,Dispute or settlement,machine
+cdc-12-0284,issuer,County or court official,machine
+cdc-12-0284,action,Appointment or election,machine
+cdc-12-0285,issuer,King or queen,machine
+cdc-12-0285,action,Confirmation or transcript,machine
+cdc-12-0286,issuer,King or queen,machine
+cdc-12-0286,action,Boundaries or possession,machine
+cdc-12-0288,action,"Letter, report or note",machine
+cdc-12-0289,action,Dispute or settlement,machine
+cdc-12-0290,issuer,County or court official,machine
+cdc-12-0290,action,Boundaries or possession,machine
+cdc-12-0291,issuer,King or queen,machine
+cdc-12-0292,action,Exchange or division,machine
+cdc-12-0293,issuer,King or queen,machine
+cdc-12-0294,issuer,Chapter,machine
+cdc-12-0294,action,Debt or payment,machine
+cdc-12-0295,issuer,King or queen,machine
+cdc-12-0295,action,Agreement or oath,machine
+cdc-12-0297,action,Agreement or oath,machine
+cdc-12-0298,action,Exchange or division,machine
+cdc-12-0299,issuer,Pope or papal legate,machine
+cdc-12-0299,action,Debt or payment,machine
+cdc-12-0300,issuer,County or court official,machine
+cdc-12-0300,action,Boundaries or possession,machine
+cdc-12-0301,issuer,King or queen,machine
+cdc-12-0301,action,Donation or grant,machine
+cdc-12-0302,action,Appointment or election,machine
+cdc-12-0305,issuer,Pope or papal legate,machine
+cdc-12-0305,action,Privilege or permission,machine
+cdc-12-0306,issuer,Pope or papal legate,machine
+cdc-12-0306,action,Appointment or election,machine
+cdc-12-0307,issuer,Private persons,machine
+cdc-12-0307,action,"Letter, report or note",machine
+cdc-12-0308,issuer,Ban or magnate,machine
+cdc-12-0308,action,Boundaries or possession,machine
+cdc-12-0309,issuer,Pope or papal legate,machine
+cdc-12-0309,action,Appointment or election,machine
+cdc-12-0310,issuer,King or queen,machine
+cdc-12-0310,action,Appointment or election,machine
+cdc-12-0311,issuer,Monastery or friars,machine
+cdc-12-0311,action,Donation or grant,machine
+cdc-12-0312,issuer,Bishop or archbishop,machine
+cdc-12-0312,action,Appointment or election,machine
+cdc-12-0313,action,"Family, dowry or will",machine
+cdc-12-0314,issuer,Bishop or archbishop,machine
+cdc-12-0314,action,Appointment or election,machine
+cdc-12-0315,action,Confirmation or transcript,machine
+cdc-12-0316,issuer,King or queen,machine
+cdc-12-0316,action,Privilege or permission,machine
+cdc-12-0317,issuer,Pope or papal legate,machine
+cdc-12-0317,action,Appointment or election,machine
+cdc-12-0318,issuer,Pope or papal legate,machine
+cdc-12-0318,action,Privilege or permission,machine
+cdc-12-0319,issuer,King or queen,machine
+cdc-12-0319,action,Privilege or permission,machine
+cdc-12-0320,action,Council decision,machine
+cdc-12-0321,issuer,Private persons,machine
+cdc-12-0322,issuer,Town or commune,machine
+cdc-12-0322,action,"Letter, report or note",machine
+cdc-12-0323,action,Privilege or permission,machine
+cdc-12-0324,action,Privilege or permission,machine
+cdc-12-0326,action,Order or mandate,machine
+cdc-12-0327,action,Boundaries or possession,machine
+cdc-12-0328,issuer,King or queen,machine
+cdc-12-0330,action,Dispute or settlement,machine
+cdc-12-0331,issuer,Ban or magnate,machine
+cdc-12-0332,issuer,Private persons,machine
+cdc-12-0332,action,Appointment or election,machine
+cdc-12-0333,issuer,King or queen,machine
+cdc-12-0334,issuer,Private persons,machine
+cdc-12-0335,issuer,Private persons,machine
+cdc-12-0335,action,Appointment or election,machine
+cdc-12-0336,action,Privilege or permission,machine
+cdc-12-0337,issuer,Monastery or friars,machine
+cdc-12-0337,action,Debt or payment,machine
+cdc-12-0338,issuer,Chapter,machine
+cdc-12-0338,action,Agreement or oath,machine
+cdc-12-0339,action,Council decision,machine
+cdc-12-0340,action,Dispute or settlement,machine
+cdc-12-0341,action,Confirmation or transcript,machine
+cdc-12-0342,issuer,Private persons,machine
+cdc-12-0343,issuer,King or queen,machine
+cdc-12-0343,action,Exchange or division,machine
+cdc-12-0344,action,"Letter, report or note",machine
+cdc-12-0345,action,Donation or grant,machine
+cdc-12-0346,issuer,King or queen,machine
+cdc-12-0346,action,Privilege or permission,machine
+cdc-12-0347,issuer,Bishop or archbishop,machine
+cdc-12-0347,action,Boundaries or possession,machine
+cdc-12-0349,issuer,King or queen,machine
+cdc-12-0349,action,"Letter, report or note",machine
+cdc-12-0350,issuer,King or queen,machine
+cdc-12-0350,action,Order or mandate,machine
+cdc-12-0351,issuer,Town or commune,machine
+cdc-12-0351,action,Council decision,machine
+cdc-12-0352,issuer,Pope or papal legate,machine
+cdc-12-0352,action,Appointment or election,machine
+cdc-12-0353,issuer,Private persons,machine
+cdc-12-0353,action,Appointment or election,machine
+cdc-12-0354,issuer,Private persons,machine
+cdc-12-0355,issuer,Private persons,machine
+cdc-12-0355,action,Appointment or election,machine
+cdc-12-0357,action,Boundaries or possession,machine
+cdc-12-0358,issuer,Town or commune,machine
+cdc-12-0358,action,Council decision,machine
+cdc-12-0359,issuer,King or queen,machine
+cdc-12-0359,action,Appointment or election,machine
+cdc-12-0360,action,Boundaries or possession,machine
+cdc-12-0361,issuer,Private persons,machine
+cdc-12-0363,issuer,Private persons,machine
+cdc-12-0364,issuer,Private persons,machine
+cdc-12-0364,action,Donation or grant,machine
+cdc-12-0365,issuer,Ban or magnate,machine
+cdc-12-0365,action,Dispute or settlement,machine
+cdc-12-0366,action,Dispute or settlement,machine
+cdc-12-0367,issuer,Ban or magnate,machine
+cdc-12-0367,action,Boundaries or possession,machine
+cdc-12-0368,action,Donation or grant,machine
+cdc-12-0369,action,Appointment or election,machine
+cdc-12-0370,issuer,King or queen,machine
+cdc-12-0370,action,Privilege or permission,machine
+cdc-12-0371,issuer,King or queen,machine
+cdc-12-0371,action,Order or mandate,machine
+cdc-12-0372,issuer,King or queen,machine
+cdc-12-0372,action,Appointment or election,machine
+cdc-12-0373,action,Dispute or settlement,machine
+cdc-12-0374,issuer,King or queen,machine
+cdc-12-0375,issuer,County or court official,machine
+cdc-12-0375,action,Agreement or oath,machine
+cdc-12-0376,issuer,County or court official,machine
+cdc-12-0376,action,Dispute or settlement,machine
+cdc-12-0377,issuer,Private persons,machine
+cdc-12-0378,issuer,Private persons,machine
+cdc-12-0378,action,Lease or pledge,machine
+cdc-12-0380,issuer,Town or commune,machine
+cdc-12-0380,action,Council decision,machine
+cdc-12-0381,action,Dispute or settlement,machine
+cdc-12-0382,issuer,Bishop or archbishop,machine
+cdc-12-0382,action,Appointment or election,machine
+cdc-12-0383,action,Boundaries or possession,machine
+cdc-12-0384,issuer,Ban or magnate,machine
+cdc-12-0384,action,Dispute or settlement,machine
+cdc-12-0386,action,Exchange or division,machine
+cdc-12-0387,issuer,Ban or magnate,machine
+cdc-12-0387,action,Boundaries or possession,machine
+cdc-12-0388,issuer,King or queen,machine
+cdc-12-0389,issuer,King or queen,machine
+cdc-12-0389,action,Dispute or settlement,machine
+cdc-12-0390,action,Dispute or settlement,machine
+cdc-12-0391,action,Dispute or settlement,machine
+cdc-12-0393,issuer,King or queen,machine
+cdc-12-0394,action,Boundaries or possession,machine
+cdc-12-0395,action,Boundaries or possession,machine
+cdc-12-0396,issuer,King or queen,machine
+cdc-12-0397,issuer,King or queen,machine
+cdc-12-0397,action,Order or mandate,machine
+cdc-12-0398,issuer,Bishop or archbishop,machine
+cdc-12-0398,action,Dispute or settlement,machine
+cdc-12-0400,issuer,Town or commune,machine
+cdc-12-0400,action,Council decision,machine
+cdc-12-0401,issuer,Private persons,machine
+cdc-12-0402,issuer,Private persons,machine
+cdc-12-0403,action,Sale or purchase,machine
+cdc-12-0404,issuer,Town or commune,machine
+cdc-12-0404,action,Dispute or settlement,machine
+cdc-12-0405,issuer,Bishop or archbishop,machine
+cdc-12-0405,action,Dispute or settlement,machine
+cdc-12-0406,issuer,King or queen,machine
+cdc-12-0407,issuer,King or queen,machine
+cdc-12-0408,issuer,Ban or magnate,machine
+cdc-12-0408,action,Boundaries or possession,machine
+cdc-12-0409,issuer,Town or commune,machine
+cdc-12-0409,action,Order or mandate,machine
+cdc-12-0410,issuer,Town or commune,machine
+cdc-12-0410,action,Order or mandate,machine
+cdc-12-0411,issuer,Pope or papal legate,machine
+cdc-12-0411,action,Privilege or permission,machine
+cdc-12-0412,issuer,Town or commune,machine
+cdc-12-0412,action,Debt or payment,machine
+cdc-12-0413,issuer,Town or commune,machine
+cdc-12-0413,action,"Letter, report or note",machine
+cdc-12-0414,issuer,Private persons,machine
+cdc-12-0414,action,"Letter, report or note",machine
+cdc-12-0415,issuer,King or queen,machine
+cdc-12-0415,action,Privilege or permission,machine
+cdc-12-0416,issuer,Ban or magnate,machine
+cdc-12-0416,action,Donation or grant,machine
+cdc-12-0417,issuer,Town or commune,machine
+cdc-12-0417,action,Order or mandate,machine
+cdc-12-0418,issuer,Town or commune,machine
+cdc-12-0419,issuer,King or queen,machine
+cdc-12-0422,action,Debt or payment,machine
+cdc-12-0423,issuer,Town or commune,machine
+cdc-12-0423,action,Council decision,machine
+cdc-12-0424,issuer,County or court official,machine
+cdc-12-0424,action,Exchange or division,machine
+cdc-12-0425,action,Debt or payment,machine
+cdc-12-0426,issuer,Private persons,machine
+cdc-12-0427,issuer,King or queen,machine
+cdc-12-0428,issuer,King or queen,machine
+cdc-12-0429,issuer,King or queen,machine
+cdc-12-0430,action,Exchange or division,machine
+cdc-12-0431,issuer,County or court official,machine
+cdc-12-0431,action,Privilege or permission,machine
+cdc-12-0432,action,Boundaries or possession,machine
+cdc-12-0433,issuer,Pope or papal legate,machine
+cdc-12-0433,action,Debt or payment,machine
+cdc-12-0434,action,Debt or payment,machine
+cdc-12-0435,action,Dispute or settlement,machine
+cdc-12-0436,issuer,Town or commune,machine
+cdc-12-0437,action,Dispute or settlement,machine
+cdc-12-0438,issuer,King or queen,machine
+cdc-12-0439,action,Order or mandate,machine
+cdc-12-0440,action,"Family, dowry or will",machine
+cdc-12-0441,action,Order or mandate,machine
+cdc-12-0442,issuer,Ban or magnate,machine
+cdc-12-0442,action,Agreement or oath,machine
+cdc-12-0443,issuer,King or queen,machine
+cdc-12-0443,action,Privilege or permission,machine
+cdc-12-0444,issuer,Pope or papal legate,machine
+cdc-12-0445,issuer,Town or commune,machine
+cdc-12-0446,issuer,Town or commune,machine
+cdc-12-0446,action,Order or mandate,machine
+cdc-12-0447,issuer,Town or commune,machine
+cdc-12-0447,action,Debt or payment,machine
+cdc-12-0448,issuer,Ban or magnate,machine
+cdc-12-0448,action,"Family, dowry or will",machine
+cdc-12-0449,issuer,Town or commune,machine
+cdc-12-0449,action,"Letter, report or note",machine
+cdc-12-0450,issuer,Town or commune,machine
+cdc-12-0450,action,Order or mandate,machine
+cdc-12-0451,issuer,Town or commune,machine
+cdc-12-0451,action,"Letter, report or note",machine
+cdc-12-0452,issuer,Town or commune,machine
+cdc-12-0452,action,"Letter, report or note",machine
+cdc-12-0453,issuer,King or queen,machine
+cdc-12-0454,issuer,Town or commune,machine
+cdc-12-0454,action,Agreement or oath,machine
+cdc-12-0455,issuer,King or queen,machine
+cdc-12-0455,action,Dispute or settlement,machine
+cdc-12-0456,action,"Letter, report or note",machine
+cdc-12-0457,action,Order or mandate,machine
+cdc-12-0458,action,"Letter, report or note",machine
+cdc-12-0459,action,"Family, dowry or will",machine
+cdc-12-0460,issuer,King or queen,machine
+cdc-12-0460,action,Privilege or permission,machine
+cdc-12-0461,issuer,King or queen,machine
+cdc-12-0461,action,Privilege or permission,machine
+cdc-12-0462,issuer,Town or commune,machine
+cdc-12-0462,action,Order or mandate,machine
+cdc-12-0463,action,"Letter, report or note",machine
+cdc-12-0464,issuer,Chapter,machine
+cdc-12-0464,action,Dispute or settlement,machine
+cdc-12-0465,action,"Letter, report or note",machine
+cdc-12-0466,action,Appointment or election,machine
+cdc-12-0467,action,Order or mandate,machine
+cdc-12-0468,issuer,Town or commune,machine
+cdc-12-0468,action,Order or mandate,machine
+cdc-12-0469,action,Order or mandate,machine
+cdc-12-0470,issuer,King or queen,machine
+cdc-12-0470,action,Exchange or division,machine
+cdc-12-0471,issuer,Pope or papal legate,machine
+cdc-12-0471,action,Debt or payment,machine
+cdc-12-0472,issuer,Pope or papal legate,machine
+cdc-12-0472,action,Debt or payment,machine
+cdc-12-0473,issuer,King or queen,machine
+cdc-12-0474,issuer,Chapter,machine
+cdc-12-0474,action,Dispute or settlement,machine
+cdc-12-0475,issuer,Private persons,machine
+cdc-12-0476,action,Dispute or settlement,machine
+cdc-12-0477,action,Dispute or settlement,machine
+cdc-12-0478,issuer,Bishop or archbishop,machine
+cdc-12-0478,action,Agreement or oath,machine
+cdc-12-0479,action,Dispute or settlement,machine
+cdc-12-0480,issuer,Ban or magnate,machine
+cdc-12-0480,action,Dispute or settlement,machine
+cdc-12-0481,action,Lease or pledge,machine
+cdc-12-0482,issuer,Chapter,machine
+cdc-12-0482,action,Order or mandate,machine
+cdc-12-0483,issuer,Chapter,machine
+cdc-12-0483,action,Dispute or settlement,machine
+cdc-12-0485,issuer,Monastery or friars,machine
+cdc-12-0485,action,Debt or payment,machine
+cdc-12-0486,issuer,Pope or papal legate,machine
+cdc-12-0486,action,Debt or payment,machine
+cdc-12-0487,issuer,Private persons,machine
+cdc-12-0487,action,Appointment or election,machine
+cdc-12-0488,issuer,King or queen,machine
+cdc-12-0489,issuer,County or court official,machine
+cdc-12-0490,action,"Letter, report or note",machine
+cdc-12-0491,issuer,Private persons,machine
+cdc-12-0492,action,Sale or purchase,machine
+cdc-12-0493,issuer,Private persons,machine
+cdc-12-0494,issuer,Town or commune,machine
+cdc-12-0494,action,Council decision,machine
+cdc-12-0495,issuer,Town or commune,machine
+cdc-12-0495,action,Order or mandate,machine
+cdc-12-0496,issuer,Private persons,machine
+cdc-12-0496,action,"Family, dowry or will",machine
+cdc-12-0497,action,Donation or grant,machine
+cdc-12-0498,issuer,Town or commune,machine
+cdc-12-0498,action,Council decision,machine
+cdc-12-0499,issuer,King or queen,machine
+cdc-09-0105,tradition,Original,machine
+cdc-12-0189,issuer,Town or commune,machine
+cdc-12-0288,issuer,Ban or magnate,machine
+cdc-12-0340,issuer,Town or commune,machine
+cdc-12-0369,issuer,Pope or papal legate,machine
+cdc-12-0394,issuer,County or court official,machine
+cdc-12-0395,issuer,County or court official,machine
+cdc-12-0005,form,Confirmation,machine
+cdc-12-0053,form,Confirmation,machine
+cdc-12-0053,action,Privilege or permission,machine
+cdc-12-0062,form,Confirmation,machine
+cdc-12-0083,form,Transcript,machine
+cdc-12-0128,form,Confirmation,machine
+cdc-12-0140,form,Transcript,machine
+cdc-12-0153,form,Confirmation,machine
+cdc-12-0179,form,Confirmation,machine
+cdc-12-0180,form,Transcript,machine
+cdc-12-0286,form,Confirmation,machine
+cdc-12-0324,form,Confirmation,machine
+cdc-12-0408,form,Confirmation,machine
+cdc-12-0425,form,Transcript,machine
+cdc-12-0011,form,New act,machine
+cdc-12-0037,form,New act,machine
+cdc-12-0086,form,New act,machine
+cdc-12-0208,form,New act,machine
+cdc-12-0211,form,New act,machine
+cdc-12-0250,form,New act,machine
+cdc-12-0274,form,New act,machine
+cdc-12-0346,form,New act,machine
+cdc-12-0111,form,Transcript,machine
+cdc-12-0133,form,Transcript,machine
+cdc-12-0009,action,Donation or grant,machine
+cdc-12-0010,action,Donation or grant,machine
+cdc-12-0120,action,Donation or grant,machine
+cdc-12-0169,action,Donation or grant,machine
+cdc-12-0258,action,Donation or grant,machine
+cdc-12-0333,action,Donation or grant,machine
+cdc-12-0393,action,Donation or grant,machine
+cdc-12-0429,action,Donation or grant,machine
+cdc-12-0013,action,Privilege or permission,machine
+cdc-12-0024,action,Privilege or permission,machine
+cdc-12-0042,action,Privilege or permission,machine
+cdc-12-0054,action,Privilege or permission,machine
+cdc-12-0058,action,Privilege or permission,machine
+cdc-12-0109,action,Privilege or permission,machine
+cdc-12-0124,action,Privilege or permission,machine
+cdc-12-0127,action,Privilege or permission,machine
+cdc-12-0158,action,Privilege or permission,machine
+cdc-12-0197,action,Privilege or permission,machine
+cdc-12-0203,action,Privilege or permission,machine
+cdc-12-0222,action,Privilege or permission,machine
+cdc-12-0224,action,Privilege or permission,machine
+cdc-12-0246,action,Privilege or permission,machine
+cdc-12-0256,action,Privilege or permission,machine
+cdc-12-0262,action,Privilege or permission,machine
+cdc-12-0293,action,Privilege or permission,machine
+cdc-12-0328,action,Privilege or permission,machine
+cdc-12-0374,action,Privilege or permission,machine
+cdc-12-0406,action,Privilege or permission,machine
+cdc-12-0407,action,Privilege or permission,machine
+cdc-12-0473,action,Privilege or permission,machine
+cdc-12-0499,action,Privilege or permission,machine
+cdc-12-0052,action,Boundaries or possession,machine
+cdc-12-0130,action,Boundaries or possession,machine
+cdc-12-0164,action,Boundaries or possession,machine
+cdc-12-0192,action,Boundaries or possession,machine
+cdc-12-0193,action,Boundaries or possession,machine
+cdc-12-0267,action,Boundaries or possession,machine
+cdc-12-0331,action,Boundaries or possession,machine
+cdc-12-0453,action,Boundaries or possession,machine
+cdc-12-0051,action,Dispute or settlement,machine
+cdc-12-0388,action,Sale or purchase,machine

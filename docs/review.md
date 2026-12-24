@@ -426,6 +426,54 @@ copied by Kukuljević: Original, Other, as IX/139, 182, 412), XI/250 and 287 arc
 - XI/482 and XI/380 dates (above). »Curdig[ra]n« and the »in Portis« of XI/380 not identified.
 - X/166: the source note's signature says "a. 1321", the text 1335 (archive filing, not a date doubt).
 
+### Blind second reading, Vol. XII (2026-12-24)
+50 charters of Vol. XII (`second_reading.py prepare --volume 12`), read by a fresh agent from the Latin and
+the source notes only (about 141k tokens). Agreement between two machine readings, **not** accuracy.
+
+| Field | Same | Differed | Second reader gave none |
+|---|---|---|---|
+| date | 37 | 5 | 8 |
+| issuer | 47 | 3 | 0 |
+| action | 37 | 13 | 0 |
+| form | 47 | 3 | 0 |
+| text rests on | 49 | 1 | 0 |
+| archive | 48 | 2 | 0 |
+| prices | 4 charters | 0 | 0 |
+
+Summaries agreed in substance in 47 of 50; places named and links compared by eye. The eight dates the second reader
+left empty have no year (or no date) in the text: »anno superius annotato« (154, 242), entries without a year (380, 447,
+463), undated (450, 495), month only (287); ours follow the edition there.
+
+Settled against the text:
+- **Act of confirmations (fault of the Vol. XII reading, fixed for the whole volume).** 69 of XII's 79 confirmations and
+  transcripts had the act »Confirmation or transcript« (VIII–XI give the underlying act). 41 set from our summaries
+  (Privilege 23, Donation 8, Boundaries 8, Dispute 1, Sale 1); 28 stay where the inserted text is not printed or not
+  described (1, 19, 20, 23, 28, 29, 95, 97, 133, 180, 221, 254, 296, 315 …). `volume-read` now says to check this.
+- **Archive and tradition rules (`classify.py`, every volume).** »prijepisa kaptola zagrebačkog« / »listina kaptola
+  zagrebačkoga« name the transcribing chapter, not the archive: 09-0083, 09-0343, 09-0353, 10-0410, 12-0246, 12-0281,
+  12-0315 to Budapest (DL numbers), 10-0055 to Other (Turopolje). »Libri di Spalato« without a place are in Zadar (12-0380,
+  12-0498); »notar. knjige spljetske u gubern. ark. u Zadru« is Zadar (11-0075, was Split). »Nalazi se u listini …« is a
+  copy in another act: 12-0229 Copy or transcript (was Original).
+- **Dates.** XII/32 corrected to 1 October 1351: the »sixth day of the said congregation« is counted from the Srijem
+  congregation (Monday before Michaelmas, 26 Sept.), where the chapter's answer recorded in it was given, not from the
+  Bač one (19 Sept.); the place (»in loco antedicto«) is therefore doubtful (project's own reading). XII/290 stays January
+  1357 (the editor's footnote: indiction X and 23 December 1356 »nuper preteriti«; the text's 1358 is a slip). XII/482: the
+  »sixth« pontifical year is a slip for the seventh (confirmed). XII/443 flagged: Lucius leaves the day blank, the
+  edition's 5 August is unexplained.
+- **Places of writing:** XII/102 »Datum in Crisyo« (Križevci) added; the date line has no place.
+- **Summaries** corrected in both languages: XII/22 (Paul and Bartholomew give their third of Cherztheuecz; a third of
+  Koruska instead if the sons-in-law are not moved), XII/165 (George resigns the archdeaconry of Pozauia in St Irenaeus of
+  Srijem, not of Požega), XII/379 (the price is 24 marks **and** 24 dietae of land; note added to the price).
+
+Kept as they were (judgement calls): term counting one day apart, XII/120 (14 May; the reader 13 May from the quindene of
+St George) and XII/206 (18 Feb.; the reader counted the army's quindene from Epiphany, which the text does not say); XII/32
+palatine as Ban or magnate; XII/165 Robert of Durazzo as Private persons (as 63); XII/166 the bishop as petitioner; acts of
+102 (pledge: »facultas … cum eadem summa pecunie«), 154 (inquest as dispute), 250 (Tvrtko's answer as agreement), 287, 447
+(summons over a debt), 450, 482; forms of 62 (Zadar's ratification of the Pag pact as Confirmation), 97 and 133.
+
+**Open**
+- XII/443's day; XII/32's place of writing.
+
 ## Places identified (2026-12-08, project conclusions, unreviewed)
 - Places of writing: 31 more charters mapped (`issue_place_ids.csv`), the doubtful ones flagged;
   21 stay unmapped (several places in one date line, sites not located, or Ramoci on Cyprus).
@@ -1947,3 +1995,105 @@ Batch: 11-0486, 0107, 0116, 0125, 0148, 0149, 0173, 0179, 0182, 0183, 0185, 0190
   (todo 29). Two references, both cited (X/291 p. 391 n.; XI/486 p. 33 n.); the EPUB page files hold two printed pages each.
 - `majnaric2021` (Specimina Nova 11, 2021, supplied by the user): cites CDC II and XIII only (»CDS XIII. nr. 54«) and DL 38492,
   38517, none in Vols VIII–XI. Added to literature.csv for later volumes (XIII onward); no charter rows.
+
+### N. Klaić, Srednjovjekovna Bosna (1994), and the `cites.py --cited` candidates (2026-12-24)
+- `klaic1994` (printed page = PDF page − 1; the text layer drops č/ć): 51 citations for Vols VIII–XI. Klaić often prints the wrong
+  volume: »CD IX 236–240« is VIII/198; »CD IX« for X/249 and X/371–373; »CD IX 137–139« is XI/101. Each was matched by content.
+  IX/243: she dates it 1329, the CDC 1326 (not judged; see `volume-dates`). IX/198: her page 242 vs the charter's 243. Her n. 54
+  (IX/440) rejected: the passage is about another act. N. 69 (the Franciscans of Skradin, 1319) does not fit VIII/426: unresolved.
+- Candidates from the fixed `cites.py --cited` sweep (155 new lines), read passage by passage: 44 cited (Kampuš 1993 28, Ostojić
+  1987 5, Lučić 1974 4, Antoljak 1962 3, Hunyadi 2010 1, Lučić 1969 1, Novak 1954 1, Matijević 2008 1). Bogović 1988 (VIII/160–161)
+  and Matijević (X/111, 153, 161, 391) were already cited. Most of the rest are the neighbouring charter on the same page.
+- Kampuš 1993 writes page spans as lists (»CD XI, 16, 17« = pp. 16–17); the »no.« readings are wrong for him. His n. 80 gives
+  28 December 1342 for XI/20 (the charter: 18 December). Rejected: XI/10, 12, 16, 17, 53, 55, 56, 61, 67, 70, 146, 194, 195, 263,
+  285, 309, 311, 346, 374, 377, 378, 397, 412 and the other readings of his pages.
+- Unresolved: Antoljak's »SCD X, 122« (n. 731, the place »…refschina«, 1333) matches no text; Lučić 1974's »SCD XI, 459« (Lastovo
+  place names) is XI/347, a Zagreb act: probably a misprint; Ostojić's »CD X 79 i 81« (Miloš Vulkasić at the handover of Ston,
+  1333): X/43 (p. 77) names »Milos Vlkazoch«, X/44 (p. 79) is the Cyrillic version, p. 81 is X/45 (Čazma): not cited; Ostojić's
+  »CD X 333, 761« (Nicola de Scocilicha, 1337) and »CD XI 731« not found in the texts. Matijević's n. 37 (Voivode Thomas):
+  p. 362 is X/270, where the voivode is not named in our text: not cited.
+
+## Vol. XII, stage 1: text (2026-12-24)
+- Dates for stage 2: date line and Summarium differ in 25 and 26 (»jula« / »iunii«), 225 (17 / 15 Aug.), 497 (»marta« /
+  »maii«); 410 gives the year only (»1358. U Spljetu.«) while its text has »Die XIIII. mensis octobris«; 100 and 189 print
+  »352«, »354« (read as 1352, 1354).
+- Remarks whose closing bracket is not printed: 267 (»(Slijedi listina zagrebačkoga kaptola od 17. maja 1356.«) and 364
+  (»(Slijedi listina kralja Andrije od godine 1210.«): moved to the footnotes as they stand.
+- 258: two remarks in the footnotes, in the order the build writes them (the lower-case one first).
+- 92: the parts of the source note are not quite in printed order.
+- 219: the editor's »Slijedi pismo.« stays in the text before the Cyrillic letter.
+- Cyrillic read as Latin letters (`non_latin.csv`): 46, 59, 205, 209, 219, 240, 245, 287, 288, 303, 304, 344. Check for
+  newer editions (Porčić 2017, `porcic.py`) in stage 2.
+- Capital Q read for Ç: 19 words (see the volume file), to be read on the scan sheets; 6 seen so far, all Ç.
+- Scan sheets (2026-12-24): readings by agents, not proofread. 24 words still unreadable or not found; the Cyrillic charters'
+  texts and footnotes were not put on sheets (4,426 flags open).
+- Dates read by hand (stage 1, for stage 2): 125 »in festo beati Bonifacii pape« = 25 May (Boniface IV) as the edition
+  dates it, but the edition's summary of no. 130 calls it »od 14. maja«; 494–495 dated 1356 by the edition, perhaps 1358
+  (the reader's own inference: Gentilis de Calio, potestas of Split, otherwise 1357–1358; 495 repeats 409 of 1358); 463
+  (»Data ultima augusti«) and 467 stored without a day, 409–410 without month and day; 256 »regni anno quintodecimo« one year
+  too high for 18 April 1356; 327 »secundo die post festum omnium sanctorum« 2 or 3 November; 19–20 dated by the day of showing.
+
+## Vol. XII, stage 2: dates and apparatus (2026-12-24)
+Settled in `date_checks.csv` (52 rows: 18 corrected, 27 confirmed, 7 doubtful); 26 overrides; 90 links; 88 Hungaricana rows.
+- **Doubtful dates:** XII/10 (the duke's »septimo kalendas aprilis«, 26 March, is a day before the queen's charter of 27 March it
+  confirms; edition and archive 28 March; stored without a day); 240 (Tsar Uroš, January 6864 = 1356, indiction 10 = 1357; Porčić
+  leans to 1357); 257 (Kercselich's excerpt gives IV. idus maii; the edition's 22 April is not in the text, Fejér not looked at);
+  283 (»duodecimo die termini«, term 31 Oct. 1356: 11 or 12 Nov.; edition 14 Nov.; our count); 327 (2 or 3 Nov. 1357);
+  494, 495 (probably 1358: Gentilis de Calio as potestas of Split, Split Venetian in 1356, 495 = the first instruction of 409;
+  our inference).
+- **Unsettled within confirmed rows:** 60, the authentication »MCCCLVII, indictione quarta, die XX augusti« does not hold together;
+  3 and 268 carry indictions one off (the edition marks them).
+- **Our observations, not the authors':** 240's »10« is the indiction misread as a day (Porčić reads »и(ндикьть) .і.«); Porčić's
+  remark that 287's month line has an indiction does not fit (it has none).
+- **Hungaricana:** 279 (DL 4663) not found: the DL holds a charter of Bishop John of Veszprém, 1357. 246's DL is 4596, not 4569
+  (probable). DL 431 (269, 296): one record has »Béla IV 1256-06-12, transcript 1357« (Louis I's confirmation of 1356 under the
+  wrong king?), the chapter's transcript is dated 9 April 1356; both linked as probable. 277: archive »original«, edition
+  »17th-century copy«. 200: the archive files it in a confirmation of 1367 (DL 33603) and again under DL 33604.
+- **Edition's notes that disagree with the charters they cite:** 23 (13 / 10 Sept. 1317), 51 (summary dates the division by
+  the king's order), 122 (»3 June 1350« for 1353), 130 (»14 May« = 125 of 25 May), 203 (»27 December« = 158 of 27 Nov.), 222
+  (»25 Nov. 1328« = IX/351 of 25 Oct.), 224 (»19 July 1345« = XI/167 of 20 July), 246 (ban Nicholas for ban Stephen), 254
+  (Ladislaus 1279 for Duke Coloman), 328 (»8 April« = 256 of 18 April), X/71's note (»21 March 1352« = XII/58 of 25 March).
+
+## Vol. XII, stage 3: readings (2026-12-24)
+Seven `charter-reader` agents (Sonnet) read 491 charters; the eight from newer editions were read by hand (Porčić 2017: 59, 209,
+240, 245, 287, 303, 304; Halász–Miljan 2014: 235). 499 summaries, 103 with a doubt (78 of them about the editor's regest). All
+summaries are `machine`, unreviewed, not reread against the Latin.
+- **Editor's regest against the text (readers' judgement, kept in the doubt fields):** 3 (seller Joachinus, not Jakob), 41 (Peter
+  Paharos, not Paul), 87 (Benedict and Nicholas sell to the ban; the editor has the ban recognising their parts), 89 (grain, not
+  salt), 94 (Stephen son of Peter of Gorbonok), 135 (only the parcels between Kysffalud and Komar), 144 (Mike son of Matthew), 146
+  (Gregory son of Curiac of Krbava and Budislaus Ugrin), 246 (Ban Stephen), 248 (daughters, not sisters), 251 (Innocent VI copies
+  John XXII's order), 256, 261, 262, 273 (estates not in the text), 274 (a new grant), 289 (Ugolinus is archbishop of Split), 294,
+  309, 310, 323 (pallium, not residence), 330 (castellan Stephen son of Andrew), 331 (Emeric of Vodica; vicar of Slavonia), 347 (a
+  notarial report of an investiture), 354 (the sale is undone), 360 and 492 (Count Dujam of Blagay, not »Babonić«), 381 (Gregory;
+  Byglane), 393 (Béla without a number; the editor's »Béla III« with 1242), 408, 412, 414 (lead, debts, news from Slavonia), 426
+  (half the grazing for three years), 449 and 452 (addressee and bans not named in the text), 457 (Marin de Goce), 490 (Templars
+  and Hospitallers).
+- **Read from the editor only:** the Cyrillic 46, 205, 219, 288, 344 (OCR unreadable; summaries say »according to the editor«).
+- **Forms by our reading** (rule from the regest overridden): Confirmation 5, 53, 62, 128, 153, 179, 286, 324, 408; Transcript 83,
+  111, 133, 140, 180, 425; New act 11, 37, 86, 208, 211, 250, 274, 346. Issuers by hand: 189, 340 (town), 288 (Vojislav), 369
+  (the petitioning cardinal, as for supplications in XI), 394–395 (the barons' commissioners).
+- **Places:** Kw = Kő (Banoštor), 309, 317, 335, doubtful; Athyna = Voćin after Engel (129, 171), doubtful; Koztanycha =
+  Hrvatska Kostajnica (33, 65) and Komogoy = Komogovina (65, 68), doubtful; Nog Kemluk = Kalnik (96), doubtful; Blagay = Blagaj
+  on the Korana (54, 232, 420, 425). Places of writing by name only (doubtful): 73 Torda, 116/121 Gora (Petrinja), 181 Ivanić, 188
+  Cazin, 228 Visoko, 250 Neretva (Drijeva?), 307 Pont-de-Sorgues (Avignon), 344 Bobovac, 416 Brinje, 430 »U Željeznom« as Vasvár,
+  444 »Cesonu« as Cesena. Pag's acts (61, 76, 89, 108, 151) are mapped to the island. Not mapped: 94, 173, 316, 394, 395, 414.
+- **Prices:** 54 rows. Left out: 62 (salt prices per hundred modii) and 426 (a lease of grazing rights). 361's sum is damaged.
+- **Cited documents:** 237 reported; none of the dated ones is in the database (matched by date and checked), so no new links.
+
+## Vol. XII, stage 5: publication (2026-12-24)
+Site built with all 499 charters; checks passed. Still open from earlier stages: doubtful dates 10, 240, 257, 283, 327, 443, 494,
+495 (495/409 stays in the build's double-printing list); 32's place of writing; 279's DL record; 593 place mentions; places of
+writing of 94, 173, 316, 394, 395, 414; the Cyrillic 46, 205, 219, 288, 344 read from the editor only.
+
+## Vol. XIII, stage 1: text (2026-12-24)
+- Dates for stage 2: 322 (Summarium 1364, date line 1365), 409 (Summarium »26. augusti«, date line 26 October), 76 (text
+  »sexto decimo … februarii«, date line 19 February). Read by hand and differing from the edition: 87 (text 21 May, edition
+  21 April by its footnote), 160 (April 1362 by »instantis mensis aprilis«, stored 7 May), 299 and 300 (to doge Giovanni
+  Dolfin, d. 1361: 1358–1360 rather than »about 1364«; the reader's inference). Doubts: 143 (weekday does not fit), 186, 295,
+  407 (indiction from 1 January), 287 (»Liber reformationum g. 1362«, stored 1364). Also 23 »differs« from the program.
+- Non-Latin, not checked (`non_latin.csv`): 180, 287 Cyrillic; 113, 271 Glagolitic endorsements. Look for newer editions of
+  180 and 287 (Porčić 2017, `porcic.py`) in stage 2.
+- 405: a few words after »tactis« printed with broken type (»[concessionibus?] iux[ta]«, my guess), left unreadable.
+- Scan sheets: readings by agents, not proofread; 27 words unreadable and 18 not found on the scan, still flagged.
+- Moved remarks: 113, 160 and six »(Signum not.)« stood at the head of the source note; they are now in the footnotes.
+
