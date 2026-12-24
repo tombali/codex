@@ -36,7 +36,7 @@ OUT = ROOT / "data" / "review"
 FILES = {"AnjouXVIII1334": ("anjou18", "18", 8), "sebok2005_anjou25": ("sebok2005", "25", 8),
          "AnjouSupplementumII": ("anjou_supp2", "S2", 12), "piti_aoklt24": ("piti2000", "24", 8),
          "AnjouXXIX1345": ("anjou29", "29", 8),
-         "AOkl_XXX_1346": ("anjou30", "30", 8)}
+         "AOkl_XXX_1346": ("anjou30", "30", 8), "anjou33.pdf": ("anjou33", "33", 8)}
 ANJOU_KEYS = re.compile(r"^(anjou\d+|anjou_supp\d|piti2000|piti2007|sebok2005)$")
 MONTHS = {"jan": 1, "febr": 2, "márc": 3, "ápr": 4, "máj": 5, "jún": 6, "júl": 7, "aug": 8,
           "szept": 9, "okt": 10, "nov": 11, "dec": 12}

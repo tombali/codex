@@ -47,6 +47,12 @@ Croatian translations. Design: `docs/architecture.md`.
   once per batch with the combined queries `searches.py next` prints, and logged for every charter (user's
   decisions, 2026-12-21). The Internet Archive is searched only for doubtful (date or place of issue), papal and
   Dalmatian charters; `next` asks for it only there (user's decision, 2026-12-23: 24 finds in 515 searches).
+  Four topical searches fill the gaps (user's decision, 2026-12-23), each only where it fits: `serbian` (Serbian and
+  Montenegrin literature: Serbia, Zeta, Dubrovnik, the Montenegrin coast), `bosnian` (the Bosnian Church), `zadar` (Zadar
+  prosopography: private acts issued in Zadar) and `naples` (Italian work on the Angevin registers).
+- Every charter is also searched in the CDC citation form (`citeform`: »CD XI, 352« by page, or by charter number) on Scholar,
+  Google Books, Hrčak and Academia.edu (user's decision, 2026-12-24). A hit is cited only after its passage is read and matched
+  to the charter's content: page and number get mixed up, a page holds two charters, and »CD« is also Fejér and others.
 - What only the user can do (robot checks, downloads by hand) goes in `searches.py todo`, not only in the diary.
 
 ## Tools (use these; do not write one-off scripts for the same jobs)

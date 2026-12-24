@@ -79,11 +79,45 @@ start: try the Latin name forms, and Croatian and Hungarian ones.
   session: split a long Scholar list over sessions (≤ 80 each). The Internet Archive full text is slow:
   »Searching…« for about a minute before the results (2026-12-22). Wait 60–90 s before calling it `blocked`.
   Its full-text search ignores OR (a grouped query gave 0 hits for words the CDC contains, 2026-12-23): one word a query.
+- **The CDC citation form (`citeform`, user's decision, 2026-12-24).** Croatian authors cite a charter as »CD XI, 352«
+  (volume and page; also CDC, DZ, Smičiklas, »CD XI:352«, »Cod. dipl. XI. 352«), and some by charter number (»CD XI, 381«,
+  »CD XI, br. 268«, »CD XI 331, 437« = no. 331 on p. 437). Name searches miss these: in the 20-charter test (Vol. XI batch 4)
+  the citation form gave 13 citations from 11 works, most found by no name search. `next` prints the queries: Scholar one
+  query per charter (or same-day group), Google Books, Hrčak and Academia.edu several charters per query. Log `citeform` for
+  each charter. **Read every hit before citing, and match it to the charter's content** (names, places, date, what is said):
+  - page or number: »CD XI 381« may be p. 381 (XI/288) or no. 381 (XI/381); Halász 2009 numbers charters, Pernjak 2017 too;
+  - a page holds the end of one charter and the start of the next: Šenoa's »XI 350« is XI/266, not XI/267, which starts there;
+  - a wrong volume or date: Petrović's »CDC XI 352-3, 1356« is CDC XII (XI/268 is from 1347);
+  - other »CD«: Hungarian authors' »CD« is Fejér's *Codex diplomaticus*; also the Damascus Document (Qumran), Augustine's
+    *De civitate Dei*, the *Codex diplomaticus Moraviae*, Długosz (»Dz.«). Pages below 20 drown in them;
+  - a hit seen only in a snippet stays a lead (log it, `docs/review.md`); download and read it (Hrčak, dizbi.hazu.hr freely).
+  A work found this way is read for the whole volume (`cites.py`), like any other; a scan without a text layer is OCR'd
+  (`cites.py` cannot see it). Rejected hits go in `docs/review.md`, so they are not picked up again.
+- **Prominent scholars' books.** N. Klaić, Budak, Ančić, Foretić, Raukar, Margetić, Kurelac and others cite the CDC throughout
+  their books; few are online in full. Before a volume's search is finished, run `cites.py --volume NN --in FOLDER` on every
+  such book in `sources/` and cite what it says about each charter; books not in `sources/` go in `searches.py todo`
+  (the user gets them), named in full.
 - **Internet Archive only for some charters (user's decision, 2026-12-23):** doubtful (date or place of issue), papal
   (issuer »Pope or papal legate«) and Dalmatian (issued in Dalmatia or Venice) charters; `searches.py` (`archive_wanted`)
   asks for it only there and counts the other charters done without it. Up to then: 24 finds in 515 searches, all in
   Vol. X, many of them the CDC's own sources (Theiner, Nagy, Tkalčić); the new works were old books (Ostojić, Skok,
   Brozović, Eubel, Fermendžin) on papal and Dalmatian charters.
+- **Topical searches (user's decision, 2026-12-23)** fill the gaps the general sites leave. The count of uncited charters
+  found 63 searched Vol. X charters mentioned nowhere, most of them coastal, and 42 of 43 Dubrovnik–Serbia charters of
+  Vols. VIII–IX without literature. `searches.py` (`selective`) asks for each only where it fits, and `next` prints its query:
+  - `serbian`: Serbian and Montenegrin journals and theses (doiSerbia, SCIndeks, *Istorijski zapisi*, NaRDuS, the
+    Belgrade Faculty of Philosophy repository), for charters on Serbia, Zeta or the Nemanjići, issued at Kotor, Budva,
+    Bar or Ulcinj, or issued or kept in Dubrovnik. Try the Serbian forms of the names (and Cyrillic when the Latin gives
+    nothing). Unread leads in the log, to be read first: Ječmenica, *Stari srpski arhiv*, Pirivatrić 2013,
+    Stojanović 1929 (and Porčić 2017, `porcic.py`).
+  - `bosnian`: literature on the Bosnian Church (»Crkva bosanska«, krstjani, patareni), for charters on Bosnia and its
+    heretics (for example Benedict XII's letters, X/371–373).
+  - `zadar`: Zadar prosopography (University of Zadar journals and theses: Morepress, repozitorij.unizd.hr; Dabar), for
+    acts of private persons issued in Zadar. Search the family names (de Cadolinis, de Pilloso …). Unread leads in the
+    log, to be read first: Rilović's 2026 thesis and »Mechanisms of Immovable Property Transfer…«.
+  - `naples`: Italian work on the Angevin registers of Naples (»registri angioini«, the *Ricostruzione* volumes), for
+    charters kept in the Naples registers.
+  A searched volume is not finished until its topical searches are logged too: Vol. X has them still to do.
 - **Browser, a few at a time.** No scripts that query the sites. A CAPTCHA or a block means stop on that site
   and log `blocked`; never get round it. Finish the batch on the other sites. At the start of a session run
   `searches.py blocked` and retry each blocked site once for all its charters (spaced out, as for Google).

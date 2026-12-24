@@ -2,7 +2,29 @@
 
 Newest first.
 
+## 2026-12-24
+- `cites.py`: page lists read in full, dates skipped in lists, mismatched »Isto« pages flagged, CDS/CDCDS/DZ forms; Majnarić 2021 added (no Vol. VIII–XI references).
+- Literature: Obsidio Iadrensis (2007), 56 citations for Vols IX–XI; N. Klaić, Povijest Hrvata u ranom srednjem vijeku (1975), 2.
+- `searches.py`: new site `citeform` (CDC citation form, by page or charter number; queries in `next` and `blocked citeform`);
+  `volume-search` skill and CLAUDE.md: the step, its reading rule, and prominent scholars' books. Todo 29: ten books to get.
+- Vol. XI: Buturac 1984 (dizbi.hazu.hr), Belaj, Benyovsky Latin 2013 and Petrović 2021 downloaded and read: 6 citations
+  (XI/3, 268 ×2, 269, 270, 336); 3 works added.
+- Vol. XI: Google Books retried for batch 4 (20 charters), and a test search by the CDC citation form (»CD XI, page/number«) on
+  Scholar, Books, Hrčak and Academia.edu: 9 citations (Gajer 1978, Balog 2005, Pernjak–Smiljanić 2017, Ostojić 1987, Ivšić 2015,
+  Stipišić–Šamšalović 1959 ×2, Klaić 1900 ×2), each checked against the charter's content; 6 works added; 29 search-log lines.
+
 ## 2026-12-23
+- Vol. XI: Anjou XXXIII, Karbić–Miljan 2012 and Dočkal 1952 downloaded (Academia.edu) and read: 27 Anjou XXXIII citations
+  (XI/385–425), Karbić–Miljan for XI/288, 289, 313, 380, Dočkal for XI/381 and IX/326, 336, 381; 2 works added. `anjou.py` reads Anjou XXXIII.
+- Vol. XI, literature search batch 4: about 88 citations (Heller 1978/1980/1980b for the whole volume, Anjou XXXI, XXXIII, LIII,
+  Lučić 1974, Ivančan 1904, Tkalčić 1886, Pesty 1880, Hrčak works on Obrezina); 6 works added; 5 Hungaricana links; XI/406 and
+  XI/326 flagged doubtful, XI/268 confirmed. `cites.py` reads »Cod. XI, 352« and »SCD XI, 21«.
+- `searches.py`: four topical searches (`serbian`, `bosnian`, `zadar`, `naples`), each asked only for the charters it fits
+  (`selective`); `known` lists only the sites asked for. CLAUDE.md and the `volume-search` skill updated.
+- Vol. XI, literature search batch 3: 94 citations, 9 works added (Karbić 2000, Jakšić 1998, Antoljak 1962, Majnarić 2007,
+  Sekulić 1990, Klaić 1897, Pesty 1880, Dujmović 2018b, Šišić 1914, Horváth–Huszár 1956); XI/336 flagged doubtful (probably 1 May 1348), XI/486 note extended.
+- Vol. XI: Karbić 1999, Jaklinović 2018, Alduk 2022 and Isailović 2019 added and cited (XI/86, 157, 158, 192, 486);
+  XI/486 date flagged doubtful (1350 or 1351); user tasks 17, 21, 23, 24 done.
 - Vol. XI: Anjou XXX read locally (`anjou.py` FILES): 37 new citations; Piti 2017 and 2022 added to `literature.csv` and
   cited for XI/76, 126, 255; XI/197 = XI/255 (`charter_links.csv`, same); user task 22 done.
 - User task 22: Anjou XXXIV is no longer to be saved by hand; it is read on the Hungaricana Library; Piti's two articles given in full with their file links.

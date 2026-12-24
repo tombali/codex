@@ -1845,3 +1845,105 @@ Batch: 11-0193, 0216, 0314, 0481, 0482, 0086, 0118, 0137, 0200, 0204, 0207, 0399
   page/number); Škrinjar 2015, 41 candidates. These need the same passage-by-passage reading.
 - cdc-11-0011: DF 233098 holds many Hungaricana records; the one for 9 Oct 1342 was not found among the first hits.
 - Internet Archive: its full-text search ignores OR. From now on it is searched only for doubtful, papal and Dalmatian charters (user's decision).
+
+## Vol. XI literature search, batch 3 (2026-12-23, 20 charters, 15 sites + topical)
+Batch: 11-0486, 0107, 0116, 0125, 0148, 0149, 0173, 0179, 0182, 0183, 0185, 0190, 0191, 0199, 0219, 0225, 0226, 0233, 0237, 0240.
+- cdc-11-0336 (from the Lučić research, artifact »Lučić's manuscript and the date of Mladen III's death«): the CDC's source, the
+  Bullettino 4 (1881) print of Lučić's Split extracts, has the »1 martii« note on p. 119 between 26 April and 12 May; the March entries
+  are on p. 103. The project reads 1 May 1348 (misread month); Karbić 2000 only says »wrong dating (to March)«. Kept as printed, flagged
+  doubtful; the manuscript (NAS Split, OIL vol. 536, fol. 115'; HAZU copy Lucius XX-12, vol. 20, p. 58) is a user task.
+- cdc-11-0334 (not checked further): its entries (21 Feb – 9 June 1348) are the same that the Bullettino prints as Split council
+  decisions; its 21 Feb entry duplicates XI/333. The note of 23 Oct 1347 reads »nuptias sororis Comitis Mladini«, while Karbić (n. 478)
+  cites fol. 114' for Mladen's own marriage.
+- cdc-11-0486: the date is discussed by Karbić 1999 (1351), Antoljak 1962 (1351 or 1352), Jakšić 1998 (about August 1350); Šišić 1914
+  and Klaić 1897 print it »about 1350«. Edition's date kept (date_checks). Šišić reads Podbursana as Podgrađe or Podbrđani (?), Jakšić as
+  Podbrižane at Šopot near Benkovac: the gazetteer still has to get Podbrižane (`gazetteer.py`).
+- Begonja 2017: »CD 11, str. 483, isp. 393 (1329.)« is really CD IX; »CD 11, str. 2, isp. 2« (St Silvester batutorum) does not match XI/2.
+  Neither cited.
+- Gunjača, Tiniensia: »O. c. str. 197« may be XI/149; unresolved, not cited.
+- Antoljak 1962: page numbers counted from the PDF (first page = 55).
+- Karbić 2000: his table gives XI/345 as 30 March; the text has »die vltimo exeunte mensis aprilis«: a slip.
+- Heller 1978: the 1344 reading of XI/109 came from the OCR text.
+- dujmovic2019, cdc-11-0027: he cites »CD XI, 38« (the page where XI/27 begins) and says Benedict and Beke bought Kaneuicha; the charter
+  records a division. Matching to no. 27 is the project's reading.
+- cdc-11-0183: Cucliça is indexed as Kukljica on Ugljan in the inventory of the Zadar commune's archive (2006, p. 410, snippet only).
+  Gazetteer lead; the place stays doubtful until read.
+- Pisk 2011b (Garić appendix) gives no sources: the matches to XI/50, 105, 148, 470 are the project's conclusion.
+- Not cited, read: Gulin 2014 (chapters' seal privileges from 1371: no Vol. XI charter; local `gulin2014`, for Vol. XIV and later);
+  Bećir 2022 review of Miljan (only the 1351 assembly, CD XII); Antonić 2021 and Pavleš 2022 (no Vol. XI charter).
+- Leads not read (downloads to be asked, or not free): Numizmatikai Közlöny 54–55 (1955–56, REAL-J, XI/125); Karbić's doctoral
+  thesis on the nobility of Zagreb county (dr.nsk.hr hrstud:961); Muzej Prigorja »Obrisi jednog vremena« (XI/182); Brkanić 2026
+  Korođski thesis (local, already cited: run `cites.py` for Vol. XI); Katić 2020 (not local); Heller, Comitatus Posegaensis (1973),
+  174 (XI/191, snippet); Arhivski vjesnik 9–12 (1967), 74 (Zelnycha, XI/240); Standl, »Grad Kalnik« (XI/237); Tkalčec 2018, Castrum
+  Bene 21 (Veliki Kalnik, XI/237); Pisk 2015, Annales Universitatis Apulensis 19 (Garić's wealth, XI/148, 225); Trožić on Kamengrad
+  (XI/219); Guldescu 1964, Antoljak 1980 (Pacta), Margalits (Horvát történelmi repertorium) on the Podbursana assembly (XI/486);
+  Škrinjar 2015 (local, 41 candidates for Vol. XI, still to be read).
+- Blocked this session: Google Scholar (robot check on the first query: all 20); Hungaricana archives and Library (504 Gateway
+  Time-out: 16 and 14 charters); Internet Archive for XI/116 (search error). Retry with `searches.py blocked`.
+- New this session: topical searches `serbian`, `bosnian`, `zadar`, `naples` (user's decision after the count of uncited charters).
+  Vol. X and the earlier Vol. XI batches still have them to do. Also from that count: X/260 is logged as found (Marasović-Alujević
+  2022, Ostojić 1964 II 402) but has no literature row.
+- brkanic2026 read for Vol. XI with `cites.py`: the »new« hits (XI/52, 65–67, 387–388, 398–399, 431) are Fejér's CD XI, not Smičiklas,
+  or the page range in n. 480 (»Smičiklas, CD XI, str. 508-570«, DL 4108), taken as a slip for 568–570 (XI/432, already cited). Nothing added.
+
+### Vol. XI literature search, batch 4 (2026-12-23)
+- cdc-11-0406: CDC XI prints 2 June 1349; Anjou LIII (Piti 2024) no. 238 gives 22 May 1369 from the original DL 34106 (edition
+  Smič. XIV 183–184), Anjou XXXIII no. 401 keeps 1349 (Pozsony transcript of 1770, DL 34298). Probably one charter printed twice
+  (XI and XIV). `date_checks` doubtful; not changed until the original or Vol. XIV is checked.
+- cdc-11-0326: »vigessimo secundo die ante festum natiuitatis domini« = 3 December (CDC, Mályusz) or 4 December (Anjou XXXI
+  no. 1119), depending on whether Christmas is counted. `date_checks` doubtful; 3 December kept.
+- cdc-11-0381 and 0326: Anjou XXXI/XXXIII list no original (»E.: –«) and mark the Budapest copies (DL 32761, 35191) as »Fk.«,
+  while the CDC's tradition is »Original«. What the editors mean by »Fk.« has not been checked; tradition left as it is.
+- Lučić 1974, n. 75: »SCD XI, 459« for Lastovo place names (Pasjeka, Laze, Kal) falls inside XI/347 (Zagreb, 1348): a misprint;
+  not cited. Footnote numbers of Lučić are read from OCR.
+- Lučić 1974 reads XI/317's »Na Pergoue Potpogagnichelmes« as »Na Prgovu pod poganji hom« (Prgovo field, eastern Lastovo):
+  gazetteer lead for that place (still »?«).
+- Ivančan 1904: the matches of his »1346 fassio« (Orssich register) to XI/243 and of his 1348 Zakrapina renunciation to XI/340
+  are the project's identifications.
+- Heller 1980/1980b/1978 rows for the whole of Vol. XI (cited this session): four notes on page or year slips (XI/27, 210, 268, 289).
+- Leads not read: Tkalčić 1886 (Archdeacon John of Gorica) should be read in full for Vol. XI (only pp. 117–118 read, XI/268);
+  Thallóczy, Jajca (1915), 286 (XI/406); Halász 2025 (Louis I's itinerary, XI/288–289); Pisk 2015 (Garić); Andrić 2008 (XI/288);
+  Mályusz, LK 3 (1925), 101 (XI/381: seen in Anjou XXXIII) and LK 8 (1930), 70 (XI/326); Academia.edu leads in `searches.py todo` 27.
+- Blocked this session: Google (CAPTCHA), Scholar (robot check), Bing (robot check): books, fullview, scholar, ceeol, researchgate,
+  repositories and the topical zadar (267) and serbian (282, 317, 355) searches for all of batch 4. Retry with `searches.py blocked`.
+
+### Vol. XI: citation-form test (2026-12-24)
+- Leads seen in snippets or listings only, not read: Belaj, *Templari i ivanovci na zemlji svetoga Martina* (Academia.edu 6179536),
+  »CD XI:352, dok. 268« on Prevlaka's 1347 boundaries (XI/268); Benyovsky Latin 2013, »Kuće obitelji Lučić u srednjovjekovnom
+  Trogiru« (Academia.edu 3695662), »CD, XI., 444« (XI/336); Buturac 1984, »Popis župa zagrebačke biskupije 1334. i 1501.«
+  (dizbi.hazu.hr, scan) for »CD XI 4« (XI/3) and »CD XI 352« (XI/268); Petrović 2021, *The Development of the Episcopal Office in
+  Medieval Croatia-Dalmatia* (Academia.edu) for »CD XI 352/353«; Novak 1939 (JIČ, 58 n. 77, »Smičiklas, XI 419«, Miha Školar: fits
+  the notary »Michael scolaris« of XI/317); Goldstein 1996, 36 (»CD XI, 380-381, 382-383«: XI/288–289); N. Klaić, Historijski zbornik
+  11–12 (1960), 136 n. 80 (XI/289); Barle–Laszowski 1910, 383, Wippel 1963, 75, Kaj 1984, 62 (XI/251); Karácsonyi 1900, 73/87
+  (XI/3); Klaić, Poviest Bosne (1882), 114, and Jurišić 1972, 12 (XI/269–270); Fine 1994, 340 (XI/288); Basaj 1987, 402 (XI/269);
+  Dotto 2008, 123 (XI/355: the will may be edited there, which would be a newer edition to check under `volume-dates`).
+- Rejected after reading, so that they are not picked up again: Halász 2009 »CD XI. 330« (charter no. 330, not page 330 = XI/251);
+  Ostojić 1987 »CD XI 402« (a Zadar act of 1349: neither page 402 = XI/305 nor no. 402); Barbarić 2001 »CD XI 331, 437« (no. 331);
+  Klápště 2007 »CD XI: 469« (Delekovec; not in XI/354–355); Hungarian »CD XI« references are Fejér.
+- Ivšić 2015 dates XI/406 1349 after the CDC; the charter is doubtful (probably 1369), see batch 4 above.
+- Pernjak–Smiljanić 2017 cites »CD, IX, 326 / 336 / 381« by charter number (inserts of XI/381): not yet cited for Vol. IX.
+- Downloaded and read the same day (user's approval): Buturac 1984 (cited for XI/3, 268), Belaj (XI/268), Benyovsky Latin 2013
+  (XI/336), Petrović 2021 (XI/269–270). Petrović's »CDC XI, 352-3, May 11, 1356« (five times) is CDC XII: rejected for XI/268.
+  Belaj's year of publication is not on the PDF (literature.csv says n.d.). Belaj, 155, reports Ćuk 1942, 144, citing
+  »CD XI:268, dok. 352« for the lepers' ford near Šćitarjevo and takes it for another document; it is probably XI/268 with page and
+  number swapped (project's reading; Ćuk not seen). Belaj, 131, also cites »CD XI:564, dok. 429« (Paris's will, 1350): not checked.
+- Buturac 1984 cites about 15 more Vol. XI places (»C. D. XI, 128, 240, 269, 332, 257, 353, 252–253, 588, 611, 528, 86, 529, 487, 493«),
+  read from OCR in the session scratchpad (not kept); `cites.py` finds none, the PDF has no text layer. Some cannot be one
+  charter's pages (»1350 … XI, 252, 588«): read each passage before citing.
+
+### Obsidio Iadrensis (2007) and N. Klaić 1975, read for Vols IX–XI (2026-12-24)
+- `obsidio2007` (OCR'd: its text layer is a broken font; printed page = PDF page − 4): 56 citations (IX 1, X 22, XI 33),
+  every one matched to the charter by the person, office and date named. Most are the biographical notes (pp. 296–320) and the
+  chronology of events (pp. 21–35). Rejected: the »Isto, dok. …« references after a CDC one on pp. 298 and 301 (XI 396, 411,
+  422, 425–427, 437, 492; X 285, 410, 447, 680, 716) are Ljubić, *Listine* II–III (their pages do not fit the CDC);
+  »X, dok. 6« is a date (»dok. 54, 6. 6. 1333«). Neighbours rejected by name: XI/9, 47, 78, 110, 211, 228, 257; X/18, 20, 22,
+  37, 39, 79, 210, 279, 294, 299 (Franjo Jurjević is in X/300), 316, 425, 50, 53, 57, 90, 138, 442.
+- Doubts: XI/247 is cited in a note on the possible authors of the chronicle without the person being clear in the OCR (Grisogonus
+  de Zigalis?); XI/149: the editors say Louis confirmed to Budislav »the possessions of John son of George«, the charter speaks of
+  his own hereditary lands (not checked further); XI/167: »Klokoč« is the editors' reading of Kolkatfeu.
+- `cites.py` reads only the first page of a list »CD 10, str. 21, str. 23« / »str. 64, 122, 123«: X/21 and X/80 were found by hand.
+  Fix the list parsing.
+- `klaic1975`: the EPUB the user gave is *Povijest Hrvata u ranom srednjem vijeku* (1975), not *…u razvijenom srednjem vijeku*
+  (todo 29). Two references, both cited (X/291 p. 391 n.; XI/486 p. 33 n.); the EPUB page files hold two printed pages each.
+- `majnaric2021` (Specimina Nova 11, 2021, supplied by the user): cites CDC II and XIII only (»CDS XIII. nr. 54«) and DL 38492,
+  38517, none in Vols VIII–XI. Added to literature.csv for later volumes (XIII onward); no charter rows.

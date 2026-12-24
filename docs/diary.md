@@ -2026,3 +2026,167 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - Anjou XXX gives DL/DF numbers for many of these charters (e.g. DL 3828, 33322, 35174, 33660, 35853, 66508, 66509;
   DF 256333, 256336, 230405, 282333, 255431, 219384): Hungaricana record links still to be looked up, a few at a time.
 - I did not run `searches.py have` before asking for the 2022 article: run it before every request.
+
+## 2026-12-23 (Vol. XI: Karbić, Jaklinović, Alduk, Isailović)
+
+**Done**
+- User tasks 17, 21, 23, 24 (user's approval of the downloads; Karbić saved by the user). Files in `sources/secondary/`:
+  `karbic1999/` (scan, OCR'd), `jaklinovic2018/` (FFZG repository ODRAZ; Dabar showed a robot check and was not used),
+  `alduk2022/` (dr.nsk.hr), `isailovic2019/` (Građa o prošlosti Bosne, doisrpska.nub.rs). All four in `literature.csv`.
+- Karbić 1999: XI/486 (first known general congregation, Podbrižane in Luka). He dates it 1351; the text has MCCCL:
+  `date_checks` doubtful, the edition's date kept. Podbursana = Podbrižane (his identification) not yet in the gazetteer.
+- Jaklinović 2018 (the Vrbovec thesis; author not Dorić as the repository listing suggested): XI/86.
+- Alduk 2022: XI/192 (Sinj and Cetina for Knin, November 1345).
+- Isailović 2019: a new critical edition of XI/158 from the original DL 87181 (with the 1381 transcript DL 38486);
+  also XI/157 and 192 cited.
+- Acta Clementis VI (task 20): no free copy found online; still open.
+- Build: checks passed.
+
+**Open**
+- XI/158: take Isailović's text into `editions.csv` and `edition_texts/` (stage-2 rule: a newer edition replaces the
+  CDC text), and compare it with an OCR reading of its pages.
+- Jaklinović 2018 also cites Vols VIII–X (VIII 396, 459–460, 521–522, 556, 572–574; IX 245, 311, 424; X 423–424);
+  Alduk cites X 619–620; Isailović cites IX 101–102 (no. 87, a doubtful note dated 1322). Read and cite them in the
+  next `cites.py --cited` pass.
+- Gazetteer: Podbursana (XI/486) = Podbrižane, county of Luka (Karbić).
+- Hungaricana links: DL 87181 and 38486 (XI/158).
+
+## 2026-12-23 — Vol. XI literature search, batch 3; topical searches
+**Done**
+- Batch 3 of Vol. XI (20 charters) searched on all sites. 94 citation rows and 9 works added. Works read for the whole volume:
+  Kekez 2011 (22 charters), Karbić 2000 (16), Ivšić 2014 (10), Antoljak 1962, Szeberényi 2012, Begonja 2017, Pisk 2011/2011b,
+  Sekulić 1990, Dujmović 2018b/2019, Majnarić 2007; Klaić 1897, Pesty 1880 and Šišić 1914 read online.
+- Hrčak downloads: Jakšić 1998, Antoljak 1962, Majnarić 2007, Bećir 2022, Gulin 2014.
+- A background agent researched Lučić's manuscript (vol. 536) for XI/336: artifact »Lučić's manuscript and the date of Mladen III's
+  death« (https://claude.ai/artifact/6djjppanYT6iL5xYc6fQFp). The note is printed out of order (between 26 April and 12 May):
+  probably 1 May 1348. date_checks updated; todo 25 to check the manuscript.
+- A second agent counted the charters without literature (report in the session scratchpad, not kept): in Vol. X 63 searched
+  charters are mentioned nowhere, most of them coastal (Zadar private acts, Dubrovnik–Serbia, Naples registers).
+**Decided**
+- User: add four topical searches to the literature search (`serbian`, `bosnian`, `zadar`, `naples`), each only for the charters it
+  fits (`searches.py selective`); documented in CLAUDE.md and the `volume-search` skill.
+**Open**
+- Blocked: Scholar (all 20), Hungaricana archives and Library (504), Internet Archive for XI/116.
+- Topical searches for Vol. X and Vol. XI batches 1–2; the Serbian and Zadar leads named in the skill.
+- User approved both downloads: Numizmatikai Közlöny 54–55 downloaded, Horváth–Huszár 1956 cited for XI/125 (10 works now);
+  Karbić's thesis on Zagreb county stopped at dr.nsk.hr's robot check: `searches.py todo` 26.
+- X/260: logged as found (Marasović-Alujević 2022, Ostojić II 402) but no literature row.
+- Gazetteer: Podbrižane (XI/486), Kukljica for Cucliça (XI/183).
+
+## 2026-12-23 — Vol. XI literature search, batch 4
+**Done**
+- Batch 4 of Vol. XI (20 charters, `next 20 --fresh`) searched and logged on every site (77 log lines). About 88 citation rows.
+- Heller's gazetteers (heller1980, heller1980b, heller1978) cited for the whole volume, about 49 rows, each attestation's year and
+  name form matched to the charter text; four page or year slips noted.
+- Anjou XXXI and XXXIII regests read on the Hungaricana Library for 275, 288, 289, 295, 296, 305, 326, 381, 401, 406; Anjou LIII
+  (Piti 2024) for 406. Other works read: Lučić 1974 (8 Lastovo charters), Ivančan 1904 (003, 170, 243, 340), Tkalčić 1886 (268,
+  via MDZ), Pesty 1880 (326, via MDZ), Dujmović 2019 (386), Jireček 1904 (355, Internet Archive).
+- Hrčak downloads (allowed): Vručina 2021, Ladić 2011, Dujmović 2016, Pofuk 2026, Sekulić 1989 (`sources/secondary/<key>/`).
+- 5 Hungaricana links (252, 275, 289, 296, 305).
+- Dates: XI/406 doubtful (Anjou LIII: 22 May 1369, Smič. XIV 183–184); XI/326 doubtful (3 or 4 December, how the 22nd day before
+  Christmas is counted); XI/268 confirmed (13 March; Tkalčić gives the feast day).
+- `cites.py`: PREFIX also reads Heller's »Cod. XI, 352« and Lučić's »SCD XI, 21«.
+- Build: checks passed.
+**Decided**
+- With Google, Scholar and Bing all showing robot checks, the Google-based sites (books, fullview, scholar, ceeol, researchgate,
+  repositories, zadar, serbian) are logged `blocked` for the batch and left for a retry; DuckDuckGo ignores site: with OR.
+- Academia.edu downloads were not asked for this session; they are in `searches.py todo` 27.
+**Open**
+- Retry the blocked sites (`searches.py blocked --volume 11`, todo 28).
+- Unread leads and doubts in docs/review.md, »Vol. XI literature search, batch 4« (Tkalčić 1886 in full, Thallóczy's Jajca,
+  Halász 2025, Pisk 2015, Andrić 2008, Mályusz LK 1925 and 1930).
+- Gazetteer: Napergoue Potpogagnichelmes (XI/317) = Na Prgovu pod poganji hom, Lastovo (Lučić).
+
+## 2026-12-23 — Vol. XI, the three Academia.edu downloads (todo 27)
+**Done**
+- Downloaded from the user's Academia.edu account (free tier; the $1 »PDF Pack« offer declined each time; plain PDFs, no zip):
+  Anjou-kori oklevéltár XXXIII (1349) (`anjou33`), Karbić–Miljan 2012, »Knezovi Zrinski u 14. i 15. stoljeću« (`karbic2012`, new),
+  Dočkal 1952, »Povijest pavlinskog samostana svetoga Benedikta u Bakvi«, printed in Begović 2020 (`dockal1952`, new).
+- `anjou.py` reads Anjou XXXIII (FILES); 37 leads, 31 »cited«: 27 Vol. XI charters newly cited from anjou33 (385–425), each
+  regest's dates checked against the CDC (all agree; 422's day was already fixed in the overrides).
+- Karbić–Miljan: XI/288, 289, 313, 380. Dočkal: XI/381 and the three inserts IX/326, 336, 381.
+- `searches.py todo done 27`. Build: checks passed.
+**Decided**
+- The Google, Scholar etc. retry for batch 4 (todo 28) is its own job: the user cleared Scholar's robot check and Google works again,
+  so it runs next, in a fresh session.
+**Open**
+- Retry the blocked sites: `searches.py blocked --volume 11` (Scholar 40, books/fullview/ceeol/researchgate/repositories 20 each,
+  Hungaricana 16, Library 13, serbian 3, archive 1, zadar 1).
+
+
+## 2026-12-24 — Vol. XI: retry of the blocked sites (Books) and the citation-form test
+**Done**
+- Google works again. Google Books searched for batch 4's 20 charters by name (Latin and Croatian forms); `books` logged for all 20.
+  Klaić, Povjest Hrvata (1900), 103 read and cited for XI/288 and 289.
+- User's test: search the CDC citation form (»CD XI, page« or »CD XI, number«) on Scholar, Google Books, Hrčak and Academia.edu for the
+  same 20 charters. Every hit was checked against the charter's content before it was cited (user's instruction). 7 citations:
+  Gajer 1978 (268, via Scep), Balog 2005 (251, ialsowcz), Pernjak–Smiljanić 2017 (381, cited by number), Ostojić 1987 (269),
+  Ivšić 2015 (406, the Una boundary), Stipišić–Šamšalović 1959 (252, 305). 8 hits rejected after reading (page/number mix-ups,
+  the neighbouring charter on the same page), and about 15 leads seen only in snippets (docs/review.md).
+- Hrčak PDFs saved (allowed): gajer1978, balog2005, pernjak2017, ostojic1987, ivsic2015, senoa1949, kampus1993, adamcek1977.
+  Two scans (Gajer, Šenoa) read with Tesseract.
+- 6 works added to literature.csv (gajer1978, balog2005, pernjak2017, ostojic1987, ivsic2015, klaic1900). A duplicate key for
+  Stipišić–Šamšalović was added and removed: the work was already `stipisic_samsalovic1959` (`have` with other words missed it).
+**Decided**
+- The citation form is worth a search step: 5 of the 7 citations were found by no name search. But most hits are noise or another
+  charter: a CDC page holds the end of one charter and the start of the next, many authors cite by number, and »CD« is also Fejér,
+  the Damascus Document and others. So every hit is read and matched to the charter's content (names, places, date) before it is
+  cited. Whether it becomes part of the skill is the user's decision, after this sample.
+**Open**
+- The retry of the other blocked sites was not done (scholar names, fullview, ceeol, researchgate, repositories, Hungaricana,
+  Library, serbian, zadar, archive): `searches.py blocked --volume 11`.
+- Stipišić–Šamšalović 1959: 67 Vol. XI charters in the inventory, 3 cited (`cites.py --volume 11 --in stipisic_samsalovic1959`).
+- By-products to cite: 0266 (Ostojić, Šenoa), 0405 (Kampuš, Adamček). Downloads that need approval: Buturac 1984 (dizbi.hazu.hr),
+  Belaj, Benyovsky Latin 2013, Petrović 2021 (Academia.edu).
+
+## 2026-12-24 — Vol. XI: the four downloads from the citation-form test
+**Done**
+- User allowed dizbi.hazu.hr (saved in memory) and approved the Academia.edu downloads. Downloaded: Buturac 1984 (dizbi, scan,
+  OCR'd), Belaj, Templari i ivanovci na zemlji svetoga Martina, Benyovsky Latin 2013, Petrović 2021 (Academia.edu, free tier,
+  the $1 PDF Pack declined each time, plain PDFs).
+- Cited after reading: Buturac for XI/3 (churches of Stubica, Bistra, Stenjevec) and XI/268 (Šćitarjevo); Belaj for XI/268 (the
+  lepers' ford); Benyovsky Latin for XI/336 (Mladen's illness and the plague); Petrović for XI/269–270. 3 works added.
+- Rejected: Petrović's »CDC XI, 352-3, 1356« is CDC XII.
+**Open**
+- Buturac 1984: about 15 more Vol. XI references to read (docs/review.md). Belaj, 131: XI/429.
+
+## 2026-12-24 — The citation-form search becomes a step; the prominent scholars
+**Done**
+- `searches.py`: new site `citeform` (the CDC citation form »CD XI, 352« by page or by charter number). `next` and
+  `blocked citeform` print its queries: Scholar per charter (split at 7 phrases, Scholar cuts long queries), Google Books, Hrčak
+  and Academia.edu several charters per query, with a warning for pages below 20. Logged for the 20 test charters.
+- `volume-search` skill and CLAUDE.md: the step and its reading rule (page/number, two charters on one page, wrong volume,
+  Fejér's and other »CD«), and a paragraph on prominent scholars' books.
+- Count asked for by the user: the project cites almost none of the leading historians. N. Klaić only Izvori (1972) and 4 works
+  by V. Klaić; Ančić 1 article (1 row); Margetić 1 article (1 row); Budak, Foretić, Raukar, Kurelac, Gruber nothing. Local PDFs
+  never read for Vols VIII–XI (`cites.py` candidates, not checked): N. Klaić, Srednjovjekovna Bosna 98 (VIII 50, IX 39, X 6,
+  XI 3); Margetić (3 PDFs) 45 (VIII 12, IX 8, X 25); Ančić 2013 6. Klaić 1967 and the Klaić 1972 TIFs have no text layer.
+- `searches.py todo` 29: ten books by N. Klaić, Budak–Raukar, Raukar, Foretić and Ančić to get.
+**Decided**
+- User: the citation-form search is a step for every charter, with every hit read and matched to the content before citing.
+**Open**
+- `citeform` is now asked for every charter, also those searched before: `status` shows 0 of Vol. XI's 487 charters complete
+  (20 have it). The older volumes (VIII–X) need it too.
+- Read the local books for Vols VIII–XI: Srednjovjekovna Bosna, Margetić, Ančić 2013 (one job a session); OCR Klaić 1967.
+
+## 2026-12-24 — Obsidio Iadrensis and Klaić 1975 read
+**Done**
+- The user supplied *Obsidio Iadrensis / Opsada Zadra* (MSHSM 54, 2007; PDF with a broken text layer, OCR'd, 354 pages) and an
+  EPUB of N. Klaić, *Povijest Hrvata u ranom srednjem vijeku* (1975; converted to PDF for `cites.py`). Stored in
+  `sources/secondary/obsidio2007/` and `klaic1975/`.
+- Obsidio: 83 `cites.py` candidates, 56 cited after matching person, office and date to each charter (IX 1, X 22, XI 33);
+  the rest are Ljubić references, a date misread as a number, or the neighbouring charter on the same page. Klaić 1975: 2 cited.
+**Open**
+- *Povijest Hrvata u razvijenom srednjem vijeku* (1976) is still wanted (todo 29): the EPUB was the early-medieval volume.
+- `cites.py`: page lists (»str. 21, str. 23«) give only the first page. Doubts on XI/149, 167, 247 in docs/review.md.
+
+## 2026-12-24 — cites.py: page lists, ibid pages, CDS/DZ; Majnarić 2021
+**Done**
+- `cites.py`: a page reference followed by more pages (»str. 21, str. 23«, »str. 64, 122, 123«, »str. 252, 588, 611«) now reads
+  every page (`PAGE_MORE`, shared `bare_page`); a list item that starts a date (»dok. 54, 6. 6. 1333«) is skipped; an »Isto, dok. N,
+  str. P« whose page does not fit no. N is marked »probably another work« (Obsidio's Ljubić references); the forms CDS, CDCDS and
+  DZ are recognised. Check: `--volume 8 9 10 11 --cited` gives 1,841 lines against 1,707 with the committed version; no hit lost
+  (the »only old« lines are the same charters with more PDF pages). The new hits are candidates, not read.
+- Majnarić 2021 (supplied by the user) stored and added to literature.csv: nothing for Vols VIII–XI.
+**Open**
+- Read the new `--cited` candidates (about 130 lines, mostly Vols VIII–IX) as one job.

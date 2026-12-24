@@ -420,7 +420,7 @@ cdc-11-0470,35195,https://archives.hungaricana.hu/en/charters/43691/,1350-08-13,
 cdc-11-0473,4150,https://archives.hungaricana.hu/en/charters/43765/,1350-10-05,Eredeti,charter,
 cdc-11-0477,4153,https://archives.hungaricana.hu/en/charters/43800/,1350-10-30,Átírás 1351,source,transcript of 1351
 cdc-11-0482,33965,https://archives.hungaricana.hu/en/charters/43853/,1350-12-29,Eredeti,charter,
-cdc-11-0406,34106,https://archives.hungaricana.hu/en/charters/61079/,1369-06-05,Eredeti,charter,"same DL number, issuer and old signature (N. R. A. fasc. 635 no. 10); the archive dates it 5 June 1369, which does not fit the clause »tercio die festi penthecostes« (Pentecost 1369 was 20 May); 2 June 1349 does, as the edition"
+cdc-11-0406,34106,https://archives.hungaricana.hu/en/charters/61079/,1369-06-05,Eredeti,charter,"same DL number, issuer and old signature (N. R. A. fasc. 635 no. 10); the archive dates it 5 June 1369; Anjou LIII no. 238 reads the original as 1369 (3rd day of Pentecost = 22 May 1369), CDC XI prints 1349: date doubtful (see date_checks)"
 cdc-11-0286,497,https://archives.hungaricana.hu/en/charters/40816/,1347-07-06,Eredeti,charter,the same DL number also holds the transcribed charter of Stephen the younger king of 1259 (record 4987)
 cdc-11-0205,33741,https://archives.hungaricana.hu/en/charters/48725/,1356-11-18,Eredeti,probable,"the original of which XI/205 is Kukuljević's copy (see XI/253); the archive dates it 1356, the project keeps 17 November 1346"
 cdc-11-0034,230382,https://archives.hungaricana.hu/en/charters/35976/,1343-00-00,Eredeti,charter,"the original (AHAZU D-IV-11), found through Anjou XXVII no. 100; the date lies under the seals and the plica (see date_checks.csv)"
@@ -438,3 +438,8 @@ cdc-11-0204,230402,https://archives.hungaricana.hu/en/charters/39265/,1346-01-16
 cdc-11-0220,230400,https://archives.hungaricana.hu/en/charters/39520/,1346-04-11,Eredeti,charter,
 cdc-11-0314,218554,https://archives.hungaricana.hu/en/charters/41205/,1347-10-28,Eredeti,charter,
 cdc-11-0399,268068,https://archives.hungaricana.hu/en/charters/42514/,1349-05-18,Eredeti,charter,
+cdc-11-0296,3928,https://archives.hungaricana.hu/en/charters/40980/,1347-08-14,Eredeti,charter,Abstract names Magyarmezew and Konizka and cites AO V 116 and Smičiklas XI 390
+cdc-11-0252,230404,https://archives.hungaricana.hu/en/charters/39963/,1346-11-15,Eredeti,probable,"DF 230404 as in Anjou XXX no. 806 (AHA Diplomata latina 4.33); the record names the Zagreb chapter as issuer, the text is the Pécs chapter's report"
+cdc-11-0305,230410,https://archives.hungaricana.hu/en/charters/41131/,1347-10-08,Eredeti,charter,"DF 230410 (AHA Diplomata), Bosnian chapter, as in Ternovácz 2019"
+cdc-11-0275,41039,https://archives.hungaricana.hu/en/charters/40517/,1347-04-24,Eredeti,charter,"Issuer Imre son of Paul of Zalaszeg; Anjou XXXI no. 342 gives the same DL (Museum, Ta. 1897.13)"
+cdc-11-0289,33099,https://archives.hungaricana.hu/en/charters/40935/,1347-07-31,Átírás 1451,charter,"Transcript by the Zagreb chapter, 3 May 1451 (Anjou XXXI no. 748); the transcript itself is a separate record under the same DL"

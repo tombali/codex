@@ -5,7 +5,7 @@
 
 Finds references such as »CD 10, dok. 115«, »CD vol. 10, no. 14, 16«, »CD X, doc. 9, pp. 10-11«,
 »CD 10, str. 376, isp. 281«, »Codex diplomaticus, 11/1913: 46, No. 34«, »Smičiklas 1913, 129, br. 95«
-(the volume's year for its number), »Ibid., no. 169« (after a reference to the same volume) and bare numbers
+(the volume's year for its number), »CDS XIII. nr. 54« and »DZ XI, 352«, »Ibid., no. 169« (after a reference to the same volume) and bare numbers
 (»CD, X, 55«, »CD X. 235«). Authors use a bare number for a page (Radovan, Kampuš) or for the charter number
 (Halász's appendix), so both readings are listed unless --bare page|number says which this work uses. When a reference gives both
 a page and a number that disagree, both charters are listed and the line says so (an author's slip, or a
@@ -28,7 +28,7 @@ from pdfgrep import SOURCES, pages  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 ROMAN = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6, "VII": 7, "VIII": 8, "IX": 9, "X": 10, "XI": 11,
          "XII": 12, "XIII": 13, "XIV": 14, "XV": 15, "XVI": 16, "XVII": 17, "XVIII": 18}
-PREFIX = r"(?:\bCDC?r?|\bCod\.\s*dipl\.|\bCodex\s+diplomaticus(?:\s+regni[^,;]{0,70})?|\bSmičiklas|\bSm\.)"
+PREFIX = r"(?:\bCDCDS|\bCDS|\bDZ|\bS?CDC?r?|\bCod\.(?:\s*dipl\.)?|\bCodex\s+diplomaticus(?:\s+regni[^,;]{0,70})?|\bSmičiklas|\bSm\.)"
 VOL = r"(?:vol[.,]\s*|sv\.\s*|knj\.\s*|tom\.\s*)?(\d{1,2}|[IVX]{1,6})\b(?:\s*/\s*\d{4}\b)?"   # »11/1913«
 MARK = r"(?:dok|doc|no|nr|br|isp|n)[.,]?\s*(\d{1,3})(?!\d)"   # »no, 383«: an OCR comma
 PAGE = r"(?:str|pp?|s)\.?\s*(\d{1,3})(?:\s*[-–—]\s*\d+)?"
@@ -38,10 +38,14 @@ RANGE = r"(?:\s*[-–—]\s*\d+)?"
 REF = re.compile(PREFIX + r"\s*,?\s*" + VOL + r"(?:\s*:\s*\d{4}\s*[-–]\s*\d{4})?\s*(\([^)]{0,140}\))?\s*[,.:]?\s*"
                  r"(?:(?:(?:str|pp?|s)\.?\s*)?(\d{1,3})" + RANGE + r"\s*,\s*(?=" + MARK.replace("(\\d", "(?:\\d") + r"))?"   # a page, with or without »str.«, before »nr. 3«
                  r"(?:" + MARK + r"|((?:str|pp?|s)\.?\s*)?(\d{1,3})(?!\d)" + RANGE + r"(?![\d.]*\s*(?:godin|g\.)))", re.I)
-BARE_MORE = re.compile(r"\s*(?:,|\bi\b|\band\b|\bet\b)\s*(\d{1,3})(?:\s*[-–—]\s*(\d{1,3}))?(?![\d.]*\s*(?:godin|g\.))(?!\s*\.\s*[IVX]+\.)(?=\s*[,;)\].]|\s+(?:i|and|et)\b|\s*$)", re.I)
+PAGE_MORE = re.compile(r"\s*(?:,|\bi\b|\band\b)\s*((?:str|pp?|s)\.?\s*)?(\d{1,3})(?!\d)(\s*[-–—]\s*\d+)?"   # »str. 21, str. 23«
+                       r"(?!\s*\.\s*\d{1,2}\s*\.\s*\d{3,4})(?![\d.]*\s*(?:godin|g\.))(?!\s*\.\s*[IVX]+\.)(?=\s*[,;)\].]|\s+(?:i|and|et)\b|\s*$)", re.I)
+BARE_MORE = re.compile(r"\s*(?:,|\bi\b|\band\b|\bet\b)\s*(\d{1,3})(?:\s*[-–—]\s*(\d{1,3}))?(?!\s*\.\s*\d{1,2}\s*\.\s*\d{3,4})(?![\d.]*\s*(?:godin|g\.))(?!\s*\.\s*[IVX]+\.)(?=\s*[,;)\].]|\s+(?:i|and|et)\b|\s*$)", re.I)
+# both: a list item may not be a year (»1333. godine«) or the start of a date (»6. 6. 1333«)
 NUMBER_RANGE = re.compile(r"\s*[-–—]\s*(\d{1,3})(?!\d)")
 TAIL = re.compile(r"(?:\s*,\s*" + PAGE + r")?(?:\s*\([^)]{0,30}\))?", re.I)
 IBID = re.compile(r"\b(?:ibid|isto|ibidem)\.?,?\s*(?:vol[.,]\s*(\d{1,2})\s*,\s*)?" + MARK, re.I)   # »ibid. vol. 8, no. 467«
+IBID_PAGE = re.compile(r"\s*,\s*(?:str|pp?|s)\.?\s*(\d{1,3})(?!\d)", re.I)   # »Isto, dok. 396, str. 264«
 MORE = re.compile(r"\s*[;,]\s*(?:(?:ibid|isto)\.?,?\s*)?(?:" + PAGE + r"\s*,\s*)?" + MARK + r"(?:\s*,\s*" + PAGE + r")?", re.I)
 
 
@@ -86,6 +90,22 @@ def vol_number(token):
     return int(token) if token.isdigit() else ROMAN.get(token.upper())
 
 
+def bare_page(found, table, page_only, page_word, bare, start):
+    """The charters a page reference (or a bare number) may mean: the one starting there, others starting on the same page,
+    and the one before, whose end may be meant; a bare number is also read as a charter number unless --bare says otherwise."""
+    p = on_page(table, int(page_only))
+    if page_word or bare in ("both", "page"):
+        if p is not None:
+            found.append((p, f"page {page_only}" + ("" if page_word or bare == "page" else f" (or no. {page_only})"), start))
+            for q in starting_on(table, int(page_only)):      # several charters may start on the page
+                if q != p:
+                    found.append((q, f"page {page_only} (no. {q} also starts there)", start))
+            if (q := runs_onto(table, int(page_only))) is not None:
+                found.append((q, f"page {page_only}, if the end of no. {q} is meant (no. {p} starts there)", start))
+    if not page_word and bare in ("both", "number") and (bare == "number" or p != int(page_only)):
+        found.append((int(page_only), "no. " + page_only + ("" if bare == "number" else f" (or page {page_only})"), start))
+
+
 def references(text, volume, table, bare="both"):
     """(charter number, how it was found, offset) for each reference to `volume` in one page's text."""
     found, last, pos = [], None, 0
@@ -98,7 +118,10 @@ def references(text, volume, table, bare="both"):
         if kind == "ibid":
             last = int(m.group(1)) if m.group(1) else last
             if last == volume:
-                found.append((int(m.group(2)), "ibid", start))
+                n, how = int(m.group(2)), "ibid"
+                if (pg := IBID_PAGE.match(text, m.end())) and not spans(table, n, int(pg.group(1))):
+                    how = f"ibid; its page {pg.group(1)} does not fit no. {n}: probably another work"   # »Isto« after a Ljubić reference
+                found.append((n, how, start))
             continue
         last = vol_number(m.group(1))
         if last != volume:
@@ -114,20 +137,19 @@ def references(text, volume, table, bare="both"):
                     found.append((p, f"page {page_before} (number given: {n})", start))
             found.append((n, how, start))
         elif page_only:
-            p = on_page(table, int(page_only))
-            if re.match(r"\d+\s*[-–—]\s*\d", text[m.start(6):m.end()]) or int(page_only) > max(n for _, n in table):
-                page_word = page_word or "range or beyond the last number"   # »326–327«, or no charter has that number
-            if page_word or bare in ("both", "page"):
-                if p is not None:
-                    found.append((p, f"page {page_only}" + ("" if page_word or bare == "page" else f" (or no. {page_only})"), start))
-                    for q in starting_on(table, int(page_only)):      # several charters may start on the page
-                        if q != p:
-                            found.append((q, f"page {page_only} (no. {q} also starts there)", start))
-                    if (q := runs_onto(table, int(page_only))) is not None:
-                        found.append((q, f"page {page_only}, if the end of no. {q} is meant (no. {p} starts there)", start))
-            if not page_word and bare in ("both", "number") and (bare == "number" or p != int(page_only)):
-                found.append((int(page_only), "no. " + page_only + ("" if bare == "number" else f" (or page {page_only})"), start))
+            page_word = page_word or ("range or beyond the last number" if re.match(r"\d+\s*[-–—]\s*\d", text[m.start(6):m.end()])
+                                      or int(page_only) > max(n for _, n in table) else None)   # »326–327«, or no such number
+            bare_page(found, table, page_only, page_word, bare, start)
         pos = m.end()
+        if page_only and not number:                      # »str. 21, str. 23« / »str. 64, 122, 123«: more pages
+            while (more_page := PAGE_MORE.match(text, pos)):
+                q = more_page.group(2)
+                if int(q) <= int(page_only) and not more_page.group(1):
+                    break                                 # »str. 280, 12« is not a later page of the list
+                word = page_word or more_page.group(1) or ("range or beyond the last number" if more_page.group(3)
+                                                           or int(q) > max(n for _, n in table) else None)
+                bare_page(found, table, q, word, bare, more_page.start(2))
+                page_only, pos = q, more_page.end()
         if number and (rng := NUMBER_RANGE.match(text, pos)):   # »dok. 408–409«
             n, last_n = int(number), int(rng.group(1))
             if n < last_n <= n + 20 and not spans(table, n, last_n):

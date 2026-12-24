@@ -24,6 +24,15 @@ with the combined queries `next` prints at the end, and the result is logged for
 The Internet Archive (`archive`) is searched only for doubtful, papal and Dalmatian charters (user's decision,
 2026-12-23: 24 finds in 515 searches, most of them the CDC's own sources; a query takes about a minute and its
 full-text search ignores OR, so it cannot be grouped). For the other charters it is not asked for.
+Four topical searches fill gaps that the general sites leave (user's decision, 2026-12-23, after the count of uncited
+charters: in Vol. X, 63 searched charters are mentioned nowhere, most of them coastal): each is asked only for the charters
+TOPICS picks out. `serbian`: Serbian and Montenegrin journals and theses, for Serbia, Zeta, Dubrovnik (issued or kept there) and the
+Montenegrin coast (42 of 43 Dubrovnik–Serbia charters in Vols. VIII–IX had no literature). `bosnian`: literature on the
+Bosnian Church, for charters on Bosnia and its heretics. `zadar`: Zadar prosopography (University of Zadar journals and
+theses), for acts of private persons issued in Zadar. `naples`: Italian work on the Angevin registers of Naples.
+`citeform` (user's decision, 2026-12-24): the CDC citation form, »CD XI, 352« (page) or »CD XI, br. 268« (charter number), on Scholar,
+Google Books, Hrčak and Academia.edu; `next` prints its queries after the batch. Every hit is read and matched to the charter's
+content before it is cited (page and number get mixed up, a page holds two charters, »CD« is also Fejér and others).
 """
 import argparse
 import collections
@@ -47,11 +56,13 @@ SITES = ("google", "books", "scholar", "academia", "hrcak", "hungaricana",
          "repositories",   # Croatian theses and papers: Dabar, FFZG darhiv, CROSBI, university repositories
          "researchgate",   # ResearchGate and CORE: PDFs behind Academia's login
          "regesta",        # RI-OPAC (Regesta Imperii): literature on the Middle Ages, papal and royal acts
-         "mdz")            # digitale-sammlungen.de (Bavarian State Library): full text of old editions and histories
+         "mdz",            # digitale-sammlungen.de (Bavarian State Library): full text of old editions and histories
+         "citeform",       # the CDC citation form (»CD XI, 352«: page or charter number) on Scholar, Books, Hrčak, Academia
+         "serbian", "bosnian", "zadar", "naples")   # topical: only for the charters TOPICS picks out
 RESULTS = ("found", "nothing", "blocked")
 GROUPED = ("ceeol", "jstor", "researchgate", "regesta", "mdz")    # one combined search per batch
 TASKS = LOG.parent / "user_tasks.csv"
-SELECTIVE = "archive"           # only for the charters archive_wanted() returns
+SELECTIVE = ("archive", "serbian", "bosnian", "zadar", "naples")   # only for the charters selective() returns
 DALMATIA = {"Zadar", "Trogir", "Dubrovnik", "Split", "Lastovo", "Hvar", "Krk", "Skradin", "Nin", "Kotor",
             "Pag (island)", "Dol (Brač)", "Šibenik", "Vrana", "Vis", "Knin", "Klis", "Bribir", "Brač (island)",
             "Korčula", "Omiš", "Rab", "Cres", "Osor", "Makarska", "Ston", "Budva", "Bar", "Ulcinj", "Venice"}
@@ -67,8 +78,27 @@ def archive_wanted(con, weight):
     return papal | places | {k for k, w in weight.items() if w >= 3}   # a doubtful date (5) or place of issue (3)
 
 
+SERBIAN = re.compile(r"Serbi|Dušan|Uroš|Milutin|Dragutin|Zeta|Rascia|Raška|Montenegr|Balšić|Nemanj")
+MONTENEGRO = {"Kotor", "Budva", "Bar", "Ulcinj"}
+BOSNIAN = re.compile(r"Bosnia|heretic|Patarene|Kotromani")
+
+
+def selective(con, weight):
+    """The charters each SELECTIVE site is asked for: {site: set of document ids}."""
+    summary = dict(con.execute("SELECT document_id, body FROM text WHERE kind = 'summary_en'").fetchall())
+    issuer = dict(con.execute("SELECT document_id, value FROM classification WHERE kind = 'issuer'").fetchall())
+    archive = dict(con.execute("SELECT document_id, value FROM classification WHERE kind = 'archive'").fetchall())
+    place = dict(con.execute("SELECT d.document_id, p.name FROM document d JOIN place p ON p.place_id = d.issue_place_id"))
+    return {"archive": archive_wanted(con, weight),
+            "serbian": {k for k, t in summary.items() if SERBIAN.search(t or "") or place.get(k) in MONTENEGRO
+                        or place.get(k) == "Dubrovnik" or archive.get(k) == "Dubrovnik"},
+            "bosnian": {k for k, t in summary.items() if BOSNIAN.search(t or "")},
+            "zadar": {k for k, v in issuer.items() if v == "Private persons" and place.get(k) == "Zadar"},
+            "naples": {k for k, v in archive.items() if v.startswith("Naples")}}
+
+
 def needed(key, wanted):
-    return set(SITES) if key in wanted else set(SITES) - {SELECTIVE}
+    return set(SITES) - {s for s in SELECTIVE if key not in wanted[s]}
 
 
 def logged():
@@ -125,7 +155,71 @@ def urls(english, croatian):
                               " OR site:repozitorij.unizg.hr OR site:repozitorij.unicath.hr " + croatian),
             "researchgate": g("site:researchgate.net OR site:core.ac.uk " + english),
             "regesta": f"http://opac.regesta-imperii.de/lang_en/suche.php?qs={q}",
-            "mdz": f"https://www.digitale-sammlungen.de/en/search?query={q}"}
+            "mdz": f"https://www.digitale-sammlungen.de/en/search?query={q}",
+            "serbian": g("site:doiserbia.nb.rs OR site:scindeks.ceon.rs OR site:istorijskizapisi.me"
+                         " OR site:nardus.mpn.gov.rs OR site:reff.f.bg.ac.rs " + croatian),
+            "bosnian": g(english + ' "Crkva bosanska" OR krstjani OR patareni OR "Bosnian Church"'),
+            "zadar": g("site:morepress.unizd.hr OR site:repozitorij.unizd.hr OR site:dabar.srce.hr Zadar " + croatian),
+            "naples": g(english + ' "registri angioini" OR "cancelleria angioina" OR Angioini')}
+
+
+ROMAN = {8: "VIII", 9: "IX", 10: "X", 11: "XI", 12: "XII", 13: "XIII", 14: "XIV", 15: "XV", 16: "XVI", 17: "XVII", 18: "XVIII"}
+
+
+def cdc_pages(con):
+    """{document_id: (volume in Roman numerals, charter number, first page, last page)}: the page range runs to the
+    next charter's first page, which may still hold the end of this one."""
+    rows = con.execute("SELECT document_id, number, printed_page FROM document ORDER BY document_id").fetchall()
+    out = {}
+    for i, (key, number, page) in enumerate(rows):
+        nxt = rows[i + 1] if i + 1 < len(rows) and rows[i + 1][0][:6] == key[:6] else None
+        last = max(page or 0, (nxt[2] or 0) if nxt else (page or 0))
+        out[key] = (ROMAN.get(int(key[4:6]), key[4:6]), number, page, last)
+    return out
+
+
+def citeform_phrases(vol, number, first, last, full=True):
+    """The ways Croatian authors cite a CDC charter: »CD XI, 352« (page; also CDC, DZ, Smičiklas) or »CD XI, br. 268«
+    (charter number). Google ignores the commas. full=False: only »CD XI page«, for queries that cover several charters."""
+    pages = [p for p in dict.fromkeys((first, min(first + 1, last))) if p]
+    out = [f'"CD {vol} {p}"' for p in pages]
+    if full:
+        out += [f'"CDC {vol} {first}"', f'"Smičiklas {vol} {first}"', f'"DZ {vol} {first}"', f'"CD {vol} br {number}"']
+    return out
+
+
+def citeform_links(keys, pages):
+    """Scholar: one query per charter (or same-day group); Google Books, Hrčak and Academia.edu: several charters per query."""
+    g = lambda text: f"https://www.google.com/search?q={quote_plus(text)}"
+    scholar = []
+    for group in keys:
+        phrases = []
+        for k in group:
+            vol, number, first, last = pages[k]
+            phrases += [x for x in citeform_phrases(vol, number, first, last) if x not in phrases]
+        for i in range(0, len(phrases), 7):           # Scholar cuts long queries (about 256 characters)
+            scholar.append((",".join(k[4:] for k in group),
+                            "https://scholar.google.com/scholar?q=" + quote_plus(" OR ".join(phrases[i:i + 7]))))
+    short = [x for group in keys for k in group for x in citeform_phrases(*pages[k], full=False)]
+    short = list(dict.fromkeys(short))
+    grouped = []
+    for i in range(0, len(short), 7):
+        q = " OR ".join(short[i:i + 7])
+        grouped += [("books", f"https://www.google.com/search?udm=36&q={quote_plus(q)}"),
+                    ("hrcak", g("site:hrcak.srce.hr " + q)), ("academia", g("site:academia.edu " + q))]
+    low = [k[4:] for group in keys for k in group if (pages[k][2] or 0) < 20]
+    return scholar, grouped, low
+
+
+def print_citeform(keys, pages):
+    scholar, grouped, low = citeform_links(keys, pages)
+    print(f"== citeform (read every hit; cite only if the passage is about this charter): {','.join(k[4:] for g in keys for k in g)}")
+    for ids, link in scholar:
+        print(f"   scholar {ids:14}{link}")
+    for site, link in grouped:
+        print(f"   {site:22}{link}")
+    if low:
+        print(f"   pages below 20 drown in other »CD« (Qumran, Augustine): judge by content: {','.join(low)}")
 
 
 def search_words(con):
@@ -172,13 +266,13 @@ def upcoming(count, volume, fresh=False):
     con = database()
     done, weight = logged(), doubtful(con)
     rows, rare, rarest, single = search_words(con)
-    wanted = archive_wanted(con, weight)
+    wanted = selective(con, weight)
     groups = collections.defaultdict(list)
     for r in rows:
         if (not volume or int(r[0][4:6]) == volume) and not done[r[0]] >= needed(r[0], wanted) and not (fresh and done[r[0]]):
             groups[(r[1], r[2], r[3], r[5]) if r[3] else r[0]].append(r)
     order = sorted(groups.values(), key=lambda g: (-max(weight[r[0]] for r in g), g[0][0]))
-    shown, batch_ids, batch_en, batch_hr, batch_word, batch_single = 0, [], [], [], [], []
+    shown, batch_ids, batch_en, batch_hr, batch_word, batch_single, cite_groups = 0, [], [], [], [], [], []
     for group in order:
         if shown >= count:
             break
@@ -191,8 +285,10 @@ def upcoming(count, volume, fresh=False):
         english, croatian = f"{names(en)} {year}", f"{names(hr)} {year}"
         links = urls(english, croatian)
         for site in left:
-            if site not in GROUPED:
+            if site not in GROUPED and site != "citeform":
                 print(f"   {site:13}{links[site]}")
+        if "citeform" in left:
+            cite_groups.append([r[0] for r in group])
         if any(s in GROUPED for s in left):
             batch_ids += [r[0][4:] for r in group]
             batch_en.append(rare(en))
@@ -207,6 +303,8 @@ def upcoming(count, volume, fresh=False):
         none = [k for k, w in zip(batch_ids, batch_single) if not w]
         if none:
             print(f"   no rare name for {', '.join(SINGLE)} (only common names): {','.join(none)}")
+    if cite_groups:
+        print_citeform(cite_groups, cdc_pages(con))
     print(f"{sum(map(len, order))} charters still to search")
 
 
@@ -234,6 +332,8 @@ def known(ids):
         with path.open(encoding="utf-8", newline="") as f:
             return list(csv.DictReader(f))
     literature, checks, finds = rows("charter_literature"), rows("date_checks"), rows("charter_searches")
+    con = database()
+    wanted, done = selective(con, doubtful(con)), logged()
     for one in ids.split(","):
         key = charter_id(one)
         print(f"== {key}")
@@ -253,7 +353,7 @@ def known(ids):
             for r in v:
                 if r["result"] == "found" and r["note"]:
                     print(f"   {s}: {r['note'][:200]}")
-        print("   to do: " + (", ".join(s for s in SITES if s not in logged()[key]) or "nothing"))
+        print("   to do: " + (", ".join(s for s in SITES if s in needed(key, wanted) - done[key]) or "nothing"))
 
 
 def batch(path):
@@ -280,7 +380,9 @@ def blocked(volume, site=None):
     if site:
         rows, rare, rarest, single = search_words(database())
         rows = [r for r in rows if r[0][4:] in waiting.get(site, [])]
-        if site in GROUPED:
+        if site == "citeform":
+            print_citeform([[r[0]] for r in rows], cdc_pages(database()))
+        elif site in GROUPED:
             print(f"== {site}, once for: {','.join(r[0][4:] for r in rows)}")
             for link in grouped_links(site, [rare(r[6]) for r in rows], [rare(r[7]) for r in rows],
                                       [rarest(r[0], r[6]) for r in rows], [single(r[0], r[6], r[7]) for r in rows]):
@@ -376,9 +478,9 @@ def have(words):
 def status(volume):
     con = database()
     keys = [k for k, in con.execute("SELECT document_id FROM document") if not volume or int(k[4:6]) == volume]
-    done, wanted = logged(), archive_wanted(con, doubtful(con))
+    done, wanted = logged(), selective(con, doubtful(con))
     print(f"{len(keys)} charters; all sites asked for done: {sum(done[k] >= needed(k, wanted) for k in keys)} "
-          f"({SELECTIVE} asked for {sum(k in wanted for k in keys)}); "
+          "(asked for: " + ", ".join(f"{s} {sum(k in wanted[s] for k in keys)}" for s in SELECTIVE) + "); "
           + ", ".join(f"{s} {sum(s in done[k] for k in keys)}" for s in SITES))
 
 
