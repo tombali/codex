@@ -6,7 +6,7 @@
   const markLayer = el("g", {});
   svg.append(markLayer);
 
-  const years = [...new Set(DOCS.map(d => d.y).filter(Boolean))].sort((a, b) => a - b);
+  const years = [...new Set(COUNTED.map(d => d.y).filter(Boolean))].sort((a, b) => a - b);
   const filters = buildFilters($("filters"), ["issuer", "action"], render, null, COUNTED);
   let year = null, layer = "written", selected = null, frame = "core", home, view, timer = null;
 
@@ -204,7 +204,7 @@
       const p = INDEX.places[id];
       return p.lon < f[0] || p.lon > f[2] || p.lat < f[1] || p.lat > f[3];
     }).flatMap(g => g[1])).size;
-    const away = outside ? " " + t("outside", {n: outside}) : "";
+    const away = outside ? " " + t("map_outside", {n: outside}) : "";
     let head, rest;
     if (layer === "written") {
       const off = docs.filter(d => !d.place);

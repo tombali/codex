@@ -85,7 +85,7 @@ const STR = {
   written_here: ["written here in this selection", "pisano ovdje u ovom izboru"],
   naming_here: ["naming this place in this selection", "u ovom izboru spominje ovo mjesto"],
   written_summary: ["{mapped} on the map, {off} without a mapped place.", "Na karti: {mapped}; bez ucrtanog mjesta: {off}."],
-  outside: ["{n} have a place outside this view (see Europe).", "Povelja s mjestom izvan ovog prikaza: {n} (vidi Europu)."],
+  map_outside: ["{n} have a place outside this view (see Europe).", "Povelja s mjestom izvan ovog prikaza: {n} (vidi Europu)."],
   not_on_map: ["Not on the map ({n})", "Nisu na karti ({n})"],
   naming_title: ["Charters naming a place: {n}", "Povelje koje navode mjesto: {n}"],
   naming_summary: ["Out of {all} in the selection. With a located place: {mapped}; names not identified: {unknown}.",

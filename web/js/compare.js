@@ -5,7 +5,7 @@
   // equal periods over each run of years held; a short remainder joins the last one.
   // A redated document far from the rest (1413) gets its own panel, not a century of empty ones.
   const runs = [];
-  [...new Set(DOCS.map(d => d.y).filter(Boolean))].sort((a, b) => a - b).forEach(y => {
+  [...new Set(COUNTED.map(d => d.y).filter(Boolean))].sort((a, b) => a - b).forEach(y => {
     const run = runs[runs.length - 1];
     if (run && y - run[1] <= 10) run[1] = y; else runs.push([y, y]);
   });

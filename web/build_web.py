@@ -27,7 +27,10 @@ def check_strings():
     """Every interface string needs both languages."""
     source = (WEB / "js" / "i18n.js").read_text(encoding="utf-8")
     table = source[source.index("const STR = {"):source.index("\n};")]
-    keys = set(re.findall(r"^\s+(\w+): \[", table, re.M))
+    names = re.findall(r"^\s+(\w+): \[", table, re.M)
+    keys = set(names)
+    if len(names) > len(keys):      # the later of two equal keys silently wins
+        raise SystemExit(f"interface text given twice: {sorted(k for k in keys if names.count(k) > 1)}")
     used = set()
     for path in [*WEB.glob("js/*.js"), *WEB.glob("pages/*.html")]:
         text = path.read_text(encoding="utf-8")

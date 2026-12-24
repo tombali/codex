@@ -2425,3 +2425,41 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 **Open**
 - Stage 3 (`volume-read`) for Vol. XIV: start with `/clear`, then `/new-volume cdc_vol14_1367-1373.pdf`. Six doubtful dates in docs/review.md.
   Nothing committed.
+
+## 2026-12-24 — Vol. XIV, stage 3 (readings)
+**Done**
+- 426 charters read by six agents, 8 by hand from newer editions; summaries, places, categories, prices and links recorded. Numbers and open
+  points in `docs/volumes/cdc_vol14_1367-1373.md`, doubts in `docs/review.md`.
+- XI/406 redated to 22 May 1369: Vol. XIV prints the same act from the same original (no. 128).
+- Build and checks run without the web part; nothing new on the problem list.
+**Decided**
+- Council notes printed by Lucius without a named issuer count as acts of the commune.
+- A confirmation or transcript whose inserted charter we hold takes that charter's act, also when the text is not printed again.
+**Open**
+- Stage 4 (`volume-verify`) for Vol. XIV: start with `/clear`, then `/new-volume cdc_vol14_1367-1373.pdf`. About 380 place names
+  unidentified. Nothing committed.
+
+## 2026-12-24 — Vol. XIV, stage 4 (verification)
+**Done**
+- Blind second reading of 50 charters by one fresh agent (about 137k tokens); compared field by field and by eye. No date contradicted.
+- Summaries of 102 and 422 corrected in both languages; acts of 206 and 429; a price (154) and a place (171) added.
+- Source rules in `classify.py` widened for every volume: 34 traditions and 6 edition labels changed in VIII–XIV, each read.
+- `build.py` and `validate.py` made faster (user's request): PDFs read in four processes, checks beside the web build, the second database
+  build only when the date lists changed. Same checks, same results.
+**Decided**
+- Lucius's »Note chronologiche« count as a manuscript book, as »Notae Joannis Lucii« already did; the Florentine Capitoli as a register.
+**Open**
+- Stage 5 (`volume-publish`) for Vol. XIV: start with `/clear`, then `/new-volume cdc_vol14_1367-1373.pdf`. Nothing committed.
+
+## 2026-12-24 — Vol. XIV, stage 5 (publication)
+**Done**
+- `build.py`: 3,268 charters in the site, all 434 of Vol. XIV; the problem list holds only XII/495–409, as before.
+- Pages looked at in both languages, since XIV has the first undated charters (135–138) and one of 1273 (435); both show rightly.
+- Older website faults found there and fixed: the map's note on charters outside the view showed another text (a string key given twice;
+  the build now stops on that); an empty 1243 panel in Compare, from a charter printed twice; overlapping year labels in the chart.
+- `validate.py` no longer lists the never printed XIV/434 as missing.
+**Decided**
+- Nothing new.
+**Open**
+- Next: Vol. XV, stage 0 (`/clear`, then `/new-volume` with the Vol. XV file). Stage 6 for XIV waits until all CDC volumes are through
+  stage 5 (user, 2026-12-24). Nothing committed.

@@ -3,15 +3,18 @@
 Usage: python pipeline/validate.py
 """
 import csv
+import importlib
 import json
 import re
 import sqlite3
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import summaries
 
 ROOT = Path(__file__).resolve().parent.parent
+SKIPPED_NUMBERS = importlib.import_module("01_split").SKIPPED_NUMBERS   # numbers the print passes over
 HEADING_INSIDE = re.compile(
     r"\b1[23]\d\d, \d{1,2}\. (?:januara|februara|marta|aprila|maja|juna|jula|"
     r"augusta|septembra|oktobra|novembra|decembra)\b")
@@ -86,10 +89,17 @@ def check_quotes():
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
+    # the slow part is reading the PDFs, one per volume and independent of each other
+    split = [re.search(r"vol\d+", p.name).group(0) for p in (ROOT / "data" / "documents").glob("*.jsonl")]
+    pdfs = [p for name in split for p in (ROOT / "sources" / "primary").glob(f"cdc_{name}_*.pdf")]
+    with ProcessPoolExecutor(4) as pool:
+        lists = dict(zip(pdfs, pool.map(summarium, pdfs)))
     for path in sorted((ROOT / "data" / "documents").glob("*.jsonl")):
         docs = [json.loads(line) for line in path.open(encoding="utf-8")]
         numbers = [d["number"] for d in docs]
-        gaps = sorted(set(range(1, max(numbers) + 1)) - set(numbers))
+        volume = int(re.search(r"vol(\d+)", path.name).group(1))
+        skipped = SKIPPED_NUMBERS.get(volume, set())
+        gaps = sorted(set(range(1, max(numbers) + 1)) - set(numbers) - skipped)
         backwards = [d["number"] for p, d in zip(docs, docs[1:])
                      if p["year"] and d["year"] and d["year"] < p["year"]]
         merged = [d["number"] for d in docs
@@ -98,12 +108,11 @@ def main():
         print(path.name)
         print(f"  documents {len(docs)}, highest number {max(numbers)}")
         print(f"  duplicate numbers {len(numbers) - len(set(numbers))}")
-        print(f"  missing numbers {len(gaps)}: {gaps}")
+        print(f"  missing numbers {len(gaps)}: {gaps}" + (f"; never printed: {sorted(skipped)}" if skipped else ""))
         print(f"  year goes backwards at: {backwards}")
         print(f"  possible second heading inside: {merged}")
-        volume = int(re.search(r"vol(\d+)", path.name).group(1))
-        for pdf_path in (ROOT / "sources" / "primary").glob(f"cdc_vol{volume:02d}_*.pdf"):
-            listed = summarium(pdf_path)
+        for pdf_path in (p for p in pdfs if p.name.startswith(f"cdc_vol{volume:02d}_")):
+            listed = lists[pdf_path]
             by_number = {d["number"]: d for d in docs}
             both = [n for n in listed if n in by_number]
             differ = [n for n in both if by_number[n]["year"] != listed[n]]

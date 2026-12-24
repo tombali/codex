@@ -21,10 +21,11 @@ reviewed by a person, so check it against the printed edition before you quote i
 | XI | 487 | 1342–1350 | ready for the website |
 | XII | 499 | 1351–1359 | ready for the website |
 | XIII | 425 | 1360–1366 | ready for the website |
-| XIV | 434 | 1367–1373 | text only: dates not yet checked, no summaries |
+| XIV | 434 | 1367–1373 | ready for the website |
 
-That is 3,268 charters (24 December 2026). Some have been redated and fall outside their volume's years. Each volume goes
-through five stages: text, dates, summaries and places, a blind second reading of a sample, and
+That is 3,268 charters (24 December 2026). Some have been redated and fall outside their volume's years
+(XIV/435 is of 1273), and four in Vol. XIV are undated. The remaining volumes, I–VII, XV–XVIII and Supplementa I–II, are still
+to come. Each volume goes through five stages: text, dates, summaries and places, a blind second reading of a sample, and
 publication. A search of the literature for each charter has been started for Vols. X and XI and goes on
 when every volume has been through these stages. The state of each volume is in
 [docs/volumes](docs/volumes).
@@ -42,9 +43,9 @@ All counts describe surviving, edited charters, not past events.
 
 ## Editions used
 - *Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae*, vols. VIII–XIV (3,268 charters).
-- Where a newer edition prints a charter again, its text replaces the CDC's. This is so for 57 charters
-  (`data/manual/editions.csv`): Porčić 2017 (42), Popić and Bećir 2022 (5) and 2023 (2), Halász and Miljan 2014
-  (4), Lučić 1977 (2), Jakubovich and Pais 1929 (2). Each charter page lists the editions used.
+- Where a newer edition prints a charter again, its text replaces the CDC's. This is so for 65 charters
+  (`data/manual/editions.csv`): Porčić 2017 (42), Popić and Bećir 2022 (12) and 2023 (2), Halász and Miljan 2014
+  (5), Lučić 1977 (2), Jakubovich and Pais 1929 (2). Each charter page lists the editions used.
 
 ## How far to trust it
 

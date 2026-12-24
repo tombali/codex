@@ -1937,7 +1937,7 @@ Batch: 11-0486, 0107, 0116, 0125, 0148, 0149, 0173, 0179, 0182, 0183, 0185, 0190
 ### Vol. XI literature search, batch 4 (2026-12-23)
 - cdc-11-0406: CDC XI prints 2 June 1349; Anjou LIII (Piti 2024) no. 238 gives 22 May 1369 from the original DL 34106 (edition
   Smič. XIV 183–184), Anjou XXXIII no. 401 keeps 1349 (Pozsony transcript of 1770, DL 34298). Probably one charter printed twice
-  (XI and XIV). `date_checks` doubtful; not changed until the original or Vol. XIV is checked.
+  (XI and XIV). **Settled 2026-12-24:** XIV/128 is the same act from the same original, »LX-mo nono«: 22 May 1369.
 - cdc-11-0326: »vigessimo secundo die ante festum natiuitatis domini« = 3 December (CDC, Mályusz) or 4 December (Anjou XXXI
   no. 1119), depending on whether Christmas is counted. `date_checks` doubtful; 3 December kept.
 - cdc-11-0381 and 0326: Anjou XXXI/XXXIII list no original (»E.: –«) and mark the Budapest copies (DL 32761, 35191) as »Fk.«,
@@ -2224,3 +2224,56 @@ Settled in `date_checks.csv` (46 rows: 15 corrected, 25 confirmed, 6 doubtful); 
 - **Links:** 345 → 18: the copy dates the charter 1 Oct. 1367, the original 14 May (perhaps »apparicionis« dropped out). 281 → 272 doubtful.
 - **Slips of the edition's notes:** 280 (copy of 1379, not 1371), 346 (28 May, not 4 June 1370), 88 (1368), 165 (1275, not 1375), 17.
 - **195:** the letter goes to the vicar of Senj and the admiral, not to the people of Trogir (address in Popić–Bećir). For stage 3.
+
+## Vol. XIV, stage 3: readings (2026-12-24)
+- **Editor's summaries that the text contradicts** (108 charters have a doubt in `summaries_vol14.csv`), among them: 11 (who gives up Saulfelde), 82
+  (a single delivery of 500 ducats), 89 (Ratac near Bar, not Rab), 195 (addressee), 308 (100 ducats, not 500), 316 (for life, not a sale), 371 (Čazma chapter),
+  391 and 401 (revenues leased, not seized).
+- **133:** printed »Wachiensis« (Vác), taken as Bač, as the editor does.
+- **Places of writing taken with doubt:** 70 Lezhë, 101 and 142 Zólyomlipcse, 116 Gerencsér in the Vértes, 134 Tkon, 178 Makedonski Brod, 307 Rača near
+  Bjelovar (Engel), 361 Ipolydamásd. 98, 100, 107: Montefiascone, where the edition's heading has Montfaucon.
+- **Identifications resting on Engel, doubtful:** Poduinya and Mocricha (Podvinje and Mokrice Miholečke, close to each other), Orbona (Obrovnica),
+  Desnycha (Dišnik), Racha (360). Velyke = Velika near Požega.
+- **Sums not entered in `prices.csv`:** 23 (a claim for debt), 66 (»marks of gold« in an unreliable regest), 128 (= XI/406), 182–184 and the second sum
+  of 154 (quoted older sales), 269 (older pledge), 310 (tithe arrears), 316 (yearly rent).
+- 424 → 356: the same suit, link doubtful. 240: the two royal privileges for Izmina were not looked for further.
+
+### Blind second reading, Vol. XIV (2026-12-24)
+50 charters of Vol. XIV (`second_reading.py prepare --volume 14`), read by a fresh agent from the Latin and the source notes only
+(about 137k tokens). Agreement between two machine readings, **not** accuracy. The counts are from before the corrections below.
+
+| Field | Same | Differed | Second reader gave none |
+|---|---|---|---|
+| date | 45 | 2 | 3 |
+| issuer | 49 | 1 | 0 |
+| action | 34 | 16 | 0 |
+| form | 50 | 0 | 0 |
+| text rests on | 45 | 5 | 0 |
+| archive | 50 | 0 | 0 |
+| prices | 2 charters | 1 | 0 |
+
+No date contradicts ours: 214 and 250 lack the day in the text, 287, 404 and 411 (Lucius's notes) have no date; ours follow the edition.
+Summaries agreed in substance in 48 of 50. Places of writing, places named and links compared by eye.
+
+Settled against the text:
+- **Summaries** corrected in both languages: XIV/102 (we had the land pass to Budislav if unredeemed; the text has it stay with him by
+  exchange once the 42 ducats are repaid, for equal land at Chichauag or Srigiach, at Butcho's choice; the clause is damaged) and XIV/422 (the boundaries could not
+  be set, as the parties showed different ones; the editor's summary says they were. Doubt added).
+- **Acts:** 206 (report of an installation) to Boundaries or possession, as most such reports; 429 (Balšić swears friendship) to
+  Agreement or oath, as 108.
+- **Price** added: 154, 77 pounds, the sale of 29 October 1363 quoted in the charter. **Place** added: 171 »I.ohanych(!)«, doubtful.
+- **Tradition rules (`classify.py`, every volume; 34 values changed, each read):** Lucius's »Note chronologiche« count as his manuscript
+  notes, like »Notae Joannis Lucii«: 09-0087, 10-0182, 11-0336, 0348, 0486, 12-0044, 0056, 0189, 0285, 0364, 0389, 13-0137, 0213, 0351,
+  14-0172, 0237, 0239, 0362, 0377, 0387, 0393, 0394, 0411 (where his printed Memorie is cited too, as 11-0329, 11-0334 and 14-0032, the
+  text stays »From a printed work«). A leaf or page of the Policorion itself (14-0135 to 0138) and Hevenesi's volumes (14-0133) are
+  manuscript books; »Capitoli del comun di Firenze« (13-0305, 14-0097) is a register (our judgement; the reader chose manuscript book).
+  »Iz izvorne listine« and »Iz originalne osude« mark a text kept in a later act: 11-0207, 12-0159, 12-0412. »Far lati« (OCR) is
+  Farlati: 14-0218, and the edition label of 08-0193, 08-0458, 09-0289, 11-0094, 14-0100, 14-0218.
+
+Kept as they were (judgement calls): mandates classed by what they order (32, 242, 246, 247, 265, 368, 380); 62, 97 and 224; transcripts
+whose inserted charter we hold keep its act (49, 290, 322, 382; the reader did not see the inserted text); 135's issuer (the monastery
+whose cartulary it is). 382: mid-Lent counted from the Wednesday, as in `volume-dates`.
+
+**Open**
+- 178 and 429 (Cyrillic): the reader made out more (Queen Alena, the envoys, tolls and tribute) from garbled OCR. Not taken over; needs a
+  newer edition or the scan.

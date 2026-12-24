@@ -1,7 +1,7 @@
 "use strict";
 (function () {
   const filters = buildFilters($("filters"), ["issuer", "action", "form", "tradition", "archive"], render, null, COUNTED);
-  const years = [...new Set(DOCS.map(d => d.y).filter(Boolean))].sort((a, b) => a - b);
+  const years = [...new Set(COUNTED.map(d => d.y).filter(Boolean))].sort((a, b) => a - b);
   const OTHER = new Set(["unclassified", "unknown"]);
   const label = row => row[2] ?? row[0];
 
@@ -42,7 +42,7 @@
     const H = 220, left = 32, bottom = 22, top = 16;
     const svg = el("svg", {class: "chart", viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": title});
     const t = ticks(Math.max(...rows.map(r => r[1]))), max = t[t.length - 1];
-    const y = v => top + (H - top - bottom) * (1 - v / max), slot = (W - left) / rows.length;
+    const y = v => top + (H - top - bottom) * (1 - v / max), slot = (W - left) / rows.length, every = Math.ceil(34 / slot);   // room for a label
     t.forEach(v => svg.append(el("line", {class: "gridline", x1: left, x2: W, y1: y(v), y2: y(v)}),
       el("text", {x: left - 6, y: y(v) + 4, "text-anchor": "end"}, v)));
     const peak = Math.max(...rows.map(r => r[1]));
@@ -50,7 +50,7 @@
       const w = Math.min(28, slot - 2), x = left + i * slot + (slot - w) / 2;
       if (row[1]) svg.appendChild(el("path", {class: "bar", d: barPath(x, y(row[1]), w, y(0) - y(row[1]))}));
       if (row[1] === peak && peak) svg.appendChild(el("text", {x: x + w / 2, y: y(row[1]) - 4, "text-anchor": "middle"}, row[1]));
-      if (slot > 30 || i % 2 === 0) svg.appendChild(el("text", {x: x + w / 2, y: H - 6, "text-anchor": "middle"}, label(row)));
+      if (i % every === 0) svg.appendChild(el("text", {x: x + w / 2, y: H - 6, "text-anchor": "middle"}, label(row)));
       const hit = el("rect", {class: "hit", x: left + i * slot, y: top, width: slot, height: H - top - bottom});
       hover(hit, row, link); svg.appendChild(hit);
     });

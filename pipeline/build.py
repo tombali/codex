@@ -2,12 +2,14 @@
 
     python pipeline/build.py [--no-web] [--full]
 
-Runs 02_build_db, check_dates, 02_build_db (so new date differences are flagged), validate and
-web/build_web. The whole output is kept in db/build.log; --full prints it too.
+Runs 02_build_db, check_dates, 02_build_db again if check_dates changed its lists (so new date
+differences are flagged), validate and web/build_web; the last two only read the database and run
+side by side. The whole output is kept in db/build.log; --full prints it too.
 """
 import re
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -25,14 +27,22 @@ def run(script, log):
     return done.stdout
 
 
+def date_lists():
+    return {p.name: p.read_bytes() for p in (ROOT / "data" / "review").glob("dates_vol*.csv")}
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     log = []
-    run("pipeline/02_build_db.py", log)
-    dates = run("pipeline/check_dates.py", log)
     built = run("pipeline/02_build_db.py", log)
-    checks = run("pipeline/validate.py", log)
-    web = "" if "--no-web" in sys.argv else run("web/build_web.py", log)
+    before = date_lists()
+    dates = run("pipeline/check_dates.py", log)
+    if date_lists() != before:            # the build reads these lists; unchanged, it would only repeat itself
+        built = run("pipeline/02_build_db.py", log)
+    with ThreadPoolExecutor(1) as pool:
+        checking = pool.submit(run, "pipeline/validate.py", log)
+        web = "" if "--no-web" in sys.argv else run("web/build_web.py", log)
+        checks = checking.result()
     LOG.write_text("\n".join(log), encoding="utf-8")
     if "--full" in sys.argv:
         print("\n".join(log))

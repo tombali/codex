@@ -3,9 +3,18 @@
 Newest first.
 
 ## 2026-12-24
+- Vol. XIV stage 5: site built, 434 charters added (3,268 in all).
+- Website: the map's note on charters outside the view was replaced by another text (key `outside` given twice, now `map_outside`); no empty year (1243) in map, charts and compare for a charter counted elsewhere; year labels no longer overlap.
+- `build_web.py`: stops when an interface string is given twice. `validate.py`: a number the print passes over (XIV/434) is not reported as missing.
+- Vol. XIV stage 4: blind second reading of 50 charters; summaries of 102 and 422 corrected, acts of 206 and 429, price added to 154, place to 171.
+- `classify.py`: Lucius's »Note chronologiche«, Policorion leaves, Hevenesi's volumes, Florentine Capitoli, »Iz izvorne listine / originalne osude«, OCR »Far lati« (34 traditions, 6 edition labels in VIII–XIV).
+- `build.py`, `validate.py`: faster (PDFs read in parallel, checks beside the web build, second database build only when the date lists changed); same checks.
+- Vol. XIV stage 3: 434 summaries (108 with a doubt), 862 place mentions (412 linked), 32 places added, 40 prices, 13 links, 47 underlying acts set, 43 places of writing by hand.
+- XI/406: dated 22 May 1369 (was 1349), the same original as XIV/128; the two are linked.
+- `classify.py`: more spellings of archives (Zadar, Zagreb academy, Budapest museum, Vatican registers, Vienna, Begna; Florence, Ancona, Krk, Károlyi, Veszprém as Other) and traditions (28 values changed, 3 outside XIV).
 - Vol. XIV stage 2: 46 date checks (15 dates corrected, 6 doubtful), 84 links, 72 Hungaricana rows, 8 newer texts (Popić–Bećir 2022, Halász–Miljan 2014).
 - XIII/10: date 1360 confirmed (King Louis's chancery counted regnal years by calendar years); `volume-dates` skill: that rule, mid-Lent, double printings.
-- `README.md`: Vols. X–XIV, newer editions used, stages and current build commands.
+- `README.md`: Vols. X–XIV, newer editions used (65 charters), stages (Vol. XIV: text and dates) and current build commands.
 - Vol. XIV stage 1: split into 434 charters (nos. 1–433, 435); 7,936 words read on the scan (3,692 changed); 117 field moves; 4 dates read on the scan; 95 dating clauses judged by hand (`dates_read.csv`); 11 Cyrillic charters listed.
 - `01_split.py`: from Vol. XIV number and date lines read on the scan (`READ_LINES`), a printed gap in the numbers (`SKIPPED_NUMBERS`), and running heads told by their shape, not their height; XI–XIII unchanged.
 - `ocr_correct.py`: a »!« that was a misread final »i« is dropped (88 places in VIII–XIII, 30 in XIV); two alignments in parallel, also in `flag_uncertain.py`.
