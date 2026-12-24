@@ -1,13 +1,13 @@
 place_id,name,name_hr,printed_forms,lat,lon
-pl-0001,Zadar,Zadar,Zadru|Zadra,44.115,15.227
+pl-0001,Zadar,Zadar,Zadru|Zadra|Zadar,44.115,15.227
 pl-0002,Čazma,Čazma,Čazmi,45.749,16.614
 pl-0003,Trogir,Trogir,Trogiru,43.517,16.251
 pl-0004,Zagreb,Zagreb,Zagrebu|Zagrehu|Zagreba,45.815,15.977
-pl-0005,Avignon,Avignon,Avignonu|Avignonn|Avigfnonu|Avig-nonu|Avignon u|Aviguonu|Avig'nonu,43.949,4.806
+pl-0005,Avignon,Avignon,Avignonu|Avignonn|Avigfnonu|Avig-nonu|Avignon u|Aviguonu|Avig'nonu|Avignon,43.949,4.806
 pl-0006,Split,Split,Spljetu,43.508,16.440
 pl-0007,Naples,Napulj,Napulju,40.852,14.268
 pl-0008,Dubrovnik,Dubrovnik,Dubrovniku|D u b r o v n i k u,42.641,18.108
-pl-0009,Venice,Venecija,Veneciji|Mlecima|Mljetcima|Mljet cima|Mleteima|Mljecima|Mletcima,45.440,12.332
+pl-0009,Venice,Venecija,Veneciji|Mlecima|Mljetcima|Mljet cima|Mleteima|Mljecima|Mletcima|Venecija,45.440,12.332
 pl-0010,Požega,Požega,Požegi,45.340,17.685
 pl-0011,Skradin,Skradin,Skradinu,43.817,15.923
 pl-0012,Senj,Senj,Senju,44.989,14.906
@@ -32,7 +32,7 @@ pl-0030,Šibenik,Šibenik,Šibeniku|Sibeniku,43.735,15.895
 pl-0031,Bari,Bari,Bariu,41.126,16.869
 pl-0032,Vienne,Vienne,Vieni,45.525,4.874
 pl-0033,Cortona,Cortona,Kortoni,43.275,11.986
-pl-0034,Bologna,Bologna,Bolonji|Bologni,44.494,11.343
+pl-0034,Bologna,Bologna,Bolonji|Bologni|Bologna,44.494,11.343
 pl-0035,Faenza,Faenza,Faventii,44.286,11.883
 pl-0036,Ortona,Ortona,Ortoni,42.355,14.403
 pl-0037,Trani,Trani,Trani,41.278,16.416
@@ -64,7 +64,7 @@ pl-0062,Cikádor (Bátaszék),Cikador (Bátaszék),Cykadoru,46.18,18.72
 pl-0063,Esztergom,Ostrogon,Ostrogonu,47.796,18.74
 pl-0064,Parma,Parma,Parmi,44.801,10.328
 pl-0065,Florence,Firenca,Florenciji,43.771,11.254
-pl-0066,Banoštor,Banoštor,Banoštoru,45.22,19.61
+pl-0066,Banoštor,Banoštor,Banoštoru|Banoštor,45.22,19.61
 pl-0067,Garešnica,Garešnica,Garešnici,45.576,16.94
 pl-0068,Heves,Heveš,Hevešu,47.60,20.28
 pl-0069,Rovišće,Rovišće,Rovištu,45.954,16.727

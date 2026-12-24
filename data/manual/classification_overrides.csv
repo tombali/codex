@@ -4070,3 +4070,563 @@ cdc-12-0331,action,Boundaries or possession,machine
 cdc-12-0453,action,Boundaries or possession,machine
 cdc-12-0051,action,Dispute or settlement,machine
 cdc-12-0388,action,Sale or purchase,machine
+cdc-13-0125,issuer,Town or commune,machine
+cdc-13-0125,action,Council decision,machine
+cdc-13-0130,issuer,Town or commune,machine
+cdc-13-0130,action,Council decision,machine
+cdc-13-0145,issuer,County or court official,machine
+cdc-13-0180,action,Privilege or permission,machine
+cdc-13-0298,tradition,Original,machine
+cdc-13-0001,issuer,King or queen,machine
+cdc-13-0001,action,Privilege or permission,machine
+cdc-13-0002,issuer,King or queen,machine
+cdc-13-0003,action,"Letter, report or note",machine
+cdc-13-0004,issuer,County or court official,machine
+cdc-13-0004,action,"Letter, report or note",machine
+cdc-13-0005,action,Debt or payment,machine
+cdc-13-0006,issuer,Bishop or archbishop,machine
+cdc-13-0006,action,Order or mandate,machine
+cdc-13-0007,action,"Letter, report or note",machine
+cdc-13-0008,issuer,County or court official,machine
+cdc-13-0009,action,Dispute or settlement,machine
+cdc-13-0010,issuer,King or queen,machine
+cdc-13-0010,action,Privilege or permission,machine
+cdc-13-0011,issuer,County or court official,machine
+cdc-13-0012,issuer,Pope or papal legate,machine
+cdc-13-0012,action,Privilege or permission,machine
+cdc-13-0013,issuer,Town or commune,machine
+cdc-13-0013,action,Appointment or election,machine
+cdc-13-0014,issuer,Pope or papal legate,machine
+cdc-13-0014,action,Debt or payment,machine
+cdc-13-0015,issuer,Private persons,machine
+cdc-13-0016,action,Debt or payment,machine
+cdc-13-0018,issuer,Town or commune,machine
+cdc-13-0018,action,"Letter, report or note",machine
+cdc-13-0019,issuer,County or court official,machine
+cdc-13-0019,action,Exchange or division,machine
+cdc-13-0020,issuer,Chapter,machine
+cdc-13-0021,action,Exchange or division,machine
+cdc-13-0022,issuer,Town or commune,machine
+cdc-13-0023,issuer,Private persons,machine
+cdc-13-0023,action,Agreement or oath,machine
+cdc-13-0025,issuer,Bishop or archbishop,machine
+cdc-13-0025,action,Dispute or settlement,machine
+cdc-13-0026,issuer,Private persons,machine
+cdc-13-0026,action,Debt or payment,machine
+cdc-13-0027,issuer,Monastery or friars,machine
+cdc-13-0028,issuer,Town or commune,machine
+cdc-13-0028,action,Order or mandate,machine
+cdc-13-0029,issuer,King or queen,machine
+cdc-13-0029,action,Appointment or election,machine
+cdc-13-0030,issuer,Ban or magnate,machine
+cdc-13-0030,action,Exchange or division,machine
+cdc-13-0031,issuer,Private persons,machine
+cdc-13-0031,action,Debt or payment,machine
+cdc-13-0032,issuer,Private persons,machine
+cdc-13-0032,action,Appointment or election,machine
+cdc-13-0033,issuer,Private persons,machine
+cdc-13-0033,action,Privilege or permission,machine
+cdc-13-0034,issuer,Private persons,machine
+cdc-13-0034,action,Appointment or election,machine
+cdc-13-0035,issuer,Pope or papal legate,machine
+cdc-13-0035,action,Debt or payment,machine
+cdc-13-0037,issuer,King or queen,machine
+cdc-13-0037,action,Appointment or election,machine
+cdc-13-0038,issuer,Pope or papal legate,machine
+cdc-13-0039,action,"Letter, report or note",machine
+cdc-13-0040,action,Appointment or election,machine
+cdc-13-0041,issuer,Town or commune,machine
+cdc-13-0041,action,"Letter, report or note",machine
+cdc-13-0042,action,"Letter, report or note",machine
+cdc-13-0043,issuer,Town or commune,machine
+cdc-13-0043,action,Order or mandate,machine
+cdc-13-0044,issuer,Ban or magnate,machine
+cdc-13-0045,issuer,Town or commune,machine
+cdc-13-0046,action,Dispute or settlement,machine
+cdc-13-0047,action,Council decision,machine
+cdc-13-0048,action,Order or mandate,machine
+cdc-13-0049,issuer,Chapter,machine
+cdc-13-0050,issuer,King or queen,machine
+cdc-13-0050,action,Donation or grant,machine
+cdc-13-0051,issuer,Ban or magnate,machine
+cdc-13-0052,action,Boundaries or possession,machine
+cdc-13-0053,issuer,King or queen,machine
+cdc-13-0053,action,Donation or grant,machine
+cdc-13-0054,issuer,King or queen,machine
+cdc-13-0054,action,Donation or grant,machine
+cdc-13-0055,issuer,Bishop or archbishop,machine
+cdc-13-0055,action,Debt or payment,machine
+cdc-13-0057,issuer,King or queen,machine
+cdc-13-0058,issuer,Private persons,machine
+cdc-13-0058,action,Debt or payment,machine
+cdc-13-0059,issuer,Private persons,machine
+cdc-13-0060,issuer,King or queen,machine
+cdc-13-0061,issuer,King or queen,machine
+cdc-13-0061,action,Privilege or permission,machine
+cdc-13-0062,issuer,King or queen,machine
+cdc-13-0063,issuer,King or queen,machine
+cdc-13-0063,action,Order or mandate,machine
+cdc-13-0064,issuer,King or queen,machine
+cdc-13-0065,issuer,King or queen,machine
+cdc-13-0065,action,Privilege or permission,machine
+cdc-13-0066,issuer,King or queen,machine
+cdc-13-0066,action,Donation or grant,machine
+cdc-13-0067,issuer,Private persons,machine
+cdc-13-0068,action,Exchange or division,machine
+cdc-13-0069,action,Donation or grant,machine
+cdc-13-0070,issuer,Monastery or friars,machine
+cdc-13-0071,issuer,Private persons,machine
+cdc-13-0072,action,Privilege or permission,machine
+cdc-13-0073,issuer,Ban or magnate,machine
+cdc-13-0073,action,Order or mandate,machine
+cdc-13-0074,issuer,Private persons,machine
+cdc-13-0076,action,Boundaries or possession,machine
+cdc-13-0077,issuer,Private persons,machine
+cdc-13-0077,action,Lease or pledge,machine
+cdc-13-0078,action,Sale or purchase,machine
+cdc-13-0079,issuer,County or court official,machine
+cdc-13-0079,action,Dispute or settlement,machine
+cdc-13-0082,issuer,Pope or papal legate,machine
+cdc-13-0082,action,Debt or payment,machine
+cdc-13-0083,issuer,Private persons,machine
+cdc-13-0084,issuer,Monastery or friars,machine
+cdc-13-0085,action,"Letter, report or note",machine
+cdc-13-0086,issuer,Town or commune,machine
+cdc-13-0086,action,"Letter, report or note",machine
+cdc-13-0087,action,Order or mandate,machine
+cdc-13-0088,action,"Letter, report or note",machine
+cdc-13-0089,action,"Letter, report or note",machine
+cdc-13-0090,issuer,Town or commune,machine
+cdc-13-0090,action,"Letter, report or note",machine
+cdc-13-0091,issuer,Private persons,machine
+cdc-13-0092,issuer,Private persons,machine
+cdc-13-0093,issuer,King or queen,machine
+cdc-13-0093,action,Order or mandate,machine
+cdc-13-0094,issuer,Town or commune,machine
+cdc-13-0094,action,"Letter, report or note",machine
+cdc-13-0095,action,Agreement or oath,machine
+cdc-13-0096,action,Agreement or oath,machine
+cdc-13-0097,issuer,Private persons,machine
+cdc-13-0098,action,Boundaries or possession,machine
+cdc-13-0099,action,Privilege or permission,machine
+cdc-13-0100,issuer,Town or commune,machine
+cdc-13-0100,action,Order or mandate,machine
+cdc-13-0101,issuer,Ban or magnate,machine
+cdc-13-0101,action,Dispute or settlement,machine
+cdc-13-0102,issuer,Private persons,machine
+cdc-13-0103,issuer,Monastery or friars,machine
+cdc-13-0103,action,Donation or grant,machine
+cdc-13-0104,issuer,Town or commune,machine
+cdc-13-0104,action,Appointment or election,machine
+cdc-13-0105,action,Boundaries or possession,machine
+cdc-13-0106,issuer,Private persons,machine
+cdc-13-0107,issuer,Town or commune,machine
+cdc-13-0107,action,Order or mandate,machine
+cdc-13-0108,action,Order or mandate,machine
+cdc-13-0109,issuer,Town or commune,machine
+cdc-13-0109,action,Agreement or oath,machine
+cdc-13-0110,issuer,Town or commune,machine
+cdc-13-0110,action,Order or mandate,machine
+cdc-13-0111,issuer,King or queen,machine
+cdc-13-0112,issuer,Town or commune,machine
+cdc-13-0112,action,Appointment or election,machine
+cdc-13-0114,action,Order or mandate,machine
+cdc-13-0116,issuer,Bishop or archbishop,machine
+cdc-13-0116,action,Privilege or permission,machine
+cdc-13-0117,issuer,Town or commune,machine
+cdc-13-0117,action,Appointment or election,machine
+cdc-13-0118,action,Order or mandate,machine
+cdc-13-0119,action,"Letter, report or note",machine
+cdc-13-0120,action,Boundaries or possession,machine
+cdc-13-0121,action,Order or mandate,machine
+cdc-13-0122,issuer,Town or commune,machine
+cdc-13-0123,issuer,Town or commune,machine
+cdc-13-0123,action,Order or mandate,machine
+cdc-13-0124,issuer,King or queen,machine
+cdc-13-0124,action,Dispute or settlement,machine
+cdc-13-0127,issuer,Ban or magnate,machine
+cdc-13-0128,issuer,Private persons,machine
+cdc-13-0131,issuer,King or queen,machine
+cdc-13-0131,action,Donation or grant,machine
+cdc-13-0132,issuer,Private persons,machine
+cdc-13-0132,action,Debt or payment,machine
+cdc-13-0133,issuer,King or queen,machine
+cdc-13-0134,issuer,Bishop or archbishop,machine
+cdc-13-0134,action,Debt or payment,machine
+cdc-13-0135,action,"Letter, report or note",machine
+cdc-13-0136,issuer,King or queen,machine
+cdc-13-0137,action,Council decision,machine
+cdc-13-0138,issuer,King or queen,machine
+cdc-13-0138,action,Appointment or election,machine
+cdc-13-0139,issuer,King or queen,machine
+cdc-13-0139,action,Boundaries or possession,machine
+cdc-13-0140,action,"Letter, report or note",machine
+cdc-13-0141,action,Order or mandate,machine
+cdc-13-0143,action,"Letter, report or note",machine
+cdc-13-0144,action,"Letter, report or note",machine
+cdc-13-0147,issuer,Ban or magnate,machine
+cdc-13-0147,action,Dispute or settlement,machine
+cdc-13-0148,action,Order or mandate,machine
+cdc-13-0149,issuer,Private persons,machine
+cdc-13-0150,action,Order or mandate,machine
+cdc-13-0151,issuer,Ban or magnate,machine
+cdc-13-0151,action,Dispute or settlement,machine
+cdc-13-0152,issuer,King or queen,machine
+cdc-13-0153,action,Boundaries or possession,machine
+cdc-13-0154,issuer,Chapter,machine
+cdc-13-0154,action,Privilege or permission,machine
+cdc-13-0155,issuer,Town or commune,machine
+cdc-13-0155,action,"Letter, report or note",machine
+cdc-13-0156,issuer,King or queen,machine
+cdc-13-0156,action,Order or mandate,machine
+cdc-13-0158,issuer,Private persons,machine
+cdc-13-0159,action,Order or mandate,machine
+cdc-13-0160,issuer,Town or commune,machine
+cdc-13-0160,action,"Letter, report or note",machine
+cdc-13-0161,action,Order or mandate,machine
+cdc-13-0162,action,Order or mandate,machine
+cdc-13-0163,action,Order or mandate,machine
+cdc-13-0164,action,Council decision,machine
+cdc-13-0165,action,Order or mandate,machine
+cdc-13-0166,action,"Letter, report or note",machine
+cdc-13-0168,issuer,Town or commune,machine
+cdc-13-0168,action,Appointment or election,machine
+cdc-13-0169,issuer,King or queen,machine
+cdc-13-0170,action,Boundaries or possession,machine
+cdc-13-0171,action,Council decision,machine
+cdc-13-0172,issuer,Ban or magnate,machine
+cdc-13-0173,action,Exchange or division,machine
+cdc-13-0174,action,Order or mandate,machine
+cdc-13-0175,action,Order or mandate,machine
+cdc-13-0176,action,Order or mandate,machine
+cdc-13-0177,action,Order or mandate,machine
+cdc-13-0178,action,Appointment or election,machine
+cdc-13-0179,issuer,County or court official,machine
+cdc-13-0179,action,Dispute or settlement,machine
+cdc-13-0181,issuer,Town or commune,machine
+cdc-13-0182,issuer,Ban or magnate,machine
+cdc-13-0182,action,"Letter, report or note",machine
+cdc-13-0183,issuer,King or queen,machine
+cdc-13-0183,action,Order or mandate,machine
+cdc-13-0184,issuer,Ban or magnate,machine
+cdc-13-0184,action,Dispute or settlement,machine
+cdc-13-0185,action,Debt or payment,machine
+cdc-13-0186,action,Order or mandate,machine
+cdc-13-0187,issuer,Monastery or friars,machine
+cdc-13-0188,issuer,Monastery or friars,machine
+cdc-13-0190,action,"Family, dowry or will",machine
+cdc-13-0191,action,Debt or payment,machine
+cdc-13-0192,issuer,Private persons,machine
+cdc-13-0194,issuer,Monastery or friars,machine
+cdc-13-0194,action,Debt or payment,machine
+cdc-13-0198,issuer,King or queen,machine
+cdc-13-0198,action,Donation or grant,machine
+cdc-13-0200,issuer,County or court official,machine
+cdc-13-0200,action,Debt or payment,machine
+cdc-13-0201,action,Order or mandate,machine
+cdc-13-0202,issuer,King or queen,machine
+cdc-13-0203,issuer,King or queen,machine
+cdc-13-0204,issuer,County or court official,machine
+cdc-13-0205,issuer,County or court official,machine
+cdc-13-0206,action,Order or mandate,machine
+cdc-13-0207,action,"Letter, report or note",machine
+cdc-13-0208,action,Debt or payment,machine
+cdc-13-0209,action,"Family, dowry or will",machine
+cdc-13-0210,issuer,Private persons,machine
+cdc-13-0212,issuer,Pope or papal legate,machine
+cdc-13-0212,action,Appointment or election,machine
+cdc-13-0213,action,Council decision,machine
+cdc-13-0215,issuer,Private persons,machine
+cdc-13-0215,action,Lease or pledge,machine
+cdc-13-0216,action,Order or mandate,machine
+cdc-13-0217,action,Appointment or election,machine
+cdc-13-0218,issuer,King or queen,machine
+cdc-13-0218,action,"Letter, report or note",machine
+cdc-13-0219,issuer,King or queen,machine
+cdc-13-0220,issuer,Private persons,machine
+cdc-13-0220,action,Donation or grant,machine
+cdc-13-0221,action,Boundaries or possession,machine
+cdc-13-0222,action,"Letter, report or note",machine
+cdc-13-0223,action,Debt or payment,machine
+cdc-13-0224,issuer,King or queen,machine
+cdc-13-0224,action,"Letter, report or note",machine
+cdc-13-0225,issuer,King or queen,machine
+cdc-13-0226,action,Boundaries or possession,machine
+cdc-13-0227,action,Agreement or oath,machine
+cdc-13-0228,action,Order or mandate,machine
+cdc-13-0229,action,"Letter, report or note",machine
+cdc-13-0230,issuer,Bishop or archbishop,machine
+cdc-13-0230,action,Debt or payment,machine
+cdc-13-0232,action,Debt or payment,machine
+cdc-13-0233,issuer,Town or commune,machine
+cdc-13-0234,issuer,King or queen,machine
+cdc-13-0234,action,"Letter, report or note",machine
+cdc-13-0235,issuer,Town or commune,machine
+cdc-13-0235,action,"Letter, report or note",machine
+cdc-13-0237,action,"Letter, report or note",machine
+cdc-13-0238,issuer,Pope or papal legate,machine
+cdc-13-0238,action,Order or mandate,machine
+cdc-13-0240,action,Exchange or division,machine
+cdc-13-0241,action,Order or mandate,machine
+cdc-13-0242,issuer,Pope or papal legate,machine
+cdc-13-0242,action,Appointment or election,machine
+cdc-13-0243,action,Boundaries or possession,machine
+cdc-13-0245,issuer,Monastery or friars,machine
+cdc-13-0245,action,Lease or pledge,machine
+cdc-13-0246,issuer,Private persons,machine
+cdc-13-0246,action,Debt or payment,machine
+cdc-13-0247,issuer,King or queen,machine
+cdc-13-0248,issuer,Private persons,machine
+cdc-13-0249,issuer,King or queen,machine
+cdc-13-0250,issuer,King or queen,machine
+cdc-13-0251,action,Dispute or settlement,machine
+cdc-13-0252,issuer,King or queen,machine
+cdc-13-0253,issuer,Bishop or archbishop,machine
+cdc-13-0254,issuer,Monastery or friars,machine
+cdc-13-0254,action,Exchange or division,machine
+cdc-13-0255,issuer,Private persons,machine
+cdc-13-0256,issuer,King or queen,machine
+cdc-13-0257,action,"Letter, report or note",machine
+cdc-13-0258,action,"Letter, report or note",machine
+cdc-13-0259,action,"Letter, report or note",machine
+cdc-13-0260,action,Lease or pledge,machine
+cdc-13-0261,action,Lease or pledge,machine
+cdc-13-0262,action,Order or mandate,machine
+cdc-13-0263,issuer,King or queen,machine
+cdc-13-0264,action,"Letter, report or note",machine
+cdc-13-0266,issuer,Town or commune,machine
+cdc-13-0266,action,"Letter, report or note",machine
+cdc-13-0267,issuer,King or queen,machine
+cdc-13-0268,issuer,King or queen,machine
+cdc-13-0268,action,Exchange or division,machine
+cdc-13-0269,issuer,Private persons,machine
+cdc-13-0270,action,Order or mandate,machine
+cdc-13-0272,issuer,King or queen,machine
+cdc-13-0272,action,"Letter, report or note",machine
+cdc-13-0273,issuer,King or queen,machine
+cdc-13-0274,issuer,County or court official,machine
+cdc-13-0274,action,Exchange or division,machine
+cdc-13-0277,action,Order or mandate,machine
+cdc-13-0278,action,Dispute or settlement,machine
+cdc-13-0279,issuer,Private persons,machine
+cdc-13-0279,action,Lease or pledge,machine
+cdc-13-0281,action,Order or mandate,machine
+cdc-13-0282,issuer,King or queen,machine
+cdc-13-0282,action,Order or mandate,machine
+cdc-13-0283,issuer,Bishop or archbishop,machine
+cdc-13-0283,action,Order or mandate,machine
+cdc-13-0284,issuer,County or court official,machine
+cdc-13-0285,action,Order or mandate,machine
+cdc-13-0286,issuer,King or queen,machine
+cdc-13-0287,action,"Letter, report or note",machine
+cdc-13-0288,issuer,Private persons,machine
+cdc-13-0288,action,Donation or grant,machine
+cdc-13-0289,action,Boundaries or possession,machine
+cdc-13-0290,issuer,Private persons,machine
+cdc-13-0293,issuer,Bishop or archbishop,machine
+cdc-13-0293,action,Order or mandate,machine
+cdc-13-0294,issuer,County or court official,machine
+cdc-13-0295,issuer,Private persons,machine
+cdc-13-0296,action,Order or mandate,machine
+cdc-13-0297,action,Privilege or permission,machine
+cdc-13-0298,issuer,King or queen,machine
+cdc-13-0299,action,"Letter, report or note",machine
+cdc-13-0300,action,"Letter, report or note",machine
+cdc-13-0301,issuer,Bishop or archbishop,machine
+cdc-13-0302,issuer,King or queen,machine
+cdc-13-0303,issuer,Private persons,machine
+cdc-13-0304,issuer,Chapter,machine
+cdc-13-0304,action,Appointment or election,machine
+cdc-13-0305,issuer,King or queen,machine
+cdc-13-0305,action,"Letter, report or note",machine
+cdc-13-0306,issuer,Private persons,machine
+cdc-13-0306,action,"Family, dowry or will",machine
+cdc-13-0307,issuer,Monastery or friars,machine
+cdc-13-0308,issuer,King or queen,machine
+cdc-13-0308,action,Privilege or permission,machine
+cdc-13-0309,issuer,Ban or magnate,machine
+cdc-13-0310,issuer,Private persons,machine
+cdc-13-0311,issuer,Ban or magnate,machine
+cdc-13-0311,action,Agreement or oath,machine
+cdc-13-0312,issuer,Bishop or archbishop,machine
+cdc-13-0312,action,Debt or payment,machine
+cdc-13-0313,issuer,Private persons,machine
+cdc-13-0313,action,Debt or payment,machine
+cdc-13-0314,issuer,Private persons,machine
+cdc-13-0315,issuer,Private persons,machine
+cdc-13-0316,issuer,Ban or magnate,machine
+cdc-13-0316,action,Exchange or division,machine
+cdc-13-0317,issuer,County or court official,machine
+cdc-13-0320,issuer,Bishop or archbishop,machine
+cdc-13-0320,action,Debt or payment,machine
+cdc-13-0322,issuer,Town or commune,machine
+cdc-13-0322,action,Council decision,machine
+cdc-13-0326,issuer,Chapter,machine
+cdc-13-0327,issuer,King or queen,machine
+cdc-13-0328,issuer,County or court official,machine
+cdc-13-0328,action,Boundaries or possession,machine
+cdc-13-0329,action,Boundaries or possession,machine
+cdc-13-0331,action,Appointment or election,machine
+cdc-13-0333,issuer,Ban or magnate,machine
+cdc-13-0333,action,Exchange or division,machine
+cdc-13-0334,action,Dispute or settlement,machine
+cdc-13-0336,action,Agreement or oath,machine
+cdc-13-0337,issuer,King or queen,machine
+cdc-13-0337,action,Sale or purchase,machine
+cdc-13-0338,issuer,Bishop or archbishop,machine
+cdc-13-0338,action,Debt or payment,machine
+cdc-13-0339,issuer,Private persons,machine
+cdc-13-0340,issuer,Bishop or archbishop,machine
+cdc-13-0342,issuer,Bishop or archbishop,machine
+cdc-13-0342,action,Dispute or settlement,machine
+cdc-13-0344,issuer,County or court official,machine
+cdc-13-0345,issuer,Private persons,machine
+cdc-13-0346,issuer,Private persons,machine
+cdc-13-0346,action,Debt or payment,machine
+cdc-13-0347,issuer,Chapter,machine
+cdc-13-0347,action,Donation or grant,machine
+cdc-13-0349,issuer,Town or commune,machine
+cdc-13-0351,action,Council decision,machine
+cdc-13-0352,issuer,Monastery or friars,machine
+cdc-13-0352,action,Donation or grant,machine
+cdc-13-0353,issuer,King or queen,machine
+cdc-13-0356,issuer,County or court official,machine
+cdc-13-0357,issuer,King or queen,machine
+cdc-13-0358,issuer,King or queen,machine
+cdc-13-0358,action,Privilege or permission,machine
+cdc-13-0359,issuer,King or queen,machine
+cdc-13-0360,action,Debt or payment,machine
+cdc-13-0362,issuer,County or court official,machine
+cdc-13-0362,action,Dispute or settlement,machine
+cdc-13-0363,issuer,Private persons,machine
+cdc-13-0364,action,Order or mandate,machine
+cdc-13-0365,issuer,Bishop or archbishop,machine
+cdc-13-0365,action,Debt or payment,machine
+cdc-13-0366,issuer,Bishop or archbishop,machine
+cdc-13-0367,issuer,Bishop or archbishop,machine
+cdc-13-0368,issuer,Bishop or archbishop,machine
+cdc-13-0369,issuer,Private persons,machine
+cdc-13-0370,issuer,Ban or magnate,machine
+cdc-13-0371,issuer,King or queen,machine
+cdc-13-0372,issuer,King or queen,machine
+cdc-13-0372,action,Order or mandate,machine
+cdc-13-0373,issuer,Bishop or archbishop,machine
+cdc-13-0373,action,Dispute or settlement,machine
+cdc-13-0374,issuer,Bishop or archbishop,machine
+cdc-13-0374,action,Dispute or settlement,machine
+cdc-13-0375,action,Order or mandate,machine
+cdc-13-0376,action,Debt or payment,machine
+cdc-13-0377,issuer,King or queen,machine
+cdc-13-0378,issuer,Bishop or archbishop,machine
+cdc-13-0378,action,Debt or payment,machine
+cdc-13-0379,action,Order or mandate,machine
+cdc-13-0380,action,Boundaries or possession,machine
+cdc-13-0381,issuer,County or court official,machine
+cdc-13-0381,action,Privilege or permission,machine
+cdc-13-0382,issuer,King or queen,machine
+cdc-13-0382,action,Privilege or permission,machine
+cdc-13-0383,issuer,Bishop or archbishop,machine
+cdc-13-0383,action,Privilege or permission,machine
+cdc-13-0384,action,Debt or payment,machine
+cdc-13-0385,issuer,County or court official,machine
+cdc-13-0387,issuer,County or court official,machine
+cdc-13-0387,action,Dispute or settlement,machine
+cdc-13-0388,issuer,Private persons,machine
+cdc-13-0389,issuer,County or court official,machine
+cdc-13-0390,action,Debt or payment,machine
+cdc-13-0391,action,Order or mandate,machine
+cdc-13-0392,issuer,Private persons,machine
+cdc-13-0393,issuer,Pope or papal legate,machine
+cdc-13-0393,action,Debt or payment,machine
+cdc-13-0394,action,Debt or payment,machine
+cdc-13-0395,issuer,King or queen,machine
+cdc-13-0396,action,Dispute or settlement,machine
+cdc-13-0397,issuer,Pope or papal legate,machine
+cdc-13-0397,action,Order or mandate,machine
+cdc-13-0398,issuer,Town or commune,machine
+cdc-13-0398,action,Order or mandate,machine
+cdc-13-0399,issuer,County or court official,machine
+cdc-13-0400,action,Debt or payment,machine
+cdc-13-0401,action,Agreement or oath,machine
+cdc-13-0402,issuer,King or queen,machine
+cdc-13-0402,action,Privilege or permission,machine
+cdc-13-0403,issuer,County or court official,machine
+cdc-13-0404,issuer,King or queen,machine
+cdc-13-0404,action,Donation or grant,machine
+cdc-13-0405,issuer,King or queen,machine
+cdc-13-0405,action,Order or mandate,machine
+cdc-13-0406,issuer,Private persons,machine
+cdc-13-0406,action,Appointment or election,machine
+cdc-13-0407,action,Exchange or division,machine
+cdc-13-0409,issuer,Private persons,machine
+cdc-13-0410,issuer,Private persons,machine
+cdc-13-0411,action,"Family, dowry or will",machine
+cdc-13-0412,issuer,County or court official,machine
+cdc-13-0414,action,Debt or payment,machine
+cdc-13-0415,issuer,Pope or papal legate,machine
+cdc-13-0415,action,Privilege or permission,machine
+cdc-13-0416,issuer,Bishop or archbishop,machine
+cdc-13-0416,action,Confirmation or transcript,machine
+cdc-13-0417,issuer,Private persons,machine
+cdc-13-0417,action,Debt or payment,machine
+cdc-13-0418,action,Exchange or division,machine
+cdc-13-0419,issuer,County or court official,machine
+cdc-13-0419,action,Boundaries or possession,machine
+cdc-13-0420,issuer,King or queen,machine
+cdc-13-0420,action,Sale or purchase,machine
+cdc-13-0421,action,Council decision,machine
+cdc-13-0422,issuer,County or court official,machine
+cdc-13-0423,issuer,King or queen,machine
+cdc-13-0423,action,Exchange or division,machine
+cdc-13-0424,issuer,King or queen,machine
+cdc-13-0425,issuer,King or queen,machine
+cdc-13-0111,action,Dispute or settlement,machine
+cdc-13-0133,action,Donation or grant,machine
+cdc-13-0152,action,Donation or grant,machine
+cdc-13-0195,action,Agreement or oath,machine
+cdc-13-0196,action,Agreement or oath,machine
+cdc-13-0197,action,Agreement or oath,machine
+cdc-13-0202,action,Boundaries or possession,machine
+cdc-13-0203,action,Boundaries or possession,machine
+cdc-13-0249,action,Sale or purchase,machine
+cdc-13-0250,action,Boundaries or possession,machine
+cdc-13-0252,action,Boundaries or possession,machine
+cdc-13-0256,action,Privilege or permission,machine
+cdc-13-0273,action,Privilege or permission,machine
+cdc-13-0286,action,Donation or grant,machine
+cdc-13-0353,action,Donation or grant,machine
+cdc-13-0357,action,Boundaries or possession,machine
+cdc-13-0111,form,Confirmation,machine
+cdc-13-0133,form,Confirmation,machine
+cdc-13-0152,form,Confirmation,machine
+cdc-13-0202,form,Confirmation,machine
+cdc-13-0203,form,Confirmation,machine
+cdc-13-0249,form,Confirmation,machine
+cdc-13-0250,form,Confirmation,machine
+cdc-13-0252,form,Confirmation,machine
+cdc-13-0256,form,Confirmation,machine
+cdc-13-0263,form,Confirmation,machine
+cdc-13-0267,form,Confirmation,machine
+cdc-13-0273,form,Confirmation,machine
+cdc-13-0286,form,Confirmation,machine
+cdc-13-0298,form,Confirmation,machine
+cdc-13-0302,form,Confirmation,machine
+cdc-13-0327,form,Confirmation,machine
+cdc-13-0337,form,Confirmation,machine
+cdc-13-0353,form,Confirmation,machine
+cdc-13-0357,form,Confirmation,machine
+cdc-13-0326,form,Transcript,machine
+cdc-13-0416,form,Transcript,machine
+cdc-13-0010,form,Confirmation,machine
+cdc-13-0050,form,Confirmation,machine
+cdc-13-0054,form,Confirmation,machine
+cdc-13-0066,form,Confirmation,machine
+cdc-13-0198,form,Confirmation,machine
+cdc-13-0420,form,Confirmation,machine
+cdc-13-0137,issuer,Town or commune,machine
+cdc-13-0166,issuer,Town or commune,machine
+cdc-13-0191,issuer,Town or commune,machine
+cdc-13-0213,issuer,Town or commune,machine
+cdc-13-0351,issuer,Town or commune,machine
+cdc-13-0421,issuer,Town or commune,machine
+cdc-13-0287,issuer,Town or commune,machine

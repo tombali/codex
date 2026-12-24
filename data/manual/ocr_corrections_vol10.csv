@@ -383,7 +383,7 @@ cdc-10-0089,text,87,nee,nec,two_readings,1
 cdc-10-0089,text,111,nee,nec,two_readings,1
 cdc-10-0090,text,36,"fadere,","Jadere,",two_readings,1
 cdc-10-0090,text,48,"prečo,","preco,",two_readings,1
-cdc-10-0090,text,236,content!,contenti!,two_readings,1
+cdc-10-0090,text,236,content!,contenti,two_readings,1
 cdc-10-0090,text,328,nee,nec,two_readings,1
 cdc-10-0090,text,499,€t,€et,two_readings,1
 cdc-10-0091,text,22,ineliti,incliti,two_readings,1
@@ -453,7 +453,7 @@ cdc-10-0105,text,23,ineliti,incliti,two_readings,1
 cdc-10-0105,text,310,quadragintá,quadraginta,two_readings,1
 cdc-10-0105,text,546,nee,nec,two_readings,1
 cdc-10-0105,text,567,quarn,quam,two_readings,1
-cdc-10-0105,text,643,imperial!,imperiali!,two_readings,1
+cdc-10-0105,text,643,imperial!,imperiali,two_readings,1
 cdc-10-0106,text,7,Crisyensis(l),Crisyensis(!),sic_mark,1
 cdc-10-0106,text,65,"exsystenti(l),","exsystenti(!),",sic_mark,1
 cdc-10-0106,text,129,и,u,foreign_letter,1
@@ -788,7 +788,7 @@ cdc-10-0193,text,256,"testibús,","testibus,",two_readings,1
 cdc-10-0193,text,265,ćiuibus,ciuibus,two_readings,1
 cdc-10-0193,text,279,mánum,manum,two_readings,1
 cdc-10-0193,text,280,misí.,misi.,two_readings,1
-cdc-10-0193,text,288,imperial!,imperiali!,two_readings,1
+cdc-10-0193,text,288,imperial!,imperiali,two_readings,1
 cdc-10-0193,text,299,signd,signo,two_readings,1
 cdc-10-0195,text,44,viriš,viris,two_readings,1
 cdc-10-0195,text,131,instrumente,instrumento,two_readings,1
@@ -933,7 +933,7 @@ cdc-10-0215,text,160,"rnei,","mei,",two_readings,1
 cdc-10-0215,text,163,přocuratores,procuratores,two_readings,1
 cdc-10-0216,text,6,litteraš,litteras,two_readings,1
 cdc-10-0216,text,41,"pośtulauit,","postulauit,",two_readings,1
-cdc-10-0216,text,68,predict!,predicti!,two_readings,1
+cdc-10-0216,text,68,predict!,predicti,two_readings,1
 cdc-10-0216,text,81,"per|inenciis,","pertinenciis,",two_readings,1
 cdc-10-0216,text,92,plęnarie,plenarie,two_readings,1
 cdc-10-0216,text,118,dieto,dicto,two_readings,1
@@ -1146,7 +1146,7 @@ cdc-10-0252,text,1292,iurámento,iuramento,two_readings,1
 cdc-10-0252,text,1455,mandátům,mandatum,two_readings,1
 cdc-10-0252,text,1497,dictós,dictos,two_readings,1
 cdc-10-0252,text,1613,reeipi,recipi,two_readings,1
-cdc-10-0252,text,1838,interdict!*.,interdicti!*.,two_readings,1
+cdc-10-0252,text,1838,interdict!*.,interdicti*.,two_readings,1
 cdc-10-0252,text,2032,decinia,decima,two_readings,1
 cdc-10-0252,text,2062,aatem,autem,two_readings,1
 cdc-10-0252,text,2113,"těstibus,","testibus,",two_readings,1
@@ -1781,7 +1781,7 @@ cdc-10-0296,text,240,heředibus,heredibus,two_readings,1
 cdc-10-0296,text,253,earn,eam,two_readings,1
 cdc-10-0296,text,270,prédičto,predicto,two_readings,1
 cdc-10-0296,text,278,statutórum,statutorum,two_readings,1
-cdc-10-0296,text,290,predict!,predicti!,two_readings,1
+cdc-10-0296,text,290,predict!,predicti,two_readings,1
 cdc-10-0296,text,301,dieto,dicto,two_readings,1
 cdc-10-0296,text,335,oihnia,omnia,two_readings,1
 cdc-10-0296,text,342,eá,ea,two_readings,1
@@ -1893,7 +1893,7 @@ cdc-10-0308,text,37,termiiiis,terminis,two_readings,1
 cdc-10-0308,text,57,viťginis,virginis,two_readings,1
 cdc-10-0308,text,58,existéhti,existenti,two_readings,1
 cdc-10-0308,text,66,rtemoribus,nemoribus,two_readings,1
-cdc-10-0308,text,67,sufficient!,sufficienti!,two_readings,1
+cdc-10-0308,text,67,sufficient!,sufficienti,two_readings,1
 cdc-10-0308,text,74,nośtris,nostris,two_readings,1
 cdc-10-0308,text,108,čóiifessiis,confessus,two_readings,1
 cdc-10-0308,text,127,estimaćionem,estimacionem,two_readings,1
@@ -2072,7 +2072,7 @@ cdc-10-0318,text,710,ulio,ullo,two_readings,1
 cdc-10-0318,text,712,nee,nec,two_readings,1
 cdc-10-0318,text,728,fącere,facere,two_readings,1
 cdc-10-0318,text,732,turn,tum,two_readings,1
-cdc-10-0318,text,782,ill!,illi!,two_readings,1
+cdc-10-0318,text,782,ill!,illi,two_readings,1
 cdc-10-0318,text,798,faciei,faciet,two_readings,1
 cdc-10-0318,text,806,dieto,dicto,two_readings,1
 cdc-10-0318,text,997,iacere,facere,two_readings,1
@@ -2133,7 +2133,7 @@ cdc-10-0325,text,291,decern,decem,two_readings,1
 cdc-10-0325,text,292,denáriorum,denariorum,two_readings,1
 cdc-10-0325,text,323,"deiendere,","defendere,",two_readings,1
 cdc-10-0325,text,393,dominus(l),dominus(!),sic_mark,1
-cdc-10-0325,text,411,imperial!,imperiali!,two_readings,1
+cdc-10-0325,text,411,imperial!,imperiali,two_readings,1
 cdc-10-0326,text,7,episeopus,episcopus,two_readings,1
 cdc-10-0326,text,65,ndn,non,two_readings,1
 cdc-10-0326,text,115,«Orum,«eorum,two_readings,1
@@ -2248,7 +2248,7 @@ cdc-10-0346,text,323,tern's,terris,two_readings,1
 cdc-10-0346,text,353,earn,eam,two_readings,1
 cdc-10-0346,text,403,astanccionum(I),astanccionum(!),sic_mark,1
 cdc-10-0346,text,434,nee,nec,two_readings,1
-cdc-10-0346,text,455,predict!,predicti!,two_readings,1
+cdc-10-0346,text,455,predict!,predicti,two_readings,1
 cdc-10-0346,text,532,dftmpnum,dampnum,two_readings,1
 cdc-10-0346,text,599,nee,nec,two_readings,1
 cdc-10-0346,text,604,quincentarum(l),quincentarum(!),sic_mark,1

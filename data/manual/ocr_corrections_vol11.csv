@@ -105,7 +105,7 @@ cdc-11-0022,source_note,1,и,u,foreign_letter,1
 cdc-11-0023,text,106,dieto,dicto,two_readings,1
 cdc-11-0023,text,124,šibi,sibi,two_readings,1
 cdc-11-0023,text,264,ас,ac,foreign_letter,1
-cdc-11-0024,text,318,predict!,predicti!,two_readings,1
+cdc-11-0024,text,318,predict!,predicti,two_readings,1
 cdc-11-0025,text,73,legiptima(l),legiptima(!),sic_mark,1
 cdc-11-0025,text,103,deliurabitur(l),deliurabitur(!),sic_mark,1
 cdc-11-0025,text,119,bii,hii,two_readings,1
@@ -244,7 +244,7 @@ cdc-11-0054,text,189,nee,nec,two_readings,1
 cdc-11-0056,text,9,signiíicamus,significamus,two_readings,1
 cdc-11-0056,text,42,tarn,tam,two_readings,1
 cdc-11-0056,text,69,filiurn,filium,two_readings,1
-cdc-11-0057,text,69,predict!,predicti!,two_readings,1
+cdc-11-0057,text,69,predict!,predicti,two_readings,1
 cdc-11-0057,text,111,íecerunt,fecerunt,two_readings,1
 cdc-11-0057,text,191,xMCCC°XL°,MCCC°XL°,checked_on_scan,1
 cdc-11-0060,text,9,"signiiicamus,","significamus,",two_readings,1
@@ -296,7 +296,7 @@ cdc-11-0070,text,733,duximu?,duximus?,two_readings,1
 cdc-11-0071,text,147,pótencialiter,potencialiter,two_readings,1
 cdc-11-0071,text,287,ipsr,ipsi,two_readings,1
 cdc-11-0072,text,270,quern,quem,two_readings,1
-cdc-11-0073,text,119,disposition!,dispositioni!,two_readings,1
+cdc-11-0073,text,119,disposition!,dispositioni,two_readings,1
 cdc-11-0073,text,161,eidetn,eidem,two_readings,1
 cdc-11-0073,text,210,ас,ac,foreign_letter,1
 cdc-11-0073,text,344,ilia,illa,two_readings,1
@@ -921,7 +921,7 @@ cdc-11-0201,text,85,quern,quem,two_readings,1
 cdc-11-0201,text,326,gabernatione,gubernatione,two_readings,1
 cdc-11-0201,text,358,nee,nec,two_readings,1
 cdc-11-0202,text,46,íuit,fuit,two_readings,1
-cdc-11-0202,text,188,pontifical!,pontificali!,two_readings,1
+cdc-11-0202,text,188,pontifical!,pontificali,two_readings,1
 cdc-11-0202,text,269,nee,nec,two_readings,1
 cdc-11-0203,text,1,episeopus,episcopus,two_readings,1
 cdc-11-0203,text,30,ас,ac,foreign_letter,1
@@ -954,7 +954,7 @@ cdc-11-0211,text,176,radonem,racionem,two_readings,1
 cdc-11-0211,text,194,itis,ius,two_readings,1
 cdc-11-0211,text,212,quibuslibetr,quibuslibet,two_readings,1
 cdc-11-0212,text,37,"doctorls,","doctoris,",two_readings,1
-cdc-11-0212,text,114,present!,presenti!,two_readings,1
+cdc-11-0212,text,114,present!,presenti,two_readings,1
 cdc-11-0212,text,223,nero,uero,two_readings,1
 cdc-11-0212,text,331,dieto,dicto,two_readings,1
 cdc-11-0212,text,444,ас,ac,foreign_letter,1
@@ -1318,7 +1318,7 @@ cdc-11-0268,text,350,quern,quem,two_readings,1
 cdc-11-0268,text,373,decern,decem,two_readings,1
 cdc-11-0268,text,422,decern,decem,two_readings,1
 cdc-11-0268,text,469,decern,decem,two_readings,1
-cdc-11-0268,text,556,beat!,beati!,two_readings,1
+cdc-11-0268,text,556,beat!,beati,two_readings,1
 cdc-11-0268,text,566,borios,bonos,two_readings,1
 cdc-11-0269,text,33,iegitimum,legitimum,two_readings,1
 cdc-11-0270,text,47,patře,patre,two_readings,1
@@ -1534,7 +1534,7 @@ cdc-11-0317,text,194,mandate,mandato,two_readings,1
 cdc-11-0318,text,47,consciliarii(l),consciliarii(!),sic_mark,1
 cdc-11-0318,text,64,е,e,foreign_letter,1
 cdc-11-0318,text,109,simeliter(l),simeliter(!),sic_mark,1
-cdc-11-0318,text,329,imperial!,imperiali!,two_readings,1
+cdc-11-0318,text,329,imperial!,imperiali,two_readings,1
 cdc-11-0319,text,16,mensjs,mensis,two_readings,1
 cdc-11-0319,text,105,eisdęm,eisdem,two_readings,1
 cdc-11-0319,text,141,mpnasterium,monasterium,two_readings,1
@@ -1636,7 +1636,7 @@ cdc-11-0343,text,171,ańtea,antea,two_readings,1
 cdc-11-0343,text,182,[tenejre,[tene]re,two_readings,1
 cdc-11-0343,text,193,[omjnes,[om]nes,two_readings,1
 cdc-11-0343,text,286,ас,ac,foreign_letter,1
-cdc-11-0343,text,288,predict!,predicti!,two_readings,1
+cdc-11-0343,text,288,predict!,predicti,two_readings,1
 cdc-11-0343,text,300,natiliitatis,natiuitatis,two_readings,1
 cdc-11-0343,text,309,oćtauo,octauo,two_readings,1
 cdc-11-0343,source_note,9,а.,a.,foreign_letter,1
@@ -1897,7 +1897,7 @@ cdc-11-0410,text,217,dieto,dicto,two_readings,1
 cdc-11-0410,text,255,šibi,sibi,two_readings,1
 cdc-11-0411,text,91,mit,fuit,two_readings,1
 cdc-11-0411,text,179,exception,exceptioni,two_readings,1
-cdc-11-0411,text,205,exception!,exceptioni!,two_readings,1
+cdc-11-0411,text,205,exception!,exceptioni,two_readings,1
 cdc-11-0411,text,387,biis,hiis,two_readings,1
 cdc-11-0411,source_note,8,а.,a.,foreign_letter,1
 cdc-11-0412,text,133,predicts,pre'dictis,two_readings,1
@@ -4008,7 +4008,7 @@ cdc-11-0232,text,177,f,†,checked_on_scan,1
 cdc-11-0232,text,183,examinátor,examinator,checked_on_scan,1
 cdc-11-0233,text,59,magni6ci,magnifici,checked_on_scan,1
 cdc-11-0233,text,78,judicata,iudicata,checked_on_scan,1
-cdc-11-0233,text,128,cessum,cessum,checked_on_scan,1
+cdc-11-0233,text,128,cessum,"ipsius magnifici viri Laurencii, magistri tawarnicorum nostrorum processum",checked_on_scan,1
 cdc-11-0234,text,36,lile,Ille,checked_on_scan,1
 cdc-11-0234,text,47,voćare,vocare,checked_on_scan,1
 cdc-11-0234,text,64,"fundamentům,","fundamentum,",checked_on_scan,1
@@ -10220,3 +10220,4 @@ cdc-11-0174,text,607,',,checked_on_scan,1
 cdc-11-0174,text,608,A,A,checked_on_scan,1
 cdc-11-0174,text,609,R,B,checked_on_scan,1
 cdc-11-0108,text,234,nostai,nostri,checked_on_scan,1
+cdc-11-0234,text,199,reperoperis,"repertum. Habes alios, quorum quidam mentis desiderio, alii autem etiam operis",checked_on_scan,1

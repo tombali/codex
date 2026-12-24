@@ -361,3 +361,52 @@ cdc-12-0475,sale,land,10,lp,,unreviewed,librarum decem et pro talione grossum vn
 cdc-12-0489,pledge,house,123,du,,unreviewed,centum viginti trium ducatorum de auro et soldorum decem paruorum,and 10 small soldi,i 10 malih solida
 cdc-12-0492,sale,estate,40,mk,,unreviewed,quatraginta(!) marcis denariorum,,
 cdc-12-0496,sale,goods,40,pp,,unreviewed,vendidit vnum equum in Rudmicho Petromanus Rochi pro yperperis quadraginta,a horse,konj
+cdc-13-0145,sale,land,28,mk,,unreviewed,pro viginti et octo marcis denariorum regalium nunc currentium,,
+cdc-13-0015,sale,house,47,lp,,unreviewed,librarum quadraginta septem denariorum paruorum,Courtyard with garden and a plot,Dvorište s vrtom i česticom
+cdc-13-0020,auction,revenue,122,du,,unreviewed,ducatorum centum et viginti duorum de auro in auro,A year's revenues of the Trogir bishopric at Bossigeno,Jednogodišnji prihodi trogirske biskupije u Bossigenu
+cdc-13-0024,sale,land,5,mk,,unreviewed,quinque marcis denariorum bonorum,,
+cdc-13-0026,sale,goods,1201.5,du,,unreviewed,ducatorum mille ducentorum et vnius cum dimidio auri,"Wheat shipped from Lecce (1,102½ staria); the receipt is for the balance of 201½ ducats",Pšenica dovezena iz Lecca (1.102½ stara); namira je za ostatak od 201½ dukata
+cdc-13-0031,sale,house,300,du,,doubtful,pro ducatis auri trecentis,"A house and an oven in Zadar, earlier sale; the receipt is for 50 of 200 ducats owed for its redemption","Kuća i peć u Zadru, ranija prodaja; namira je za 50 od 200 dukata duga za otkup"
+cdc-13-0036,sale,estate,70,mk,,unreviewed,pro eisdem septuaginta marcis vendidissent,Sold for the sum it was pledged for,Prodan za iznos za koji je bio založen
+cdc-13-0036,pledge,estate,70,mk,,unreviewed,septuaginta marcis denariorum pignori obligatam,,
+cdc-13-0044,pledge,land,10,fl,,unreviewed,pro decem florenis,,
+cdc-13-0045,sale,vineyard,13,ps,,unreviewed,tredecim pensas denariorum plenarie persoluisse,Half of a vineyard plot,Polovica vinogradske čestice
+cdc-13-0046,pledge,estate,40,mk,,unreviewed,pro quadraginta marcis denariorum,Half of the estate,Polovica posjeda
+cdc-13-0055,pledge,revenue,128,fl,,unreviewed,centum XXVIII. florenos auri iusti ponderis,Revenues of the Trogir bishopric,Prihodi trogirske biskupije
+cdc-13-0067,sale,land,20,du,,unreviewed,ducatorum viginti auri,,
+cdc-13-0074,auction,land,810,lp,,unreviewed,librarum octingentarum et decem paruorum,About six sortes,Oko šest ždrijebova
+cdc-13-0078,sale,estate,5,mk,,unreviewed,quinque marcis promptorum denariorum Vyennensium,Vienna denars,Bečki denari
+cdc-13-0083,sale,house,800,lp,,unreviewed,octingentarum librarum denariorum paruorum,,
+cdc-13-0097,sale,house,200,lp,,unreviewed,ducentarum librarum denariorum paruorum,Half of a house,Polovica kuće
+cdc-13-0102,sale,house,125,lp,,unreviewed,librarum centum et viginti quinque denariorum paruorum,,
+cdc-13-0142,sale,estate,18,mk,,unreviewed,decem et octo marcis bonorum denariorum regalium,,
+cdc-13-0149,sale,saltpans,10,lp,,unreviewed,librarum decem denariorum pafuorum,A quarter of a salt pan,Četvrtina solane
+cdc-13-0158,sale,land,160,lp,,unreviewed,precio centum sexaginta librarum denariorum paruorum,,
+cdc-13-0181,auction,land,400,lp,,unreviewed,libras quadringentas denariorum Venetorum paruorum,Four sortes,Četiri ždrijeba
+cdc-13-0185,pledge,goods,148,du,,unreviewed,ducatos CXLVIII. pro rescato fornimenti de argento,Redemption of pledged silver plate,Otkup založenoga srebrnog posuđa
+cdc-13-0210,sale,vineyard,48,lp,2,unreviewed,librarum quadraginta oto (!) denariorum paruorum,,
+cdc-13-0233,auction,estate,250,du,,unreviewed,precio ducatorum ducentorum et quinquaginta auri,A village of five sortes,Selo od pet ždrijebova
+cdc-13-0248,sale,land,16,lp,,unreviewed,sedecim librarum,An empty walled site in Zadar,Prazno ograđeno zemljište u Zadru
+cdc-13-0269,sale,land,15.3,lp,,unreviewed,"pro precio librarum quindecim, soldorum sex paruorum",,
+cdc-13-0280,sale,land,40,fl,,unreviewed,pro quadraginta florenis auri puri,,
+cdc-13-0290,sale,vineyard,73,lp,,unreviewed,precii librarum septuaginta trium denariorum paruorum,,
+cdc-13-0303,sale,vineyard,61.2,lp,2,unreviewed,in summa sexaginta unius libre et quatuor soldorum denariorum paruorum,,
+cdc-13-0310,sale,vineyard,62,du,,unreviewed,pro precio sexaginta duorum ducatorum auri,,
+cdc-13-0315,sale,boat,16,lp,,unreviewed,pro pretio librarum sexdecim denariorum paruorum,Half of a small boat,Polovica čamca
+cdc-13-0317,sale,estate,30,mk,,unreviewed,pro triginta marcis denariorum,,
+cdc-13-0319,sale,estate,1500,fl,,unreviewed,pro mille et quingentis florenis boni auri et iusti ponderis,,
+cdc-13-0321,sale,vineyard,70,du,,unreviewed,ducatos auri septuaginta,Rights in a vineyard,Prava na vinograd
+cdc-13-0335,pledge,land,20,fl,,unreviewed,viginti florenis boni auri et iusti ponderis,,
+cdc-13-0339,sale,vineyard,60,lp,2.25,unreviewed,precio librarum sexaginta denariorum paruorum,,
+cdc-13-0340,sale,estate,200,mk,,unreviewed,ducentis marcis solidorum bonorum,,
+cdc-13-0341,sale,estate,200,mk,,unreviewed,ducentis marcis solidorum bonorum,,
+cdc-13-0345,sale,house,487.5,lp,,unreviewed,precio quadringentarum octuaginta Septem librarum et decem soldorum denariorum paruorum,,
+cdc-13-0349,auction,estate,1411,lp,,unreviewed,librarum mille quadringentarum et vndecim denariorum paruorum,,
+cdc-13-0354,pledge,estate,30,fl,,unreviewed,triginta florenis,Half of the estate,Polovica posjeda
+cdc-13-0356,sale,land,4,mk,,unreviewed,pro quatuor marcis bonorum denariorum,Half of a mill site and a parcel,Polovica mliništa i čestica
+cdc-13-0369,sale,boat,32,du,,unreviewed,ducatorum treginta(!) duorum boni auri et iusti ponderis,Half of a barque with its tackle,Polovica barke s opremom
+cdc-13-0385,sale,land,7,mk,,unreviewed,pro Septem marcis denariorum Veronensium,Veronese denars,Veronski denari
+cdc-13-0392,sale,goods,352,gr,,unreviewed,quodlibet modium pro grossis octo,44 modii of wine at 8 grossi each,44 modija vina po 8 groša
+cdc-13-0410,sale,land,500,lp,,unreviewed,in summa quingentarum librarum.denariorum paruorum,About six sortes,Oko šest ždrijebova
+cdc-13-0413,sale,vineyard,10,mk,,unreviewed,pro decem marcis denariorum,,
+cdc-13-0422,sale,land,12,mk,,unreviewed,pro duodecim marcis denariorum,,

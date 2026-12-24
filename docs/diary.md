@@ -2325,3 +2325,90 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - Stage 2 (`volume-dates`) for Vol. XIII: start with `/clear`, then `/new-volume cdc_vol13_1360-1366.pdf`. Items in
   docs/review.md. Nothing committed.
 
+
+## 2026-12-24 — Vol. XIII, stage 2 (dates and apparatus)
+**Done**
+- All 26 differing dates settled, plus the hand reader's doubts and the court-term dates (31 clauses counted by hand): 51 rows in
+  `date_checks.csv` (7 corrected, 35 confirmed, 9 doubtful), 9 overrides. The edition miscounted three term days (101, 399, 419);
+  376 is Visegrád, 8 April; 30 is the same charter as 333 (1365); 125 dated 23 Nov. 1361 after Popić–Bećir.
+- Hungaricana: 87 DL numbers by an agent in its own tab, no block (about 0.15M tokens): 85 charter, 2 probable; three misprinted DLs.
+- Newer editions by an agent (about 0.14M tokens): Porčić no. 90 (180), Popić–Bećir docs 57–58 (125, 130), Halász–Miljan no. 11 (145).
+- 63 links; new `pipeline/links.py suggest` (cited dates in the apparatus matched to charters), noted in CLAUDE.md and the skill.
+- `validate.py`: footnote Latin check skips charters with a newer edition.
+**Decided**
+- Undated letters whose addressee fixes a range are stored by the first year (299, 300: 1358), as for X/204.
+- Day n of a court term = term day + n − 1 (as the edition counts in 362); written into `volume-dates`.
+**Open**
+- Stage 3 (`volume-read`) for Vol. XIII: start with `/clear`, then `/new-volume cdc_vol13_1360-1366.pdf`. Nine doubtful dates in
+  docs/review.md. Nothing committed.
+
+## 2026-12-24 — Vol. XIII, stage 3 (readings)
+**Done**
+- Six `charter-reader` agents (about 1.12M tokens) read 421 charters; 125, 130, 145, 180 by hand from the newer editions. 425 summaries,
+  42 with a doubt; three of the readers' corrections of the editor checked on the Latin (212 Urban V, 237 Bari, 349 Molat).
+- Places of writing: XIII's date lines put the Latin form in brackets after the place (»U Zadru. (Jadre)«) and give foreign places in the
+  nominative; `02_build_db.py` reads both, 169 -> 381 of 425 mapped (XI/8 gained Zadar; nothing else changed in VIII–XII).
+- 816 place mentions, 392 linked; 32 places added. `classify.py` widened (Commemoriali, chapter reports and letters, breviary); 13
+  traditions changed in VIII–XII, all right.
+- 49 prices, 3 links from cited documents, 19 underlying acts and 27 forms set for confirmations.
+**Decided**
+- A Latin gloss in brackets after the place of writing is dropped from the printed place; a bare bracketed name right after the date
+  (»(Zadar)«) is the place itself.
+- A sum quoted from an earlier charter we hold is not repeated in `prices.csv` (284 → XII/83).
+**Open**
+- Stage 4 (`volume-verify`) for Vol. XIII: start with `/clear`, then `/new-volume cdc_vol13_1360-1366.pdf`. About 340 place names
+  unidentified. Nothing committed.
+
+## 2026-12-24 — Vol. XIII, stage 4 (verification)
+**Done**
+- Blind second reading of 50 charters by one fresh agent (about 139k tokens); compared field by field and by eye.
+- Rule faults fixed for every volume in `classify.py`: the »Other« archive rule beat Posedarje and Körmend after »grof.«; the Zagreb
+  archdiocese, an OCR »«« before Zadar, »Liber reformationum«, »prepisao« and Lucius's »Notae« were missed. 35 values changed in
+  VIII–XIII, each read.
+- 254 corrected to 15 March 1364 (the edition's 5 March is a slip; scan); 154 flagged (Urban V's first year in April 1362); 132 had lost
+  its year through an override row, restored, and `validate.py` now reports such rows.
+- Summaries of 178, 281 and 422 corrected in both languages; doubt added to 132.
+- `docs/second_reading.md`: Eisenstadt added to the archive list.
+**Decided**
+- Petitioners stay the issuer of papal supplications (as most in VIII–XIII); »Lucio Notae fol.« counts as a manuscript book.
+**Open**
+- Stage 5 (`volume-publish`) for Vol. XIII: start with `/clear`, then `/new-volume cdc_vol13_1360-1366.pdf`. 154's year and the measure
+  »quinquade« (281) open. Nothing committed.
+
+## 2026-12-24 — Vol. XIII, stage 5 (publication)
+**Done**
+- `build.py`: all checks passed; 2,834 charters in the site, all 425 of Vol. XIII; 444 charter links, none before its target. Problems
+  list unchanged (XII/495–409). No web code or data shape changed, so no browser pass.
+**Decided**
+- Nothing new.
+**Open**
+- Next: Vol. XIV, stage 0 (`/clear`, then `/new-volume` with the Vol. XIV file). Stage 6 for XIII waits until all CDC volumes are
+  through stage 5 (user, 2026-12-24). Nothing committed.
+
+## 2026-12-24 — Audit of the project instructions
+**Done**
+- `CLAUDE.md`, the skills, `charter-reader` and the memory notes checked for outdated or contradicting instructions. Fixed: the second
+  full reading for issuer and act in `volume-read` (`reading.py collect` does it), the old count of 15 search sites in `new-volume` and
+  `volume-search` (`SITES` has 20, some only for certain charters).
+**Decided**
+- The separate check of confirmations and transcripts (Vol. XII) stays.
+- Google robot check (user): continue on Bing or DuckDuckGo; with no find, Google and Scholar are logged `nothing`, Books, full view and an
+  unfinished `citeform` `blocked`, to be retried. Written into `volume-search`.
+**Open**
+- `../populus-early-modern-croatia/` was not found (used by `gazetteer.py` and `volume-read`).
+- Vol. XIV not started: `/clear`, then `/new-volume cdc_vol14_1367-1373.pdf` (survey first). Nothing committed.
+
+## 2026-12-24 — Vol. XIV, stages 0 and 1 (survey and text)
+**Done**
+- Survey, split into 434 charters, OCR check, notes moved out of the texts, 7,936 doubtful words read on the scan (3,692 changed), 95 dating
+  clauses judged by hand. Numbers and open points in `docs/volumes/cdc_vol14_1367-1373.md`.
+- Faults found on the way and fixed for earlier volumes: a false »!« from the OCR correction rule (88 places in VIII–XIII, »predict!« for
+  »predicti«); two lost first lines in XI (233, 234).
+- `ocr_correct.py` and `flag_uncertain.py` run their two alignments side by side.
+**Decided**
+- The last charter keeps its printed number: `cdc-14-0435`; there is no 434 (user).
+- The new splitter rules apply from XIV only. XI, XII and XIII were split again and came out unchanged; VIII–X were not run.
+**Open**
+- Stage 2 (`volume-dates`) for Vol. XIV: start with `/clear`, then `/new-volume cdc_vol14_1367-1373.pdf`. 22 differing dates and 157, 208, 258.
+- The nine readers cost about 1.02M tokens and were started without giving the user the figure first, as had been promised.
+- Nothing committed.

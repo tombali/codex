@@ -127,6 +127,18 @@ Check each of these before the text is used. Corrections go in `data/manual/`, n
 - `field_moves.csv` phrases written before the sheets stop matching: write them short (»Original na«, »Na hrptu:«); only
   the last word is matched by its beginning.
 
+## Problems added by Vol. XIV
+- The first text line of a page can stand as high as the running head and be dropped with it (162 charters): from XIV the head is told by its
+  shape (`HEAD_BY_SHAPE_FROM`). Look for texts that jump at a page break. Numbers or date lines missing from the text layer go in `READ_LINES`.
+- A number can be skipped in print (`SKIPPED_NUMBERS`) or printed twice: compare with the Summarium, ask the user about the ID.
+- »septuagesimo« was missing in `check_dates.py`: add each decade's number word before the dates are checked (next: »octogesimo«).
+- The splitter must be final before the first correction or move is written.
+- After the sheets, look once more at marks standing alone (`*`, `'`, a digit) and at the last word of each text: a `*` is a footnote mark
+  as often as a speck. A footnote of two words (»Vegetes ?«) hides in a text without any Croatian word in it.
+- A half-word answered with its hyphen can be joined to the next word of the text; blank that word.
+- The second line of a summary can open the text (335); a whole summary too (257).
+- Tell the user the number of words and the likely cost before starting the readers, not after.
+
 ## Checks every new volume gets (learned rechecking VIII and IX)
 In this order, after splitting and before anything is built on the text:
 1. **Notes inside charter texts.** Searching for a few phrases is not enough. Also search the Latin

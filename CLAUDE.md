@@ -69,6 +69,7 @@ Croatian translations. Design: `docs/architecture.md`.
 - `python -I pipeline/porcic.py list|text 25.1`: Porčić 2017 (Serbian rulers' charters in Dubrovnik): CDC charters in it, decoded texts.
 - `python pipeline/searches.py next|log|batch|known|status|blocked|todo|have`: the literature search (skill `volume-search`).
   `have WORDS|URL` before any download: is the work already in `literature.csv`, `sources/` or the search log?
+- `python pipeline/links.py suggest --volume 13 [--all]`: dates a volume's apparatus cites, matched to charters (for `charter_links.csv`).
 - `python -I pipeline/cites.py --volume 10 --in FOLDER --key KEY`: which charters of a volume a local PDF cites, and
   which are already cited from it. `--volume 8 9 10 --cited`: every cited work with a local PDF, new references only.
 - `python -I pipeline/zip_pdf.py FILE.zip --key KEY [--delete]`: take only the PDFs out of a downloaded zip.

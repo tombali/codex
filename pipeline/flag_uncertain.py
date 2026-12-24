@@ -17,7 +17,7 @@ import difflib
 import json
 import os
 import sys
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
 from ocr_check import ROOT, mixed_script, reading_order, run_tesseract, words
@@ -109,8 +109,10 @@ def main():
                                   "word": current, "raw_word": raw, "key": key})
 
     cache = ROOT / "sources" / "ocr"
-    general = compare(layer, read_pages(pdf_path, pages, cache / f"vol{volume:02d}", "hrv+eng"))
-    latin = compare(layer, read_pages(pdf_path, pages, cache / f"vol{volume:02d}_lat", "lat"))
+    readings = [read_pages(pdf_path, pages, cache / f"vol{volume:02d}", "hrv+eng"),
+                read_pages(pdf_path, pages, cache / f"vol{volume:02d}_lat", "lat")]
+    with ProcessPoolExecutor(2) as pool:        # the two alignments are independent and slow (minutes each)
+        general, latin = pool.map(compare, (layer, layer), readings)
 
     rows = []
     for word, g, l in zip(layer, general, latin):

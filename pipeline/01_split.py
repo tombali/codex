@@ -27,6 +27,35 @@ SMALL_NUMBERS_FROM = 12
 # Headings on the scan that the text layer lacks: PDF page -> (number, date line), read on the page image.
 # They start a document before the page's first line. XII/102 (p. 155): »102.« and »1352.« are not in the layer.
 LOST_HEADINGS = {12: {155: ("102.", "1352.")}}
+# Number and date lines the text layer garbles or lacks, read on the page image: PDF page -> {height of the line: text}.
+# A line within 4 pt of that height is replaced by the reading; "" drops a speck taken for a number.
+READ_LINES = {14: {
+    15: {177: "2."}, 34: {443: "11."},      # printed »12.«, twice (pp. 22 and 24); the sequence and the Summarium have 11
+    87: {221: "47."}, 92: {84: "51."}, 109: {64: "58."},
+    115: {161: "61.", 190: "1367. 24. novembra. U Rimu. (Rome)."},
+    119: {96: "1367.", 248: "66."},
+    122: {172: "70."}, 123: {73: "71."}, 128: {224: "75."},
+    159: {73: "96.", 96: "1368. 3. jula. U Križevcima. (In Crisio)."},
+    160: {67: "97.", 97: "1368. 13. jula. Zólyom. (Zolii).",
+          350: "98.", 371: "1368. 14. jula. Montfaucon. (Apud Montemflasconem)."},
+    192: {58: "124."},
+    202: {435: "Bez datuma, zato se prilaže iza najmlađe listine u Polihoriju."},
+    203: {82: "136."}, 211: {80: "143."}, 226: {303: "153."},
+    238: {80: "161."}, 239: {380: "163.", 398: "1370. 5. januara. U Zagrebu. (Zagrabie)."}, 241: {77: "165."},
+    250: {224: "172.", 410: "173.", 429: "1370. 10. marta. (U Pečuhu)."}, 251: {375: "174."},
+    309: {63: "216."}, 322: {81: "227."}, 351: {420: "252."}, 361: {82: "261."}, 392: {243: "283."},
+    397: {469: "285.", 488: "1371. 18. novembra. U Glogovnici. (In Glogoncha)."},
+    433: {269: "1372. 15. juna. U Zagrebu. (Zagrabie)."},
+    466: {186: "334."}, 467: {455: "336."}, 469: {75: "338."}, 470: {124: "339."},
+    471: {256: "340.", 284: "1372. 2. novembra. (U Zagrebu)."},
+    474: {66: "342.", 87: "1372. 3. novembra. Avignon. (Avinione)."},
+    562: {60: "427."},
+}}
+# Numbers the print passes over: XIV's last charter is headed »435.« right after 433 (its Summarium lists it as 434).
+SKIPPED_NUMBERS = {14: {434}}
+# From Vol. XIV on, pages are scanned higher and the first line of text often stands above 65 pt (some 220 pages):
+# only the page number at the top is taken for the running head, not everything above that height.
+HEAD_BY_SHAPE_FROM = 14
 # From Vol. XIII on, the text layer gives most footnotes the body's size (9.9 pt), some 9.0: a footnote is also a line
 # that starts with a footnote mark after a gap (body lines are 13.5 pt apart, the gap above a footnote 16-110 pt);
 # it and everything below it on the page are footnotes. The size limit is 0.5 pt under the body there.
@@ -72,6 +101,24 @@ def visual_lines(page):
             "italic": sum(len(s["text"]) for s in spans if "Italic" in s["font"]) > chars / 2,
             "bold": sum(len(s["text"]) for s in spans if "Bold" in s["font"]) > chars / 2,
         }
+
+
+def read_lines(page_lines, readings, width):
+    """Put the readings of READ_LINES in place of the garbled lines (or in the gap where the layer has none)."""
+    for y, text in readings.items():
+        number = re.fullmatch(r"\d{1,3}\.", text) is not None
+        found = [l for l in page_lines if abs(l["y"] - y) < 4]
+        for extra in found[1:] if text else found:
+            page_lines.remove(extra)
+        if not text:
+            continue
+        line = found[0] if found else {"y": y}
+        if not found:
+            page_lines.append(line)
+        line.update(text=text, read=True, italic=False, bold=True, size=13 if number else 9.9)
+        if number or "x0" not in line:
+            line.update(x0=width / 2 - 13, x1=width / 2 + 13)
+    page_lines.sort(key=lambda l: l["y"])
 
 
 SHEET_MARK = re.compile(r"C\s*O\s*D\s*\.\s*D\s*I\s*P\s*L", re.I)   # printer's sheet mark »COD. DIPL. XII. 26«
@@ -130,7 +177,19 @@ def parse_date(line):
     return result
 
 
-def read_documents(pdf, swapped=None, blank=(), small_numbers=False, lost=None, footnote_marks=False):
+def running_head(page_lines, width):
+    """The page number at the top (»— 151 —«, OCR also »— I l l -«) and specks beside it: the lines to leave out."""
+    if not page_lines:
+        return []
+    first = next((l for l in page_lines[:2] if re.search(r"\d", l["text"])), page_lines[0])   # a speck may stand above it
+    centred = abs((first["x0"] + first["x1"]) / 2 - width / 2) < width * 0.14
+    if first["y"] >= 65 or not centred or len(re.findall(r"[^\W\d_]", first["text"])) >= 6:
+        return []
+    return [l for l in page_lines if l["y"] - first["y"] < 10 and len(l["text"]) < 20]
+
+
+def read_documents(pdf, swapped=None, blank=(), small_numbers=False, lost=None, footnote_marks=False,
+                   readings=None, head_by_shape=False):
     """`swapped` maps PDF pages bound out of order to the page that should be read in their place;
     `blank` pages are skipped."""
     docs, current, offsets = [], None, Counter()
@@ -147,6 +206,9 @@ def read_documents(pdf, swapped=None, blank=(), small_numbers=False, lost=None, 
                                   "bold": True, "page": index + 1}]}
             docs.append(current)
         page_lines = list(visual_lines(page))
+        if readings and index + 1 in readings:
+            read_lines(page_lines, readings[index + 1], width)
+        head = running_head(page_lines, width) if head_by_shape else []
         # From XII: a footnote is at least 1 pt smaller than the page's body text (scans differ in scale:
         # body text runs 9.0-9.8 pt, footnotes about 7.5); VIII-XI keep the fixed 9.5 pt limit.
         body = sorted(l["size"] for l in page_lines if len(l["text"]) > 40)
@@ -162,7 +224,9 @@ def read_documents(pdf, swapped=None, blank=(), small_numbers=False, lost=None, 
                 tail_from -= 1
         marked_from = len(page_lines)
         if footnote_marks:
-            for k in range(1, len(page_lines)):
+            # below the page's last charter number only (XIV/140: a speck »'« before »Original«; XIV/193: »1 9 3 .«)
+            numbered = [k for k, l in enumerate(page_lines) if k and is_number_line(l, width, last)]
+            for k in range(numbered[-1] + 1 if numbered else 1, len(page_lines)):
                 line = page_lines[k]
                 if (line["y"] > height * 0.5 and line["y"] - page_lines[k - 1]["y"] >= 16
                         and FOOTNOTE_MARK.match(line["text"].strip())):
@@ -175,7 +239,8 @@ def read_documents(pdf, swapped=None, blank=(), small_numbers=False, lost=None, 
             # SUMMARIUM (OCR varies: »SUAAARIU/n.« in XII, at 15.7 pt there)
             if line["size"] > 15 and re.match(r"(?i)su[\w/]{4,}", text):
                 return docs, offsets
-            if line["y"] < 65 or (line["y"] < 90 and re.fullmatch(r"[—-]\s*\S{1,4}\s*[—-]", text)):
+            top = any(line is l for l in head) if head_by_shape else line["y"] < 65
+            if not line.get("read") and top or (line["y"] < 90 and re.fullmatch(r"[—-]\s*\S{1,4}\s*[—-]", text)):
                 digits = re.sub(r"\D", "", text)  # running head
                 if digits:
                     offsets[index + 1 - int(digits)] += 1
@@ -279,10 +344,12 @@ def structure(doc, number, volume, offset):
             "source_note": note, "footnotes": join(doc["footnotes"]), "flags": flags}
 
 
-def number_documents(docs):
+def number_documents(docs, skipped=()):
     """Follow the printed sequence; OCR digits only resynchronise after a gap."""
     expected = 1
     for i, doc in enumerate(docs):
+        while expected in skipped:
+            expected += 1
         read = re.sub(r"\D", "", doc["ocr_number"])
         if read and int(read) != expected:
             following = [re.sub(r"\D", "", d["ocr_number"]) for d in docs[i + 1:i + 3]]
@@ -297,10 +364,12 @@ def main():
     with fitz.open(path) as pdf:
         docs, offsets = read_documents(pdf, SWAPPED_PAGES.get(volume), BLANK_PAGES.get(volume, ()),
                                        volume >= SMALL_NUMBERS_FROM, LOST_HEADINGS.get(volume),
-                                       volume >= FOOTNOTE_MARKS_FROM)
+                                       volume >= FOOTNOTE_MARKS_FROM, READ_LINES.get(volume),
+                                       volume >= HEAD_BY_SHAPE_FROM)
     offset = offsets.most_common(1)[0][0]  # PDF page minus printed page
     records = [structure(d, n, volume, offset)
-               for n, d in number_documents(split_at_lost_numbers(docs, volume >= SMALL_NUMBERS_FROM))]
+               for n, d in number_documents(split_at_lost_numbers(docs, volume >= SMALL_NUMBERS_FROM),
+                                       SKIPPED_NUMBERS.get(volume, ()))]
     out = ROOT / "data" / "documents" / f"cdc_vol{volume:02d}.jsonl"
     out.parent.mkdir(parents=True, exist_ok=True)
     with out.open("w", encoding="utf-8", newline="\n") as f:

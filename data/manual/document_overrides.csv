@@ -182,4 +182,18 @@ cdc-13-0076,1361,2,19,"1361, 19. februara. U Zadru. (Jadre).",checked on scan; �
 cdc-13-0085,1361,4,17,"1361, 17. aprila. (U Dubrovniku).",checked on scan; the »1« after the year is a footnote mark
 cdc-13-0198,1363,2,19,"1363, 19. februara. (U Zagrebu).",checked on scan
 cdc-13-0268,1364,5,5,"1364, 5. maja.",checked on scan (OCR »5. ј .«)
-cdc-13-0132,,,,1361. U Zadru. (Jadre).,checked on scan; the »1« after the year is a footnote mark; year only in the edition
+cdc-13-0132,1361,,,1361. U Zadru. (Jadre).,checked on scan; the »1« after the year is a footnote mark; year only in the edition
+cdc-13-0101,1361,6,20,1361. 26. juna. Dopsa.,"sixth day of the Dopsa congregation (Tuesday after St Barnabas, 15 June); see date_checks.csv"
+cdc-13-0303,1365,1,14,1365. 4. januara. (U Zadru).,the text has die quarto decimo ianuarii (checked on scan); see date_checks.csv
+cdc-13-0376,1366,4,8,1366. 12. aprila. (U Dubrovniku).,"fourth day of Easter 1366, at Visegrád; see date_checks.csv"
+cdc-13-0399,1366,8,20,1366. 1. augusta. U Višegradu. (In Wyssegrad).,twentieth day of the octave of St James; see date_checks.csv
+cdc-13-0419,1366,11,19,1366. 2. novembra. U Višegradu. (In Vissegrad).,twelfth day of the octave of All Saints; see date_checks.csv
+cdc-13-0299,1358,12,23,Oko 1364. 23. decembra. U Zadru (Jadre).,"addressed to Doge Giovanni Dolfin (d. 1361): 1358–1360, stored by the first year; doubtful, see date_checks.csv"
+cdc-13-0300,1358,12,23,Oko 1364. 23. decembra. U Zadru. (Jadre).,"addressed to Doge Giovanni Dolfin (d. 1361): 1358–1360, stored by the first year; doubtful, see date_checks.csv"
+cdc-13-0125,1361,11,23,1361. 23. oktobra. U Trogiru.,"the ordinance is dated 23 November (Popić and Bećir 2022, doc. 57); see date_checks.csv"
+cdc-13-0030,1365,8,12,"1360, 12. augusta. U Senju. (Segniae).",same charter as no. 333 (original of 1365); see date_checks.csv
+cdc-13-0254,1364,3,15,1364. 5. marta. U Hvaru. (Farre).,protocol »die quinto decimo mensis marcii« (checked on scan); the edition's 5 March is a slip; the ¹ after the date is a footnote mark
+cdc-14-0010,1367,4,30,"1367, 30. aprila. U Zadru. (Jadre).",checked on scan; the »1« after the year is a footnote mark
+cdc-14-0078,1368,3,13,"1368, 13. marta. U Zadru. (Jadre).",checked on scan; the »1« after the year is a footnote mark
+cdc-14-0100,1368,7,21,"1368, 21. jula. Montfaucon. (Apud Montem Flasconum).",checked on scan; the »2« after the year is a footnote mark
+cdc-14-0197,1370,7,8,"1370, 8. jula. U Križevcima. (In Crisio).",checked on scan (OCR »8..«)

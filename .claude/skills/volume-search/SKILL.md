@@ -41,7 +41,7 @@ run `cites.py` on it and cite every charter it refers to, not only the one being
 reference (a bare »CD X, 55« may be a page or a number; a page may hold the end of the previous charter): keep the
 one the passage confirms, and put unresolved ones in `docs/review.md`. If `manual.py set` refuses because a row
 exists, the work was read before: merge, do not replace blindly.
-Check each charter against every site in `SITES` (15 since 2026-12-21, list in `searches.py status`). Log every site, also
+Check each charter against every site `searches.py next` asks for (some are only for certain charters). Log each of them, also
 when there is nothing. Charters of one day and issuer are searched once. The suggested words are only a
 start: try the Latin name forms, and Croatian and Hungarian ones.
 
@@ -122,6 +122,11 @@ start: try the Latin name forms, and Croatian and Hungarian ones.
 - **Browser, a few at a time.** No scripts that query the sites. A CAPTCHA or a block means stop on that site
   and log `blocked`; never get round it. Finish the batch on the other sites. At the start of a session run
   `searches.py blocked` and retry each blocked site once for all its charters (spaced out, as for Google).
+- **Google robot check (user's decision, 2026-12-24).** Google, Books and Scholar stay off for the rest of the session. Go on with
+  Bing or DuckDuckGo and name the engine in the log note; log `found` once the passage is read. If they find nothing:
+  - `google`, `scholar`: log `nothing` (»Bing; Google blocked«), or `blocked` if those engines fail too;
+  - `books`, `fullview`: log `blocked`, so that it is retried: the other engines mostly do not search inside the books;
+  - `citeform`: search Hrčak and Academia.edu as usual, and log `blocked` if the Books or Scholar part was not done.
 - **Only the user can** get past a robot check or save a file by hand: add it to `searches.py todo` (with the
   URL and charters) instead of only writing it in the diary, and name the open tasks in the report.
 - **Hungaricana:** links only; it refuses bulk lookups. Do not republish images.

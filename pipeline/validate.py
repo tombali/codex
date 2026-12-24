@@ -66,9 +66,15 @@ def check_quotes():
         WHERE l.kind = 'same' AND (a.year IS NOT b.year OR a.month IS NOT b.month OR a.day IS NOT b.day)""").fetchall()
     total = con.execute("SELECT COUNT(*) FROM charter_link").fetchone()[0]
     print(f"charter links: {total}; dated before their target: {backwards}; double printings with two dates: {twins}")
+    # a date override replaces year, month and day together: a date line with a year and an empty year loses it (XIII/132)
+    yearless = [r["id"] for r in csv.DictReader(open(ROOT / "data" / "manual" / "document_overrides.csv", encoding="utf-8"))
+                if not r["year"] and re.match(r"\s*1[1-5]\d\d\b", r["date_text"])]
+    print(f"date overrides with a year in the date line but none stored: {yearless}")
     # footnotes are the editor's Croatian: a run of Latin there is usually charter text lost at a page foot
+    # (not for a charter with a newer edition: its footnotes are then that edition's notes, which quote readings)
     latin = re.compile(r"\b(?:et|quod|nos|nostri|eiusdem|dicti|cum|pro|sunt|quam|suis|ecclesie)\b")
-    lost = [k[4:] for k, v in con.execute("SELECT document_id, footnotes FROM document")
+    lost = [k[4:] for k, v in con.execute(
+                "SELECT document_id, footnotes FROM document WHERE document_id NOT IN (SELECT document_id FROM edition_text)")
             if len(latin.findall(v or "")) >= 4]
     print(f"footnotes with a run of Latin (look at the page): {lost}")
     texts = summaries.texts(con)

@@ -7,7 +7,7 @@ cdc-08-0003,text,398,prornittimus,promittimus,two_readings,1
 cdc-08-0003,text,402,jnuieem,inuicem,two_readings,1
 cdc-08-0003,text,410,earn,eam,two_readings,1
 cdc-08-0003,text,460,fiimitate,firmitate,two_readings,1
-cdc-08-0003,text,505,scrips!,scripsi!,two_readings,1
+cdc-08-0003,text,505,scrips!,scripsi,two_readings,1
 cdc-08-0004,text,63,tarn,tam,two_readings,1
 cdc-08-0004,text,111,succešsoribus,successoribus,two_readings,1
 cdc-08-0004,text,121,"prornittimus,","promittimus,",two_readings,1
@@ -162,7 +162,7 @@ cdc-08-0032,text,608,praedieta,praedicta,two_readings,1
 cdc-08-0032,text,622,"exaeta,","exacta,",two_readings,1
 cdc-08-0032,text,694,"praedieta,","praedicta,",two_readings,1
 cdc-08-0032,text,708,praedieta,praedicta,two_readings,1
-cdc-08-0032,text,873,"exception!,","exceptioni!,",two_readings,1
+cdc-08-0032,text,873,"exception!,","exceptioni,",two_readings,1
 cdc-08-0032,text,938,religidsis,religiosis,two_readings,1
 cdc-08-0032,text,964,viriš,viris,two_readings,1
 cdc-08-0033,text,44,tarn,tam,two_readings,1
@@ -325,7 +325,7 @@ cdc-08-0083,text,144,rebelies,rebelles,two_readings,1
 cdc-08-0083,text,218,"tarnen,","tamen,",two_readings,1
 cdc-08-0083,text,228,tarn,tam,two_readings,1
 cdc-08-0084,text,112,"deuolutäm,","deuolutam,",two_readings,1
-cdc-08-0084,text,184,predict!,predicti!,two_readings,1
+cdc-08-0084,text,184,predict!,predicti,two_readings,1
 cdc-08-0085,text,117,tarn,tam,two_readings,1
 cdc-08-0085,text,118,sübtus,subtus,two_readings,1
 cdc-08-0087,text,26,iannuarii(l).,iannuarii(!).,sic_mark,1
@@ -412,7 +412,7 @@ cdc-08-0098,text,344,predietam,predictam,two_readings,1
 cdc-08-0098,text,345,е,e,foreign_letter,1
 cdc-08-0098,text,359,predićta,predicta,two_readings,1
 cdc-08-0098,text,399,tarnen,tamen,two_readings,1
-cdc-08-0098,text,413,predict!,predicti!,two_readings,1
+cdc-08-0098,text,413,predict!,predicti,two_readings,1
 cdc-08-0098,text,423,successors,successores,two_readings,1
 cdc-08-0098,text,452,successors,succes'sores,two_readings,1
 cdc-08-0098,text,472,fruetus,fructus,two_readings,1
@@ -604,7 +604,7 @@ cdc-08-0155,text,133,dietam,dictam,two_readings,1
 cdc-08-0155,text,194,persönaliter,personaliter,two_readings,1
 cdc-08-0155,text,268,tarn,tam,two_readings,1
 cdc-08-0157,text,103,auetore,auctore,two_readings,1
-cdc-08-0157,text,109,discretion!,discretioni!,two_readings,1
+cdc-08-0157,text,109,discretion!,discretioni,two_readings,1
 cdc-08-0157,text,122,auetoritate,auctoritate,two_readings,1
 cdc-08-0157,text,144,exeommunicationis,excommunicationis,two_readings,1
 cdc-08-0157,source_note,9,Е,E,foreign_letter,1
@@ -653,7 +653,7 @@ cdc-08-0161,text,1587,vicariö,vicario,two_readings,1
 cdc-08-0161,text,1694,quern,quem,two_readings,1
 cdc-08-0161,text,1870,a.püd,apud,two_readings,1
 cdc-08-0161,text,2279,"tarnen,","tamen,",two_readings,1
-cdc-08-0161,text,2662,"recipient!,","recipienti!,",two_readings,1
+cdc-08-0161,text,2662,"recipient!,","recipienti,",two_readings,1
 cdc-08-0161,text,2769,constitutes,constitutus,two_readings,1
 cdc-08-0161,text,2789,interrogates,interrogatus,two_readings,1
 cdc-08-0161,text,2811,nee,nec,two_readings,1
@@ -663,7 +663,7 @@ cdc-08-0162,text,82,aliar,alia,two_readings,1
 cdc-08-0162,text,189,dietis,dictis,two_readings,1
 cdc-08-0162,text,198,tarnen,tamen,two_readings,1
 cdc-08-0162,text,260,nobilitätis,nobilitatis,two_readings,1
-cdc-08-0162,text,292,guardian!,guardiani!,two_readings,1
+cdc-08-0162,text,292,guardian!,guardiani,two_readings,1
 cdc-08-0163,text,132,peeunia,pecunia,two_readings,1
 cdc-08-0163,text,151,tarn,tam,two_readings,1
 cdc-08-0164,text,37,donee,donec,two_readings,1
@@ -674,7 +674,7 @@ cdc-08-0165,text,81,veštra,vestra,two_readings,1
 cdc-08-0165,text,172,filü,filii,two_readings,1
 cdc-08-0165,text,229,"ternporibus,","temporibus,",two_readings,1
 cdc-08-0165,text,319,dementis,Clementis,two_readings,1
-cdc-08-0168,text,10,special!,speciali!,two_readings,1
+cdc-08-0168,text,10,special!,speciali,two_readings,1
 cdc-08-0168,text,152,е,e,foreign_letter,1
 cdc-08-0171,text,59,legator,legato,two_readings,1
 cdc-08-0172,text,29,"pfesenti,","presenti,",two_readings,1
@@ -693,7 +693,7 @@ cdc-08-0172,text,1082,tarn,tam,two_readings,1
 cdc-08-0172,text,1103,ас,ac,foreign_letter,1
 cdc-08-0172,text,1137,obpropriose(l),obpropriose(!),sic_mark,1
 cdc-08-0172,text,1168,earn,eam,two_readings,1
-cdc-08-0172,text,1276,sequent!,sequenti!,two_readings,1
+cdc-08-0172,text,1276,sequent!,sequenti,two_readings,1
 cdc-08-0173,text,41,пес,nec,foreign_letter,1
 cdc-08-0173,text,42,поп,non,foreign_letter,1
 cdc-08-0175,text,281,"merit,","fuerit,",two_readings,1
@@ -820,7 +820,7 @@ cdc-08-0193,text,17,inspeeturis,inspecturis,two_readings,1
 cdc-08-0193,text,135,quibüs:,quibus:,two_readings,1
 cdc-08-0193,text,158,mandavimusi,mandavimus,two_readings,1
 cdc-08-0194,text,19,canoniciis,canonicus,two_readings,1
-cdc-08-0194,text,54,special!,speciali!,two_readings,1
+cdc-08-0194,text,54,special!,speciali,two_readings,1
 cdc-08-0194,text,64,redditüs,redditus,two_readings,1
 cdc-08-0195,text,79,tarn,tam,two_readings,1
 cdc-08-0195,text,132,suceessoribus,successoribus,two_readings,1
@@ -896,7 +896,7 @@ cdc-08-0198,text,1171,nötariis,notariis,two_readings,1
 cdc-08-0198,text,1180,nee,nec,two_readings,1
 cdc-08-0198,text,1183,predictiš,predictis,two_readings,1
 cdc-08-0198,text,1190,instrumente,instrumento,two_readings,1
-cdc-08-0198,text,1226,predict!,predicti!,two_readings,1
+cdc-08-0198,text,1226,predict!,predicti,two_readings,1
 cdc-08-0198,text,1236,instruments,instrumento,two_readings,1
 cdc-08-0199,text,106,saneti,sancti,two_readings,1
 cdc-08-0199,text,240,decementes.,decernentes.,two_readings,1
@@ -938,7 +938,7 @@ cdc-08-0210,text,222,unura,unum,two_readings,1
 cdc-08-0210,text,303,hine,hinc,two_readings,1
 cdc-08-0211,text,5,dileetis,dilectis,two_readings,1
 cdc-08-0211,text,27,episeopi,episcopi,two_readings,1
-cdc-08-0211,text,80,special!,speciali!,two_readings,1
+cdc-08-0211,text,80,special!,speciali,two_readings,1
 cdc-08-0211,text,124,nee,nec,two_readings,1
 cdc-08-0211,source_note,15,В.,B.,foreign_letter,1
 cdc-08-0212,text,110,sie,sic,two_readings,1
@@ -1093,7 +1093,7 @@ cdc-08-0251,text,1051,"priino,","primo,",two_readings,1
 cdc-08-0252,text,179,nee,nec,two_readings,1
 cdc-08-0252,text,233,conssius(l),conssius(!),sic_mark,1
 cdc-08-0252,text,234,examinäui.,examinaui.,two_readings,1
-cdc-08-0252,text,255,scrips!,scripsi!,two_readings,1
+cdc-08-0252,text,255,scrips!,scripsi,two_readings,1
 cdc-08-0253,text,31,domihi,domini,two_readings,1
 cdc-08-0253,text,128,vineä,vinea,two_readings,1
 cdc-08-0253,text,173,tarn,tam,two_readings,1
@@ -1253,7 +1253,7 @@ cdc-08-0277,source_note,22,Мои.,Mon.,foreign_letter,1
 cdc-08-0278,text,4,ćapitulo,capitulo,two_readings,1
 cdc-08-0278,text,66,turn,tum,two_readings,1
 cdc-08-0278,text,71,turn,tum,two_readings,1
-cdc-08-0279,text,62,pendent!,pendenti!,two_readings,1
+cdc-08-0279,text,62,pendent!,pendenti,two_readings,1
 cdc-08-0279,text,100,majori,maiori,two_readings,1
 cdc-08-0280,text,42,tarn,tam,two_readings,1
 cdc-08-0280,text,117,ас,ac,foreign_letter,1
@@ -1688,7 +1688,7 @@ cdc-08-0372,text,297,sie,sic,two_readings,1
 cdc-08-0372,text,301,predietam,predictam,two_readings,1
 cdc-08-0373,text,6,episeopus,episcopus,two_readings,1
 cdc-08-0373,text,60,"distinetam,","distinctam,",two_readings,1
-cdc-08-0373,text,71,confess!,confessi!,two_readings,1
+cdc-08-0373,text,71,confess!,confessi,two_readings,1
 cdc-08-0373,text,207,фstinguntur:,distinguntur:,foreign_letter,1
 cdc-08-0374,text,18,"Milandinus(l),","Milandinus(!),",sic_mark,1
 cdc-08-0374,text,31,tarn,tam,two_readings,1
@@ -1805,7 +1805,7 @@ cdc-08-0392,text,4178,nee,nec,two_readings,1
 cdc-08-0393,text,118,"tarnen,","tamen,",two_readings,1
 cdc-08-0393,text,275,tarnen,tamen,two_readings,1
 cdc-08-0395,text,84,tarn,tam,two_readings,1
-cdc-08-0395,text,238,present!,presenti!,two_readings,1
+cdc-08-0395,text,238,present!,presenti,two_readings,1
 cdc-08-0395,text,268,quern,quem,two_readings,1
 cdc-08-0395,text,345,tarnen,tamen,two_readings,1
 cdc-08-0395,text,456,"vndecima(l),","vndecima(!),",sic_mark,1
@@ -2056,7 +2056,7 @@ cdc-08-0448,text,26,nee,nec,two_readings,1
 cdc-08-0448,text,133,dietam,dictam,two_readings,1
 cdc-08-0448,text,156,preeipue,precipue,two_readings,1
 cdc-08-0448,text,183,saneti,sancti,two_readings,1
-cdc-08-0448,text,257,recipient!,recipienti!,two_readings,1
+cdc-08-0448,text,257,recipient!,recipienti,two_readings,1
 cdc-08-0448,text,258,dietam,dictam,two_readings,1
 cdc-08-0448,text,309,coramuni,communi,two_readings,1
 cdc-08-0449,text,56,"parjte,","par]te,",two_readings,1

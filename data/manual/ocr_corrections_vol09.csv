@@ -105,7 +105,7 @@ cdc-09-0033,text,19,sew(l),sew(!),sic_mark,1
 cdc-09-0033,text,134,nee,nec,two_readings,1
 cdc-09-0033,text,137,nee,nec,two_readings,1
 cdc-09-0033,text,144,nee,nec,two_readings,1
-cdc-09-0033,text,170,predict!,predicti!,two_readings,1
+cdc-09-0033,text,170,predict!,predicti,two_readings,1
 cdc-09-0033,text,293,conjeessimus,con]cessimus,two_readings,1
 cdc-09-0034,text,204,tarn,tam,two_readings,1
 cdc-09-0034,text,295,tarn,tam,two_readings,1
@@ -175,7 +175,7 @@ cdc-09-0055,text,116,tarn,tam,two_readings,1
 cdc-09-0055,text,145,nee,nec,two_readings,1
 cdc-09-0056,text,94,incijsk,incipit,two_readings,1
 cdc-09-0056,text,179,coilata,collata,two_readings,1
-cdc-09-0056,text,212,predict!,predicti!,two_readings,1
+cdc-09-0056,text,212,predict!,predicti,two_readings,1
 cdc-09-0057,text,107,»nee,»nec,two_readings,1
 cdc-09-0058,text,205,"interiui,","interfui,",two_readings,1
 cdc-09-0059,text,151,statutes],statutis],two_readings,1
@@ -238,7 +238,7 @@ cdc-09-0078,text,293,vinearh,vineam,two_readings,1
 cdc-09-0078,text,306,nee,nec,two_readings,1
 cdc-09-0078,text,396,publića,publica,two_readings,1
 cdc-09-0079,text,181,tarn,tam,two_readings,1
-cdc-09-0079,text,324,predict!,predicti!,two_readings,1
+cdc-09-0079,text,324,predict!,predicti,two_readings,1
 cdc-09-0079,text,334,rogatu?,rogatus?,two_readings,1
 cdc-09-0079,text,339,s'gillo,sigillo,two_readings,1
 cdc-09-0080,text,19,tune,tunc,two_readings,1
@@ -444,7 +444,7 @@ cdc-09-0133,text,367,"aratorium,","oratorium,",two_readings,1
 cdc-09-0133,text,378,peceaminum,peccaminum,two_readings,1
 cdc-09-0133,text,513,damini,domini,two_readings,1
 cdc-09-0133,text,640,predicra.,predicta.,two_readings,1
-cdc-09-0133,text,903,predict!,predicti!,two_readings,1
+cdc-09-0133,text,903,predict!,predicti,two_readings,1
 cdc-09-0133,text,927,thobilibus,mobilibus,two_readings,1
 cdc-09-0133,text,936,"bffero,","offero,",two_readings,1
 cdc-09-0133,text,951,monasters,monasterii,two_readings,1
@@ -518,7 +518,7 @@ cdc-09-0147,text,133,saneti,Sancti,two_readings,1
 cdc-09-0147,text,152,dićtus,dictus,two_readings,1
 cdc-09-0147,text,183,ecelesie,ecclesie,two_readings,1
 cdc-09-0147,text,213,nee,nec,two_readings,1
-cdc-09-0147,text,287,scrips!,scripsi!,two_readings,1
+cdc-09-0147,text,287,scrips!,scripsi,two_readings,1
 cdc-09-0148,text,91,"assighasse,","assignasse,",two_readings,1
 cdc-09-0148,text,141,quern,quem,two_readings,1
 cdc-09-0148,text,186,yocatur,vocatur,two_readings,1
@@ -653,7 +653,7 @@ cdc-09-0188,text,38,tarn,tam,two_readings,1
 cdc-09-0188,text,99,specialtter,specialiter,two_readings,1
 cdc-09-0188,text,117,ajia,alia,two_readings,1
 cdc-09-0191,text,1,episćopus,episcopus,two_readings,1
-cdc-09-0191,text,167,disposition!,dispositioni!,two_readings,1
+cdc-09-0191,text,167,disposition!,dispositioni,two_readings,1
 cdc-09-0191,text,512,€t,€et,two_readings,1
 cdc-09-0191,text,540,tarn,tam,two_readings,1
 cdc-09-0192,text,201,tarn,tam,two_readings,1
@@ -730,9 +730,9 @@ cdc-09-0213,text,186,secutn,secum,two_readings,1
 cdc-09-0214,text,161,"tigar,","ugar,",two_readings,1
 cdc-09-0215,text,186,tarn,tam,two_readings,1
 cdc-09-0215,text,320,moriš,moris,two_readings,1
-cdc-09-0216,text,195,scrips!,scripsi!,two_readings,1
+cdc-09-0216,text,195,scrips!,scripsi,two_readings,1
 cdc-09-0217,text,66,šibi,sibi,two_readings,1
-cdc-09-0218,text,149,notari!,notarii!,two_readings,1
+cdc-09-0218,text,149,notari!,notarii,two_readings,1
 cdc-09-0218,text,213,tarn,tam,two_readings,1
 cdc-09-0219,text,278,scripturn,scriptum,two_readings,1
 cdc-09-0219,text,318,dues,ciues,two_readings,1
@@ -913,7 +913,7 @@ cdc-09-0290,text,517,supradietis,supradictis,two_readings,1
 cdc-09-0292,text,132,nee,nec,two_readings,1
 cdc-09-0292,text,250,quern,quem,two_readings,1
 cdc-09-0293,text,391,tarn,tam,two_readings,1
-cdc-09-0293,text,400,predict!,predicti!,two_readings,1
+cdc-09-0293,text,400,predict!,predicti,two_readings,1
 cdc-09-0294,text,218,oriendis(l),oriendis(!),sic_mark,1
 cdc-09-0294,text,279,tarn,tam,two_readings,1
 cdc-09-0296,text,76,vocaturn,vocatum,two_readings,1
@@ -962,7 +962,7 @@ cdc-09-0313,text,209,dbminicam,dominicam,two_readings,1
 cdc-09-0314,text,54,hire,iure,two_readings,1
 cdc-09-0314,text,231,roboratas(l).,roboratas(!).,sic_mark,1
 cdc-09-0315,text,47,monasteriprum,monasteriorum,two_readings,1
-cdc-09-0315,text,256,disposition!,dispositioni!,two_readings,1
+cdc-09-0315,text,256,disposition!,dispositioni,two_readings,1
 cdc-09-0315,text,267,beneplacitutn,beneplacitum,two_readings,1
 cdc-09-0315,text,292,tarn,tam,two_readings,1
 cdc-09-0315,text,324,pertineneiis,pertinenciis,two_readings,1
@@ -992,7 +992,7 @@ cdc-09-0327,text,13,sempiternarn.,sempiternam.,two_readings,1
 cdc-09-0327,text,17,tarn,tam,two_readings,1
 cdc-09-0327,text,21,harurn,harum,two_readings,1
 cdc-09-0327,text,91,ipsorumr,ipsorum,two_readings,1
-cdc-09-0327,text,103,confess!,confessi!,two_readings,1
+cdc-09-0327,text,103,confess!,confessi,two_readings,1
 cdc-09-0327,text,132,"[possidendumj,","[possidendum,",two_readings,1
 cdc-09-0327,text,179,pfocessu,processu,two_readings,1
 cdc-09-0328,text,39,tarn,tam,two_readings,1
@@ -1026,7 +1026,7 @@ cdc-09-0338,text,94,šibi,sibi,two_readings,1
 cdc-09-0338,text,99,šibi,sibi,two_readings,1
 cdc-09-0338,text,134,nee,nec,two_readings,1
 cdc-09-0340,text,75,[partjibus,[part]ibus,two_readings,1
-cdc-09-0340,text,234,"quart!,","quarti!,",two_readings,1
+cdc-09-0340,text,234,"quart!,","quarti,",two_readings,1
 cdc-09-0340,text,271,firmaturn,firmatum,two_readings,1
 cdc-09-0341,text,16,viriš,viris,two_readings,1
 cdc-09-0341,text,197,ciuitajtis,ciuitatis,two_readings,1
@@ -1042,7 +1042,7 @@ cdc-09-0344,text,58,tarn,tam,two_readings,1
 cdc-09-0344,text,162,ordinatiorje,ordinatione,two_readings,1
 cdc-09-0344,text,240,tarn,tam,two_readings,1
 cdc-09-0344,text,294,con?ecrationis,consecrationis,two_readings,1
-cdc-09-0344,text,295,"impend!,","impendi!,",two_readings,1
+cdc-09-0344,text,295,"impend!,","impendi,",two_readings,1
 cdc-09-0345,text,120,[cancjellarii,[canc]ellarii,two_readings,1
 cdc-09-0346,text,150,bead,beati,two_readings,1
 cdc-09-0348,text,502,tarn,tam,two_readings,1
@@ -1063,7 +1063,7 @@ cdc-09-0354,text,196,dictp,dicto,two_readings,1
 cdc-09-0354,text,232,corporajem,corporalem,two_readings,1
 cdc-09-0354,text,456,provided,provideri,two_readings,1
 cdc-09-0355,text,89,tune,tunc,two_readings,1
-cdc-09-0355,text,99,disposition!,dispositioni!,two_readings,1
+cdc-09-0355,text,99,disposition!,dispositioni,two_readings,1
 cdc-09-0355,text,150,eorurn,eorum,two_readings,1
 cdc-09-0355,text,162,fiorenorum,florenorum,two_readings,1
 cdc-09-0355,text,175,prdventus,proventus,two_readings,1
@@ -1144,7 +1144,7 @@ cdc-09-0381,text,372,fideiis,fidelis,two_readings,1
 cdc-09-0381,text,405,"Seremiensi(l),","Seremiensi(!),",sic_mark,1
 cdc-09-0381,text,430,"gubernantibiis,","gubernantibus,",two_readings,1
 cdc-09-0381,text,492,eyrie,curie,two_readings,1
-cdc-09-0383,text,112,special!,speciali!,two_readings,1
+cdc-09-0383,text,112,special!,speciali,two_readings,1
 cdc-09-0383,text,283,[adrensis,[Jadrensis,two_readings,1
 cdc-09-0384,text,33,possessions,possessionis,two_readings,1
 cdc-09-0384,text,154,tarnen,tamen,two_readings,1
@@ -1281,7 +1281,7 @@ cdc-09-0437,text,976,judicium.,iudicium.,two_readings,1
 cdc-09-0438,text,160,"[sejcuritatem,","[se]curitatem,",two_readings,1
 cdc-09-0438,text,241,"fogatus,","rogatus,",two_readings,1
 cdc-09-0439,text,120,vacate,vacare,two_readings,1
-cdc-09-0439,text,124,disposition!,dispositioni!,two_readings,1
+cdc-09-0439,text,124,disposition!,dispositioni,two_readings,1
 cdc-09-0439,text,181,quoscurnque,quoscumque,two_readings,1
 cdc-09-0440,text,186,quamquatn,quamquam,two_readings,1
 cdc-09-0440,text,213,discretion},discretioni,checked_on_scan,1
@@ -1306,7 +1306,7 @@ cdc-09-0443,text,254,eoncessimus,concessimus,two_readings,1
 cdc-09-0443,text,263,domtni?,domini?,two_readings,1
 cdc-09-0444,text,38,cornunis,comunis,two_readings,1
 cdc-09-0444,text,56,tiocatis,uocatis,two_readings,1
-cdc-09-0444,text,442,imperial!,imperiali!,two_readings,1
+cdc-09-0444,text,442,imperial!,imperiali,two_readings,1
 cdc-09-0445,text,6,eiusđem,eiusdem,two_readings,1
 cdc-09-0445,text,200,"paruorurn,","paruorum,",two_readings,1
 cdc-09-0445,text,311,quitibet,quilibet,two_readings,1
@@ -1419,7 +1419,7 @@ cdc-09-0462,text,354,oceidentem,occidentem,two_readings,1
 cdc-09-0462,text,371,nostri(l),nostri(!),sic_mark,1
 cdc-09-0463,text,165,transmitter,transmittere,two_readings,1
 cdc-09-0466,text,117,quern,quem,two_readings,1
-cdc-09-0466,text,136,predict!.,predicti!.,two_readings,1
+cdc-09-0466,text,136,predict!.,predicti.,two_readings,1
 cdc-09-0467,text,122,hine,hinc,two_readings,1
 cdc-09-0467,text,164,"dicendutn,","dicendum,",two_readings,1
 cdc-09-0467,text,171,tarn,tam,two_readings,1
@@ -1435,7 +1435,7 @@ cdc-09-0469,text,68,predecessor!s,predecessoris,two_readings,1
 cdc-09-0469,text,85,ipsurn,ipsum,two_readings,1
 cdc-09-0469,text,123,inelinati,inclinati,two_readings,1
 cdc-09-0469,text,143,"ratificarnus,","ratificamus,",two_readings,1
-cdc-09-0469,text,147,script!,scripti!,two_readings,1
+cdc-09-0469,text,147,script!,scripti,two_readings,1
 cdc-09-0470,text,54,habtta,habita,two_readings,1
 cdc-09-0471,text,98,"confeetum,","confectum,",two_readings,1
 cdc-09-0471,text,102,preeum,precum,two_readings,1

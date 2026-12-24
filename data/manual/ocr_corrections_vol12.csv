@@ -9,7 +9,7 @@ cdc-12-0002,text,427,rogätis,rogatis,two_readings,1
 cdc-12-0003,text,119,mernörie,memorie,two_readings,1
 cdc-12-0003,text,174,pcrtirienciis,pertinenciis,two_readings,1
 cdc-12-0003,text,199,fcönfessus,confessus,two_readings,1
-cdc-12-0003,text,239,scrips!,scripsi!,two_readings,1
+cdc-12-0003,text,239,scrips!,scripsi,two_readings,1
 cdc-12-0004,text,141,Pryzawie(l),Pryzawie(!),sic_mark,1
 cdc-12-0005,text,25,ndelibus,fidelibus,two_readings,1
 cdc-12-0005,text,26,tarn,tam,two_readings,1
@@ -74,7 +74,7 @@ cdc-12-0030,text,89,tarnen,tamen,two_readings,1
 cdc-12-0030,text,382,proiit,prout,two_readings,1
 cdc-12-0030,text,499,"rebelies,","rebelles,",two_readings,1
 cdc-12-0031,text,59,tarn,tam,two_readings,1
-cdc-12-0031,text,210,present!,presenti!,two_readings,1
+cdc-12-0031,text,210,present!,presenti,two_readings,1
 cdc-12-0031,text,362,verö,vero,two_readings,1
 cdc-12-0031,text,493,turn,tum,two_readings,1
 cdc-12-0031,text,545,turn,tum,two_readings,1
@@ -84,7 +84,7 @@ cdc-12-0032,text,8,mernorie,memorie,two_readings,1
 cdc-12-0032,text,69,universitatijs],universitati[s],two_readings,1
 cdc-12-0032,text,204,tarnen,tamen,two_readings,1
 cdc-12-0032,text,291,universitatijs],universitati[s],two_readings,1
-cdc-12-0032,text,302,archangel!,archangeli!,two_readings,1
+cdc-12-0032,text,302,archangel!,archangeli,two_readings,1
 cdc-12-0032,text,352,universitatifs],universitati[s],two_readings,1
 cdc-12-0032,text,391,pretactu(l),pretactu(!),sic_mark,1
 cdc-12-0032,text,397,tarnen,tamen,two_readings,1
@@ -177,7 +177,7 @@ cdc-12-0060,text,861,contenitetur(l),contenitetur(!),sic_mark,1
 cdc-12-0060,text,931,"adcidetur(I),","adcidetur(!),",sic_mark,1
 cdc-12-0060,text,952,inpignare(l),inpignare(!),sic_mark,1
 cdc-12-0060,text,959,tarn,tam,two_readings,1
-cdc-12-0060,text,961,stabil!,stabili!,two_readings,1
+cdc-12-0060,text,961,stabil!,stabili,two_readings,1
 cdc-12-0060,text,1286,tarn,tam,two_readings,1
 cdc-12-0060,text,1356,"legiptimam(f),","legiptimam(!),",sic_mark,1
 cdc-12-0060,text,1642,residium(l),residium(!),sic_mark,1
@@ -321,7 +321,7 @@ cdc-12-0102,text,6,comejs,come]s,two_readings,1
 cdc-12-0102,text,15,qüod,quod,two_readings,1
 cdc-12-0103,text,49,tarnen,tamen,two_readings,1
 cdc-12-0103,text,53,tarn,tam,two_readings,1
-cdc-12-0105,text,83,confess!,confessi!,two_readings,1
+cdc-12-0105,text,83,confess!,confessi,two_readings,1
 cdc-12-0105,text,194,speeiali,speciali,two_readings,1
 cdc-12-0107,text,12,tarn,tam,two_readings,1
 cdc-12-0107,text,237,"Keuproncha(l),","Keuproncha(!),",sic_mark,1
@@ -391,7 +391,7 @@ cdc-12-0129,text,248,auctentici(l),auctentici(!),sic_mark,1
 cdc-12-0130,text,12,tarn,tam,two_readings,1
 cdc-12-0130,text,119,mapa,maja,two_readings,1
 cdc-12-0130,text,159,ootestate,potestate,two_readings,1
-cdc-12-0131,text,516,"occidental!,","occidentali!,",two_readings,1
+cdc-12-0131,text,516,"occidental!,","occidentali,",two_readings,1
 cdc-12-0131,text,768,fiuvium,fluvium,two_readings,1
 cdc-12-0131,text,811,quern,quem,two_readings,1
 cdc-12-0131,text,943,pacifi.ee,pacifice,two_readings,1
@@ -401,7 +401,7 @@ cdc-12-0132,text,71,pertinendis,pertinentiis,two_readings,1
 cdc-12-0132,text,89,earn,eam,two_readings,1
 cdc-12-0133,text,111,"actente(l),","actente(!),",sic_mark,1
 cdc-12-0133,text,171,acćeptantes,acceptantes,two_readings,1
-cdc-12-0135,text,32,confess!,confessi!,two_readings,1
+cdc-12-0135,text,32,confess!,confessi,two_readings,1
 cdc-12-0136,text,69,"Emrici(l),","Emrici(!),",sic_mark,1
 cdc-12-0138,text,59,ispecturis(l),ispecturis(!),sic_mark,1
 cdc-12-0138,text,87,hominmri,hominum,two_readings,1
@@ -709,7 +709,7 @@ cdc-12-0269,text,240,pielatorum,prelatorum,two_readings,1
 cdc-12-0269,text,303,dileeti,dilecti,two_readings,1
 cdc-12-0269,text,371,"episeopis,","episcopis,",two_readings,1
 cdc-12-0270,text,99,earn,eam,two_readings,1
-cdc-12-0270,text,151,disposition!,dispositioni!,two_readings,1
+cdc-12-0270,text,151,disposition!,dispositioni,two_readings,1
 cdc-12-0270,text,253,concessions,concessionis,two_readings,1
 cdc-12-0271,text,202,plenäm,plenam,two_readings,1
 cdc-12-0272,text,21,arehiepiseopo,archiepiscopo,two_readings,1
@@ -736,7 +736,7 @@ cdc-12-0276,text,1310,firrnitatemque,firmitatemque,two_readings,1
 cdc-12-0277,text,16,salvatöre.,salvatore.,two_readings,1
 cdc-12-0277,text,42,nöbis,nobis,two_readings,1
 cdc-12-0278,text,9,iitera,litera,two_readings,1
-cdc-12-0278,text,123,prescript!,prescripti!,two_readings,1
+cdc-12-0278,text,123,prescript!,prescripti,two_readings,1
 cdc-12-0279,text,15,haram,harum,two_readings,1
 cdc-12-0279,text,211,parker,pariter,two_readings,1
 cdc-12-0280,text,320,marnim,manum,two_readings,1
@@ -816,16 +816,16 @@ cdc-12-0310,text,195,hon,non,two_readings,1
 cdc-12-0310,text,284,tkalendas,kalendas,two_readings,1
 cdc-12-0314,text,21,archidiacorii,archidiaconi,two_readings,1
 cdc-12-0314,text,63,"eontigerit,","contigerit,",two_readings,1
-cdc-12-0318,text,127,verb!,verbi!,two_readings,1
+cdc-12-0318,text,127,verb!,verbi,two_readings,1
 cdc-12-0318,text,432,recordations,recordationis,two_readings,1
-cdc-12-0318,text,460,special!,speciali!,two_readings,1
+cdc-12-0318,text,460,special!,speciali,two_readings,1
 cdc-12-0318,text,477,tarnen,tamen,two_readings,1
 cdc-12-0319,text,2,bank,bani,two_readings,1
 cdc-12-0319,text,276,tarn,tam,two_readings,1
 cdc-12-0319,text,296,tarn,tam,two_readings,1
 cdc-12-0320,text,77,eorisulat,consulat,two_readings,1
 cdc-12-0320,text,127,tarn,tam,two_readings,1
-cdc-12-0321,text,25,cathedral!,cathedrali!,two_readings,1
+cdc-12-0321,text,25,cathedral!,cathedrali,two_readings,1
 cdc-12-0321,text,81,patefha,paterna,two_readings,1
 cdc-12-0322,text,20,dileetis,dilectis,two_readings,1
 cdc-12-0322,text,64,sićut,sicut,two_readings,1
@@ -853,7 +853,7 @@ cdc-12-0336,text,31,"ciuitätis,","ciuitatis,",two_readings,1
 cdc-12-0336,text,96,evangelia(l),evangelia(!),sic_mark,1
 cdc-12-0336,text,351,civifate,civitate,two_readings,1
 cdc-12-0336,text,449,prefer,preter,two_readings,1
-cdc-12-0336,text,646,occidental!,occidentali!,two_readings,1
+cdc-12-0336,text,646,occidental!,occidentali,two_readings,1
 cdc-12-0337,text,55,occaxione(l),occaxione(!),sic_mark,1
 cdc-12-0337,text,120,mandate,mandato,two_readings,1
 cdc-12-0339,text,150,"placiebit(l),","placiebit(!),",sic_mark,1
@@ -863,14 +863,14 @@ cdc-12-0340,text,977,mit,fuit,two_readings,1
 cdc-12-0342,text,13,"vndedima,","vndecima,",two_readings,1
 cdc-12-0342,text,277,«mptori,«emptori,two_readings,1
 cdc-12-0342,text,335,quatraginta(l),quatraginta(!),sic_mark,1
-cdc-12-0342,text,375,exception!,exceptioni!,two_readings,1
+cdc-12-0342,text,375,exception!,exceptioni,two_readings,1
 cdc-12-0343,text,231,"tarnen,","tamen,",two_readings,1
 cdc-12-0343,text,248,deeimis,decimis,two_readings,1
 cdc-12-0343,text,283,jpsarum,ipsarum,two_readings,1
 cdc-12-0346,text,59,praesehtiam,praesentiam,two_readings,1
 cdc-12-0346,text,337,tarn,tam,two_readings,1
 cdc-12-0346,text,429,tarnen,tamen,two_readings,1
-cdc-12-0346,text,454,authentic!,authentici!,two_readings,1
+cdc-12-0346,text,454,authentic!,authentici,two_readings,1
 cdc-12-0347,text,162,iuribuš,iuribus,two_readings,1
 cdc-12-0347,text,190,habitatatores(l),habitatatores(!),sic_mark,1
 cdc-12-0349,text,48,tarn,tam,two_readings,1
@@ -914,7 +914,7 @@ cdc-12-0365,text,33,capitulö,capitulo,two_readings,1
 cdc-12-0365,text,251,prion's,prioris,two_readings,1
 cdc-12-0365,text,465,vieariatus,vicariatus,two_readings,1
 cdc-12-0367,text,72,presencium(l),presencium(!),sic_mark,1
-cdc-12-0367,text,81,confess!,confessi!,two_readings,1
+cdc-12-0367,text,81,confess!,confessi,two_readings,1
 cdc-12-0367,text,121,tarnen,tamen,two_readings,1
 cdc-12-0367,text,217,tarn,tam,two_readings,1
 cdc-12-0367,text,366,fiuuium,fluuium,two_readings,1
@@ -984,7 +984,7 @@ cdc-12-0393,text,557,"Mankariensi(I),","Mankariensi(!),",sic_mark,1
 cdc-12-0394,text,273,püblicaui,publicaui,two_readings,1
 cdc-12-0395,text,12,"vndeeima,","vndecima,",two_readings,1
 cdc-12-0395,text,133,reeipientem,recipientem,two_readings,1
-cdc-12-0395,text,328,scrips!,scripsi!,two_readings,1
+cdc-12-0395,text,328,scrips!,scripsi,two_readings,1
 cdc-12-0397,text,113,äule,aule,two_readings,1
 cdc-12-0398,text,52,earn,eam,two_readings,1
 cdc-12-0398,text,330,tarn,tam,two_readings,1
@@ -1045,7 +1045,7 @@ cdc-12-0409,text,784,"delatos(l),","delatos(!),",sic_mark,1
 cdc-12-0410,text,166,gabeile,gabelle,two_readings,1
 cdc-12-0410,text,208,extrasserit(l),extrasserit(!),sic_mark,1
 cdc-12-0411,text,18,tarn,tam,two_readings,1
-cdc-12-0411,text,336,script!,scripti!,two_readings,1
+cdc-12-0411,text,336,script!,scripti,two_readings,1
 cdc-12-0411,text,465,tarnen,tamen,two_readings,1
 cdc-12-0411,text,494,quern,quem,two_readings,1
 cdc-12-0411,text,564,ecrlesiastica,ecclesiastica,two_readings,1
@@ -1102,7 +1102,7 @@ cdc-12-0429,text,344,"Rugusino(l),","Rugusino(!),",sic_mark,1
 cdc-12-0429,text,389,"Scibinicensis(l),","Scibinicensis(!),",sic_mark,1
 cdc-12-0430,text,31,tarn,tam,two_readings,1
 cdc-12-0430,text,83,comitatis(I),comitatis(!),sic_mark,1
-cdc-12-0430,text,300,prescript!,prescripti!,two_readings,1
+cdc-12-0430,text,300,prescript!,prescripti,two_readings,1
 cdc-12-0431,text,88,Bozinensis(l),Bozinensis(!),sic_mark,1
 cdc-12-0432,text,109,faciemus(I),faciemus(!),sic_mark,1
 cdc-12-0432,text,209,instrumenta(l),instrumenta(!),sic_mark,1
@@ -1153,7 +1153,7 @@ cdc-12-0443,text,128,infräscriptis,infrascriptis,two_readings,1
 cdc-12-0443,text,342,ppssitis,possitis,two_readings,1
 cdc-12-0443,text,392,noh,non,two_readings,1
 cdc-12-0443,text,417,"necnori,","necnon,",two_readings,1
-cdc-12-0443,text,437,minor!,minori!,two_readings,1
+cdc-12-0443,text,437,minor!,minori,two_readings,1
 cdc-12-0443,text,438,"pretiö,","pretio,",two_readings,1
 cdc-12-0443,text,480,prećium,precium,two_readings,1
 cdc-12-0443,text,487,nöstri,nostri,two_readings,1
@@ -1181,7 +1181,7 @@ cdc-12-0445,text,982,mandate,mandato,two_readings,1
 cdc-12-0448,text,85,successiim,successum,two_readings,1
 cdc-12-0448,text,250,peticionem(l),peticionem(!),sic_mark,1
 cdc-12-0448,text,362,predicta(l),predicta(!),sic_mark,1
-cdc-12-0448,text,434,petition!,peticioni!,two_readings,1
+cdc-12-0448,text,434,petition!,peticioni,two_readings,1
 cdc-12-0448,text,497,hane,hanc,two_readings,1
 cdc-12-0448,text,569,mandate,mandato,two_readings,1
 cdc-12-0448,text,575,robdraui.,roboraui.,two_readings,1
@@ -1236,7 +1236,7 @@ cdc-12-0474,text,753,reeepit,recepit,two_readings,1
 cdc-12-0474,text,769,deberenb,deberent,two_readings,1
 cdc-12-0474,text,781,octubris(l).,octubris(!).,sic_mark,1
 cdc-12-0474,text,825,"appostolos(l),","appostolos(!),",sic_mark,1
-cdc-12-0474,text,865,episcopal!,episcopali!,two_readings,1
+cdc-12-0474,text,865,episcopal!,episcopali,two_readings,1
 cdc-12-0474,text,906,sie,Sic,two_readings,1
 cdc-12-0474,text,946,reeipere,recipere,two_readings,1
 cdc-12-0474,text,1000,apelationis(l),apelationis(!),sic_mark,1
@@ -1255,7 +1255,7 @@ cdc-12-0477,text,140,"exposite(f),","exposite(!),",sic_mark,1
 cdc-12-0477,text,254,conflcere,conficere,two_readings,1
 cdc-12-0478,text,18,der,dei,two_readings,1
 cdc-12-0479,text,42,met,mei,two_readings,1
-cdc-12-0479,text,44,infrascript!,infrascripti!,two_readings,1
+cdc-12-0479,text,44,infrascript!,infrascripti,two_readings,1
 cdc-12-0479,text,100,"Traguriensem(f),","Traguriensem(!),",sic_mark,1
 cdc-12-0479,text,101,quern,quem,two_readings,1
 cdc-12-0479,text,240,dpsam,ipsam,two_readings,1
@@ -1320,11 +1320,11 @@ cdc-12-0493,text,138,arehiepiscopo,archiepiscopo,two_readings,1
 cdc-12-0493,text,166,cüilibet,cuilibet,two_readings,1
 cdc-12-0493,text,370,necessatose(f),necessatose(!),sic_mark,1
 cdc-12-0494,text,2,march.,marcii.,two_readings,1
-cdc-12-0494,text,143,ill!,illi!,two_readings,1
+cdc-12-0494,text,143,ill!,illi,two_readings,1
 cdc-12-0494,text,161,hönorando,honorando,two_readings,1
 cdc-12-0494,text,172,infrascriptis(I),infrascriptis(!),sic_mark,1
-cdc-12-0494,text,183,present!,presenti!,two_readings,1
-cdc-12-0494,text,218,present!,presenti!,two_readings,1
+cdc-12-0494,text,183,present!,presenti,two_readings,1
+cdc-12-0494,text,218,present!,presenti,two_readings,1
 cdc-12-0494,text,225,"anbassciatores(l),","anbassciatores(!),",sic_mark,1
 cdc-12-0494,text,386,uolumptate(l),uolumptate(!),sic_mark,1
 cdc-12-0494,text,404,primiš,primis,two_readings,1

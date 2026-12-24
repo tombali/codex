@@ -121,7 +121,7 @@ cdc-13-0023,text,12,"deeima,","decima,",two_readings,1
 cdc-13-0023,text,277,"abscentibus(l),","abscentibus(!),",sic_mark,1
 cdc-13-0023,text,345,refifectione,reffectione,two_readings,1
 cdc-13-0024,text,1,capituium,capitulum,two_readings,1
-cdc-13-0024,text,196,predict!,predicti!,two_readings,1
+cdc-13-0024,text,196,predict!,predicti,two_readings,1
 cdc-13-0024,text,218,beniuolurn,beniuolum,two_readings,1
 cdc-13-0024,text,250,fesrum,festum,two_readings,1
 cdc-13-0026,text,8,ttecentesimo,trecentesimo,two_readings,1
@@ -509,7 +509,7 @@ cdc-13-0097,text,408,inferenti(l),inferenti(!),sic_mark,1
 cdc-13-0098,text,49,tarnen,tamen,two_readings,1
 cdc-13-0101,text,20,vniuersitati(l),vniuersitati(!),sic_mark,1
 cdc-13-0101,text,28,"hominibus(l),","hominibus(!),",sic_mark,1
-cdc-13-0101,text,144,predict!,predicti!,two_readings,1
+cdc-13-0101,text,144,predict!,predicti,two_readings,1
 cdc-13-0101,text,169,requisites,requisitos,two_readings,1
 cdc-13-0102,text,229,contullit(l),contullit(!),sic_mark,1
 cdc-13-0102,text,240,suceessores,successores,two_readings,1
@@ -878,7 +878,7 @@ cdc-13-0217,text,197,"fruetus,","fructus,",two_readings,1
 cdc-13-0217,text,231,quorumeumque,quorumcumque,two_readings,1
 cdc-13-0217,text,359,nee,nec,two_readings,1
 cdc-13-0217,text,435,contradictors,contradictores,two_readings,1
-cdc-13-0217,text,460,pontifical!,pontificali!,two_readings,1
+cdc-13-0217,text,460,pontifical!,pontificali,two_readings,1
 cdc-13-0217,text,474,cbmpescendi;,compescendi;,two_readings,1
 cdc-13-0217,text,562,"fruetus,","fructus,",two_readings,1
 cdc-13-0219,text,18,dileetus,dilectus,two_readings,1
@@ -1017,7 +1017,7 @@ cdc-13-0253,text,113,cornitatus,comitatus,two_readings,1
 cdc-13-0254,text,299,tarn,tam,two_readings,1
 cdc-13-0254,text,521,nee,nec,two_readings,1
 cdc-13-0254,text,646,predieta,predicta,two_readings,1
-cdc-13-0254,text,728,imperial!,imperiali!,two_readings,1
+cdc-13-0254,text,728,imperial!,imperiali,two_readings,1
 cdc-13-0255,text,14,"seeunda,","secunda,",two_readings,1
 cdc-13-0255,text,18,mareii.,marcii.,two_readings,1
 cdc-13-0255,text,117,nuneupatum,nuncupatum,two_readings,1
@@ -1089,7 +1089,7 @@ cdc-13-0272,text,9,šibi,sibi,two_readings,1
 cdc-13-0272,text,74,darapnorum,dampnorum,two_readings,1
 cdc-13-0273,text,25,tarn,tam,two_readings,1
 cdc-13-0273,text,233,nee,nec,two_readings,1
-cdc-13-0273,text,244,"present!,","presenti!,",two_readings,1
+cdc-13-0273,text,244,"present!,","presenti,",two_readings,1
 cdc-13-0273,text,289,nee,nec,two_readings,1
 cdc-13-0273,text,429,nostrer,nostre,two_readings,1
 cdc-13-0274,text,112,tarn,tam,two_readings,1
@@ -1339,7 +1339,7 @@ cdc-13-0345,text,290,eidern,eidem,two_readings,1
 cdc-13-0345,text,294,beredes,heredes,two_readings,1
 cdc-13-0345,text,366,auetoritate,auctoritate,two_readings,1
 cdc-13-0348,text,106,prociirationes,procurationes,two_readings,1
-cdc-13-0348,text,144,instant!,instanti!,two_readings,1
+cdc-13-0348,text,144,instant!,instanti,two_readings,1
 cdc-13-0348,text,256,procurations,procurationes,two_readings,1
 cdc-13-0348,text,667,hrptti,hrptu,two_readings,1
 cdc-13-0349,text,65,ministerial,ministerialis,two_readings,1
@@ -1454,7 +1454,7 @@ cdc-13-0373,text,526,nee,nec,two_readings,1
 cdc-13-0373,text,768,presseatibus,pressentibus,two_readings,1
 cdc-13-0374,text,137,nee,nec,two_readings,1
 cdc-13-0374,text,445,[pendenjte,[penden]te,two_readings,1
-cdc-13-0374,text,544,imperial!,imperiali!,two_readings,1
+cdc-13-0374,text,544,imperial!,imperiali,two_readings,1
 cdc-13-0375,text,454,nöstri,nostri,two_readings,1
 cdc-13-0375,text,513,mit,fuit,two_readings,1
 cdc-13-0375,text,594,Nitriense(f),Nitriense(!),sic_mark,1

@@ -51,6 +51,9 @@ Tools: `pipeline/build.py` (rebuild and check), `show.py` (look), `manual.py` (e
 - The splitter can drop or misread the day when the date line lacks a full stop: compare every stored
   year, month and day with the date line by program, not by eye.
 - A cited date is a second witness: check every link's date against its target.
+- `check_dates.py` does not count »N-th day of the term / congregation / octave« (»sedecimo die termini prenotati«): it
+  reports only the year. Find the term in the text and count it yourself, the term day being day 1 (XIII/362: 16th day of the
+  octave of Epiphany = 28 January, as the edition). The edition miscounted XIII/101, 399 and 419.
 
 ## Hungaricana, links, prices, newer editions
 - **Always look for the charter on Hungaricana** (https://archives.hungaricana.hu/en/charters/),
@@ -63,6 +66,8 @@ Tools: `pipeline/build.py` (rebuild and check), `show.py` (look), `manual.py` (e
   as a year, so search it as `?query=JELZ%3D(497)` (»Reference code«). A DL can hold several records: take the one
   whose date and issuer fit, and compare its old signature with the edition's when they differ.
 
+- Candidates: `python pipeline/links.py suggest --volume NN` lists the dates cited in summaries, source notes and footnotes
+  with the charters stored under them; run it for the earlier volumes too (`--all`) to catch references into the new years.
 - **Links between charters and sale prices are always covered, for every volume,** including those
   already processed. Record confirmations, transcripts, quotations, replies to orders, cross-references
   and double printings in `data/manual/charter_links.csv`; sale prices (and pledge sums) in

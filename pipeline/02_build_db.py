@@ -32,6 +32,9 @@ VOLUMES = {
     "cdc-13": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. XIII (1915)",
                1360, 1366, "Public Domain Mark (HAZU DiZbi)",
                "https://dizbi.hazu.hr/?pr=i&id=197009"),
+    "cdc-14": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. XIV (1916)",
+               1367, 1373, "Public Domain Mark (HAZU DiZbi)",
+               "https://dizbi.hazu.hr/?pr=i&id=197010"),
 }
 # "M. O. D. L. no. 1971" = Hungarian National Archives, Diplomatic Archive (DL)
 DL_NUMBER = re.compile(r"[DĐ]\s?[.,]?\s?[LI]\s?[.,*]{0,2}\s*(?:no|br)?\s?\.?\s*(\d{1,3}\.\d{3}|\d{3,6})")
@@ -184,11 +187,23 @@ def table(name):
         return list(csv.DictReader(f))
 
 
+MONTHS = "januara|februara|marta|aprila|maja|juna|jula|augusta|septembra|oktobra|novembra|decembra"
+
+
 def issue_place(date_text):
     """The place after the date, allowing for brackets, a misread "U", a gloss in brackets and stray marks."""
     date_text = re.sub(r"[\s;/\-.*»¹²³⁴]+$", "", date_text)
-    found = re.search(r"(?:[.,»*\-]\)?|(?<=[a-z]{3}))\s*\(?\s*(?:U|Ü|ü|II|TJ|tt)\s+\(?((?:(?:Sv|Stol)\.\s*)?[^.()]+?(?:\s*\([^.()]+\))?)\)?\s*[.)]*\s*$", date_text)
-    return f"U {found.group(1).strip(' ;,/*')}" if found else None
+    # from Vol. XIII the Latin form follows in brackets: "U Zadru. (Jadre)", "U Križevcima (In Crisio)", "U Senju.¹ (Segnie),"
+    glossed = re.sub(r"(?<=[a-zčćžšđ])[.,]?[¹²³⁴]?\s*\((?!U\s)(?:In\s+)?[A-Z][^()?]*\)[\s,.]*$", "", date_text)
+    glossed = re.sub(r"[\s;/\-.*»¹²³⁴]+$", "", glossed)
+    if not re.search(r"(?:%s)$" % MONTHS, glossed):     # "(Zadar)" right after the date is the place itself
+        date_text = glossed
+    found = re.search(r"(?:[.,»*\-¹²³⁴]\)?|(?<=[a-z]{3}))\s*\(?\s*(?:U|Ü|ü|II|TJ|tt)\s+\(?((?:(?:Sv|Stol)\.\s*)?[^.()]+?(?:\s*\([^.()]+\))?)\)?\s*[.)]*\s*$", date_text)
+    if found:
+        return f"U {found.group(1).strip(' ;,/*')}"
+    # Vol. XIII: "Na Visu", or a foreign or editor's place in the nominative: "Avignon", "Bologna", "(Zadar)"
+    found = re.search(r"(?:%s)\.?[¹²³⁴]?\s+\(?((?:Na\s+)?[A-ZČŠŽĆĐ][\wčćžšđü]+)\)?$" % MONTHS, date_text)
+    return found.group(1) if found else None
 
 
 def correct(text, changes):
@@ -256,7 +271,7 @@ def main():
             # only a single, plain "U <place>" is linked; lists and doubts stay unlinked
             d["place_as_printed"] = issue_place(d["date_text"]) or d["place_as_printed"]
             printed = (d["place_as_printed"] or "").strip(" ;,/")
-            place_id = place_of.get(printed[2:]) if printed.startswith("U ") else None
+            place_id = place_of.get(re.sub(r"^(?:U|Na) ", "", printed))
             by_hand = written_at.get(d["id"])           # places the printed form does not settle
             if by_hand:
                 place_id = by_hand["place_id"]

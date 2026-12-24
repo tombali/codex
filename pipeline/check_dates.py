@@ -25,7 +25,8 @@ UNITS = {"prim": 1, "secund": 2, "terti": 3, "terci": 3, "quart": 4, "quint": 5,
          "tricesym": 30, "trigesym": 30, "trigesin": 30, "tricesin": 30, "tricessim": 30, "trecesim": 30, "tregesim": 30, "quardecim": 14,
          "quadragesim": 40, "quadragessim": 40, "quatragesim": 40, "second": 2,
          "quinquagesim": 50, "vicessim": 20, "quinquagessim": 50, "quinquagesm": 50,
-         "sexagesim": 60, "sexagessim": 60, "sexaiesim": 60, "sexagesym": 60}
+         "sexagesim": 60, "sexagessim": 60, "sexaiesim": 60, "sexagesym": 60,
+         "septuagesim": 70, "septuagessim": 70, "septuagesym": 70, "septuagessym": 70, "septuaiesim": 70}
 WORD = r"(?:%s)(?:o|a|um|am)(?!s)" % "|".join(sorted(UNITS, key=len, reverse=True))
 ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50}
 FIXED = {   # feast days, as "month, day"; the more particular name comes first

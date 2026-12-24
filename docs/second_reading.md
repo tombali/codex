@@ -39,7 +39,7 @@ use null (or "unknown" where listed) rather than inventing.
      // later transcript is still a "New act" (that goes under "tradition")
  "tradition": what the printed text rests on, from the source note, one of ["Original",
      "Copy or transcript","From a register","From a manuscript book","From a printed work","unknown"],
- "archive": where it is kept, from the source note, one of ["Budapest","Dubrovnik","Hvar",
+ "archive": where it is kept, from the source note, one of ["Budapest","Dubrovnik","Eisenstadt (Esterházy family)","Hvar",
      "Körmend (Batthyány family)","Naples (Angevin registers)","Posedarje (Begna family)","Split",
      "Trogir","Varaždin","Vatican or Rome","Venice","Vienna","Zadar","Zagreb","Šibenik","Other",
      "unknown"],

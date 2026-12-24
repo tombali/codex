@@ -20,7 +20,7 @@ import os
 import re
 import sys
 from collections import Counter
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
 from ocr_check import ROOT, mixed_script, run_tesseract, words
@@ -46,6 +46,8 @@ def keep_punctuation(old, new):
     head = re.match(r"^[\W_]*", old).group(0)
     tail = re.search(r"[\W_]*$", old).group(0)
     core = re.sub(r"^[\W_]+|[\W_]+$", "", new)
+    if tail.startswith("!") and core == old[len(head):len(old) - len(tail)] + "i":
+        tail = tail[1:]         # »predict!« is »predicti«: the mark was the letter
     return head + core + tail
 
 
@@ -106,8 +108,8 @@ def main():
                 for key, _ in words(token):
                     layer.append({"id": d["id"], "field": field, "position": position,
                                   "token": token, "key": key})
-    latin = aligned(layer, readings["latin"])
-    general = aligned(layer, readings["general"])
+    with ProcessPoolExecutor(2) as pool:        # the two alignments are independent and slow (minutes each)
+        latin, general = pool.map(aligned, (layer, layer), (readings["latin"], readings["general"]))
 
     # Words the PDF and the Latin model read alike form the volume's own lexicon.
     lexicon = Counter(w["key"] for i, w in enumerate(layer)

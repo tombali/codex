@@ -50,6 +50,10 @@ on condition that the edition is referenced. Cite the edition whenever a text is
 | `cdc-12-0287.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 81, pp. 260–262 |
 | `cdc-12-0303.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 82, text #82.1, pp. 263–264 (#82.2 and #82.3, not in the CDC, are not given) |
 | `cdc-12-0304.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 83, pp. 267–268 |
+| `cdc-13-0180.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 90, pp. 280–282 |
+| `cdc-13-0125.txt` | Popić and Bećir 2022 (as for `cdc-10-0387.txt`), doc. 57, pp. 171–172 |
+| `cdc-13-0130.txt` | Popić and Bećir 2022 (as for `cdc-10-0387.txt`), doc. 58, pp. 173–174 |
+| `cdc-13-0145.txt` | Halász and Miljan 2014 (as for `cdc-09-0421.txt`), no. 11, pp. 160–161 |
 | `cdc-10-0337.txt` | Nebojša Porčić, *Dokumenti srpskih srednjovekovnih vladara u dubrovačkim zbirkama: doba Nemanjića* (Belgrade: Balkanološki institut SANU, 2017), no. 55, pp. 220–221 |
 | `cdc-10-0119.txt` | Josip Lučić, "Miscellanea saeculi XIV ex Archivio Ragusii (Dubrovnik): Lastovo, II. dio", *Arhivski vjesnik* 19–20 (1976–1977), no. 15, p. 243 |
 | `cdc-10-0427.txt` | the same article, no. 18, pp. 244–245 |

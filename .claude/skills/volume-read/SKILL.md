@@ -20,12 +20,13 @@ Then check `DIR/to_check.json` (sums for `prices.csv`, cited documents for `char
 `python pipeline/gazetteer.py open|suggest --volume NN`, then `osm`, `add`, `link` (`--engel` cites him).
 
 ## Categories
-- The `issuer` rule is only a first guess too: check it against the Latin opening ("Capitulum…",
-  "Karolus… rex", a notary's invocation) and record readings the same way.
-- The `action` rule is only a first guess (it once read "biskupu" as a purchase). For every new volume,
-  read all summaries and record the main act in `classification_overrides.csv` (method `machine`);
-  match word stems from the start of the word. Compare with `prices.csv` afterwards.
-  Once our summaries exist, read issuer and act again beside them and the Latin opening.
+- The `issuer` and `action` rules in `classify.py` are only a first guess. `reading.py collect` records the
+  readers' issuer and act in `classification_overrides.csv` (method `machine`) wherever they differ, so the
+  summaries need no second full pass for them.
+- Settle by hand, from the Latin opening ("Capitulum…", "Karolus… rex", a notary's invocation) and the
+  summary: values `collect` reports as not listed, charters the readers left "unclassified", charters taken
+  from newer editions, and acts that disagree with `prices.csv`.
+- When changing a rule, match word stems from the start of the word (one once read "biskupu" as a purchase).
 
 ## Categories and translations
 - For every new volume: check what `classify.py` makes of the source notes (unknowns), read the

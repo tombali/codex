@@ -35,6 +35,6 @@ adapted (splitter, IDs, language rules, date rules) and roughly what it costs, a
 | 3 Readings | `volume-read` | summaries, places, categories |
 | 4 Verification | `volume-verify` | blind second reading settled |
 | 5 Publication | `volume-publish` | site built and looked at, records, commit when asked |
-| 6 Literature search | `volume-search` | each charter checked on every site in `searches.py` (15), in batches; does not block 5. Waits until stages 1–5 are done for every CDC volume (user, 2026-12-24) |
+| 6 Literature search | `volume-search` | each charter checked on every site `searches.py` asks for, in batches; does not block 5. Waits until stages 1–5 are done for every CDC volume (user, 2026-12-24) |
 
 Say the rough cost before starting agents (a book's reading pass is the large one).

@@ -3,6 +3,23 @@
 Newest first.
 
 ## 2026-12-24
+- `README.md`: Vols. X–XIV, newer editions used, stages and current build commands.
+- Vol. XIV stage 1: split into 434 charters (nos. 1–433, 435); 7,936 words read on the scan (3,692 changed); 117 field moves; 4 dates read on the scan; 95 dating clauses judged by hand (`dates_read.csv`); 11 Cyrillic charters listed.
+- `01_split.py`: from Vol. XIV number and date lines read on the scan (`READ_LINES`), a printed gap in the numbers (`SKIPPED_NUMBERS`), and running heads told by their shape, not their height; XI–XIII unchanged.
+- `ocr_correct.py`: a »!« that was a misread final »i« is dropped (88 places in VIII–XIII, 30 in XIV); two alignments in parallel, also in `flag_uncertain.py`.
+- XI/233, 234: a lost first line of a page restored in each.
+- `check_dates.py`: »septuagesimo« (70) added. `02_build_db.py`: Vol. XIV added to `VOLUMES`.
+- `volume-search` skill: after a Google robot check go on with Bing or DuckDuckGo; Google Books and full view without a find are logged `blocked` and retried.
+- Skills: `volume-read` no longer asks for a second full pass for issuer and act (`reading.py collect` records them); `new-volume` and `volume-search` point to `searches.py next` instead of a fixed count of sites.
+- Vol. XIII stage 5: site built with all 425 charters (2,834 in all), checks passed.
+- Vol. XIII stage 4: blind second reading of 50 charters; 254 dated 15 March 1364, 154 doubtful, 132's year restored; summaries of 178, 281, 422 corrected.
+- `classify.py`: archives »grof. Begna/Batthyány«, »nadbiskupije zagrebačke«, »« Zadru«; traditions »Liber reformationum«, »prepisao«, »Lucio Notae« (35 changes in VIII–XIII).
+- `validate.py`: reports date overrides with a year in the date line but none stored.
+- Vol. XIII stage 3: 425 summaries (421 by six readers, 4 by hand from newer editions); 816 place mentions (392 linked), 32 places added; 49 prices; 3 links; categories set for confirmations and transcripts.
+- `02_build_db.py`: places of writing read past a Latin gloss in brackets, in the nominative, after »Na« and after a footnote mark (XIII 381/425 mapped; XI/8 now Zadar).
+- `classify.py`: traditions for Commemoriali copies, acts kept in a chapter's report, letter or notarial act, »Is kodeksa«, a breviary, Sladović (13 changes in VIII–XII).
+- Vol. XIII stage 2: 51 date checks (7 corrected: 30, 101, 125, 303, 376, 399, 419; 9 doubtful), 9 overrides, 376 placed at Visegrád; 63 charter links; 87 Hungaricana rows; newer texts for 125, 130 (Popić–Bećir 2022), 145 (Halász–Miljan 2014), 180 (Porčić 2017).
+- `pipeline/links.py suggest`: dates cited in a volume's apparatus, matched to charters. `validate.py`: footnote Latin check skips charters with a newer edition.
 - Vol. XIII stage 1: split into 425 charters; 1,673 OCR corrections proposed and 7,317 words read on the scan (2,858 changed); 73 field moves; 8 dates read on the scan; 92 dating clauses read by hand (`dates_read.csv`); 4 non-Latin charters listed.
 - `01_split.py`: from Vol. XIII a footnote also starts at a footnote mark after a gap (the text layer gives footnotes the body's size); VIII–XII unchanged.
 - `check_dates.py`: »sexagesimo« (60) added; `validate.py` finds the misread Summarium headings of XI–XIII.

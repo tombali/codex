@@ -2097,3 +2097,113 @@ writing of 94, 173, 316, 394, 395, 414; the Cyrillic 46, 205, 219, 288, 344 read
 - Scan sheets: readings by agents, not proofread; 27 words unreadable and 18 not found on the scan, still flagged.
 - Moved remarks: 113, 160 and six »(Signum not.)« stood at the head of the source note; they are now in the footnotes.
 
+
+## Vol. XIII, stage 2: dates and apparatus (2026-12-24)
+Settled in `date_checks.csv` (51 rows: 7 corrected, 35 confirmed, 9 doubtful); 9 overrides; 63 links; 87 Hungaricana rows; 4 newer texts.
+- **Doubtful dates:** 10 (1360 with regnal year 19, which began in July 1360: 1361?; archive 1 Apr. 1362); 160 (»die XI. instantis
+  mensis aprilis«: written in April, edition 7 May); 219 (»in festo beate Magdalene virginis et martiris«: 22 July, edition 13 July =
+  Margaret; our reading of the edition's choice); 246, 303 (Zadar incarnation years whose indiction fits the same modern year: 1364/
+  1365, 1365/1366); 250 (V kal. mart. 1364, leap year: 25 or 26 Feb.; archive and XI/170's note 27 Feb.); 283 (»deposicionis
+  s. regis Ladizlai«: 27 June or 29 July, edition 27 July); 299, 300 (letters of the ban to Doge Giovanni Dolfin, d. 12 July 1361:
+  23 Dec. 1358–1360, not »about 1364«; our conclusion, stored 1358); 314 (Nin, 1364 with indiction III = 1365).
+- **Our reckonings that change the edition:** 101 (Dopsa, 20 June 1361), 399 (20 Aug. 1366), 419 (19 Nov. 1366, the archive agrees),
+  376 (8 Apr. 1366, Visegrád). 125 follows Popić–Bećir (23 Nov. 1361); 30 follows the edition's own note to 333 (1365).
+- **Hungaricana:** misprinted DLs in the edition: 115 (33608), 146 (33912, probable: no record of the 1362 transcript), 257 (35231),
+  358's note (33749). 10 probable (no record of 1360). Archive dates the clauses refute: 44, 152, 202, 316, 332 (Sixtus I), 386.
+  302: archive »original«, edition »15th-century forgery«. 198: the archive gives the 1239 act to Coloman of Halych, the edition
+  to Béla. DL 34639 (1397 transcript of 423) not looked up. In DL 33742 the archive dates the confirmation clause 17 Dec. 1363,
+  the edition 1364; DL 33749's Rozgonyi transcript is 24 Apr. 1410 there (the edition: 21 Apr. 1410 and »24 Apr. 1450«).
+- **Newer editions:** 125's Popić–Bećir text adds »omni sero«, »tota nocte«, the gate of St Nicholas, and has the fine paid to the
+  commune (CDC: »comiti«). 130's »Lode Iohannis« (CDC »Sode«) is probably the Lodouichus Iohannis of 125 (the agent's suggestion).
+  180: the CDC's Cyrillic was not compared word by word (its OCR is unreadable); compared by eye on the scan.
+- **Links:** 195 → 189 by elimination. Editorial cross-references (»vidi listinu … glede imena«) are not links.
+
+## Vol. XIII, stage 3: readings (2026-12-24)
+Six `charter-reader` agents (Sonnet, about 1.12M tokens) read 421 charters; the four from newer editions were read by hand (125,
+130 Popić–Bećir 2022; 145 Halász–Miljan 2014; 180 Porčić 2017). 425 summaries, 42 with a doubt. All are `machine`, unreviewed.
+- **Editor's regest against the text (readers' judgement, kept in the doubt fields; 212, 237, 349 checked on the Latin by me):** 14,
+  55, 388 (gold florins, not ducats), 30 and 333 (four pounds a month; a farm, not a serf), 79 (no date 1346 in the text), 101 (John
+  son of Arnold), 136 (three Ragusans), 165 (an order to the count of Klis), 172 (John »de Nona«), 212 (Urban V, not VI), 237 (St
+  Nicholas of Bari, not Bar), 246 (25 gold ducats, not pounds of gold), 247 (»patruus«), 291 (Prior Florian of St Saviour near
+  Senj), 293 (the bishop's deputy), 319 (1500 florins, not marks), 321 (a cession of rights for 70 ducats), 349 (Melada = Molat,
+  not Mljet), 351 (lender not named), 352 (breaks off; not clearly a sale), 378 (archbishop of Zadar), 382 (Saints Simon and Jude,
+  28 Oct.), 402 (Count Lack son of Bulcuzlo), 410 (Mafeus son of John; Chnes uartal), 416 (the duke is not named).
+- **Read from the editor only:** 287 (Cyrillic, OCR unreadable); 253's addressee inferred.
+- **Places of writing:** XIII's date lines add the Latin form in brackets and name foreign places in the nominative; the parser now
+  reads them (381 of 425 mapped). By name only, doubtful: 84 Somogyvár (the convent of St Giles; the edition's »(Sümeg)« taken as an
+  error), 101 Dopsa = Dapsa near Irig (Engel), 224–225 Lipche = Zólyomlipcse (the king's hunting place), 395 Lippa = Lipova. Not
+  mapped: Kazara/Kozara (4, 356; Sana county), Galas (72), Zakol (218), Gerencher (282), by the Sana (219).
+- **Places named:** 816 mentions, 392 linked; about 340 names still unidentified (small Slavonian estates mostly; Engel not gone
+  through). Doubtful by name: Rogovo (5, 149), Lecce (26), Trilj (62), Sava (95, 96), Krupa (131), Kovin (136), Silba (264, »insula
+  Seruiae«), Udbina (271), Pastimano = Pašman (23), Zanabor = Samobor (52), Glaunicha, Dubicha, Kassyna, Gostouych as in VIII–XII.
+- **Categories:** 43 confirmations and transcripts were left at »Confirmation or transcript«; the underlying act set for 19, form
+  »Confirmation« for 25 (the regest rule had »New act«), »Transcript« for 326, 416; 24 stay (inserted text not printed or not
+  described). Issuers by hand: council notes 137, 166, 191, 213, 351, 421 and 287 (town); 76, 411 unclassified. 393 (the papal
+  chamberlain's receipt) kept under the pope.
+- **Prices:** 49 rows (145 by hand). 284's sum is XII/83's sale, quoted, so not repeated; 031 doubtful (an earlier sale price beside a
+  redemption debt); 026 is the whole price of the wheat (the receipt is for the balance); 392 totalled (44 modii at 8 grossi).
+- **Cited documents:** 186 reported; three are charters we hold: 194 → XII/434, 284 → XII/83, 246 → 194. The rest are not in the database.
+
+### Blind second reading, Vol. XIII (2026-12-24)
+50 charters of Vol. XIII (`second_reading.py prepare --volume 13`), read by a fresh agent from the Latin and the source notes only
+(about 139k tokens). Agreement between two machine readings, **not** accuracy.
+
+| Field | Same | Differed | Second reader gave none |
+|---|---|---|---|
+| date | 38 | 3 | 9 |
+| issuer | 47 | 3 | 0 |
+| action | 45 | 5 | 0 |
+| form | 50 | 0 | 0 |
+| text rests on | 43 | 7 | 0 |
+| archive | 44 | 5 | 1 |
+| prices | 5 charters | 0 | 0 |
+
+Summaries agreed in substance in 47 of 50 (178 and 281 were ours at fault; 287 is Cyrillic, which the reader could not read). Places of
+writing, places named and links compared by eye. The nine dates the reader left empty have no year in the text (Dubrovnik register
+entries 110, 214, 229, 281; Lucius's undated Trogir notes 165, 166, 171, 213) or no readable text (287): ours follow the edition.
+
+Settled against the text:
+- **Archive and tradition rules (`classify.py`, every volume; 35 values changed, each read):** »arkivu grof. Begna« lost to the »Other«
+  rule (its lookahead stopped at the full stop of »grof.«): 10-0460, 11-0077, 11-0303, 12-0061, 12-0185, 12-0426, 13-0102, 13-0132
+  (»grofa Begne«), 13-0301, 13-0303, 13-0392 to Posedarje, 13-0404 to Körmend. »arkivu nadbiskupije zagrebačke« is Zagreb (08-0206,
+  08-0207, 09-0291, 13-0057); »arkivu « Zadru« (OCR) is Zadar (13-0248). »Liber reformationum« is a register (13-0287). »prepisao« marks a
+  copy: 08-0136 (Pray), 11-0393 (Tkalčić), 11-0456 (Véghely), 12-0003 (Fermendžin), 12-0005 (Nagy), 13-0371, 13-0372, 13-0380
+  (Kukuljević from Ferić's papers), and acts kept in a later transcript »kako ga prepisao …« (10-0236, 12-0027, 13-0424; Original
+  before). »Lucio Notae fol.« is Lucius's manuscript notes: 13-0164, 165, 166, 171, 421 (From a manuscript book).
+- **Dates.** XIII/254 corrected to 15 March 1364: the protocol reads »die quinto decimo mensis marcii« (scan), the edition's 5 March is
+  a slip (its footnote claims the protocol); the crier's announcement is of 16 March. XIII/154 flagged doubtful: year 1362 and
+  indiction XV against »Urbani … pape quinti anno primo« (Urban V crowned November 1362), so possibly 5 April 1363 (project's own
+  reading). XIII/132 had lost its year (an override row with a date line but no year); set to 1361, and `validate.py` now reports such
+  rows.
+- **Summaries** corrected in both languages: XIII/178 (fines at half the Dubrovnik rate, not half the fines; the men of Dubrava and
+  west of it; meetings with the count of Ston for the safety of Pelješac), XIII/281 (»quattro millia quinquade vino«: the measure is
+  not quintals and is not identified; doubt noted), XIII/422 (the portion lies by the river Kyskonzka; place mention added). XIII/132:
+  doubt added (ten pounds, later »decem octo«).
+
+Kept as they were (judgement calls): XIII/250 (25 Feb.; already doubtful); issuers 32 (the petitioner, as most supplications in
+VIII–XIII), 154 (the chapter; bishop and chapter act together), 287 (town, from the editor); acts 110 (instructions to an envoy as an
+order), 165, 166 (Lucius's council notes as order and letter), 289 (a declaration on possession), 302 (forgery: the inserted grant is
+not printed); 302's tradition stays unknown (a 15th-century pseudo-original); 380 stays »Other« (Ferić's papers). »Origin« mentions
+such as 22 »Pechiar« and 63 »Kirini« stay as recorded (doubtful).
+
+**Open**
+- XIII/154's year; the measure »quinquade« in 281.
+
+## Vol. XIII, stage 5: publication (2026-12-24)
+Site built with all 425 charters; checks passed (problems list unchanged: XII/495–409). Still open from earlier stages: doubtful dates
+10, 154, 160, 219, 246, 250, 283, 299, 300, 303 (year), 314; about 340 place names; 44 places of writing unmapped; »quinquade« (281);
+the non-Latin 113, 271 (Glagolitic endorsements) and 287 (Cyrillic) not checked.
+
+## Vol. XIV, stage 1: text (2026-12-24)
+- **157**: the page prints »Anno dom. M CCC. LXIIII; indictione prima, die XVIII. novembris« under the heading 1369. Indiction 1 is 1363, so year
+  and indiction disagree with each other and with the edition. For stage 2.
+- **258**: text »Die XX. madii«, heading 22 May. **208**: register heading »Die VIII. septembris«, edition 9 September; the date in the
+  Cyrillic letter is not read. For stage 2.
+- **199**: the year has lost its M in print (»domini ° CCC°.LXX°.«); 16 July 1370 fits the weekday.
+- 328, 355, 426: the indiction fits only if counted from 1 January.
+- 5, 24, 70, 84, 95, 108, 155, 157, 178, 208, 429: Cyrillic, garbled by the OCR, not checked.
+- 23 words unreadable on the scan sheets and 23 not found on the scan (still flagged, except the few settled by hand afterwards); 205
+  »Quppana« and 282 »Qugno« may be Ç.
+- 37 half-words were joined with a second half that was not itself seen on the sheet.
+- 14/37 and 13/93 »dilecti!«: raw OCR, not checked on the scan.
+- XI/233 and 234: the first line of a page had been lost and is restored.
