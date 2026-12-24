@@ -12,20 +12,29 @@ Rules
   foreign_letter  An isolated word with Cyrillic or Greek letters, where both
                   models agree. Real Cyrillic passages are left alone.
   sic_mark        The editor's "(!)" read as "(l)" or "(f)".
+  attested        From Vol. XV (typeface of 1934: the Latin model reads l as f, the PDF layer l as i): the hrv+eng
+                  reading alone is enough where that word is well attested in the earlier volumes and the PDF's is not.
+                  In the Croatian fields (read by Tesseract already): a lost č ć š ž đ, put back from the same source.
 """
 import csv
 import difflib
 import json
 import os
 import re
+import sqlite3
 import sys
+import unicodedata
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
-from ocr_check import ROOT, mixed_script, run_tesseract, words
+from ocr_check import BY_DOCUMENT_FROM, ROOT, mixed_script, run_tesseract, spans, words
 
 MIN_ATTESTED = 3
+ATTESTED_FROM = 15
+KNOWN_MISREADINGS = {"nee", "ilia", "ilium", "ilios", "earn", "turn", "tarn", "quern", "decern", "donee", "hue", "vei", "uei",
+                     "haram", "piano", "saltern"}
+JUNK = re.compile(r"[•^~*=\\€$«»'|_{}]")
 COLUMNS = ["id", "field", "position", "old", "new", "rule", "accept"]
 
 
@@ -85,6 +94,69 @@ def decide(word, latin, general, lexicon, cyrillic_nearby):
     return keep_punctuation(old, latin[1]), "two_readings"
 
 
+def earlier_words(volume):
+    """Word counts of the volumes before this one, from the built database: (Latin texts, Croatian fields)."""
+    latin, croatian = Counter(), Counter()
+    con = sqlite3.connect(ROOT / "db" / "codex.sqlite")
+    before = f"cdc-{volume:02d}"
+    for body, in con.execute("SELECT body FROM text WHERE kind='original' AND document_id < ?", (before,)):
+        latin.update(k for k, _ in words(body or ""))
+    for body, in con.execute("SELECT body FROM text WHERE kind='regest_hr' AND document_id < ? UNION ALL "
+                             "SELECT source_note FROM document WHERE document_id < ?", (before, before)):
+        croatian.update(k for k, _ in words(body or ""))
+    con.close()
+    return latin, croatian
+
+
+def plain(key):
+    return "".join(c for c in unicodedata.normalize("NFD", key.replace("đ", "d")) if not unicodedata.combining(c))
+
+
+def attested(word, general, latin_words, accented):
+    """The rule for the typeface of 1934; None where the evidence is not clear."""
+    key, old = word["key"], word["token"]
+    if word["field"] in ("regest_hr", "source_note"):
+        better = accented.get(key)
+        if not better:
+            return None
+        core = re.search(r"\w+(?:\W+\w+)*", old).group(0)
+        if len(core) != len(better):
+            return None
+        # a capital inside a word is a misread italic letter (»oStecen«, »SiBenika«)
+        new = better.upper() if core.isupper() and len(core) > 1 else (better[0].upper() if core[0].isupper() else better[0]) + better[1:]
+        return old.replace(core, new, 1), "attested"
+    if word["field"] != "text":
+        return None
+    bare = plain(key)                   # a speck over a Latin word: »šibi«
+    if bare != key and "ç" not in key and old == old.lower() and latin_words[bare] >= MIN_ATTESTED > latin_words[key]:
+        return plain(old), "attested"
+    if not general or mixed_script(old):
+        return None
+    new_key, new = general
+    # numerals and footnote figures are read on the scan; I and J are both printed (»Iadre«, »Jadre«)
+    if (re.search(r"\d", old) or re.fullmatch(r"[ivxlcdm]+(mo|m|o)?", key) or re.fullmatch(r"[ivxlcdm]+(mo|m|o)?", new_key)
+            or key.replace("j", "i") == new_key.replace("j", "i") and key != new_key
+            or re.search(r"[^a-zA-Zç]", new_key) or key.endswith("ii") and new_key.endswith("l")):
+        return None
+    clean = not JUNK.search(new.strip(".,;:()"))
+    if not new_key.isalpha() or not clean or re.search(r"\w[()\[\]]|[()\[\]]\w\W*\w", old[1:-1]):
+        return None
+    if new_key == key:                  # the same letters, with a speck inside the word in the layer
+        core = old.strip(".,;:()!?-")
+        if JUNK.search(core) and latin_words[key] >= MIN_ATTESTED:
+            return old.replace(core, re.sub(r"^\W+|\W+$", "", new)), "attested"
+        return None
+    if similar(key, new_key) < 0.5 or abs(len(new_key) - len(key)) > 2:
+        return None
+    if latin_words[key] >= MIN_ATTESTED and key not in KNOWN_MISREADINGS:
+        return None
+    if latin_words[new_key] < MIN_ATTESTED or latin_words[key] * 20 > latin_words[new_key]:
+        return None
+    if old.lstrip("([»\"'")[:1].isupper() != new.lstrip("([»\"'")[:1].isupper():
+        return None
+    return keep_punctuation(old, new), "attested"
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     volume, pdf_path = int(sys.argv[1]), Path(sys.argv[2])
@@ -99,7 +171,7 @@ def main():
         cache.mkdir(parents=True, exist_ok=True)
         with ThreadPoolExecutor(max_workers=os.cpu_count()) as pool:
             texts = pool.map(lambda n: run_tesseract(pdf_path, n, cache, languages), pages)
-            readings[name] = [w for text in texts for w in words(text)]
+            readings[name] = {n: words(text) for n, text in zip(pages, texts)}
 
     layer = []
     for d in docs:
@@ -108,18 +180,45 @@ def main():
                 for key, _ in words(token):
                     layer.append({"id": d["id"], "field": field, "position": position,
                                   "token": token, "key": key})
-    with ProcessPoolExecutor(2) as pool:        # the two alignments are independent and slow (minutes each)
-        latin, general = pool.map(aligned, (layer, layer), (readings["latin"], readings["general"]))
+    if volume >= BY_DOCUMENT_FROM:              # charter by charter: seconds instead of minutes
+        parts = list(spans(docs, layer))
+        latin, general = {}, {}
+        with ProcessPoolExecutor() as pool:
+            for target, name in ((latin, "latin"), (general, "general")):
+                found = pool.map(aligned, (layer[a:b] for a, b, _ in parts),
+                                 ([w for n in on for w in readings[name].get(n, [])] for _, _, on in parts), chunksize=8)
+                for (a, _, _), result in zip(parts, found):
+                    target.update({a + i: w for i, w in result.items()})
+    else:
+        readings = {name: [w for n in pages for w in found[n]] for name, found in readings.items()}
+        with ProcessPoolExecutor(2) as pool:    # the two alignments are independent and slow (minutes each)
+            latin, general = pool.map(aligned, (layer, layer), (readings["latin"], readings["general"]))
 
     # Words the PDF and the Latin model read alike form the volume's own lexicon.
     lexicon = Counter(w["key"] for i, w in enumerate(layer)
                       if w["field"] == "text" and i in latin and latin[i][0] == w["key"])
+
+    if volume >= ATTESTED_FROM:
+        latin_words, croatian = earlier_words(volume)
+        forms = {}
+        for key, n in croatian.items():
+            forms.setdefault(plain(key), []).append((n, key))
+        accented = {}                   # form without its accents -> the one accented form in use
+        for bare, found in forms.items():
+            found.sort(reverse=True)
+            if found[0][1] != bare and found[0][0] >= MIN_ATTESTED and found[0][0] > 20 * croatian[bare]:
+                for _, variant in found[1:]:
+                    if found[0][0] > 20 * croatian[variant]:
+                        accented[variant] = found[0][1]
+                accented[bare] = found[0][1]
 
     rows = []
     for i, word in enumerate(layer):
         around = layer[max(0, i - 4):i] + layer[i + 1:i + 5]
         cyrillic_nearby = sum(mixed_script(w["token"]) for w in around) > 1
         found = decide(word, latin.get(i), general.get(i), lexicon, cyrillic_nearby)
+        if volume >= ATTESTED_FROM and not found and not cyrillic_nearby:
+            found = attested(word, general.get(i), latin_words, accented)
         if found and found[0] != word["token"]:
             rows.append({"id": word["id"], "field": word["field"], "position": word["position"],
                          "old": word["token"], "new": found[0], "rule": found[1], "accept": 1})

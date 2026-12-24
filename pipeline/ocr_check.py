@@ -20,7 +20,7 @@ import subprocess
 import sys
 import tempfile
 import unicodedata
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
 import fitz
@@ -70,6 +70,25 @@ def compare(layer, second):
             yield a1, layer[a1:a2], second[b1:b2]
 
 
+def differing(layer, second):
+    return list(compare(layer, second))
+
+
+BY_DOCUMENT_FROM = 15       # earlier volumes were aligned as one stream; their stored results are not to change
+
+
+def spans(docs, layer):
+    """Per charter: (first and last+1 index in `layer`, the PDF pages it can stand on). `layer` runs in document order."""
+    last = {d["id"]: following["pdf_page"] for d, following in zip(docs, docs[1:])}
+    first = {d["id"]: d["pdf_page"] for d in docs}
+    start = 0
+    for i in range(1, len(layer) + 1):
+        if i == len(layer) or layer[i]["id"] != layer[start]["id"]:
+            key = layer[start]["id"]
+            yield start, i, range(first[key], last.get(key, first[key] + 2) + 1)
+            start = i
+
+
 def reading_order(volume, pages):
     """The PDF pages in printed order, with the pages the splitter knows to be swapped put right."""
     swapped = importlib.import_module("01_split").SWAPPED_PAGES.get(volume, {})
@@ -97,8 +116,18 @@ def main():
                 layer.append(word)
                 owner.append((d, field))
 
+    if volume >= BY_DOCUMENT_FROM:              # charter by charter, in parallel: seconds instead of minutes
+        parts = list(spans(docs, [{"id": d["id"]} for d, _ in owner]))
+        on_page = {n: words(second[n]) for n in pages}
+        with ProcessPoolExecutor() as pool:
+            results = list(pool.map(differing, (layer[a:b] for a, b, _ in parts),
+                                    ([w for n in on for w in on_page.get(n, [])] for _, _, on in parts), chunksize=8))
+        found = [(a + i, mine, theirs) for (a, _, _), rows in zip(parts, results) for i, mine, theirs in rows]
+    else:
+        found = compare(layer, other)
+
     differences, per_doc = [], {}
-    for start, mine, theirs in compare(layer, other):
+    for start, mine, theirs in found:
         if not mine:
             continue  # text only Tesseract saw: page heads, footnotes, margins
         if "".join(k for k, _ in mine) == "".join(k for k, _ in theirs):

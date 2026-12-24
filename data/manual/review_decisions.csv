@@ -342,3 +342,10 @@ cdc-14-0371,document,,parser:no_source_note,fixed,,source note moved out of the 
 cdc-14-0433,document,,number_434_missing_may_be_inside,confirmed,,no number is printed 434: the last charter is headed 435 (the Summarium lists it as 434); user decision 2026-12-24 to keep 0435
 cdc-14-0124,document,,possible_second_document_inside,confirmed,,one charter with one dating clause; no number is missing
 cdc-14-0418,document,,possible_second_document_inside,confirmed,,one charter with one dating clause; no number is missing
+cdc-15-0085,document,,parser:no_source_note,fixed,,"source given in the Errata corrige, PDF p. 569 (field_text.csv)"
+cdc-15-0153,document,,parser:no_source_note,fixed,,source note moved out of the text or footnotes (field_moves.csv)
+cdc-15-0068,document,,possible_second_document_inside,confirmed,,the dates found are cited dates or inserted charters; the Summarium lists no further number
+cdc-15-0096,document,,possible_second_document_inside,confirmed,,the dates found are cited dates or inserted charters; the Summarium lists no further number
+cdc-15-0252,document,,possible_second_document_inside,confirmed,,the dates found are cited dates or inserted charters; the Summarium lists no further number
+cdc-15-0266,document,,possible_second_document_inside,confirmed,,the dates found are cited dates or inserted charters; the Summarium lists no further number
+cdc-15-0281,document,,possible_second_document_inside,confirmed,,the dates found are cited dates or inserted charters; the Summarium lists no further number

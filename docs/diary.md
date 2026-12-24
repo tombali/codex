@@ -2463,3 +2463,31 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 **Open**
 - Next: Vol. XV, stage 0 (`/clear`, then `/new-volume` with the Vol. XV file). Stage 6 for XIV waits until all CDC volumes are through
   stage 5 (user, 2026-12-24). Nothing committed.
+
+## 2026-12-24 — Vol. XV, stages 0 and 1 (survey and text)
+**Done**
+- Survey, split into 309 charters, OCR check, notes moved out of the texts, doubtful words read on the scan, 71 dating clauses judged by hand,
+  the edition's errata entered. Numbers and open points in `docs/volumes/cdc_vol15_1374-1378.md`.
+- Vol. XV is set in a new typeface that the PDF's text layer reads badly: its italics now come from Tesseract, its Latin is corrected from
+  words attested in VIII–XIV. Words for the sheets: 4,639 (XIV: 7,936).
+- VIII–XIV split again with the changed splitter: unchanged.
+**Decided**
+- The new splitter, correction and remark rules apply from XV only.
+- All 72 sheets read by agents (user, after being told the cost: about 0.6M tokens, which is what it took).
+- A misprint the edition itself corrects in its errata is replaced in the text and listed in the volume's file.
+**Open**
+- Stage 2: 17 dates that differ from their text; 165 and 167 are one charter printed twice (errata). Cyrillic of 17, 77, 116, 168.
+- Nothing committed.
+
+## 2026-12-24 — Vol. XV, stage 2 (dates and apparatus)
+**Done**
+- 24 dates judged (12 corrected, 10 confirmed, 2 doubtful); 183 moves to 1372, 181 from Avignon to Rome. 81 links. Three newer texts (Halász–Miljan 2014,
+  Popić–Bećir 2022), checked against an OCR of their pages. Ten Roman numerals corrected on the scan.
+- The build now reads five DL numbers it had missed (X/290; XV/104, 254, 261, 271).
+- Hungaricana: 49 charters looked up, 49 records (48 charter, 1 source). The first try met a server outage, the second worked (one agent, about
+  0.23M tokens in all). 3 and 244 were also read on the archive's photographs.
+**Decided**
+- Nothing new; 183's year is the project's own conclusion and is marked so.
+**Open**
+- 30 and 244 stay doubtful; the source notes of 12 and 199 disagree with the archive (`docs/review.md`).
+- Next is stage 3 (`volume-read`): start with `/clear`, then `/new-volume cdc_vol15_1374-1378.pdf`. Nothing committed.

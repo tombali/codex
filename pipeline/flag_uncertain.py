@@ -20,7 +20,8 @@ import sys
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
-from ocr_check import ROOT, mixed_script, reading_order, run_tesseract, words
+from ocr_check import BY_DOCUMENT_FROM, ROOT, mixed_script, reading_order, run_tesseract, spans, words
+from ocr_correct import ATTESTED_FROM, MIN_ATTESTED, earlier_words
 import fitz
 
 from validate import HEADING_INSIDE, summarium
@@ -111,8 +112,23 @@ def main():
     cache = ROOT / "sources" / "ocr"
     readings = [read_pages(pdf_path, pages, cache / f"vol{volume:02d}", "hrv+eng"),
                 read_pages(pdf_path, pages, cache / f"vol{volume:02d}_lat", "lat")]
-    with ProcessPoolExecutor(2) as pool:        # the two alignments are independent and slow (minutes each)
-        general, latin = pool.map(compare, (layer, layer), readings)
+    if volume >= BY_DOCUMENT_FROM:              # charter by charter: seconds instead of minutes
+        parts = list(spans(docs, layer))
+        general, latin = [], []
+        with ProcessPoolExecutor() as pool:
+            for target, reading in ((general, readings[0]), (latin, readings[1])):
+                on_page = {}
+                for word in reading:
+                    on_page.setdefault(word[2], []).append(word)
+                for result in pool.map(compare, (layer[a:b] for a, b, _ in parts),
+                                       ([w for n in on for w in on_page.get(n, [])] for _, _, on in parts), chunksize=8):
+                    target += result
+    else:
+        with ProcessPoolExecutor(2) as pool:    # the two alignments are independent and slow (minutes each)
+            general, latin = pool.map(compare, (layer, layer), readings)
+    known = set()
+    if volume >= ATTESTED_FROM:                 # the Croatian fields are themselves the general reading there
+        known = {k for counts in earlier_words(volume) for k, n in counts.items() if n >= MIN_ATTESTED and k.isalpha()}
 
     rows = []
     for word, g, l in zip(layer, general, latin):
@@ -120,6 +136,8 @@ def main():
         rule = fixed.get(key, ("", ""))[1]
         # the Latin model only counts for the Latin text, not for Croatian fields
         votes = [g[0], l[0]] if word["field"] == "text" else [g[0]]
+        if volume >= ATTESTED_FROM and word["field"] != "text":     # so ask the Latin model or the earlier volumes
+            votes = [l[0] or word["key"] in known]
         if rule == "checked_on_scan":
             continue
         if mixed_script(word["word"]):

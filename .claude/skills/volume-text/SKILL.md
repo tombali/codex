@@ -139,6 +139,16 @@ Check each of these before the text is used. Corrections go in `data/manual/`, n
 - The second line of a summary can open the text (335); a whole summary too (257).
 - Tell the user the number of words and the likely cost before starting the readers, not after.
 
+## Problems added by Vol. XV
+- A new typeface (1934; look whether XVI–XVIII and the Supplementa have it): compare the PDF layer with Tesseract `hrv+eng` and `lat` on two pages
+  before splitting. From `SET_OF_1934_FROM` the italic and date lines are taken from Tesseract, so `ocr_check.py` says nothing about them.
+- A source note can go on with an endorsement in upright type (»Na hrptu: Pro Martino …«): the splitter finds the note's first line (`NOTE_START`).
+- The errata page corrects words, gives missing sources and names double printings: read it before the sheets are closed.
+- Half-words: tell the readers one rule for a divided word whose second half has no cell (whole word, and list the cell), or both halves have to be
+  joined by hand afterwards. Then search the texts for pairs whose joined form is attested in earlier volumes (»Paul us«).
+- Settle every splitter and `ocr_correct.py` change before making the sheets; afterwards the word index is fixed.
+- The Tesseract boxes (`sources/ocr/volNN/pNNNN.tsv`) take minutes the first time and are cached; run the `lat` pass in the background meanwhile.
+
 ## Checks every new volume gets (learned rechecking VIII and IX)
 In this order, after splitting and before anything is built on the text:
 1. **Notes inside charter texts.** Searching for a few phrases is not enough. Also search the Latin

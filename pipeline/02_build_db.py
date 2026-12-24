@@ -35,9 +35,12 @@ VOLUMES = {
     "cdc-14": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. XIV (1916)",
                1367, 1373, "Public Domain Mark (HAZU DiZbi)",
                "https://dizbi.hazu.hr/?pr=i&id=197010"),
+    "cdc-15": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. XV (1934)",
+               1374, 1378, "Public Domain Mark (HAZU DiZbi)",
+               "https://dizbi.hazu.hr/?pr=i&id=197011"),
 }
 # "M. O. D. L. no. 1971" = Hungarian National Archives, Diplomatic Archive (DL)
-DL_NUMBER = re.compile(r"[DĐ]\s?[.,]?\s?[LI]\s?[.,*]{0,2}\s*(?:no|br)?\s?\.?\s*(\d{1,3}\.\d{3}|\d{3,6})")
+DL_NUMBER = re.compile(r"[DĐ]\s?[.,=]?\s?[LId£]\s?[.,*=]{0,2}\s*(?:[Nn]o|br)?\s?\.?\s*(\d{1,3}\.\d{3}|\d{3,6})")
 
 
 def corrections():
@@ -101,7 +104,12 @@ REMARK = re.compile(
     r"|Sequitur)(?:[^(){}]|\([^(){}]{0,12}\)){0,300}?(?:[)}\]]\S{0,3}|J[.,;:]?)|(?:Drugi|Isti) rukopis\w*\.)(?!\S)")
 
 
-def take_remarks(text_words):
+# »(Vidi listinu od …)«, »(V. listinu …)« in place of a text printed elsewhere: from XV; in VIII–XIV they were left in the text.
+SEE_REMARK = re.compile(REMARK.pattern + r"|(?<!\S)\((?:Vidi|V\.) (?:dalje )?listin[^()]{0,250}\)\S{0,2}(?!\S)")
+SEE_REMARKS_FROM = 15
+
+
+def take_remarks(text_words, volume):
     """Take the editor's remarks out of the charter text, in place. Each goes to the footnotes with the
     words it stood before (»…«), so its position is not lost. Returns the footnote words."""
     joined = " ".join(w for _, w in text_words)
@@ -109,7 +117,7 @@ def take_remarks(text_words):
     for _, w in text_words:
         starts.append(starts[-1] + len(w) + 1)
     out = []
-    for m in reversed(list(REMARK.finditer(joined))):
+    for m in reversed(list((SEE_REMARK if volume >= SEE_REMARKS_FROM else REMARK).finditer(joined))):
         a, b = starts.index(m.start()), next(i for i, s in enumerate(starts) if s > m.end())
         remark, text_words[a:b] = text_words[a:b], []
         after = [w for _, w in text_words[a:a + 3]]
@@ -161,7 +169,7 @@ def rearrange(d, moves, texts, where):
             words[f][i - 1] = (words[f][i - 1][0], words[f][i - 1][1].rstrip("-") + words[f][i][1])
             del words[f][i]
             where[(d["id"], *origin)] = None
-    words["footnotes"] += take_remarks(words["text"])
+    words["footnotes"] += take_remarks(words["text"], d["volume"])
     for f in FIELD_ORDER:
         for i, (origin, _) in enumerate(words[f]):
             if origin != (f, i) and origin[0] is not None:   # (None, None): an anchor added by take_remarks
@@ -173,7 +181,7 @@ def rearrange(d, moves, texts, where):
         d[r["field"]] = r["body"]
         if r["field"] == "text":    # a transcribed text gets the same treatment of the editor's remarks
             read = [((None, None), w) for w in d["text"].split()]
-            notes = take_remarks(read)
+            notes = take_remarks(read, d["volume"])
             if notes:
                 d["text"] = " ".join(w for _, w in read)
                 d["footnotes"] = f"{d['footnotes']} {' '.join(w for _, w in notes)}".strip()

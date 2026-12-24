@@ -97,6 +97,32 @@ def candidates(volume, field, every=False):
     return docs, chosen
 
 
+def as_split(words):
+    """The PDF's words written as 01_split.py stores them from Vol. XV on (round brackets, plain hyphens, no specks)."""
+    out = []
+    for w in words:
+        text = re.sub(r"(?<=[^\W\d_])[*=^~«\-­]+$", "-", w[4]).replace("<", "(").replace(">", ")")
+        text = re.sub(r",[-•■]+$", ";", text)
+        text = re.sub(r"^[•\\~■]+(?=\w)|(?<=\w)[•\\~■]+$", "", re.sub(r"^[\^€{](?=\w)", "(", text))
+        if text:
+            out.append((*w[:4], text, *w[5:]))
+    return out
+
+
+def tesseract_words(volume, number):
+    """The cached Tesseract words of a page, in the form of the PDF's words; the italic lines of XV come from them."""
+    path = ROOT / "sources" / "ocr" / f"vol{volume:02d}" / f"p{number:04d}.tsv"
+    if not path.exists():
+        return []
+    out = []
+    for row in path.read_text(encoding="utf-8").splitlines()[1:]:
+        c = row.split("\t")
+        if len(c) == 12 and c[11].strip():
+            x, y, w, h = (int(v) * 72 / 300 for v in c[6:10])
+            out.append((x, y, x + w, y + h, re.sub(r"(?<=\w)[=\-]+$", "-", c[11].strip()), 0))
+    return out
+
+
 def locate(item, tokens, pages):
     """The boxes of a word on the scan, matched with its neighbours on nearby pages."""
     raw, before, after = item["raw"], item["before"], item["after"]
@@ -140,14 +166,26 @@ def sheets(volume, pdf_path, field, out, every=False):
     def pages(number):
         if number not in cache:
             cache[number] = pdf[number - 1].get_text("words") if 0 < number <= pdf.page_count else []
+            if volume >= 15:
+                cache[number] = as_split(cache[number])
         return cache[number]
+
+    second = {}
+
+    def second_pages(number):
+        if number not in second:
+            second[number] = tesseract_words(volume, number)
+        return second[number]
 
     items, missing = [], []
     for item in chosen:
         tokens = docs[item["id"]][field].split()
         i = item["position"]
         item["before"], item["after"] = tokens[max(0, i - 3):i], tokens[i + 1:i + 4]
-        found = locate(item, tokens, pages)
+        if volume >= 15 and field in ("regest_hr", "source_note", "date_text"):
+            found = locate(item, tokens, second_pages) or locate(item, tokens, pages)
+        else:
+            found = locate(item, tokens, pages) or (locate(item, tokens, second_pages) if volume >= 15 else None)
         if found:
             item["found"], boxes = found
             item["boxes"] = [list(b[:4]) + [item["found"] + (1 if b[5] == -1 else 0)] for b in boxes]

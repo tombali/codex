@@ -564,3 +564,74 @@ cdc-14-0411,no_date_in_text,No dating clause in the printed text: council or reg
 cdc-14-0426,agrees,"28 October 1373, indiction 11: fits only if the indiction is counted from 1 January (from September it would be 12)."
 cdc-14-0429,not_readable,"Cyrillic text, garbled by the OCR throughout; the date cannot be read from it. The scan or a newer edition must be read."
 cdc-14-0430,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-15-0017,agrees,The Latin entries around the Cyrillic letters are dated 9 March 1374 and 12 April 1374; the Cyrillic text itself cannot be read here.
+cdc-15-0019,no_date_in_text,rests on the edition
+cdc-15-0025,day_agrees,Day and month at the head of the register entry; no year in the printed text.
+cdc-15-0026,day_agrees,Day and month at the head of the register entry; no year in the printed text.
+cdc-15-0031,agrees,
+cdc-15-0037,agrees,
+cdc-15-0039,no_date_in_text,Rests on the edition; the date 23 December 1372 (as the OCR has it) named in the text is that of an earlier order.
+cdc-15-0044,agrees,
+cdc-15-0050,agrees,
+cdc-15-0051,day_agrees,"»Penultimo octubris« = 30 October (the edition: 31; corrected); no year in the printed text."
+cdc-15-0052,no_date_in_text,rests on the edition
+cdc-15-0059,day_agrees,Day and month at the head of the register entry; no year in the printed text.
+cdc-15-0060,no_date_in_text,rests on the edition
+cdc-15-0063,agrees,
+cdc-15-0069,agrees,"Octave of the Conception (8 December) = 15 December, year 1374."
+cdc-15-0070,no_date_in_text,rests on the edition
+cdc-15-0074,day_agrees,Day and month at the head of the register entry; no year in the printed text.
+cdc-15-0077,not_readable,"Cyrillic text, garbled by the OCR throughout; the date cannot be read from it. The scan or a newer edition must be read."
+cdc-15-0086,day_agrees,Day and month at the head of the register entry; no year in the printed text.
+cdc-15-0091,agrees,
+cdc-15-0097,agrees,
+cdc-15-0098,agrees,
+cdc-15-0101,day_agrees,Day and month at the head of the register entry; no year in the printed text.
+cdc-15-0103,no_date_in_text,rests on the edition
+cdc-15-0104,agrees,
+cdc-15-0109,agrees,
+cdc-15-0116,not_readable,"Cyrillic text, garbled by the OCR throughout; the date cannot be read from it. The scan or a newer edition must be read."
+cdc-15-0120,no_date_in_text,rests on the edition
+cdc-15-0125,day_agrees,"Tuesday after the Conception (»sanctificacio«, 8 December) = 11 December in 1375; »anno domini supradicto« or the like, no year of its own."
+cdc-15-0126,year_agrees,Register summary: »in anno 1375. emanatis«; no day.
+cdc-15-0128,no_date_in_text,rests on the edition
+cdc-15-0133,agrees,"»septuagessimo quinto«, 19 February, from the Incarnation: February 1376 (indiction 14 = 1376)."
+cdc-15-0134,differs,"»feria quarta proxima ante festum Katedre beati Petri« 1376: the Wednesday before 22 February (a Friday) = 20 February, not 19."
+cdc-15-0144,day_agrees,Day and month at the head of the register entry; no year in the printed text.
+cdc-15-0145,day_agrees,"Monday after the Apparition of St Michael (8 May) = 12 May in 1376; »anno domini supradicto« or the like, no year of its own."
+cdc-15-0148,no_date_in_text,rests on the edition
+cdc-15-0152,day_agrees,Day and month at the head of the register entry; no year in the printed text.
+cdc-15-0154,day_agrees,Day and month at the head of the register entry; no year in the printed text.
+cdc-15-0155,no_date_in_text,rests on the edition
+cdc-15-0163,day_agrees,Day and month at the head of the register entry; no year in the printed text.
+cdc-15-0168,not_readable,"Cyrillic text, garbled by the OCR throughout; the date cannot be read from it. The scan or a newer edition must be read."
+cdc-15-0170,agrees,"29 October, indiction 14 = 1376; the year itself is not printed."
+cdc-15-0178,agrees,
+cdc-15-0203,day_agrees,"Vigil of Pentecost = 16 May in 1377; »anno domini supradicto« or the like, no year of its own."
+cdc-15-0204,day_agrees,"Monday after Pentecost = 18 May in 1377; »anno domini supradicto« or the like, no year of its own."
+cdc-15-0206,no_date_in_text,rests on the edition
+cdc-15-0207,agrees,
+cdc-15-0210,agrees,
+cdc-15-0214,agrees,
+cdc-15-0216,agrees,"18 July, indiction 15 = 1377; the year itself is not printed."
+cdc-15-0234,no_date_in_text,"Rests on the edition; the note at the head says the letter reached Ragusa on the 10th »mensis presentis«, without naming month or year."
+cdc-15-0236,agrees,Dated 6 November 1377 at the head; the edition also gives 8 November.
+cdc-15-0237,agrees,"»octauo die festi omnium sanctorum« = 8 November, year 1377."
+cdc-15-0240,agrees,XI Kal. Decembris = 21 November; seventh year of Gregory XI = 1377.
+cdc-15-0242,day_agrees,"Eighth day of the term (octave of St Martin, 18 November) = 25 November; »anno domini supradicto« or the like, no year of its own."
+cdc-15-0245,agrees,
+cdc-15-0246,no_date_in_text,rests on the edition
+cdc-15-0255,no_date_in_text,rests on the edition
+cdc-15-0264,agrees,
+cdc-15-0267,agrees,
+cdc-15-0270,agrees,
+cdc-15-0274,day_agrees,"Tuesday before Pentecost = 1 June in 1378; »anno domini supradicto« or the like, no year of its own."
+cdc-15-0279,agrees,»feria quarta in vigilia festi natiuitatis beati Johannis Baptiste« 1378 = Wednesday 23 June (weekday checked): the day the letter was shown to the chapter.
+cdc-15-0283,no_date_in_text,rests on the edition
+cdc-15-0285,agrees,Third day after the Friday after St Margaret (13 July) 1378 (Friday 16 July) = 18 July.
+cdc-15-0286,no_date_in_text,rests on the edition
+cdc-15-0292,agrees,
+cdc-15-0293,day_agrees,"Third day after the Saturday before Michaelmas (25 September 1378) = 27 September; »anno domini supradicto« or the like, no year of its own."
+cdc-15-0306,day_agrees,"Thursday before St Barbara (4 December) = 2 December in 1378; »anno domini supradicto« or the like, no year of its own."
+cdc-15-0307,agrees,
+cdc-15-0309,year_agrees,"»anno domini Mmo CCCmo LXXmo octauo, indiccione prima«; no day in the clause."

@@ -27,8 +27,8 @@ Tools: `pipeline/build.py` (rebuild and check), `show.py` (look), `manual.py` (e
   - Indiction changes: Zadar 24 September; other Dalmatian towns 25 December (or 1 January);
     Greek 1 September. Cycle number = (year + 3) mod 15, with 0 read as 15.
   - Popes and the Hungarian-Croatian kings count regnal years from the coronation.
-    But King Louis I's chancery counted calendar years (1342 = 1): so in 26 of 28 charters of 1 January – 20 July in
-    Vols XI–XIV with a regnal year (project's own count, 2026-12-24; not so XIII/66, XIV/221). Do not doubt a date for that.
+    But King Louis I's chancery counted calendar years (1342 = 1): so in 28 of 30 charters of 1 January – 20 July in
+    Vols XI–XV with a regnal year (project's own count, 2026-12-24; not so XIII/66, XIV/221). Do not doubt a date for that.
   - Days: Roman calendar, or *mos Bononiensis* in Dalmatian notarial acts to the early 14th century
     (*intrante* counts forwards, *exeunte* back from the month's end). Dating by feasts and *feria* is
     northern Croatian; St George is 24 April in Zagreb and Hungary; *quindene* is the 15th day.
@@ -56,8 +56,8 @@ Tools: `pipeline/build.py` (rebuild and check), `show.py` (look), `manual.py` (e
 - `check_dates.py` does not count »N-th day of the term / congregation / octave« (»sedecimo die termini prenotati«): it
   reports only the year. Find the term in the text and count it yourself, the term day being day 1 (XIII/362: 16th day of the
   octave of Epiphany = 28 January, as the edition). The edition miscounted XIII/101, 399 and 419,
-  XIV/96, 197, 300, 319 and 390. Mid-Lent (»dies medii quadragesime«) is the Wednesday before Laetare, not the Sunday.
-- Compare letters by their text for double printings, also under different months: XIV/391 and 406, 156 and 218, 226 and 227.
+  XIV/96, 197, 300, 319 and 390, XV/16, 165 and 262. Mid-Lent (»dies medii quadragesime«) is the Wednesday before Laetare, not the Sunday.
+- Compare letters by their text for double printings, also under different months: XIV/391 and 406, 156 and 218, 226 and 227, XV/165 and 167.
 
 ## Hungaricana, links, prices, newer editions
 - **Always look for the charter on Hungaricana** (https://archives.hungaricana.hu/en/charters/),

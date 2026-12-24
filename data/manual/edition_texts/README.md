@@ -62,6 +62,9 @@ on condition that the edition is referenced. Cite the edition whenever a text is
 | `cdc-14-0380.txt` | Popić and Bećir 2022 (as for `cdc-10-0387.txt`), doc. 71, pp. 193–194 |
 | `cdc-14-0398.txt` | Popić and Bećir 2022 (as for `cdc-10-0387.txt`), doc. 72, pp. 194–195 |
 | `cdc-14-0300.txt` | Halász and Miljan 2014 (as for `cdc-09-0421.txt`), no. 15, pp. 163–164 |
+| `cdc-15-0002.txt` | Halász and Miljan 2014 (as for `cdc-09-0421.txt`), no. 18, pp. 165–166 |
+| `cdc-15-0172.txt` | Halász and Miljan 2014 (as for `cdc-09-0421.txt`), no. 19, pp. 166–167 |
+| `cdc-15-0236.txt` | Popić and Bećir 2022 (as for `cdc-10-0387.txt`), docs 75 and 76, pp. 197–200 |
 | `cdc-10-0337.txt` | Nebojša Porčić, *Dokumenti srpskih srednjovekovnih vladara u dubrovačkim zbirkama: doba Nemanjića* (Belgrade: Balkanološki institut SANU, 2017), no. 55, pp. 220–221 |
 | `cdc-10-0119.txt` | Josip Lučić, "Miscellanea saeculi XIV ex Archivio Ragusii (Dubrovnik): Lastovo, II. dio", *Arhivski vjesnik* 19–20 (1976–1977), no. 15, p. 243 |
 | `cdc-10-0427.txt` | the same article, no. 18, pp. 244–245 |

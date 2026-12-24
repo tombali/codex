@@ -51,3 +51,7 @@ cdc-14-0157,Cyrillic after a Latin and Croatian note (also the part filed as foo
 cdc-14-0178,Cyrillic; the OCR layer read it as Latin letters
 cdc-14-0208,Cyrillic (also the part filed as footnotes); the OCR layer read it as Latin letters
 cdc-14-0429,Cyrillic; the OCR layer read it as Latin letters
+cdc-15-0017,Cyrillic (two entries) with a Latin sentence between them; the OCR is unreliable
+cdc-15-0077,Cyrillic; the OCR is unreliable
+cdc-15-0116,Cyrillic; the OCR is unreliable
+cdc-15-0168,Cyrillic letter after a Latin and Croatian note; the OCR is unreliable

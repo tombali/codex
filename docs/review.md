@@ -2277,3 +2277,28 @@ whose cartulary it is). 382: mid-Lent counted from the Wednesday, as in `volume-
 **Open**
 - 178 and 429 (Cyrillic): the reader made out more (Queen Alena, the envoys, tolls and tribute) from garbled OCR. Not taken over; needs a
   newer edition or the scan.
+
+## Vol. XV, stage 1: text (2026-12-24)
+- 47: the heading is printed 1347; stored as 1374 (Summarium, place in the volume, Lucius p. 300).
+- 229: heading 22 October 1377, Summarium 21 October: for stage 2.
+- 17, 77, 116, 168: Cyrillic, OCR unreliable, not to be published as checked.
+- 85: no source under the charter; taken from the Errata corrige (p. 569).
+- 17 dates differ from their dating clause, 15 in `data/review/dates_vol15.csv` and 51 and 134 found by hand; none judged yet.
+- 165 and 167: one charter printed twice (Errata corrige), 7 and 14 October 1376; the editor prefers 14 October.
+- 8 words outside the Cyrillic charters still doubtful: 75, 102, 128, 177, 213, 219, 228, 261.
+- Ten misprints replaced after the edition's errata: 5, 12, 13, 35, 58, 135, 137, 170, 195, 223.
+
+## Vol. XV, stage 2: dates and apparatus (2026-12-24)
+Settled in `date_checks.csv` (24 rows: 12 corrected, 10 confirmed, 2 doubtful); 81 links; 3 newer texts; 49 Hungaricana records.
+- **Doubtful dates:** 30 (»secundo dominico pentecostes« 1374: 4 June, as the edition, or 28 May); 244 (Wednesday 16 or Thursday 17 December 1377: the
+  weekday is abbreviated on the original, DL 67928).
+- **3:** the archive has 24 January 1375; the original reads 1374. The day is an abbreviated »decimo« (22 January), read on a black-and-white photograph.
+- **Source notes the archive contradicts:** 12 (transcript 1537, edition 1573) and 199 (transcript of the Požega chapter, 12 March 1419; edition: Buda
+  chapter, 23 February). Not checked on the photographs.
+- **Our conclusions that change the edition:** 183 (1372: the text, and William bishop of Pécs, whose successor Valentine is named on 28 Feb. 1376);
+  16 and 262 (mid-Lent is the Wednesday; 16 then falls on Palm Sunday); 165 (as the edition's own errata).
+- **164:** Bećir 2022 dates it 7 Sept. 1376, the day of the will; kept at 2 Oct., when it was opened and the instrument drawn up.
+- **228:** indiction XIV does not fit 1377, but the judges are those of 1377 (Bećir 2022).
+- **302 and 306:** the edition dates the same order 12 and 5 November 1378 (feast of St Emeric on 5 or 4 November).
+- **King Louis's regnal years:** 135 and 281 also count 1342 as year 1: now 28 of 30 charters. 235, a forgery, is not counted.
+- **Links not made:** VIII/116 says it comes from Ban Zudor's confirmation of 15 Sept. 1376, but the edition does not list it among the eight of 161.

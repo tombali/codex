@@ -3,6 +3,12 @@
 Newest first.
 
 ## 2026-12-24
+- Vol. XV stage 2: 24 date checks (12 dates corrected, 2 doubtful), 81 links, 3 newer texts (Halász–Miljan 2014, Popić–Bećir 2022), 10 numerals corrected, 49 Hungaricana records.
+- `02_build_db.py`: DL numbers printed or read as »D. £.«, »D=L.«, »D. d.« are found (X/290; XV/104, 254, 261, 271).
+- Vol. XV stage 1: split into 309 charters; 5,174 words checked on the scan (3,149 changed); 18 field moves; 27 date lines; 71 dating clauses judged by hand; 4 Cyrillic charters listed; the edition's errata entered.
+- `02_build_db.py`: from Vol. XV »(Vidi listinu …)« and »(V. listinu …)« go to the footnotes like the editor's other remarks; VIII–XIV unchanged.
+- `01_split.py`: from Vol. XV (new typeface) italic and date lines come from Tesseract, brackets, semicolons and raised numerals are restored; VIII–XIV unchanged.
+- `ocr_correct.py`: rule `attested` from Vol. XV. `flag_uncertain.py`, `ocr_check.py`, `ocr_correct.py`: from Vol. XV aligned charter by charter (seconds instead of minutes). `scan_check.py`: also finds words that only Tesseract read.
 - Vol. XIV stage 5: site built, 434 charters added (3,268 in all).
 - Website: the map's note on charters outside the view was replaced by another text (key `outside` given twice, now `map_outside`); no empty year (1243) in map, charts and compare for a charter counted elsewhere; year labels no longer overlap.
 - `build_web.py`: stops when an interface string is given twice. `validate.py`: a number the print passes over (XIV/434) is not reported as missing.
