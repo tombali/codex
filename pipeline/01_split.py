@@ -4,9 +4,9 @@ Uses the printed typography: bold number, larger date line, italic Croatian
 summary, roman text, italic source note, small footnotes.
 
 Usage: python pipeline/01_split.py 8 sources/primary/cdc_vol08_1301-1320.pdf
-Writes data/documents/cdc_vol08.jsonl (text exactly as in the PDF's OCR layer; from Vol. XV the italic and
-date lines are read by Tesseract instead, and the printed angle brackets and semicolons are restored, see SET_OF_1934_FROM).
-Needs PyMuPDF; Tesseract for Vol. XV and later.
+Writes data/documents/cdc_vol08.jsonl (text exactly as in the PDF's OCR layer; in Vol. XV the italic and
+date lines are read by Tesseract instead, and the printed angle brackets and semicolons are restored, see SET_OF_1934).
+Needs PyMuPDF; Tesseract for Vol. XV.
 """
 import difflib
 import json
@@ -58,6 +58,12 @@ READ_LINES = {14: {
     562: {60: "427."},
 }, 15: {
     175: {459: "123."}, 179: {77: "126.", 94: "1375."}, 337: {89: "232."},
+}, 16: {
+    43: {277: "1379. 26. lipnja. (U Dubrovniku)."}, 467: {201: "1384. 4. travnja. U Senju."},
+    91: {112: "70."}, 92: {294: "1380. 17. travnja. U Križevcima."}, 231: {227: "1381. 11. listopada. U Zadru."},
+    211: {634: "1 U originalu je ovo ime ponovljeno."},      # the footnote's mark is not in the layer
+    447: {647: "1 Prema stilu inkarnacije."},
+    276: {486: "1382. 3. veljače. U Rimu."},
 }}
 # Numbers the print passes over: XIV's last charter is headed »435.« right after 433 (its Summarium lists it as 434).
 SKIPPED_NUMBERS = {14: {434}}
@@ -73,7 +79,14 @@ FOOTNOTE_MARKS_FROM = 13
 # so a source note at a page foot is told by its type; the sheet mark is »Codex Diplomaticus XV. 4«.
 # The layer cannot read this italic (»fiaptof« for »kaptol«) nor many digits: those lines are taken from Tesseract (hrv+eng),
 # word boxes cached in sources/ocr/volNN/pNNNN.tsv. Round brackets are printed as angle brackets.
-SET_OF_1934_FROM = 15
+SET_OF_1934 = {15}
+# From Vol. XVI (1976) the print is regular and the layer reads its italic: page number centred, summary and text 9.9 pt,
+# source note and footnotes 9.0 pt, lines 13 pt apart, a gap of 18 pt or more between the parts. So the parts are told by
+# size and gap; the italic, lost on some lines, only helps. Months have their Croatian names; the sheet mark is »14 CODEX«.
+SET_OF_1976_FROM = 16
+# Lines the print has in the wrong order, by the edition's own errata: PDF page -> heights of the two lines to exchange.
+SWAPPED_LINES = {16: {82: (372, 385)}}
+PART_GAP = 17
 FOOTNOTE_MARK = re.compile(r"^[\d*'¹²³]{1,2}\s+\S")
 MONTHS = {
     "januar": 1, "sije": 1, "februar": 2, "velja": 2, "mart": 3, "ožuj": 3,
@@ -256,6 +269,25 @@ def restore_print(text):
     return re.sub(r"\s{2,}", " ", text).strip()
 
 
+NUMERAL = re.compile(r"M?(?:CM|CD|D?C{0,4})(?:XC|XL|L?X{0,4})(?:IX|IV|V?I{0,4})")
+SPLIT_F = re.compile(r"(?<!\S)((?:circum|in|pre|con|inter|bene|signi|re|ref|contra|gul|Mata|Vy|prol)?f) (?=[a-z]{2})")
+
+
+def restore_1976(text):
+    """From XVI: numerals with raised endings (»CGCm0 LXXXm o« = CCCmo LXXXmo, »GCC0« = CCC°) and »f« set apart from its word."""
+    def numeral(ending):
+        def repair(m):
+            plain = m.group(1).replace("G", "C").replace("O", "C")
+            return plain + ending if NUMERAL.fullmatch(plain) else m.group()
+        return repair
+    after = r"(?=[\s.,;:)\]]|$)"
+    text = re.sub(r"(?<=m)(?: ?)o(?=[LX]{2})", "o ", text)
+    text = re.sub(r"(?<![\w°])([MCGOLXVI]{1,10})(?:(?:m|ra|rn|ro) ?[o0O°]{1,2}|™[0o]?|\"1?0)" + after, numeral("mo"), text)
+    text = re.sub(r"(?<![\w°])([MCGOLXVI]{2,10})[0°]" + after, numeral("°"), text)
+    text = re.sub(r"(?<![\w°])([MCGOLXVI]{3,10}(?<=[CGOLXVI]{3}))" + after, numeral(""), text)
+    return SPLIT_F.sub(r"\1", text)
+
+
 def clean_date_line(text):
     """»1374, 31. oktobra. «U Zadru).« -> »1374. 31. oktobra. (U Zadru).«: one form for the readings of one print."""
     text = re.sub(r"^\W+|[^\w).]+$", "", text)
@@ -284,6 +316,39 @@ def corner_head(page_lines, width):
     return []
 
 
+def parts_of_1976(page_lines, height):
+    """From XVI: (page number lines, text lines, footnotes) of a page."""
+    lines = [l for l in page_lines if l.get("read") or re.search(r"\w", l["text"])
+             and not re.fullmatch(r"\W*[\d ]{1,3}\s*COD\W?[EF]\W?X\W*", l["text"].strip())]
+    head = lines[:1] if lines and lines[0]["y"] < 92 and len(lines[0]["text"]) <= 12 else []
+    for k in range(len(head) + 1, len(lines)):
+        line, gap = lines[k], lines[k]["y"] - lines[k - 1]["y"]
+        text = line["text"].strip()
+        if line["y"] > height * 0.78 and gap >= (12.5 if line["size"] < 9.5 else 15) and (
+                re.match(r"[\d*'¹²³]{1,2}[.)]?\s+\S", text) or line["size"] < 9.5 and gap >= 15 and not line["italic"] and not NOTE_START.match(text)):
+            return head, lines[len(head):k], lines[k:]
+    return head, lines[len(head):], []
+
+
+def share_footnotes(notes, docs, page):
+    """Give each footnote of a page to the charter on that page that carries its mark; one whose mark is not
+    found goes with the footnote before it (or after it), else to the page's last charter."""
+    owners = []
+    for line in notes:
+        mark = re.match(r"\d", line["text"].strip())
+        found = None
+        for doc in docs[-6:] if mark else ():
+            here = " ".join(l["text"] for l in doc["lines"] if l["page"] == page and l["size"] >= 9.5)
+            if re.search(r"(?:[^\W\d_]|[)»«])[.,;:)»«]{0,2}(?: ?[.,;])?" + mark.group() + r"(?![\w.])", here):
+                found = doc
+                break
+        owners.append(found or (owners[-1] if owners else None))
+    first = next((o for o in owners if o), docs[-1] if docs else None)
+    for line, owner in zip(notes, owners):
+        if owner or first:
+            (owner or first)["footnotes"].append(line)
+
+
 def running_head(page_lines, width):
     """The page number at the top (»— 151 —«, OCR also »— I l l -«) and specks beside it: the lines to leave out."""
     if not page_lines:
@@ -296,7 +361,7 @@ def running_head(page_lines, width):
 
 
 def read_documents(pdf, swapped=None, blank=(), small_numbers=False, lost=None, footnote_marks=False,
-                   readings=None, head_by_shape=False, set_of_1934=False, boxes=None):
+                   readings=None, head_by_shape=False, set_of_1934=False, boxes=None, set_of_1976=False, swapped_lines=None):
     """`swapped` maps PDF pages bound out of order to the page that should be read in their place;
     `blank` pages are skipped."""
     docs, current, offsets = [], None, Counter()
@@ -315,6 +380,29 @@ def read_documents(pdf, swapped=None, blank=(), small_numbers=False, lost=None, 
         page_lines = list(visual_lines(page))
         if readings and index + 1 in readings:
             read_lines(page_lines, readings[index + 1], width)
+        if set_of_1976:
+            for y in (swapped_lines or {}).get(index + 1, ())[:1]:
+                k = next(k for k, l in enumerate(page_lines) if abs(l["y"] - y) < 4)
+                a, b = page_lines[k:k + 2]
+                a["y"], b["y"] = b["y"], a["y"]
+                page_lines[k:k + 2] = [b, a]
+            head, body_lines, notes = parts_of_1976(page_lines, height)
+            for line in head:
+                digits = re.sub(r"\D", "", line["text"])
+                if digits:
+                    offsets[index + 1 - int(digits)] += 1
+            for line in body_lines + notes:
+                line["page"], text = index + 1, line["text"].strip()
+                if text.replace(" ", "").startswith("SUMMARIUM"):
+                    return docs, offsets
+                if line not in notes and is_number_line(line, width, last):
+                    last = int(re.sub(r"\D", "", text))
+                    current = {"ocr_number": text, "pdf_page": index + 1, "lines": [], "footnotes": []}
+                    docs.append(current)
+                elif current and line not in notes:
+                    current["lines"].append(line)
+            share_footnotes(notes, docs, index + 1)
+            continue
         head = running_head(page_lines, width) if head_by_shape else []
         if set_of_1934:
             head = corner_head(page_lines, width)
@@ -443,8 +531,26 @@ ENDORSED = re.compile(r"^\W*(?:C?(?:[NM]a|Izvana na) (?:[hfB]|fi)r[po]tu\b|I[zs]
 TEXT_TAIL = re.compile(r"((?:[a-z]+[.,]? ){0,3}\(?[Ss]ig\w*\.? ?not\w*[.,]?\)?\.?|\((?:Slijedi|Sledi|Vidi)[^)]*\)\.?)\s+(?=\S)")
 
 
+def bounds_of_1976(lines, start):
+    """From XVI: where the summary ends and the source note begins, by gap and size."""
+    def parted(k):
+        return lines[k]["page"] == lines[k - 1]["page"] and lines[k]["y"] - lines[k - 1]["y"] >= PART_GAP
+    end_regest = start
+    while end_regest < len(lines) and lines[end_regest]["size"] >= 9.5 and (
+            end_regest == start or not parted(end_regest)) and (
+            lines[end_regest]["italic"] or end_regest > start and lines[end_regest]["page"] == lines[end_regest - 1]["page"]):
+        end_regest += 1
+    end_text = len(lines)
+    while end_text > end_regest and (lines[end_text - 1]["size"] < 9.5 or lines[end_text - 1]["italic"]):
+        end_text -= 1
+    for k in range(max(end_regest, end_text - 6), end_text):
+        if NOTE_START.match(lines[k]["text"]) and (k == end_regest or parted(k) or lines[k]["page"] != lines[k - 1]["page"]):
+            return end_regest, k
+    return end_regest, end_text
+
+
 def structure(doc, number, volume, offset):
-    doubled = volume >= SET_OF_1934_FROM
+    doubled = volume in SET_OF_1934
     lines = doc["lines"]
     flags = []
     if re.sub(r"\D", "", doc["ocr_number"]) != str(number):
@@ -465,6 +571,8 @@ def structure(doc, number, volume, offset):
     end_text = len(lines)
     while end_text > end_regest and lines[end_text - 1]["italic"]:
         end_text -= 1
+    if volume >= SET_OF_1976_FROM:
+        end_regest, end_text = bounds_of_1976(lines, start)
     if doubled:
         for k in range(max(end_regest, len(lines) - 25), end_text):
             if lines[k]["italic"] and NOTE_START.match(lines[k]["text"]) or ENDORSED.match(lines[k]["text"]):
@@ -473,11 +581,13 @@ def structure(doc, number, volume, offset):
     regest = join(lines[start:end_regest], doubled)
     body = join(lines[end_regest:end_text], doubled)
     note = join(lines[end_text:], doubled)
-    if doubled and TEXT_TAIL.match(note):
+    if (doubled or volume >= SET_OF_1976_FROM) and TEXT_TAIL.match(note):
         tail = TEXT_TAIL.match(note)
         body, note = join([{"text": body}, {"text": tail.group(1)}]), note[tail.end():]
     if doubled and not regest and re.match(r"B ?i ?l ?j ?e ?š ?k ?a ?\.", body):      # the edition's word for a notice
         regest, body = "Bilješka.", re.sub(r"^B ?i ?l ?j ?e ?š ?k ?a ?\.\s*", "", body)
+    if volume >= SET_OF_1976_FROM:
+        body = restore_1976(body)
     if not regest:
         flags.append("no_regest")
     if not body:
@@ -486,6 +596,10 @@ def structure(doc, number, volume, offset):
         flags.append("no_source_note")
     if doubled:
         date_text = clean_date_line(date_text)
+    if volume >= SET_OF_1976_FROM:
+        date_text = re.sub(r"(?<=\. )(\d) (\d) ?\.", r"\1\2.", re.sub(r"\s+", " ", date_text))     # »2 3 . svibnja«
+        date_text = re.sub(r"^(1[34]\d\d) (?=\d)", r"\1. ", date_text)
+        date_text = re.sub(r"(?<=[a-z])[.,]? ?(?=\(?U [A-ZČŠŽ])", ". ", date_text)
     date = parse_date(date_text)
     if date["year"] is None:
         flags.append("no_year")
@@ -515,14 +629,15 @@ def main():
     volume, path = int(sys.argv[1]), Path(sys.argv[2])
     with fitz.open(path) as pdf:
         boxes = None
-        if volume >= SET_OF_1934_FROM:
+        if volume in SET_OF_1934:
             numbers = range(1, len(pdf) + 1)
             with ThreadPoolExecutor(os.cpu_count()) as pool:
                 boxes = dict(zip(numbers, pool.map(lambda n: word_boxes(path, n), numbers)))
         docs, offsets = read_documents(pdf, SWAPPED_PAGES.get(volume), BLANK_PAGES.get(volume, ()),
                                        volume >= SMALL_NUMBERS_FROM, LOST_HEADINGS.get(volume),
                                        volume >= FOOTNOTE_MARKS_FROM, READ_LINES.get(volume),
-                                       volume >= HEAD_BY_SHAPE_FROM, volume >= SET_OF_1934_FROM, boxes)
+                                       volume >= HEAD_BY_SHAPE_FROM, volume in SET_OF_1934, boxes,
+                                       volume >= SET_OF_1976_FROM, SWAPPED_LINES.get(volume))
     offset = offsets.most_common(1)[0][0]  # PDF page minus printed page
     records = [structure(d, n, volume, offset)
                for n, d in number_documents(split_at_lost_numbers(docs, volume >= SMALL_NUMBERS_FROM),

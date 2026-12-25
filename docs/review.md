@@ -2302,3 +2302,123 @@ Settled in `date_checks.csv` (24 rows: 12 corrected, 10 confirmed, 2 doubtful); 
 - **302 and 306:** the edition dates the same order 12 and 5 November 1378 (feast of St Emeric on 5 or 4 November).
 - **King Louis's regnal years:** 135 and 281 also count 1342 as year 1: now 28 of 30 charters. 235, a forgery, is not counted.
 - **Links not made:** VIII/116 says it comes from Ban Zudor's confirmation of 15 Sept. 1376, but the edition does not list it among the eight of 161.
+
+## Vol. XV, stage 3: readings (2026-12-25)
+- **Editor's summaries that the text contradicts** (49 charters have a doubt in `summaries_vol15.csv`), among them: 11 (convent in Zadar, not Šibenik), 22
+  (a pledge, not a sale), 55 (140 ducats, not 100), 85, 89 (a gift revoked), 90, 93 (plaintiff), 100 (buyer), 107 (4 pensae, not marks), 125, 152, 176,
+  181, 252 (Dominicans, not Paulines), 254 (a sale), 265 (1015 pounds, not 1500), 308 (a debt, not tithes).
+- **Identifications resting on Engel**, all but Dobra Kuća (288, 309) doubtful: Orbona/Orboua (Vrbova), Twerdygh (Staro Petrovo Selo), Crauaryna,
+  Jurketynch, Bzenicha, Dobrakwghia, Kamaricha and Gradpataka (Komorica, Ratkovica), Gragena, Budrouch, Sopploncha.
+- **34, Orbona:** read as Orboua because it stands beside Twerdyth; in earlier volumes Orbona was taken as Obrovnica. Both doubtful.
+- **Our conclusions:** 90 was written at Straßburg in Carinthia, the castle of the bishops of Gurk, not Strasbourg; Cuchauera (117) is Suhovare, as
+  Suhouara (128); Pleza (209) is Pleso by Velika Gorica.
+- **Places of writing taken with doubt:** 47 and 57 (Zadar), 309 (Pakrac). Not identified: 23, 30, 178, 219.
+- **Zvonigrad (176):** not mapped, no reliable coordinates found. **Varhel (160):** not identified.
+- **Sums not entered in `prices.csv`:** 3 (older pledge), 87 (repayment), 118 and 134 (older pledges of Rauen), 141 (= 134), 158 (earlier pledge of 16 marks),
+  166 (sale of 1373, cancelled), 175 (wine sold in 1368–1369), 178 and 182 (a loan), 276 (older exchange), 305 (yearly rent).
+- **Florence** is in the place list twice (pl-0065 and pl-1285); not merged.
+
+### Blind second reading, Vol. XV (2026-12-25)
+50 charters of Vol. XV (`second_reading.py prepare --volume 15`), read by a fresh agent from the Latin and the source notes only
+(about 140k tokens). Agreement between two machine readings, **not** accuracy. The counts are from before the corrections below.
+
+| Field | Same | Differed | Second reader gave none |
+|---|---|---|---|
+| date | 43 | 0 | 7 |
+| issuer | 48 | 2 | 0 |
+| action | 44 | 6 | 0 |
+| form | 49 | 1 | 0 |
+| text rests on | 48 | 2 | 0 |
+| archive | 48 | 2 | 0 |
+| prices | 7 charters | 3 | 0 |
+
+The seven dates the reader could not give (25, 57, 120, 154, 206, 242, 246) have no year, or no date at all, in the text; ours follow the edition.
+Summaries, places of writing, places named and links were compared by eye.
+
+Settled against the text:
+- **Summaries** corrected in both languages. Wrong: XV/120 (the council's envoys treat *with* the duke, the duchess and Count Peter about the Vlachs,
+  not with the Vlachs; the loggia was missing) and XV/214 (the 61 florins were owed *to* Peter of Jubauez, by the late Toman; the English could be read
+  the other way). Unclear or incomplete: 217 (what was agreed, the two terms), 225 (a third serf carried off), 287 (the quarter is the daughter's
+  quarter), 289 (the note on the back names the land Wratina).
+- **Issuer:** 206 to Town or commune: the act is before the town court, as acts before a chapter count as the chapter's. **Form:** 217 to Confirmation.
+- **Source rules (`classify.py`, every volume; 16 values changed, each read):** »Prepisao D. Véghely« and the like name the modern scholar who read
+  an original, so the text rests on the original: 11-0456, 12-0005, 15-0165. »Regesta samostana« is a manuscript book: 15-0246. Archives no longer
+  unknown: 10-0322, 11-0215, 12-0424, 13-0403, 15-0165 (Other), 13-0084, 13-0261, 13-0359, 15-0041 (Zagreb), 13-0194, 13-0226 (Zadar),
+  15-0033 (Budapest). For 13-0084 and 15-0041 »the chapter's archive« is taken as Zagreb's because Tkalčić copied or printed them.
+
+Kept as they were (judgement calls): the acts of 87, 166, 265 and 287; 281 and 290 (the inserted charter is in the database and gives the act; the
+reader did not see it); 246's issuer (the will was made before the chapter and issued by its provost); 217's archive (the note cites only
+Theiner); 42 (Sorgues, mapped on Avignon as in earlier volumes). Sums still not entered: 87 and 166 (see stage 3) and 135 (200 marks, a purchase
+confirmed in 1215).
+
+## Vol. XVI text (2026-12-25)
+- Strong flags left: the misprinted year of 60 (the 37 for charters printed without their text were closed in stage 5). Weak flags, 6,538 words: not looked at.
+- ç is read as c by both OCR models; only words with a strong flag were checked for it on the scan.
+- 331 »Figacolo« (perhaps »Figaçolo«): a cedilla could not be made out on the scan. 77 »plancam«: the c is closed and looks like o.
+- Doubtful dates for stage 2 are listed in `docs/volumes/cdc_vol16_1379-1385.md`.
+
+## Vol. XVI, stage 2: dates and apparatus (2026-12-25)
+Settled in `date_checks.csv` (49 rows: 23 corrected, 19 confirmed, 7 doubtful); 113 links; 20 Hungaricana records.
+- **Doubtful dates:** 64 (23 March 1379 or 1380: year and indiction disagree); 71 (»concussio ovorum« 1380: 7 or 14 April); 96 (dated 20 June 1380, but reports
+  acts of 4 July); 353 (no year of Urban VI fits the weekday); 357 (end of the year lost); 421 (no year); 429 (month missing; text XVI, heading 26).
+- **Our conclusions that change the edition's year:** 60 (1381, same Venetian fleet as 144 and 151), 204 and 296 (Urban VI's fifth year), 345 (May 1383),
+  380 (1384, the ban in office).
+- **Heading against text, text followed without a second witness:** 143, 248, 348, 405. In 360 the archive's abstract proved the heading right and the text misprinted.
+- **Mid-Lent again counted from the Sunday:** 65 and 229. **St Thomas »bishop and martyr« taken for the Apostle:** 201 and 202 (the Hungarian archive agrees with 30 December).
+- **King Louis's regnal years:** 210 (13 January 1382) and 243 (19 July 1382), both year 41, also count 1342 as year 1.
+- **Doubtful links:** 144–60, 203–176, 221–201, 283–224, 352–(13-0202), and 355 with the Pécs charter of 7 June 1382.
+- **206** quotes a charter of King Béla IV dated 1366 in the text: 1266, his thirty-first year.
+- **351:** the edition's summary calls the confirmed charter King Louis's; no. 278 is Queen Mary's.
+- **235 and 225:** the note »Transumpt 11 May« names the day of the survey; the charter is of 22 May, its twelfth day.
+
+## Vol. XVI, stage 3: readings (2026-12-25)
+- **No Latin text printed:** 37 charters (list in `docs/volumes/cdc_vol16_1379-1385.md`) are summarised from the editor's summary alone.
+- **Editor's summaries that the text contradicts or does not bear out:** 36, 96, 100 (Béla IV, not III), 127, 132, 139 (services, not tithe), 157, 196, 232, 234 (the transaction
+  reversed), 239, 252 (Peter Gondola received the money), 262, 264 (a new gift), 265, 292, 299, 304, 340, 351, 359, 417 (a sale, not a lease). The points
+  of 196, 232, 234 and 239 rest on the reader alone.
+- **Senders not named:** 151, 160, 161, 163, 166, 167, 254, 263 are taken as Zadar, 224 as Queen Elizabeth (editor).
+- **Sums that disagree within the text:** 1 (150 and 450 florins; 450 entered, doubtful), 204 (12,000 and 2,000 florins).
+- **345:** »episcopum Albensem« may be a slip for Arbensem (Rab); our own suggestion.
+- **Identifications resting on Engel**, doubtful except Streza (Pavlin Kloštar): Orboua, Kamarcha, Oryauicha, Palisna, Passtussa, Predysynch, Rachcha,
+  Rakonok, Stupnicha, Zdench, Zenthlorinch, Budrouch, Medwe Blizna, Kekes; also Brezowicza (362, 414) as the market town at Kalnik.
+- **Our own identifications, doubtful:** Tribohun = Tribunj, Grebac = Grebaštica, Suirnac = Zverinac, Telça = Telašćica, Bosilina = Marina, Bossiaua = Božava,
+  Lubitoua = Ljubitovica, Prapratniça = Prapatnica, Zoncheto = Šumet, Boyna = Bojna, Varhel = Šenkovec.
+- **Doubtful links:** 282–201 and 360–282 (the queen's earlier order is not dated in the text).
+- **Sums not entered in `prices.csv`:** 31 (auction of 1378), 238 (recited sale), 272 (recited), 317, 322 (older acts), 323 (will), 331 (wine), 338 and 339
+  (earlier purchases; 339 = 338), 382 (older pledge), 424 (redemption of the lands bought from Catherine).
+
+### Blind second reading, Vol. XVI (2026-12-25)
+52 charters of Vol. XVI (`second_reading.py prepare --volume 16 --also 196,232,234,239`: 50 drawn, the four from stage 3 included), read by a fresh
+agent from the Latin and the source notes only (about 171k tokens). The 37 charters printed without text cannot be read twice and are not drawn.
+Agreement between two machine readings, **not** accuracy. The counts are from before the corrections below.
+
+| Field | Same | Differed | Second reader gave none |
+|---|---|---|---|
+| date | 47 | 3 | 2 |
+| issuer | 51 | 1 | 0 |
+| action | 49 | 3 | 0 |
+| form | 52 | 0 | 0 |
+| text rests on | 50 | 2 | 0 |
+| archive | 49 | 3 | 0 |
+| prices | 5 charters | 2 | 0 |
+
+Summaries, places of writing, places named and links were compared by eye; the Latin was read again for 31 of the 52 (232 and 317 only in part).
+
+Settled against the text:
+- **Date:** XVI/317 is 7 November 1383, not 31 October: the 26th day counts from the *eighth day of the octave* of Michaelmas (13 October), when the report on
+  the oath was due, not from the octave. X/295 has the same kind of clause and the edition counts it so. Our own conclusion; no outside witness was looked for.
+- **Summaries** corrected in both languages. Wrong: 56 (prizes may go to other Dalmatian towns; he is only to keep out of their sight on the way back), 158 (Dobra is
+  the stepdaughter of Andrew de Cesamo, not his wife), 309 (the widow releases the executor *and* her son), 157 (a prebendary, not a canon), 293 (Blizna is a
+  village of Medvedgrad castle). Unclear or incomplete: 9, 67, 269, 317, 416, 417. 330: Radem, not Raden (Croatian).
+- 122, 128, 140, 165: »Sclavonia« of the Ancona council books was given as Slavonia; it now stands as written, with a doubt (probably the Dalmatian coast).
+- **Act:** 318 to Order or mandate (the gift was made earlier; orders to pay count so elsewhere). **Price:** 196 is 53 marks, doubtful (the text has 50 once, 53 twice).
+- **Source rules (`classify.py`, every volume; 13 values changed, each read):** the Ancona council books are a register: 15-0286, 16-0122, 16-0128, 16-0140, 16-0165
+  (the four of XVI also get the archive Other); the Begna archive is no longer »Other«: 16-0253, 16-0341; »Pergamene, svežanj« of the Hvar chapter is an original:
+  16-0384, 16-0419.
+- **The four points of stage 3** (196, 232, 234, 239): the second reader, who did not see the editor's summary, reads all four as we do against it.
+
+Kept as they were (judgement calls): 26 and 122 (no date in the text; ours follow the edition); 145 (the printed text has only »the said year«); 157 (St Helen of
+22 May; no. 168 cites the charter so); the acts of 293 and 309; 416's issuer (courts of a count and his judges are »County or court official« in every volume;
+XV/206 is the exception); 417's archive (the copy is in Zagreb, the original lost); 239 and 332 (copies whose original had an NRA number: where it is now is
+not said, archive unknown); 317's sums (older sales, recited).
+- »iobagiones castri« are called castle serfs in all volumes (330 and about 20 others); »castle warriors« would be nearer. Not changed.

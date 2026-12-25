@@ -13,34 +13,56 @@ from classify import classify
 
 ROOT = Path(__file__).resolve().parent.parent
 DB = ROOT / "db" / "codex.sqlite"
+# title, first and last year, rights as marked by the library, address, editors as on the title page (en, hr)
 VOLUMES = {
     "cdc-08": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. VIII (1910)",
                1301, 1320, "Public Domain Mark (HAZU DiZbi)",
-               "https://dizbi.hazu.hr/?pr=i&id=197004"),
+               "https://dizbi.hazu.hr/?pr=i&id=197004",
+               "Collected and edited by T. Smičiklas.",
+               "Sabrao i uredio T. Smičiklas."),
     "cdc-09": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. IX (1911)",
                1321, 1331, "Public Domain Mark (HAZU DiZbi)",
-               "https://dizbi.hazu.hr/?pr=i&id=197005"),
+               "https://dizbi.hazu.hr/?pr=i&id=197005",
+               "Collected and edited by T. Smičiklas.",
+               "Sabrao i uredio T. Smičiklas."),
     "cdc-10": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. X (1912)",
                1332, 1342, "Public Domain Mark (HAZU DiZbi)",
-               "https://dizbi.hazu.hr/?pr=i&id=197006"),
+               "https://dizbi.hazu.hr/?pr=i&id=197006",
+               "Collected and edited by T. Smičiklas.",
+               "Sabrao i uredio T. Smičiklas."),
     "cdc-11": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. XI (1913)",
                1342, 1350, "Public Domain Mark (HAZU DiZbi)",
-               "https://dizbi.hazu.hr/?pr=i&id=197007"),
+               "https://dizbi.hazu.hr/?pr=i&id=197007",
+               "Collected and edited by T. Smičiklas.",
+               "Sabrao i uredio T. Smičiklas."),
     "cdc-12": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. XII (1914)",
                1351, 1359, "Public Domain Mark (HAZU DiZbi)",
-               "https://dizbi.hazu.hr/?pr=i&id=197008"),
+               "https://dizbi.hazu.hr/?pr=i&id=197008",
+               "Collected and edited by T. Smičiklas.",
+               "Sabrao i uredio T. Smičiklas."),
     "cdc-13": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. XIII (1915)",
                1360, 1366, "Public Domain Mark (HAZU DiZbi)",
-               "https://dizbi.hazu.hr/?pr=i&id=197009"),
+               "https://dizbi.hazu.hr/?pr=i&id=197009",
+               "Collected by T. Smičiklas, edited by Marko Kostrenčić and Emilij Laszowski.",
+               "Sabrao T. Smičiklas, uredili Marko Kostrenčić i Emilij Laszowski."),
     "cdc-14": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. XIV (1916)",
                1367, 1373, "Public Domain Mark (HAZU DiZbi)",
-               "https://dizbi.hazu.hr/?pr=i&id=197010"),
+               "https://dizbi.hazu.hr/?pr=i&id=197010",
+               "Collected by T. Smičiklas, edited by Marko Kostrenčić.",
+               "Sabrao T. Smičiklas, uredio Marko Kostrenčić."),
     "cdc-15": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. XV (1934)",
                1374, 1378, "Public Domain Mark (HAZU DiZbi)",
-               "https://dizbi.hazu.hr/?pr=i&id=197011"),
+               "https://dizbi.hazu.hr/?pr=i&id=197011",
+               "Collected by T. Smičiklas, edited by Marko Kostrenčić.",
+               "Sabrao T. Smičiklas, uredio Marko Kostrenčić."),
+    "cdc-16": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. XVI (1976)",
+               1379, 1385, "In copyright (HAZU DiZbi: InC)",
+               "https://dizbi.hazu.hr/?pr=i&id=197012",
+               "Collected by T. Smičiklas, edited by Marko Kostrenčić; supplemented, with list of charters and indexes, by Jakov Stipišić and Miljen Šamšalović. Zagreb: JAZU, 1976.",
+               "Sabrao T. Smičiklas, uredio Marko Kostrenčić; dopunili, sumarij i indekse izradili Jakov Stipišić i Miljen Šamšalović. Zagreb: JAZU, 1976."),
 }
 # "M. O. D. L. no. 1971" = Hungarian National Archives, Diplomatic Archive (DL)
-DL_NUMBER = re.compile(r"[DĐ]\s?[.,=]?\s?[LId£]\s?[.,*=]{0,2}\s*(?:[Nn]o|br)?\s?\.?\s*(\d{1,3}\.\d{3}|\d{3,6})")
+DL_NUMBER = re.compile(r"[DĐ]\s?[.,=]?\s?[LId£]\s?[.,*=]{0,2}\s*(?:[Nn][or]|br)?\s?\.?\s*(\d{1,3}\.\d{3}|\d{3,6})")
 
 
 def corrections():
@@ -195,7 +217,8 @@ def table(name):
         return list(csv.DictReader(f))
 
 
-MONTHS = "januara|februara|marta|aprila|maja|juna|jula|augusta|septembra|oktobra|novembra|decembra"
+MONTHS = "januara|februara|marta|aprila|maja|juna|jula|augusta|septembra|oktobra|novembra|decembra|" \
+         "siječnja|veljače|ožujka|travnja|svibnja|lipnja|srpnja|kolovoza|rujna|listopada|studenoga?|prosinca"
 
 
 def issue_place(date_text):
@@ -228,7 +251,7 @@ def main():
     DB.unlink(missing_ok=True)
     con = sqlite3.connect(DB)
     con.executescript((ROOT / "db" / "schema.sql").read_text(encoding="utf-8"))
-    con.executemany("INSERT INTO volume VALUES (?,?,?,?,?,?)",
+    con.executemany("INSERT INTO volume VALUES (?,?,?,?,?,?,?,?)",
                     [(key, *value) for key, value in VOLUMES.items()])
 
     place_of = {}

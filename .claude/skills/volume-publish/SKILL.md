@@ -8,6 +8,8 @@ description: Stage 5 of a volume: build the site, look at it, record the work, c
 python pipeline/build.py
 python -m http.server 8765 --bind 127.0.0.1 --directory web/site
 ```
+- `VOLUMES` in `pipeline/02_build_db.py` must hold the volume's rights as the library marks them and its editors as on the title page (en, hr).
+- A charter the edition prints without text: `parser:no_text` set to `confirmed` in `review_decisions.csv`, else its page says »no text recognised«.
 - Look at the pages in the browser (HR and EN) only if website code or its data shape changed.
 - Update `docs/review.md`, `docs/diary.md`, `CHANGELOG.md`. Commit or push only when asked.
 - Croatian counted nouns take three forms (1 marka, 2–4 marke, 5 maraka; 21 marka): use `count()`

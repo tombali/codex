@@ -451,3 +451,88 @@ cdc-14-0418,sale,land,6,mk,,unreviewed,pro sex marcis bonorum denariorum nunc cu
 cdc-14-0423,sale,house,10,fl,,unreviewed,florenorum decem auri boni,Rights in half of a wooden house,Prava na pola drvene kuće
 cdc-14-0430,sale,vineyard,17,lp,2,unreviewed,librarum decem et septem paruorum,,
 cdc-14-0154,sale,other,77,lp,,unreviewed,in summa septuaginta septem librarum,"An earlier sale of the same place, 29 October 1363, quoted in the charter","Ranija prodaja istoga mjesta, 29. listopada 1363., navedena u ispravi"
+cdc-15-0002,sale,estate,12,mk,,unreviewed,pro duodecim marcis denariorum bonorum,Half of the holding,Polovica posjeda
+cdc-15-0011,sale,vineyard,150,lp,,unreviewed,libras centum quinquaginta denariorum paruorum,Vines on leased land,Loza na zakupljenoj zemlji
+cdc-15-0021,sale,estate,10,mk,,unreviewed,decem marcis denariorum regalium,,
+cdc-15-0022,pledge,estate,200,mk,,unreviewed,pro duce.ntis marcis denariorum,,
+cdc-15-0037,sale,land,16,fl,,unreviewed,florenos sexdecim auri,Empty plot in the town,Prazna čestica u gradu
+cdc-15-0062,pledge,estate,600,fl,,unreviewed,sexcentis florenis aureis,,
+cdc-15-0067,sale,land,16,lp,,unreviewed,librarum sexdecim denariorum paruorum,,
+cdc-15-0073,sale,land,30,fl,,unreviewed,pro precio florenorum triginta auri boni,The seller may buy the land back at the same price,Prodavatelj može zemlju otkupiti po istoj cijeni
+cdc-15-0095,sale,vineyard,10,mk,,unreviewed,pro decem marcis vendidissent,Part of a vineyard,Dio vinograda
+cdc-15-0100,sale,land,50,du,,unreviewed,ducatorum quinquaginta auri boni et iusti ponderis,,
+cdc-15-0109,sale,saltpans,150,fl,,unreviewed,florenorum centum quinquaginta auri,Six salt pans and a piece of land,Šest solana i komad zemlje
+cdc-15-0110,sale,land,10,lp,,unreviewed,precii librarum decem paruorum,Plot in the town,Čestica u gradu
+cdc-15-0111,sale,land,13,fl,,unreviewed,florenorum tredecim auri,,
+cdc-15-0118,sale,estate,50,mk,,unreviewed,quinquaginta marcis denariorum,Portion of Zlonyn,Dio posjeda Zlonyn
+cdc-15-0131,sale,goods,60,lp,,unreviewed,pretio sexaginta librarum paruorum,Stones from the vaults of a church,Kamenje sa svodova crkve
+cdc-15-0134,sale,estate,100,mk,,unreviewed,habitis prius ab ipso magistro Johanne centum marcis denariorum,Share of Zlonyn; the same settlement in XV/141,Dio posjeda Zlonyn; ista nagodba u XV/141
+cdc-15-0136,pledge,estate,300,mk,,unreviewed,pro trecentis marcis promptorum bonorum denariorum regalium,Half of the estate,Polovica posjeda
+cdc-15-0137,sale,saltpans,150,lp,,unreviewed,librarum centum quinquaginta paruorum,Two salt pans,Dvije solane
+cdc-15-0137,sale,saltpans,75,lp,,unreviewed,librarum septuaginta quinque paruorum,One salt pan,Jedna solana
+cdc-15-0138,sale,saltpans,75,lp,,unreviewed,librarum septuaginta quinque paruorum,One salt pan,Jedna solana
+cdc-15-0158,sale,land,60,mk,,unreviewed,pro sexaginta marcis bonorum denariorum,Two plots,Dvije čestice
+cdc-15-0158,sale,estate,50,mk,,unreviewed,pro quinquaginta marcis bonorum denariorum,Share of Zlonyn,Dio posjeda Zlonyn
+cdc-15-0214,auction,other,94,fl,,unreviewed,florenorum nonaginta quatuor auri boni et iusti ponderis,Two shops,Dva dućana
+cdc-15-0228,sale,vineyard,115,lp,,unreviewed,librarum centum quindecim paruorum,Vines on leased land,Loza na zakupljenoj zemlji
+cdc-15-0254,sale,estate,28,mk,,unreviewed,pro triginta minus duabus marcis denariorum,,
+cdc-15-0256,sale,goods,370,fl,,unreviewed,"florenos trecentos et, septuaginta auri",370 modii of wheat,370 modija pšenice
+cdc-15-0261,sale,vineyard,8,mk,,unreviewed,pro octo marcis denariorum,Half of a vineyard,Polovica vinograda
+cdc-15-0200,sale,land,40,lp,,unreviewed,librarum quadraginta denariorum,Uncovered plot in the town,Nenatkrivena čestica u gradu
+cdc-16-0008,sale,saltpans,30,lp,,unreviewed,nomine prectii triginta librarum paruorum,A tenth part of salt pans,Deseti dio solana
+cdc-16-0017,pledge,estate,100,fl,,unreviewed,centum florenos auri expedidissent in acquisitione possessionis,,
+cdc-16-0031,sale,land,150,lp,,unreviewed,precio et nomine precii librarum centum et quinquaginta denariorum paruorum,Bought at auction for 80 pounds and sold on,Kupljeno na dražbi za 80 libara i preprodano
+cdc-16-0040,auction,house,210,lp,,unreviewed,pro dicto pretio librarum ducentarum decem denariorum paruorum,,
+cdc-16-0041,pledge,land,23,mk,,unreviewed,pro viginti tribus marcis denariorum,Twenty yokes of arable land and a vineyard,Dvadeset rala oranica i vinograd
+cdc-16-0043,sale,estate,40,mk,,unreviewed,pro quadraginta marcis promptorum denariorum regalium,A maiden's quarter of her father's estates; 5 pensae to the mark,Djevojačka četvrtina očevih posjeda; 5 penza u marki
+cdc-16-0051,sale,estate,20,mk,,unreviewed,pro viginti marchis denariorum Saracenorum,Half of the estate,Polovica posjeda
+cdc-16-0082,sale,house,550,du,,unreviewed,pretio et nomine pretii ducatorum quingentorum et quinquaginta auri,,
+cdc-16-0091,pledge,estate,45,fl,,unreviewed,"quinque florenis, quemlibet florenum cum centum denariis conputando",Each florin counted at 100 denarii,Florin računan po 100 denara
+cdc-16-0093,pledge,estate,10000,fl,,unreviewed,mutuauit nobis decem millia florenorum boni auri et iusti ponderis,The castle of Steničnjak,Grad Steničnjak
+cdc-16-0110,sale,house,200,du,,unreviewed,ducatorum. ducentorum boni auri et iusti ponderis,Two adjoining houses,Dvije susjedne kuće
+cdc-16-0113,auction,land,200,du,,unreviewed,ducatos ducentos auri,Two holdings of arable land with vineyards,Dva selišta oranica s vinogradima
+cdc-16-0124,auction,boat,900,du,,unreviewed,pro ducatis 900 auri in auro,,
+cdc-16-0129,sale,house,100,lp,,unreviewed,pro precio librarum centum denariorum paruorum,,
+cdc-16-0134,sale,estate,3000,fl,,unreviewed,pro tribus millibus florenorum auri puri,,
+cdc-16-0137,sale,house,90,lp,,unreviewed,precii librarum nonaginta denariorum paruorum,Plot with a small wooden house,Zemljište s malom drvenom kućom
+cdc-16-0138,sale,house,18,lp,,unreviewed,decem octo librarum paruorum,A wooden house,Drvena kuća
+cdc-16-0143,sale,land,50,lp,,unreviewed,pretio librarum quinquaginta paruorum,,
+cdc-16-0148,sale,vineyard,8,lp,,unreviewed,precio librarum octo paruorum,,
+cdc-16-0150,sale,land,25.5,lp,4,unreviewed,librarum viginti quinque cum dimidia denariorum paruorum,,
+cdc-16-0153,sale,other,270,lp,,unreviewed,librarum ducentarum septuaginta denariorum paruorum,Rights in an estate,Prava na ostavinu
+cdc-16-0169,sale,land,6,mk,,unreviewed,pro sex marcis denariorum,A deserted mill site with land,Napušteno mlinište sa zemljom
+cdc-16-0177,pledge,estate,1000,lp,,unreviewed,pro mille libris denariorum,Shares of two villages,Dijelovi dvaju sela
+cdc-16-0181,pledge,estate,31,mk,,unreviewed,pro triginta una marcis denariorum,Half of a portion,Polovica dijela
+cdc-16-0184,sale,land,190,du,,unreviewed,precii ducatorum centum et nonaginta auri,,
+cdc-16-0188,sale,other,150,fl,,unreviewed,pro centum quinquaginta florenis,Dowry and paraphernal rights; each florin 100 denarii,Miraz i parafernalna prava; florin po 100 denara
+cdc-16-0189,sale,other,100,fl,,unreviewed,pro centum florenis,Dowry and paraphernal rights; each florin 100 denarii,Miraz i parafernalna prava; florin po 100 denara
+cdc-16-0190,sale,house,116,lp,,unreviewed,centum sedecim librarum denariorum paruorum,A wooden house,Drvena kuća
+cdc-16-0196,pledge,estate,53,mk,,doubtful,pro premissis quinquaginta tribus marcis denariorum,"Two holdings; the text gives the sum once as 50 marks, twice as 53, for which they were redeemed","Dva selišta; tekst iznos navodi jednom kao 50 maraka, a dvaput kao 53, za koliko su otkupljena"
+cdc-16-0197,sale,house,30,lp,,unreviewed,pretio et nomine pretii librarum triginta denariorum paruorum,Plot with a wooden building,Zemljište s drvenom zgradom
+cdc-16-0222,sale,house,120,du,,unreviewed,precii ducatorum centum et uiginti boni auri,,
+cdc-16-0227,sale,land,670,du,,unreviewed,sexcentos septuaginta ducatos auri,Transfer of an earlier purchase,Prijenos ranije kupnje
+cdc-16-0234,pledge,estate,500,du,,unreviewed,ducatos quingentos auri boni et iusti ponderis,Sixths of two villages,Šestine dvaju sela
+cdc-16-0237,sale,land,6,ps,,unreviewed,sex pensis denariorum,,
+cdc-16-0245,sale,land,46,lp,,unreviewed,librarum quadraginta sex paruorum,Two plots,Dvije čestice
+cdc-16-0246,sale,land,150,du,,unreviewed,ducatorum centum quinquaginta auri,Building site in the town,Gradilište u gradu
+cdc-16-0256,sale,land,500,du,,unreviewed,ducatorum quingentorum auri boni et iusti ponderis,Eleven plots of land in several villages,Jedanaest čestica zemlje u više sela
+cdc-16-0304,sale,vineyard,3,mk,,unreviewed,pro tribus marcis denariorum,,
+cdc-16-0312,sale,boat,50,lp,,unreviewed,pro precio librarum quinquaginta paruorum,,
+cdc-16-0331,auction,house,150,lp,,unreviewed,libras centum quinquaginta paruorum,A roofed place,Natkriveno mjesto
+cdc-16-0334,sale,house,1000,du,,unreviewed,pro pretio et pretii nomine mille ducatorum auri boni et iusti ponderis et cunii Venetiarum,,
+cdc-16-0336,sale,vineyard,50,lp,3,unreviewed,pro precio librarum quinquaginta paruorum,,
+cdc-16-0338,sale,land,1000,lp,,unreviewed,pretio et nomine pretii librarum mille paruorum,"A garden, half a wall and an empty plot with a well","Vrt, polovica zida i prazna čestica s bunarom"
+cdc-16-0346,sale,land,70,lp,3,unreviewed,precio et nomine precii librarum septuaginta paruorum,,
+cdc-16-0358,pledge,land,6,mk,,unreviewed,pro sex marcis promptorum denariorum regalium,15 ropes of arable land,15 užeta oranice
+cdc-16-0362,sale,land,5,mk,,unreviewed,pro quinque marcis denariorum monete Vienensis,Viennese denarii,Bečki denari
+cdc-16-0380,sale,land,5,lp,2,unreviewed,librarum quinque denariorum paruorum,,
+cdc-16-0382,sale,estate,180,du,,unreviewed,ducatorum centum et octuaginta auri boni puri,,
+cdc-16-0391,sale,vineyard,40,lp,,unreviewed,librarum quadraginta paruorum,,
+cdc-16-0409,sale,goods,23,du,,unreviewed,pro viginti tribus ducatis auri in auro,"An antiphonary, returned and the price paid back","Antifonar, vraćen uz povrat cijene"
+cdc-16-0414,sale,vineyard,3,mk,,unreviewed,pro tribus marcis et duabus pensis denariorum,And 2 pensae more,I još 2 penze
+cdc-16-0417,sale,other,60,lp,,unreviewed,pro precio librarum sexaginta paruorum,"Half of a water mill, for 22 years","Polovica vodenice, na 22 godine"
+cdc-16-0420,sale,house,25,du,,unreviewed,ducatorum auri viginti quinque,"A wooden building on rented land, for 29 years","Drvena zgrada na zakupljenoj zemlji, na 29 godina"
+cdc-16-0425,sale,estate,120,mk,,unreviewed,pro centum et viginti marcis denariorum bonorum,,
+cdc-16-0427,sale,house,90,du,,unreviewed,pro pretio et nomine pretii ducatorum nonaginta,,
+cdc-16-0430,sale,vineyard,113,lp,3,unreviewed,librarum centum et tresdecim denariorum paruorum,,
+cdc-16-0001,sale,land,450,fl,,doubtful,florenorum quatuor centum et quinquaginta auri,"The price clause has 150, the receipt 450 florins","U odredbi o cijeni stoji 150, u potvrdi primitka 450 florena"

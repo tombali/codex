@@ -56,7 +56,9 @@ Tools: `pipeline/build.py` (rebuild and check), `show.py` (look), `manual.py` (e
 - `check_dates.py` does not count »N-th day of the term / congregation / octave« (»sedecimo die termini prenotati«): it
   reports only the year. Find the term in the text and count it yourself, the term day being day 1 (XIII/362: 16th day of the
   octave of Epiphany = 28 January, as the edition). The edition miscounted XIII/101, 399 and 419,
-  XIV/96, 197, 300, 319 and 390, XV/16, 165 and 262. Mid-Lent (»dies medii quadragesime«) is the Wednesday before Laetare, not the Sunday.
+  XIV/96, 197, 300, 319 and 390, XV/16, 165 and 262, XVI/65, 208, 209, 229, 317 and 322. »octaui diei octauarum« is the eighth day of the octave (XVI/317), not the octave. Mid-Lent (»dies medii quadragesime«) is the Wednesday before Laetare, not the Sunday.
+- St Thomas »bishop and martyr« is Becket (29 December), not the Apostle (21 December): XVI/201 and 202.
+- Heading and text of the edition disagree on a numeral: either can be the misprint (XVI/360: the heading was right). Look for the archive's abstract first.
 - Compare letters by their text for double printings, also under different months: XIV/391 and 406, 156 and 218, 226 and 227, XV/165 and 167.
 
 ## Hungaricana, links, prices, newer editions
@@ -67,7 +69,8 @@ Tools: `pipeline/build.py` (rebuild and check), `show.py` (look), `manual.py` (e
   The site refuses automated bulk lookups (403 on 2026-12-07): do not disguise or reroute requests;
   look charters up a few at a time in the browser. Catalogue dates there can be wrong too.
   Search URL: `https://archives.hungaricana.hu/en/charters/search/results/?query=33741`; a number below 2000 is read
-  as a year, so search it as `?query=JELZ%3D(497)` (»Reference code«). A DL can hold several records: take the one
+  as a year, so search it as `?query=JELZ%3D(497)` (»Reference code«). A date works too (`?query=1379-07-11`): use it for charters without
+  a DL number. The Janković pieces of the National Museum are mostly in the Šibenik fond (Q 261, DL 50028–50041). A DL can hold several records: take the one
   whose date and issuer fit, and compare its old signature with the edition's when they differ.
 
 - Candidates: `python pipeline/links.py suggest --volume NN` lists the dates cited in summaries, source notes and footnotes

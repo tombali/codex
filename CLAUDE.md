@@ -9,6 +9,8 @@ Croatian translations. Design: `docs/architecture.md`.
 - `docs/diary.md`: add a dated entry (newest at the bottom) with **Done / Decided / Open**.
 - `CHANGELOG.md`: add a short dated line for each change to code, data or schema (newest on top).
 - Update both before ending the work, not only when asked.
+- Run `python pipeline/models_used.py` before ending the work: it updates the table of AI models in `README.md`. When a model
+  changes or takes over a kind of work, also correct the hand-written table above it (user, 2026-12-25). `--agents` lists who did what.
 
 ## Standing rules
 - **Always check text quality with OCR** before a text is used, translated or published (`ocr_check.py`).
@@ -62,7 +64,7 @@ Croatian translations. Design: `docs/architecture.md`.
   overwrite a filled field without `--replace` (it shows old and new): merge, don't replace blindly.
 - `python pipeline/page.py show|fix 09-449 WORD [NEW]`: a word on the scan; record the reading.
 - `python pipeline/text_checks.py [--volume 10]`: notes inside texts, cut-off endings, misreadings.
-- `python pipeline/gazetteer.py open|suggest|osm|add|link`: identify place names.
+- `python pipeline/gazetteer.py open|suggest|osm|add|link|links FILE`: identify place names (`links`: many at once).
 - `python -I pipeline/pdfgrep.py REGEX [--in FOLDER]`: search the local PDFs in `sources/` (text cached).
 - `python pipeline/anjou.py match --volume 10 [--new]` | `show 18 608` | `list`: CDC charters matched to the regests
   of the local Anjou-kori oklevéltár PDFs (CDC citation, DL/DF number, date); leads in `data/review/anjou_volNN.csv`.

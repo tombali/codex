@@ -635,3 +635,111 @@ cdc-15-0293,day_agrees,"Third day after the Saturday before Michaelmas (25 Septe
 cdc-15-0306,day_agrees,"Thursday before St Barbara (4 December) = 2 December in 1378; »anno domini supradicto« or the like, no year of its own."
 cdc-15-0307,agrees,
 cdc-15-0309,year_agrees,"»anno domini Mmo CCCmo LXXmo octauo, indiccione prima«; no day in the clause."
+cdc-16-0002,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0004,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0010,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0013,agrees,»MIIIIcLXXVIIII« on the page: a figure too many for MIIIc; day and month match.
+cdc-16-0015,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0023,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0024,differs,"The page has »MIIIoLXXIIII die XX iunii« (1374), the edition 1379; the rector is that of nos 23 and 25. For stage 2."
+cdc-16-0025,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0026,no_date_in_text,No dating clause in the printed text; rests on the edition.
+cdc-16-0033,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0034,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0037,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0044,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0049,day_agrees,Day and month at the head of the register entry; no year of its own.
+cdc-16-0052,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0053,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0054,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0056,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0061,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0063,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0066,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0068,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0070,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0072,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0073,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0074,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0075,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0076,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0079,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0080,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0083,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0084,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0085,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0086,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0087,agrees,Friday after Corpus Christi (24 May) 1380: 25 May.
+cdc-16-0089,agrees,Friday after Corpus Christi (24 May) 1380: 25 May.
+cdc-16-0090,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0092,differs,"The page has »MCCCXXX, indiccione III, die secundo mensis junii«: 2 June, the edition 1 June; year misprinted. For stage 2."
+cdc-16-0094,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0098,agrees,»tercio die« of the inquiry on the Thursday before 24 June (21 June 1380): 23 June.
+cdc-16-0103,agrees,Issued on the request made on St Margaret's day (13 July) 1380; no closing date in the printed text.
+cdc-16-0104,agrees,Thursday after St Margaret (13 July) 1380: 19 July.
+cdc-16-0109,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0111,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0115,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0121,agrees,»tercio die« of the summons on the Saturday after St Luke (20 October 1380): 22 October.
+cdc-16-0122,no_date_in_text,No dating clause in the printed text; rests on the edition.
+cdc-16-0124,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0126,agrees,"St Barbara (4 December) 1380, »die et anno supradictis«."
+cdc-16-0128,no_date_in_text,No dating clause in the printed text; rests on the edition.
+cdc-16-0140,no_date_in_text,No dating clause in the printed text; rests on the edition.
+cdc-16-0145,agrees,»quinto die« of the entry on the Wednesday after St Gregory (13 March 1381): 17 March.
+cdc-16-0154,agrees,St Mark (25 April) 1381.
+cdc-16-0160,day_agrees,Day and month at the end; no year.
+cdc-16-0163,day_agrees,Day and month at the end; no year.
+cdc-16-0165,differs,"The text names 12, 13 and 28 July 1381 as past days, the edition has 11 June. For stage 2."
+cdc-16-0166,day_agrees,Day and month at the end; no year.
+cdc-16-0170,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0180,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0185,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0188,agrees,"Monday, SS Simon and Jude (28 October) 1381; the century is misprinted."
+cdc-16-0194,agrees,»secundo die« of the summons on St Martin (11 November 1381): 12 November.
+cdc-16-0210,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0215,agrees,"»quinto decimo die« of the last entry, Tuesday 14 January 1382: 28 January."
+cdc-16-0226,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0235,agrees,»duodecimo die« of the entry on the Sunday after 6 May (11 May 1382): 22 May.
+cdc-16-0236,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0243,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0254,day_agrees,Day and month at the end; no year.
+cdc-16-0257,day_agrees,"10 October, indiction 6 (from September 1382); no year."
+cdc-16-0274,agrees,"Cathedra Petri (22 February), year given above in the text."
+cdc-16-0279,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0280,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0281,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0286,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0288,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0298,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0301,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0305,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0306,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0307,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0308,day_agrees,"2 September, indiction 6; no year."
+cdc-16-0310,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0327,agrees,"December 1383, indiction 7; the day is left blank in the text."
+cdc-16-0328,agrees,Fifth year of Urban VI (April 1382 to April 1383); no day.
+cdc-16-0330,agrees,"IV ides of January, third year of Queen Mary: 10 January 1384; »octuagesimo« is missing in the text."
+cdc-16-0331,agrees,"Sunday 24 January, 1383 by the Incarnation, indiction 7: 1384."
+cdc-16-0335,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0344,agrees,Thursday before Palm Sunday (3 April) 1384: 31 March.
+cdc-16-0345,differs,"The page has 1383, indiction 6, 4 April, and Monday 4 May (right for 1383); the edition 1384. For stage 2."
+cdc-16-0349,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0351,differs,"The page has »octauo idus maii« = 8 May 1384, the edition 15 May. For stage 2."
+cdc-16-0355,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0356,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0364,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0366,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0368,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0378,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0379,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0381,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0386,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0387,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0388,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0392,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0399,no_date_in_text,The edition prints only a summary; the date is its own.
+cdc-16-0421,day_agrees,16 August; no year in the text.
+cdc-16-0424,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-16-0429,differs,"The page has »MCCCLXXXV a di XVI«, the edition »26. …«. For stage 2."

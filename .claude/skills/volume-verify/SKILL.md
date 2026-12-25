@@ -5,7 +5,7 @@ description: Stage 4 of a volume, and after changes to how fields are read: the 
 
 # Stage 4: blind second reading
 1. After the volume's own checks: `python pipeline/second_reading.py prepare DIR --volume NN` (DIR in a
-   temporary folder, never in the repository).
+   temporary folder, never in the repository). `--also 196,232` adds charters that stage 3 left to be checked.
 2. Start one fresh agent with the instructions in `docs/second_reading.md`. It gets the Latin and the
    source notes only, never our values, the edition's summary or its date line. This standing rule is
    the permission to start it; no fork.

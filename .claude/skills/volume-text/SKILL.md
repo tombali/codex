@@ -178,3 +178,12 @@ In this order, after splitting and before anything is built on the text:
 ## When done
 Write the result and what is still open under "Text" in the book's file in `docs/volumes/`, so the next stage can
 start in a fresh session. Tell the user to start it with `/clear`.
+
+## Problems added by Vol. XVI
+- A volume can come in a new layout (1934, 1976): give it rules of its own, tied to that volume, and split the older volumes again to see that nothing changes.
+- The splitter mends numerals with superscripts (»CGCm0« -> CCCmo); the scan sheets cannot find these words. Look at them on a contact sheet at the end.
+- A word divided over a page break shows only its first half on the sheet: look at the top line of the next page.
+- After the sheets, search for words the text layer cut in two (»litter as«): two neighbours, one of them unknown, that together make a known word. Join them when
+  both Tesseract readings have the whole word (rule `two_readings`). Search also for stray signs (©, *, ^).
+- An erratum not found in the text may itself be misread there (»Sollauonie« for »Scllauonie«): look at the page.
+- Reading cost about 200 tokens a word in XVI (3,259 words, 0.64M), more than announced.

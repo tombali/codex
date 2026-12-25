@@ -2,6 +2,30 @@
 
 Newest first.
 
+## 2026-12-25
+- Vol. XVI stage 5: site built, 430 charters added (4,007 in all); README counts and rights updated.
+- Website: rights line per volume (XVI in copyright) with the volume's editors (new columns `credit_en`, `credit_hr` in `volume`); charters printed without text say so.
+- `review_decisions.csv`: 38 »no text« flags closed (37 in XVI, X/194).
+- Vol. XVI stage 4: blind second reading of 52 charters; date of 317 (7 Nov. 1383), 11 summaries, »Sclavonia« in 4, act of 318 and price of 196 corrected.
+- `classify.py`: Ancona council books, the Begna archive, »Pergamene, svežanj«; 13 values changed in XV and XVI.
+- `second_reading.py prepare`: `--also` adds charters; those printed without text are not drawn.
+- Vol. XVI stage 3: 430 summaries (EN, HR), 923 place mentions (578 linked), 42 places, 60 places of writing, 57 sums, 4 links, categories.
+- `gazetteer.py links FILE` links many names at once; a name standing twice in a charter is linked in both roles.
+- `classify.py`: »Transumpt«, »Tr.«, modern »potvrđuje«, more archives and printed works; the form of 18 charters in X–XV and the tradition of XII/41 change.
+- README: section »AI models used«; `pipeline/models_used.py` and `data/manual/models_used.csv` keep its table up to date from the session logs.
+- Vol. XVI stage 2: 49 date checks (23 dates corrected, 7 doubtful), 113 links, 20 Hungaricana records, Halász–Miljan 2014 cited for 106.
+- `02_build_db.py`: DL numbers printed »nr.« are found (XVI/100, DL 581).
+- Vol. XVI stage 1: 430 charters split; 8,581 word corrections (3,475 checked on the scan), 15 date lines, 17 field moves, 108 dating clauses.
+- `01_split.py`: layout rules for XVI on (`SET_OF_1976_FROM`); the 1934 rules hold for XV only, also in `ocr_check.py`, `flag_uncertain.py`, `scan_check.py`.
+- `02_build_db.py`: Vol. XVI (rights InC), Croatian month names. `check_dates.py`: number words for 80 and 90.
+- Vol. XV stage 5: site built, 309 charters added (3,577 in all); README counts updated.
+- Vol. XV stage 4: blind second reading of 50 charters; summaries of 120, 214, 217, 225, 287, 289, issuer of 206 and form of 217 corrected.
+- `classify.py`: modern copyists (»Prepisao D. Véghely«) are no longer old transcripts; more archive names; 16 values changed in X–XV.
+- Vol. XV stage 3: 309 summaries, 648 place mentions, 27 places, 34 places of writing, issuer and act of every charter, 28 prices, 5 links.
+- XV/21 and 22: a wrong scan correction of the date line removed (3 May, not 20 May).
+- `classify.py`: more forms of »Izvornik«, »Iz izvornog …«, »Prepis«, Jugosl. akad., Zichy, Bartoli, Stojanović, Makušev; also changes 08-0453, 09-0041, 13-0002, 13-0414.
+- `links.py`: output in UTF-8 (it stopped on Croatian letters).
+
 ## 2026-12-24
 - Vol. XV stage 2: 24 date checks (12 dates corrected, 2 doubtful), 81 links, 3 newer texts (Halász–Miljan 2014, Popić–Bećir 2022), 10 numerals corrected, 49 Hungaricana records.
 - `02_build_db.py`: DL numbers printed or read as »D. £.«, »D=L.«, »D. d.« are found (X/290; XV/104, 254, 261, 271).

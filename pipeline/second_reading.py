@@ -1,11 +1,12 @@
 """Blind second reading: a fresh agent reads the charters without seeing the database.
 
-    python pipeline/second_reading.py prepare DIR [--volume 10]   writes DIR/charters.txt
+    python pipeline/second_reading.py prepare DIR [--volume 10 [--also 196,232]]   writes DIR/charters.txt
     (an agent follows docs/second_reading.md and writes DIR/reading.json)
     python pipeline/second_reading.py compare DIR                 lists where the two readings differ
 
 DIR is a temporary folder outside the repository. Without --volume the charters are those of the
-accuracy sample. The result is agreement between two machine readings, not measured accuracy.
+accuracy sample. --also adds charters of the volume that an earlier stage left to be checked; charters
+printed without their text are never drawn. The result is agreement between two machine readings, not measured accuracy.
 """
 import collections
 import json
@@ -24,12 +25,17 @@ def database():
     return sqlite3.connect(f"file:{(ROOT / 'db' / 'codex.sqlite').as_posix()}?mode=ro", uri=True)
 
 
-def prepare(folder, volume):
+def prepare(folder, volume, also=()):
     con = database()
     if volume:
         every = [r[0] for r in con.execute(
-            "SELECT document_id FROM document WHERE volume_id=? ORDER BY document_id", (f"cdc-{volume:02d}",))]
+            "SELECT document_id FROM document JOIN text USING (document_id) WHERE volume_id=? AND kind='original' "
+            "AND trim(body)<>'' ORDER BY document_id", (f"cdc-{volume:02d}",))]
         keys = sorted(random.Random(sample.SEED).sample(every, min(sample.SIZE, len(every))))
+        added = [f"cdc-{volume:02d}-{int(n):04d}" for n in also]
+        if missing := set(added) - set(every):
+            sys.exit(f"no text for {sorted(missing)}")
+        keys = sorted(set(keys) | set(added))
     else:
         keys = sample.ids(con)
     folder.mkdir(parents=True, exist_ok=True)
@@ -95,7 +101,10 @@ def main():
         compare(folder)
     else:
         volume = int(sys.argv[sys.argv.index("--volume") + 1]) if "--volume" in sys.argv else None
-        prepare(folder, volume)
+        also = sys.argv[sys.argv.index("--also") + 1].split(",") if "--also" in sys.argv else ()
+        if also and not volume:
+            sys.exit("--also needs --volume")
+        prepare(folder, volume, also)
 
 
 if __name__ == "__main__":

@@ -17,7 +17,8 @@ Then check `DIR/to_check.json` (sums for `prices.csv`, cited documents for `char
 `summaries.py` and `mentions.py` are for redoing one of the two alone.
 
 ## Identifying the new names
-`python pipeline/gazetteer.py open|suggest --volume NN`, then `osm`, `add`, `link` (`--engel` cites him).
+`python pipeline/gazetteer.py open|suggest --volume NN`, then `osm`, `add`, `link` (`--engel` cites him) or
+`links FILE` for many at once.
 
 ## Categories
 - The `issuer` and `action` rules in `classify.py` are only a first guess. `reading.py collect` records the

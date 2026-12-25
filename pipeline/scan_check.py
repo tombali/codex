@@ -24,6 +24,8 @@ from pathlib import Path
 
 import pymupdf
 
+from ocr_check import FIELDS_FROM_TESSERACT
+
 ROOT = Path(__file__).resolve().parent.parent
 COLS, ROWS, CELL_W, CELL_H = 3, 22, 520, 48
 FONT = "C:/Windows/Fonts/arial.ttf"
@@ -166,7 +168,7 @@ def sheets(volume, pdf_path, field, out, every=False):
     def pages(number):
         if number not in cache:
             cache[number] = pdf[number - 1].get_text("words") if 0 < number <= pdf.page_count else []
-            if volume >= 15:
+            if volume in FIELDS_FROM_TESSERACT:
                 cache[number] = as_split(cache[number])
         return cache[number]
 
@@ -182,10 +184,10 @@ def sheets(volume, pdf_path, field, out, every=False):
         tokens = docs[item["id"]][field].split()
         i = item["position"]
         item["before"], item["after"] = tokens[max(0, i - 3):i], tokens[i + 1:i + 4]
-        if volume >= 15 and field in ("regest_hr", "source_note", "date_text"):
+        if volume in FIELDS_FROM_TESSERACT and field in ("regest_hr", "source_note", "date_text"):
             found = locate(item, tokens, second_pages) or locate(item, tokens, pages)
         else:
-            found = locate(item, tokens, pages) or (locate(item, tokens, second_pages) if volume >= 15 else None)
+            found = locate(item, tokens, pages) or (locate(item, tokens, second_pages) if volume in FIELDS_FROM_TESSERACT else None)
         if found:
             item["found"], boxes = found
             item["boxes"] = [list(b[:4]) + [item["found"] + (1 if b[5] == -1 else 0)] for b in boxes]

@@ -12,6 +12,7 @@ import argparse
 import csv
 import re
 import sqlite3
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -32,6 +33,7 @@ def dates(text):
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
     ap.add_argument("command", choices=["suggest"])
     ap.add_argument("--volume", type=int, required=True)

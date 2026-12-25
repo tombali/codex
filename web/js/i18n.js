@@ -147,6 +147,7 @@ const STR = {
   not_recognised: ["(not recognised)", "(nije prepoznato)"],
   open_doubts: ["Open doubts:", "Otvorene dvojbe:"],
   summary_title: ["Summary", "Regest"],
+  machine_regest: ["Written by machine from the editor's summary, unreviewed.", "Strojno napisano prema priređivačevu regestu, neprovjereno."],
   sum_edition: ["After the summary in the newer edition (see Editions used), unreviewed.", "Prema regestu novijeg izdanja (v. Korištena izdanja), neprovjereno."],
   machine: ["Written by machine from the charter's text, unreviewed.", "Strojno napisano prema tekstu povelje, neprovjereno."],
   translation_doubt: ["Doubt:", "Dvojba:"],
@@ -167,6 +168,7 @@ const STR = {
   doubtful_words: ["doubtful words", "dvojbene riječi"],
   less_doubtful: ["less doubtful or machine-corrected", "manje dvojbene ili strojno ispravljene"],
   no_text: ["(no text recognised)", "(tekst nije prepoznat)"],
+  no_text_printed: ["The edition prints no text of this charter, only a summary and its source.", "Izdanje ne donosi tekst ove isprave, nego samo regest i izvor."],
   ocr_note: ["Text read by OCR and not proofread. Unmarked words can also be wrong.",
     "Tekst je očitan OCR-om i nije lektoriran. Pogrešne mogu biti i neoznačene riječi."],
   sources_title: ["Source and earlier editions", "Izvor i ranija izdanja"],
@@ -213,6 +215,7 @@ const STR = {
   ed_text: ["The text shown here.", "Ovdje prikazani tekst."],
   ed_replaced: ["Numbering, date line, Croatian summary and source note. Its text is replaced by the newer edition's.", "Numeracija, datumski redak, hrvatski regest i bilješka o izvoru. Njegov je tekst zamijenjen tekstom novijeg izdanja."],
   ed_all: ["Text, summary and notes.", "Tekst, regest i bilješke."],
+  ed_no_text: ["Summary and notes; the text is not printed.", "Regest i bilješke; tekst nije tiskan."],
   text_from: ["Text from the newer edition:", "Tekst prema novijem izdanju:"],
   edition_note: ["Copied from the newer edition's file and compared by program with an OCR reading of its pages; not proofread by a person.", "Preuzeto iz datoteke novijeg izdanja i programski uspoređeno s OCR čitanjem njegovih stranica; nije ga provjerila osoba."],
   c_used: ["Editions used", "Korištena izdanja"],
@@ -271,7 +274,8 @@ const STR = {
   dl: ["DL {n} (read by OCR)", "DL {n} (očitano OCR-om)"],
   scan: ["Scan at HAZU DiZbi", "Snimka u DiZbi HAZU"],
   scan_page: [": page {n} of the PDF.", ": {n}. stranica PDF-a."],
-  rights: ["Public Domain Mark (HAZU DiZbi)", "Oznaka javnog dobra (DiZbi HAZU)"],
+  rights_public: ["Public Domain Mark (HAZU DiZbi)", "Oznaka javnog dobra (DiZbi HAZU)"],
+  rights_copyright: ["In copyright (as marked by HAZU DiZbi)", "Zaštićeno autorskim pravom (prema oznaci DiZbi HAZU)"],
 };
 
 function t(key, vars) {

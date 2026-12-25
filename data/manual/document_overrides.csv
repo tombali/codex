@@ -252,3 +252,42 @@ cdc-15-0183,1372,2,9,1377. 9. februara. U Višegradu. (In Visegrad).,see date_ch
 cdc-15-0217,1377,7,20,1377. 1. augusta. Ananji (Anagnie).,see date_checks.csv
 cdc-15-0236,1377,11,6,1377. 6. i 8. novembra. (U Trogiru).,see date_checks.csv
 cdc-15-0262,1378,4,7,1378. 8. aprila. U Višegradu. (In Vysegrad).,see date_checks.csv
+cdc-16-0036,1379,10,9,1379. 9. listopada. (Sveti Irenej).,misread as »Irene j«
+cdc-16-0043,1379,11,5,1379. 5. studenog. (U Požegi).,"the page has »(U Čazmi)«; corrected by the edition's errata (p. 52), and the Summarium has Posegae"
+cdc-16-0064,1380,3,23,1380. 23. ožujka. U Zadru.,"the page has »U Zagrebu«; corrected by the edition's errata (p. 72), and the Summarium has Iaderae"
+cdc-16-0095,1380,6,20,1380. 20. lipnja. U Mitrovici.,misread by the PDF layer; Tesseract and the Summarium have this
+cdc-16-0131,1381,1,22,1381. 22. siječnja. (U Pečuhu).,misread by the PDF layer; Tesseract and the Summarium have this
+cdc-16-0175,1381,8,15,1381. 15. kolovoza. (U Budimu).,misread by the PDF layer; Tesseract and the Summarium have this
+cdc-16-0278,1383,4,11,1383. 11. travnja. U Budimu.,misread by the PDF layer; Tesseract and the Summarium have this
+cdc-16-0308,1383,9,2,1383. 2. rujna. U Budimu.,misread by the PDF layer; Tesseract and the Summarium have this
+cdc-16-0320,1383,11,8,1383. 8. studenog. U Zagrebu.,"the page has »U Zadru«; corrected by the edition's errata (which give p. 418 for p. 413), and the Summarium has Zagrabiae"
+cdc-16-0347,1384,4,27,1384. 27. travnja. U Zadru.,misread by the PDF layer; Tesseract and the Summarium have this
+cdc-16-0359,1384,7,14,1384. 14. srpnja. U Baški.,misread by the PDF layer; Tesseract and the Summarium have this
+cdc-16-0377,1385,1,18,1385. 18. siječnja. U Tarantu.,misread by the PDF layer; Tesseract and the Summarium have this
+cdc-16-0390,1385,3,6,1385. 6. ožujka. U Donjem Humcu na Braču.,misread by the PDF layer; Tesseract and the Summarium have this
+cdc-16-0418,1385,8,1,1385. 1. kolovoza. U Budimu.,misread by the PDF layer; Tesseract and the Summarium have this
+cdc-16-0428,1385,10,23,1385. 23. listopada. U Budimu.,misread by the PDF layer; Tesseract and the Summarium have this
+cdc-16-0060,1381,3,1,1390. 1. ožujka. U Zadru.,see date_checks.csv
+cdc-16-0065,1380,3,22,1380. 26. ožujka. U Višegradu.,see date_checks.csv
+cdc-16-0092,1380,6,2,1380. 1. lipnja. (U Dubrovniku).,see date_checks.csv
+cdc-16-0143,1381,5,12,1381. 12. ožujka. U Nerežišćima.,see date_checks.csv
+cdc-16-0201,1381,12,30,1381. 22. prosinca. U Zagrebu.,see date_checks.csv
+cdc-16-0202,1381,12,30,1381. 22. prosinca. U Zagrebu.,see date_checks.csv
+cdc-16-0204,1383,1,1,1382. 1. siječnja. U Rimu.,see date_checks.csv
+cdc-16-0208,1382,1,14,1382. 7. siječnja. (U Požegi).,see date_checks.csv
+cdc-16-0209,1382,1,17,1382. 10. siječnja. U Zagrebu.,see date_checks.csv
+cdc-16-0222,1381,3,5,1382. 5. ožujka. U Zadru.,see date_checks.csv
+cdc-16-0229,1382,4,17,1382. 21. travnja. U Višegradu.,see date_checks.csv
+cdc-16-0248,1382,7,30,1382. 25. srpnja. U Sigetu.,see date_checks.csv
+cdc-16-0252,1382,8,24,1382. 25. kolovoza. U Somogju.,see date_checks.csv
+cdc-16-0292,1383,5,30,1383. 29. svibnja. U Rimu.,see date_checks.csv
+cdc-16-0296,1382,6,22,1383. 22. lipnja. U Rimu.,see date_checks.csv
+cdc-16-0322,1383,11,30,1383. 26. studenog. U Križevcima.,see date_checks.csv
+cdc-16-0345,1383,5,4,1384. 4. travnja. U Senju.,see date_checks.csv
+cdc-16-0348,1384,3,28,1384. 28. travnja. U Zadru.,see date_checks.csv
+cdc-16-0351,1384,5,8,1384. 15. svibnja.,see date_checks.csv
+cdc-16-0380,1384,2,2,1385. 2. veljače. U Ninu.,see date_checks.csv
+cdc-16-0391,1384,3,6,1385. 6. ožujka. U Splitu.,see date_checks.csv
+cdc-16-0405,1385,6,6,1385. 6. svibnja. U Avignonu.,see date_checks.csv
+cdc-16-0430,1385,1,8,1385. U Ninu.,see date_checks.csv
+cdc-16-0317,1383,11,7,1383. 31. listopada. U Višegradu.,see date_checks.csv

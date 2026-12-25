@@ -29,10 +29,11 @@
     return hit ? t(hit[1], {n: r.match(hit[0])[1]}) : r;
   };
 
+  const unprinted = !v.text && !d.doubts.includes("parser:no_text");   // checked: the edition has only a summary
   const original = d.regest ? words(d.regest, "regest_hr") : t("none_recognised");
   const text = HR ? d.hr : d.en, query = ((HR ? d.hrDoubt : d.enDoubt) || "").replace(/\.$/, "");
   const summaryHtml = !text ? `<p>${original}</p>`
-    : `<p>${esc(text)}</p><p class="note">${t(d.sumNew ? "sum_edition" : "machine")}${query ? ` ${t("translation_doubt")} ${esc(query)}.` : ""}</p>`
+    : `<p>${esc(text)}</p><p class="note">${t(d.sumNew ? "sum_edition" : unprinted ? "machine_regest" : "machine")}${query ? ` ${t("translation_doubt")} ${esc(query)}.` : ""}</p>`
       + `<details><summary>${t("show_original")}</summary><p lang="hr">${original}</p></details>`;
   const p = d.place && INDEX.places[d.place];
   const rule = key => `${t(key)} ${t("by_rule")}`;
@@ -59,7 +60,7 @@
   const from = v.newer && `${esc(v.newer[0])}, ${esc(HR ? v.newer[3] : v.newer[2])}`;
   const used = `<h2>${t("editions_title")}</h2><ul class="lit-list">`
     + (v.newer ? `<li>${from}. <span class="note">${t("ed_text")}</span></li><li>${esc(cdc)}. <span class="note">${t("ed_replaced")}</span></li>`
-      : `<li>${esc(cdc)}. <span class="note">${t("ed_all")}</span></li>`) + "</ul>";
+      : `<li>${esc(cdc)}. <span class="note">${t(unprinted ? "ed_no_text" : "ed_all")}</span></li>`) + "</ul>";
   const FORMS = {Eredeti: "img_original", "Átírás": "img_copy"};
   const images = v.images ? `<h2>${t("images_title")}</h2><ul class="lit-list">` + v.images.map(([url, dl, date, form, match]) =>
     `<li><a href="${esc(url)}" target="_blank" rel="noopener">${/^D/.test(dl) ? "" : "DL "}${esc(dl)}, ${esc(date)}</a>${FORMS[form] ? ", " + t(FORMS[form]) : ""}`
@@ -119,8 +120,8 @@
   }
 
   const tabs = [["charter", t("tab_charter"), `<h2>${t("summary_title")}</h2>${summaryHtml}${priced}${dossier()}${related}`
-    + `<h2>${t("text_title")}</h2>${v.newer ? `<p class="local">${t("text_from")} ${from}.</p>` : ""}${toggles}<p class="latin">${v.text ? words(v.text, "text") : t("no_text")}</p>`
-    + `<p class="note">${t(v.newer ? "edition_note" : "ocr_note")}</p>`]];
+    + `<h2>${t("text_title")}</h2>${v.newer ? `<p class="local">${t("text_from")} ${from}.</p>` : ""}${toggles}${unprinted ? `<p>${t("no_text_printed")}</p>` : `<p class="latin">${v.text ? words(v.text, "text") : t("no_text")}</p>`
+    + `<p class="note">${t(v.newer ? "edition_note" : "ocr_note")}</p>`}`]];
   if (v.walk) tabs.push(["walk", t("walk_title"), `<p class="note">${t("walk_note")}</p>`
     + `<div class="walk"><div class="walk-side"><svg id="walk" role="img" aria-label="${t("walk_label")}"></svg>`
     + `<h2>${t("walk_latin")}</h2><p class="latin">${words(v.text, "text", true, v.walk[0].from, v.walk[v.walk.length - 1].to)}</p></div>`
@@ -134,7 +135,7 @@
   tabs.push(["details", t("tab_details"), "<dl>" + facts.map(([k, val]) => `<dt>${esc(k)}</dt><dd>${esc(val)}</dd>`).join("") + "</dl>"
     + used + `<h2>${t("sources_title")}</h2><p>${v.note ? words(v.note, "source_note") : t("none_recognised")}</p>`
     + (v.foot ? `<h2>${t("footnotes")}</h2><p class="note">${esc(v.foot)}</p>` : "") + images + literature
-    + `<p class="note"><a href="${esc(volume.url)}" target="_blank" rel="noopener">${t("scan")}</a>${t("scan_page", {n: d.pdf})}<br>${t("rights")}. &copy; Hrvatska akademija znanosti i umjetnosti, DiZbi.HAZU.</p>`]);
+    + `<p class="note"><a href="${esc(volume.url)}" target="_blank" rel="noopener">${t("scan")}</a>${t("scan_page", {n: d.pdf})}<br>${esc(volume.credit[HR ? 1 : 0])}<br>${t(volume.rights.startsWith("In copyright") ? "rights_copyright" : "rights_public")}. &copy; Hrvatska akademija znanosti i umjetnosti, DiZbi.HAZU.</p>`]);
 
   $("main").innerHTML = `<h2 style="font-size:20px">${t("col_no")} ${numberOf(d)} &middot; ${esc(dateLabel(d))} &middot; ${esc(placeName(d))}</h2>`
     + `<p class="note">${t("as_printed")} ${esc(d.date || t("not_recognised"))}</p>`

@@ -74,6 +74,7 @@ def differing(layer, second):
     return list(compare(layer, second))
 
 
+FIELDS_FROM_TESSERACT = {15}     # its Croatian fields are the general reading itself (see 01_split.SET_OF_1934)
 BY_DOCUMENT_FROM = 15       # earlier volumes were aligned as one stream; their stored results are not to change
 
 

@@ -151,7 +151,8 @@ def main():
               for r in con.execute("SELECT * FROM place")}
     write("index.js", "INDEX", {
         "documents": documents, "places": places, "editionsUsed": editions_used,
-        "volumes": {r["volume_id"]: {"title": r["title"], "rights": r["rights"], "url": r["source_url"]}
+        "volumes": {r["volume_id"]: {"title": r["title"], "rights": r["rights"], "url": r["source_url"],
+                                       "credit": [r["credit_en"], r["credit_hr"]]}
                     for r in con.execute("SELECT * FROM volume")}})
     write("geo.js", "GEO", json.loads((WEB / "geo.json").read_text(encoding="utf-8")))
     for volume, content in volumes.items():

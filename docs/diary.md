@@ -2491,3 +2491,106 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 **Open**
 - 30 and 244 stay doubtful; the source notes of 12 and 199 disagree with the archive (`docs/review.md`).
 - Next is stage 3 (`volume-read`): start with `/clear`, then `/new-volume cdc_vol15_1374-1378.pdf`. Nothing committed.
+
+## 2026-12-25 — Vol. XV, stage 3 (readings)
+**Done**
+- 306 charters read by five agents (about 0.83M tokens), 3 by hand from newer editions; summaries, places, categories, prices and links recorded.
+  Numbers and open points in `docs/volumes/cdc_vol15_1374-1378.md`, doubts in `docs/review.md`.
+- Two wrong date-line corrections of stage 1 found and removed (21, 22). `classify.py` and `links.py` repaired.
+- Build and checks run without the web part; nothing new on the problem list.
+**Decided**
+- Perpetual grants against a yearly rent count as a lease (196–198), as in XIII/27.
+**Open**
+- Stage 4 (`volume-verify`) for Vol. XV: start with `/clear`, then `/new-volume cdc_vol15_1374-1378.pdf`. Nothing committed.
+
+## 2026-12-25 — Vol. XV, stage 4 (verification)
+**Done**
+- Blind second reading of 50 charters (one agent, about 0.14M tokens), compared and settled against the Latin; table and decisions in `docs/review.md`.
+- Summaries of 120, 214, 217, 225, 287 and 289 corrected in both languages; issuer of 206, form of 217.
+- `classify.py`: 4 traditions and 12 archives changed in X–XV, each read. Build and checks run without the web part.
+**Decided**
+- An act before a town court counts as the town's, like acts before a chapter (206).
+**Open**
+- Stage 5 (`volume-publish`) for Vol. XV: start with `/clear`, then `/new-volume cdc_vol15_1374-1378.pdf`. Nothing committed.
+
+## 2026-12-25 — Vol. XV, stage 5 (publication)
+**Done**
+- `build.py`: 3,577 charters in the site, all 309 of Vol. XV; nothing new on the problem list. Pages looked at, no fault found; website code unchanged.
+- README: Vol. XV added, counts of charters and newer editions corrected.
+- Counted for the user, over VIII–XV: 142 of 3,577 dates corrected (54 of them in the year), 76 doubtful.
+**Decided**
+- Nothing new.
+**Open**
+- Next: Vol. XVI, stage 0 (`/clear`, then `/new-volume` with the Vol. XVI file). Stage 6 for XV waits until all CDC volumes are through
+  stage 5. Nothing committed.
+
+## 2026-12-25 — Vol. XVI, stages 0 and 1 (survey and text)
+**Done**
+- Survey, split into 430 charters, OCR check, notes moved out of the texts, 3,259 doubtful words read on the scan by four agents (about 0.64M tokens;
+  0.4M had been announced), 108 dating clauses judged by hand, the edition's errata entered. Numbers and open points in `docs/volumes/cdc_vol16_1379-1385.md`.
+- XVI (1976) has a new layout: rules of its own in the splitter; those made for XV now hold for XV only. VIII–XV split again: unchanged.
+**Decided**
+- Words joined or cleaned only on the two Tesseract readings are recorded as `two_readings`, not `checked_on_scan`.
+**Open**
+- Stage 2: 35 dates that differ from their text and six found by hand (24, 92, 165, 345, 351, 429).
+- Stage 5: the site's rights line says »Public Domain Mark« for every volume; XVI is marked in copyright.
+- Next: `/clear`, then `/new-volume cdc_vol16_1379-1385.pdf`. Nothing committed.
+
+## 2026-12-25 — Vol. XVI, stage 2 (dates and apparatus)
+**Done**
+- 49 dates judged (23 corrected, 19 confirmed, 7 doubtful), 113 links, 20 Hungaricana records (looked up in the browser, no agent). No charter is printed again in full in the
+  local newer editions. Details in `docs/volumes/cdc_vol16_1379-1385.md`, doubts in `docs/review.md`.
+- 360 first corrected to 18 July from the edition's text, then taken back: the archive's abstract of the original has 19 July.
+- `02_build_db.py` finds DL numbers printed »nr.«. Build and checks run without the web part: only the missing summaries of XVI and the known XII/495–409.
+**Decided**
+- Where heading and text of the edition disagree on a numeral, look the charter up in the archive if it can be found there before correcting (added to the skill).
+**Open**
+- 143, 248, 348, 405 rest on the edition's text alone. Academy and Dubrovnik charters were not looked for in Hungaricana.
+- Stage 3 (`volume-read`): start with `/clear`, then `/new-volume cdc_vol16_1379-1385.pdf`. Nothing committed.
+
+## 2026-12-25 — AI models recorded in the README
+**Done**
+- README section »AI models used«; `pipeline/models_used.py` counts replies per model from the local session logs, keeps them in
+  `data/manual/models_used.csv` and rewrites the README table. Rule added to `CLAUDE.md`.
+**Decided**
+- The README always says which models were and are used (user). The logs are followed, not the commit trailers, where the two disagree.
+**Open**
+- The logs begin on 8 December 2026: the work before that is known only from commit trailers.
+
+## 2026-12-25 — Vol. XVI, stage 3 (readings)
+**Done**
+- 430 summaries in English and Croatian, 923 place mentions (578 linked), 57 sums, 4 links, categories. Six Sonnet 5.5 readers, about 1.12M tokens; 37 charters
+  without a printed text by hand. Details in `docs/volumes/cdc_vol16_1379-1385.md`, doubts in `docs/review.md`.
+- New `gazetteer.py links FILE`; source-note and form rules in `classify.py` widened. Build and checks without the web part: only the known XII/495–409 is left.
+**Decided**
+- A charter printed without its text is summarised from the editor's summary, and the doubt field says so.
+- Charters without text are taken out of the readers' batches beforehand (scratch script; worth building into `reading.py prepare` for XVII).
+**Open**
+- 299 place names and five places of writing. The readers' disagreements with the editor in 168–240 were not all checked against the Latin: stage 4 should
+  include 196, 232, 234 and 239.
+- Stage 4 (`volume-verify`): start with `/clear`, then `/new-volume cdc_vol16_1379-1385.pdf`. Nothing committed.
+
+## 2026-12-25 — Vol. XVI, stage 4 (verification)
+**Done**
+- Blind second reading of 52 charters (one agent, about 0.17M tokens), compared and settled against the Latin; table and decisions in `docs/review.md`.
+- 317 redated to 7 November 1383. Eleven summaries corrected in both languages, five of them wrong in content (56, 157, 158, 293, 309); »Sclavonia« of the Ancona books
+  no longer given as Slavonia; act of 318, price of 196.
+- `classify.py`: 13 values changed in XV and XVI, each read. `second_reading.py prepare --also`. Build and checks run without the web part: only the known XII/495–409.
+**Decided**
+- Charters printed without text are not drawn for the second reading. Points an earlier stage leaves to be checked are added with `--also`.
+**Open**
+- »Castle serfs« for *iobagiones castri* in all volumes: a wording to settle once for the whole site.
+- Stage 5 (`volume-publish`): start with `/clear`, then `/new-volume cdc_vol16_1379-1385.pdf`. The rights line must be changed first. Nothing committed.
+
+## 2026-12-25 — Vol. XVI, stage 5 (publication)
+**Done**
+- `build.py`: 4,007 charters in the site, all 430 of Vol. XVI; only the known XII/495–409 on the problem list. Pages looked at in the browser, no fault left.
+- The rights line now follows the volume (XVI in copyright, VIII–XV public domain) and each charter page names the volume's editors.
+- 39 charters of which the edition prints no text (37 in XVI, VIII/16, X/194) say so on their page; their flags are closed.
+- README: Vol. XVI added, counts and rights corrected.
+**Decided**
+- Nothing new.
+**Open**
+- XVII, XVIII, I and the Supplementa need rights and editors in `VOLUMES` (`02_build_db.py`), now a line in the skill `volume-publish`.
+- Next: Vol. XVII, stage 0 (`/clear`, then `/new-volume` with the Vol. XVII file). Stage 6 for XVI waits until all CDC volumes are through
+  stage 5. Nothing committed.

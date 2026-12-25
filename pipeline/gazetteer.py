@@ -5,6 +5,8 @@
     python pipeline/gazetteer.py osm "Šandrovac" ...                 coordinates from OpenStreetMap
     python pipeline/gazetteer.py add "Šandrovac" LAT LON [--hr NAME] [--precision point|area] --source TEXT
     python pipeline/gazetteer.py link 08-362 "Musinha" pl-1250 [--doubtful] [--note TEXT] [--engel]
+    python pipeline/gazetteer.py links FILE       many at once: lines »16-8 16-11 | Rogoua | pl-1396 | d e | note«
+                                                  (d = doubtful, e = after Engel; the place may be given by name)
 
 A candidate is only a spelling match: accept it where the county and the charter fit, and mark it doubtful.
 `--engel` records the reference (needed whenever the identification rests on Engel).
@@ -126,7 +128,9 @@ def link(document, printed, place, doubtful, note, engel):
         values["certainty"] = "doubtful"
     if note:
         values["note"] = note
-    table.upsert(values, ["document_id", "as_printed"])
+    # a name may stand twice in one charter, in two roles
+    for role in {table.row(table.records[i])["role"] for i in table.find({"document_id": key, "as_printed": printed})}:
+        table.upsert({**values, "role": role}, ["document_id", "as_printed", "role"])
     table.save()
     print(f"linked {key} {printed} = {named[0]}")
     if engel:
@@ -143,10 +147,34 @@ def link(document, printed, place, doubtful, note, engel):
         print("  Engel cited")
 
 
+def links(path):
+    """Every line is checked before the first one is stored."""
+    places, table = Table("places"), Table("place_mentions")
+    names = {r["name"]: r["place_id"] for r in (places.row(x) for x in places.records if x)}
+    todo, wrong = [], []
+    for line in open(path, encoding="utf-8"):
+        if not line.strip() or line.startswith("#"):
+            continue
+        documents, printed, place, marks, note = ([x.strip() for x in line.split("|")] + ["", ""])[:5]
+        place = names.get(place, place)
+        if not re.fullmatch(r"pl-\d{4}", place):
+            wrong.append(f"no such place: {place}")
+        for document in documents.split():
+            if table.find({"document_id": charter_id(document), "as_printed": printed}):
+                todo.append((document, printed, place, "d" in marks, note, "e" in marks))
+            else:
+                wrong.append(f"{document} has no mention {printed!r}")
+    if wrong:
+        raise SystemExit("nothing stored:\n" + "\n".join(wrong))
+    for row in todo:
+        link(*row)
+    print(len(todo), "linked")
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("command", choices=("open", "suggest", "osm", "add", "link"))
+    p.add_argument("command", choices=("open", "suggest", "osm", "add", "link", "links"))
     p.add_argument("values", nargs="*")
     p.add_argument("--volume", type=int)
     p.add_argument("--limit", type=int, default=60)
@@ -175,6 +203,8 @@ def main():
         if not a.source or len(a.values) != 3:
             raise SystemExit("add NAME LAT LON --source TEXT")
         add(*a.values, a.hr, a.precision, a.source)
+    elif a.command == "links" and len(a.values) == 1:
+        links(a.values[0])
     elif a.command == "link" and len(a.values) == 3:
         link(*a.values, a.doubtful, a.note, a.engel)
     else:

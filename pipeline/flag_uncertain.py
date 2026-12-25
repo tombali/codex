@@ -20,8 +20,8 @@ import sys
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
-from ocr_check import BY_DOCUMENT_FROM, ROOT, mixed_script, reading_order, run_tesseract, spans, words
-from ocr_correct import ATTESTED_FROM, MIN_ATTESTED, earlier_words
+from ocr_check import BY_DOCUMENT_FROM, FIELDS_FROM_TESSERACT, ROOT, mixed_script, reading_order, run_tesseract, spans, words
+from ocr_correct import MIN_ATTESTED, earlier_words
 import fitz
 
 from validate import HEADING_INSIDE, summarium
@@ -127,7 +127,7 @@ def main():
         with ProcessPoolExecutor(2) as pool:    # the two alignments are independent and slow (minutes each)
             general, latin = pool.map(compare, (layer, layer), readings)
     known = set()
-    if volume >= ATTESTED_FROM:                 # the Croatian fields are themselves the general reading there
+    if volume in FIELDS_FROM_TESSERACT:         # the Croatian fields are themselves the general reading there
         known = {k for counts in earlier_words(volume) for k, n in counts.items() if n >= MIN_ATTESTED and k.isalpha()}
 
     rows = []
@@ -136,7 +136,7 @@ def main():
         rule = fixed.get(key, ("", ""))[1]
         # the Latin model only counts for the Latin text, not for Croatian fields
         votes = [g[0], l[0]] if word["field"] == "text" else [g[0]]
-        if volume >= ATTESTED_FROM and word["field"] != "text":     # so ask the Latin model or the earlier volumes
+        if volume in FIELDS_FROM_TESSERACT and word["field"] != "text":     # so ask the Latin model or the earlier volumes
             votes = [l[0] or word["key"] in known]
         if rule == "checked_on_scan":
             continue

@@ -7,7 +7,9 @@ CREATE TABLE volume (
     year_from   INTEGER,
     year_to     INTEGER,
     rights      TEXT NOT NULL,             -- as marked by the holding library
-    source_url  TEXT
+    source_url  TEXT,
+    credit_en   TEXT NOT NULL,             -- editors, as on the title page
+    credit_hr   TEXT NOT NULL
 );
 
 CREATE TABLE place (
