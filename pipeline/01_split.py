@@ -26,7 +26,10 @@ ROOT = Path(__file__).resolve().parent.parent
 # Vol. X: printed p. 157 is PDF p. 169 and p. 158 is PDF p. 168 (found by the cut in X/102).
 SWAPPED_PAGES = {10: {168: 169, 169: 168}}
 # Blank on the scan, but the text layer repeats another page (XI p. 645: the end of no. 417).
-BLANK_PAGES = {11: {645}}
+# XVII p. 54: the errata leaf, bound between printed pp. 46 and 47 (p. 55 is its empty back).
+BLANK_PAGES = {11: {645}, 17: {54, 55}}
+# PDF page minus printed page where it is not the volume's usual one: PDF pages below the first number have the second.
+EARLY_OFFSET = {17: (54, 7)}
 # From Vol. XII on, numbers printed at body size are taken when they continue the sequence (see is_number_line);
 # VIII–XI are split without it, so that their corrections (tied to word positions) stay valid.
 SMALL_NUMBERS_FROM = 12
@@ -64,6 +67,8 @@ READ_LINES = {14: {
     211: {634: "1 U originalu je ovo ime ponovljeno."},      # the footnote's mark is not in the layer
     447: {647: "1 Prema stilu inkarnacije."},
     276: {486: "1382. 3. veljače. U Rimu."},
+}, 17: {
+    413: {678: ""},        # a speck read as a footnote
 }}
 # Numbers the print passes over: XIV's last charter is headed »435.« right after 433 (its Summarium lists it as 434).
 SKIPPED_NUMBERS = {14: {434}}
@@ -85,8 +90,12 @@ SET_OF_1934 = {15}
 # size and gap; the italic, lost on some lines, only helps. Months have their Croatian names; the sheet mark is »14 CODEX«.
 SET_OF_1976_FROM = 16
 # Lines the print has in the wrong order, by the edition's own errata: PDF page -> heights of the two lines to exchange.
-SWAPPED_LINES = {16: {82: (372, 385)}}
+# XVII p. 213: the date line of no. 151 is printed above its number.
+SWAPPED_LINES = {16: {82: (372, 385)}, 17: {213: (97, 116)}}
 PART_GAP = 17
+# XVII is scanned larger: text 10.9 pt (9.9 on nine pages), source notes and footnotes 9.0-10.0. There the limit of the
+# small print is half a point under the page's own text; XVI keeps the fixed 9.5 pt.
+OWN_SMALL_PRINT_FROM = 17
 FOOTNOTE_MARK = re.compile(r"^[\d*'¹²³]{1,2}\s+\S")
 MONTHS = {
     "januar": 1, "sije": 1, "februar": 2, "velja": 2, "mart": 3, "ožuj": 3,
@@ -316,7 +325,14 @@ def corner_head(page_lines, width):
     return []
 
 
-def parts_of_1976(page_lines, height):
+def mark_small_print(page_lines, own_limit):
+    body = sorted(l["size"] for l in page_lines if len(l["text"]) > 40 and "x1" in l)
+    limit = body[int(len(body) * 0.6)] - 0.5 if own_limit and body else 9.5
+    for line in page_lines:
+        line["small"] = line["size"] < limit and not line.get("read")
+
+
+def parts_of_1976(page_lines, height, note_start=None):
     """From XVI: (page number lines, text lines, footnotes) of a page."""
     lines = [l for l in page_lines if l.get("read") or re.search(r"\w", l["text"])
              and not re.fullmatch(r"\W*[\d ]{1,3}\s*COD\W?[EF]\W?X\W*", l["text"].strip())]
@@ -324,8 +340,9 @@ def parts_of_1976(page_lines, height):
     for k in range(len(head) + 1, len(lines)):
         line, gap = lines[k], lines[k]["y"] - lines[k - 1]["y"]
         text = line["text"].strip()
-        if line["y"] > height * 0.78 and gap >= (12.5 if line["size"] < 9.5 else 15) and (
-                re.match(r"[\d*'¹²³]{1,2}[.)]?\s+\S", text) or line["size"] < 9.5 and gap >= 15 and not line["italic"] and not NOTE_START.match(text)):
+        if line["y"] > height * 0.78 and gap >= (12.5 if line["small"] else 15) and (
+                re.match(r"[\d*'¹²³]{1,2}[.)]?\s+\S", text) or line["small"] and gap >= 15 and not line["italic"]
+                and not NOTE_START.match(text) and not (note_start and note_start.match(re.sub(r"\s", "", text).translate(LOOK_ALIKE)))):
             return head, lines[len(head):k], lines[k:]
     return head, lines[len(head):], []
 
@@ -338,7 +355,7 @@ def share_footnotes(notes, docs, page):
         mark = re.match(r"\d", line["text"].strip())
         found = None
         for doc in docs[-6:] if mark else ():
-            here = " ".join(l["text"] for l in doc["lines"] if l["page"] == page and l["size"] >= 9.5)
+            here = " ".join(l["text"] for l in doc["lines"] if l["page"] == page and not l["small"])
             if re.search(r"(?:[^\W\d_]|[)»«])[.,;:)»«]{0,2}(?: ?[.,;])?" + mark.group() + r"(?![\w.])", here):
                 found = doc
                 break
@@ -361,11 +378,11 @@ def running_head(page_lines, width):
 
 
 def read_documents(pdf, swapped=None, blank=(), small_numbers=False, lost=None, footnote_marks=False,
-                   readings=None, head_by_shape=False, set_of_1934=False, boxes=None, set_of_1976=False, swapped_lines=None):
+                   readings=None, head_by_shape=False, set_of_1934=False, boxes=None, set_of_1976=False, swapped_lines=None, own_small_print=False):
     """`swapped` maps PDF pages bound out of order to the page that should be read in their place;
     `blank` pages are skipped."""
     docs, current, offsets = [], None, Counter()
-    last = None  # the last document number read
+    last = 0 if own_small_print else None  # the last document number read
     swapped = swapped or {}
     for index in (swapped.get(n, n) - 1 for n in range(1, len(pdf) + 1) if n not in blank):
         page = pdf[index]
@@ -386,7 +403,8 @@ def read_documents(pdf, swapped=None, blank=(), small_numbers=False, lost=None, 
                 a, b = page_lines[k:k + 2]
                 a["y"], b["y"] = b["y"], a["y"]
                 page_lines[k:k + 2] = [b, a]
-            head, body_lines, notes = parts_of_1976(page_lines, height)
+            mark_small_print(page_lines, own_small_print)
+            head, body_lines, notes = parts_of_1976(page_lines, height, NOTE_START_1981 if own_small_print else None)
             for line in head:
                 digits = re.sub(r"\D", "", line["text"])
                 if digits:
@@ -526,6 +544,31 @@ NOTE_START = re.compile(r"^\W*(?:I[zs]vorni|Dva [io]|Orig|Ovjer|Prijepis|Prepis|
                         r"|Notar|Papir|Kopija|Regest)")
 
 
+# XVII: many source notes have the text's size in the layer, so they are also told by their first words (read without spaces,
+# as names are letterspaced: »L u c i o«) or by their lines standing 9-12 pt apart instead of 13.
+NOTE_START_1981 = re.compile(
+    r"^\W*(?:Or\.?(?:ig|na)|Dva(?:or|iz)|I[zs]vorni|T[rn]an?[a-z]{0,2}m|T[rn]an?s|Rukopis:|Ovdjejedonesen|Bibliothe|Ripp|Prema|Poprij|Prijep|Prepis|Ovj[ei]r|Suvremen|Kopija|Regest|Regist|Iz(?:rukop|ovj|origin|prijep|ispr|potvr|ostav|registr)|"
+    r"Luci[ou]|Laszow|F[ea][j3]er|I?[FT]arlat|Tkal[čc]|Ra[čc]ki|Wenze|Thall|Gelci|Starin|Glasnik|Vjesnik|Cod\.(?:dipl|com)|Codex|Kukulj|Ker[cč]s|Katona|Theiner|Smi[čc]ik|"
+    r"Cicc?ar|Bullar|Eubel|Krasi[ćc]|Radoni|[ŠS]i[šs]i[ćc]|Ripoll|Truhel|Teleki|Zichy|Kadlec|Monumenta|Mon\.|Ispod(?:pe[čc]|tek)|Nad?tekst|Na(?:dnu|hrptu|ispravi|pole[đd]|le[đd]|kraju|listini|pli[ck]i)|Nota:|"
+    r"Diversa|Sveu[čc]|Arhiv|Histori|Nala[zs]ise|Pe[čc]at|Dokument|Isprava)")
+LOOK_ALIKE = str.maketrans("аеосрхкмтАЕОСРХКМТВНіјЅé1ó", "aeocpxkmtAEOCPXKMTBHijSelo")
+
+
+def note_of_1981(lines, first):
+    """Index of the line that opens the source note, or None."""
+    def gap(k):
+        return lines[k]["y"] - lines[k - 1]["y"] if k < len(lines) and lines[k]["page"] == lines[k - 1]["page"] else None
+    for k in range(max(first, len(lines) - 45), len(lines)):
+        above = gap(k)
+        if above is not None and above < 13.7:
+            continue
+        rest = [g for g in map(gap, range(k + 1, len(lines))) if g is not None]
+        plain = re.sub(r"\s", "", lines[k]["text"]).translate(LOOK_ALIKE)
+        if NOTE_START_1981.match(plain) or above and rest and rest[0] < 10.6 and max(rest) < 12.7:
+            return k
+    return None
+
+
 ENDORSED = re.compile(r"^\W*(?:C?(?:[NM]a|Izvana na) (?:[hfB]|fi)r[po]tu\b|I[zs]vana ?:)")       # »Na hrptu: Pro Martino …«, mostly upright
 # A remark that ends the charter text but was joined to the note: »(Signum not.)«, »(Slijedi …)«
 TEXT_TAIL = re.compile(r"((?:[a-z]+[.,]? ){0,3}\(?[Ss]ig\w*\.? ?not\w*[.,]?\)?\.?|\((?:Slijedi|Sledi|Vidi)[^)]*\)\.?)\s+(?=\S)")
@@ -536,12 +579,12 @@ def bounds_of_1976(lines, start):
     def parted(k):
         return lines[k]["page"] == lines[k - 1]["page"] and lines[k]["y"] - lines[k - 1]["y"] >= PART_GAP
     end_regest = start
-    while end_regest < len(lines) and lines[end_regest]["size"] >= 9.5 and (
+    while end_regest < len(lines) and not lines[end_regest]["small"] and (
             end_regest == start or not parted(end_regest)) and (
             lines[end_regest]["italic"] or end_regest > start and lines[end_regest]["page"] == lines[end_regest - 1]["page"]):
         end_regest += 1
     end_text = len(lines)
-    while end_text > end_regest and (lines[end_text - 1]["size"] < 9.5 or lines[end_text - 1]["italic"]):
+    while end_text > end_regest and (lines[end_text - 1]["small"] or lines[end_text - 1]["italic"]):
         end_text -= 1
     for k in range(max(end_regest, end_text - 6), end_text):
         if NOTE_START.match(lines[k]["text"]) and (k == end_regest or parted(k) or lines[k]["page"] != lines[k - 1]["page"]):
@@ -550,6 +593,8 @@ def bounds_of_1976(lines, start):
 
 
 def structure(doc, number, volume, offset):
+    before, early = EARLY_OFFSET.get(volume, (0, offset))
+    offset = early if doc["pdf_page"] < before else offset
     doubled = volume in SET_OF_1934
     lines = doc["lines"]
     flags = []
@@ -559,7 +604,7 @@ def structure(doc, number, volume, offset):
     date_text = ""
     while doubled and len(lines) > 1 and len(lines[0]["text"].strip()) < 4:
         lines = lines[1:]       # a speck between the number and the date line
-    if lines and (not lines[0]["italic"] or doubled and re.match(r"\W*1[34]\d\d\W", lines[0]["text"])) and re.search(r"1[0-4]\d\d|^Bez", lines[0]["text"]):
+    if lines and (not lines[0]["italic"] or doubled and re.match(r"\W*1[34]\d\d\W", lines[0]["text"])) and re.search(r"1[0-4]\d\d|^Bez|^138 ?\.", lines[0]["text"]):
         date_text, start = lines[0]["text"].strip(), 1
     else:
         flags.append("no_date_line")
@@ -573,10 +618,20 @@ def structure(doc, number, volume, offset):
         end_text -= 1
     if volume >= SET_OF_1976_FROM:
         end_regest, end_text = bounds_of_1976(lines, start)
+    if volume >= OWN_SMALL_PRINT_FROM:
+        found = note_of_1981(lines, end_regest)
+        end_text = found if found is not None and (found < end_text or not lines[found]["italic"]) else end_text
     if doubled:
         for k in range(max(end_regest, len(lines) - 25), end_text):
             if lines[k]["italic"] and NOTE_START.match(lines[k]["text"]) or ENDORSED.match(lines[k]["text"]):
                 end_text = k
+                break
+    footnotes = doc["footnotes"]
+    if volume >= OWN_SMALL_PRINT_FROM:      # footnotes under a source note in the middle of a page
+        for k in range(end_text + 1, len(lines)):
+            if re.match(r"\W*[1¹*]\)?\s+\S", lines[k]["text"]) and lines[k]["y"] - lines[k - 1]["y"] >= 9 and not re.search(
+                    r"(?:br|nr|p|str|sv|kaps|fasc|vol|od|do|[IVX])\.?,?$", lines[k - 1]["text"].strip()):
+                lines, footnotes = lines[:k], lines[k:] + footnotes
                 break
     regest = join(lines[start:end_regest], doubled)
     body = join(lines[end_regest:end_text], doubled)
@@ -607,7 +662,7 @@ def structure(doc, number, volume, offset):
             "pdf_page": doc["pdf_page"],
             "printed_page": SWAPPED_PAGES.get(volume, {}).get(doc["pdf_page"], doc["pdf_page"]) - offset,
             "date_text": date_text, **date, "regest_hr": regest, "text": body,
-            "source_note": note, "footnotes": join(doc["footnotes"], doubled), "flags": flags}
+            "source_note": note, "footnotes": join(footnotes, doubled), "flags": flags}
 
 
 def number_documents(docs, skipped=()):
@@ -637,7 +692,8 @@ def main():
                                        volume >= SMALL_NUMBERS_FROM, LOST_HEADINGS.get(volume),
                                        volume >= FOOTNOTE_MARKS_FROM, READ_LINES.get(volume),
                                        volume >= HEAD_BY_SHAPE_FROM, volume in SET_OF_1934, boxes,
-                                       volume >= SET_OF_1976_FROM, SWAPPED_LINES.get(volume))
+                                       volume >= SET_OF_1976_FROM, SWAPPED_LINES.get(volume),
+                                       volume >= OWN_SMALL_PRINT_FROM)
     offset = offsets.most_common(1)[0][0]  # PDF page minus printed page
     records = [structure(d, n, volume, offset)
                for n, d in number_documents(split_at_lost_numbers(docs, volume >= SMALL_NUMBERS_FROM),

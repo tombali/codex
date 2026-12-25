@@ -187,3 +187,11 @@ start in a fresh session. Tell the user to start it with `/clear`.
   both Tesseract readings have the whole word (rule `two_readings`). Search also for stray signs (©, *, ^).
 - An erratum not found in the text may itself be misread there (»Sollauonie« for »Scllauonie«): look at the page.
 - Reading cost about 200 tokens a word in XVI (3,259 words, 0.64M), more than announced.
+
+## Problems added by Vol. XVII
+- The text layer can give the notes the text's size: tell the source note by its opening words or its line pitch, not by size (`note_of_1981`). Charters without a source note show it.
+- An errata leaf can be bound inside the volume: the printed page and the PDF page then differ by another number after it.
+- The main session can read the sheets itself (45 sheets here); no agents are needed for a clean print. Only cells that differ need an answer. Write the answers to a file at once.
+- Join the letterspaced names of the source notes by rule before making the `source_note` sheets: it halved them (1,237 to 617 words).
+- Compare the footnote marks in each text with the numbers in its footnotes: a mark without a note means the note is inside the text or the source note, and a lone »?« or `.*` is a lost mark.
+- »Izvana:« also opens an endorsement; search for it with »Na poleđini«, »Na dnu«, »Na hrptu«.

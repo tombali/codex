@@ -2422,3 +2422,14 @@ Kept as they were (judgement calls): 26 and 122 (no date in the text; ours follo
 XV/206 is the exception); 417's archive (the copy is in Zagreb, the original lost); 239 and 332 (copies whose original had an NRA number: where it is now is
 not said, archive unknown); 317's sums (older sales, recited).
 - »iobagiones castri« are called castle serfs in all volumes (330 and about 20 others); »castle warriors« would be nearer. Not changed.
+
+## Vol. XVII, stage 2: dates and apparatus (2026-12-25)
+Doubtful dates, the edition's kept unless said (`date_checks.csv`): 31 (Dubrovnik, 29 December »1387«: 1386 or 1387); 180 (Queen Maria and Ban Emeric Bubek: 1382 or
+1383, stored as 1382); 187 (indiction XII fits 1389); 194 (indiction XII in 1390); 353 (2 or 5 March 1393); 379 (indiction 1393, year 1394); 414 (no year in the text).
+- **204** is moved from 1390 to 1392 on the indiction and the vacant post of count; **311** to 1392 because Dabiša was not king before March 1391; **438** to 1393 by
+  the coronation of Boniface IX. All three are the project's own conclusions.
+- **43, 45**: text against heading, no second witness. **98**: we count 22 February, the National Archives and the edition have 21. **285**: »Friday« does not fit.
+- **275, 426**: St Dominic on 5 August. The National Archives date 426 to 6 August, which supports the reading of X/202 too.
+- **6**: St Helen on 22 May (as XVI/157 and XVII/413); the National Archives agree.
+- **127**: the original is one of five records of the same day (DL 50043–50047); the images were not compared.
+- Links: 419 to XIII/202 or 203; the copied charters of 353 and 362 have two dates in the edition.

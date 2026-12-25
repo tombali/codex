@@ -3,6 +3,9 @@
 Newest first.
 
 ## 2026-12-25
+- Vol. XVII stage 2: 37 date checks (16 dates corrected, 7 doubtful), 78 links, 22 Hungaricana records.
+- Vol. XVII stage 1: 442 charters split; 2,865 words checked on the scan, 56 dating clauses read by hand, 10 date lines, 18 field moves, the apparatus of 266.
+- `01_split.py`: rules for the layout of 1981 (source notes found by opening words or line pitch, errata leaf inside the volume); VIII–XVI unchanged. `VOLUMES`: XVII.
 - Vol. XVI stage 5: site built, 430 charters added (4,007 in all); README counts and rights updated.
 - Website: rights line per volume (XVI in copyright) with the volume's editors (new columns `credit_en`, `credit_hr` in `volume`); charters printed without text say so.
 - `review_decisions.csv`: 38 »no text« flags closed (37 in XVI, X/194).

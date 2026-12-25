@@ -743,3 +743,59 @@ cdc-16-0399,no_date_in_text,The edition prints only a summary; the date is its o
 cdc-16-0421,day_agrees,16 August; no year in the text.
 cdc-16-0424,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
 cdc-16-0429,differs,"The page has »MCCCLXXXV a di XVI«, the edition »26. …«. For stage 2."
+cdc-17-0015,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0016,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0024,agrees,"The Ragusan letter is dated 18 September 1386, indiction 9 (counted from September); the dates of 1529 belong to the copy."
+cdc-17-0026,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0029,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0034,agrees,Friday before Fabian and Sebastian = 18 January 1387; »anno supradicto« is the year of the inserted order.
+cdc-17-0043,differs,"The text (seen on the page) has »die duodecimo martii«, the heading 22 March. For stage 2."
+cdc-17-0044,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0045,differs,"The text (seen on the page) has »die tercio mensis marci«, the heading 23 March. For stage 2."
+cdc-17-0050,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0061,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0084,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0091,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0109,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0111,agrees,Tuesday before Barnabas 1388 = 9 June.
+cdc-17-0112,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0120,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0121,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0125,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0136,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0143,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0146,day_agrees,"5 May, indiction 12 (1389); the year only as »anno supradicto«."
+cdc-17-0149,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0172,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0183,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0184,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0188,no_date_in_text,Rests on the edition.
+cdc-17-0201,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0203,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0212,agrees,"14 June, indiction 13; received 24 July 1390."
+cdc-17-0216,agrees,Sixteenth day from Wednesday after the Nativity of John the Baptist (29 June) = 14 July 1390.
+cdc-17-0219,agrees,Second day from Mary Magdalene (22 July) = 23 July; year as above.
+cdc-17-0224,no_date_in_text,Rests on the edition.
+cdc-17-0225,agrees,Fourth day from the second day of the Nativity of the Virgin (9 September) = 12 September.
+cdc-17-0277,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0285,agrees,"7 October 1391 as in the heading, but the text calls it a Friday and it was a Saturday. For stage 2."
+cdc-17-0289,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0301,agrees,Fourth day from Monday before Thomas (18 December 1391) = 21 December.
+cdc-17-0309,agrees,Fifth day from Saturday before the Purification (27 January 1392) = 31 January.
+cdc-17-0310,agrees,Eighth day from Saturday before the Purification (27 January 1392) = 3 February.
+cdc-17-0312,agrees,"12 kal. March (month supplied by the editor) 1392 = 18 February; the inquiry was on 9 February, a Friday."
+cdc-17-0316,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0323,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0333,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0355,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0357,day_agrees,Monday after George and Mark 1393 = 28 April; the year is not in the text.
+cdc-17-0364,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0388,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0389,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0395,year_agrees,»Millesimo ducentesimo(!) nonagesimo tertio«: the edition's note reads trecentesimo; no day.
+cdc-17-0397,agrees,"1 February 1393 by the Incarnation = 1394, indiction 2, a Sunday as the text says."
+cdc-17-0399,agrees,Saturday before Cathedra Petri 1394 = 21 February.
+cdc-17-0414,day_agrees,27 May; no year in the text.
+cdc-17-0429,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0434,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-17-0442,no_date_in_text,Rests on the edition.

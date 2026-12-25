@@ -2594,3 +2594,26 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - XVII, XVIII, I and the Supplementa need rights and editors in `VOLUMES` (`02_build_db.py`), now a line in the skill `volume-publish`.
 - Next: Vol. XVII, stage 0 (`/clear`, then `/new-volume` with the Vol. XVII file). Stage 6 for XVI waits until all CDC volumes are through
   stage 5. Nothing committed.
+
+## 2026-12-25 — Vol. XVII, stages 0 and 1 (survey, text)
+**Done**
+- 442 charters (1386–1394, edited by Gunjača and Stipišić, 1981) split; 2,678 doubtful words read on the scan, 56 dating clauses judged by hand, errata entered, endorsements and
+  footnotes moved out of the texts. Rights, credit and editors of XVII set in `VOLUMES`. No strong flag is left on a word; details in `docs/volumes/cdc_vol17_1386-1394.md`.
+- Build and checks run without the web part: the known XII/495–409, and the summaries of XVII, which come in stage 3.
+**Decided**
+- The main session reads the scan sheets itself instead of starting agents: 66 words are one image, the sheets are easy to read, and it costs far less than the 0.64M tokens of XVI.
+**Open**
+- For stage 2: 39 dates the program finds different, 43, 45 and 285 found by hand, and the years of 171, 180, 217, 303 and 311.
+- Stage 2 (`volume-dates`): start with `/clear`, then `/new-volume cdc_vol17_1386-1394.pdf`. Nothing committed.
+
+## 2026-12-25 — Vol. XVII, stage 2 (dates and apparatus)
+**Done**
+- 37 dates judged (16 corrected, 14 confirmed, 7 doubtful), 78 links, 22 Hungaricana records (looked up in the browser, no agent). No charter was found printed again in
+  the local newer editions. Details in `docs/volumes/cdc_vol17_1386-1394.md`, doubts in `docs/review.md`.
+- The National Archives settle St Helen (22 May) and St Dominic (5 August), which move 6, 275 and 426; both are now in the skill `volume-dates`.
+- Build and checks run without the web part: only the missing summaries of XVII and the known XII/495–409.
+**Decided**
+- Nothing new.
+**Open**
+- 43 and 45 rest on the edition's text alone. Academy and Dubrovnik charters were not looked for in Hungaricana.
+- Stage 3 (`volume-read`): start with `/clear`, then `/new-volume cdc_vol17_1386-1394.pdf`. Nothing committed.
