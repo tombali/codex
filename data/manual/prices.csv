@@ -605,3 +605,37 @@ cdc-17-0430,auction,land,200,lp,14,unreviewed,pretio ducentarum librarum paruoru
 cdc-17-0435,sale,goods,925,lp,,unreviewed,libras noningentas viginti quinjue soldorum paruorum,462.5 modii of wine,"462,5 modija vina"
 cdc-17-0436,pledge,estate,13000,fl,,unreviewed,pro tredecim milibus florenorum auri,The castle of Cheresnek,Grad Cheresnek
 cdc-17-0440,pledge,estate,1000,fl,,unreviewed,pro mille florenis auri,With the church of St Bartholomew,S crkvom sv. Bartola
+cdc-18-0005,sale,land,6,ps,,unreviewed,pro sex pensis denariorum bonorum,,
+cdc-18-0011,auction,land,420,lp,,unreviewed,libras quatuorcentas viginti paruorum,,
+cdc-18-0013,sale,vineyard,14,lp,,unreviewed,libras quatuordecim denariorum paruorum,,
+cdc-18-0023,pledge,estate,7,fl,,unreviewed,septem florenis auri,Two serf holdings with arable land and a hayfield,Dva selišta s oranicama i sjenokošom
+cdc-18-0045,sale,house,600,lp,,unreviewed,librarum sexcentorum paruorum,,
+cdc-18-0049,sale,other,925,lp,,unreviewed,noningentarum viginti quinque librarum denariorum paruorum,"A debt claim, assigned for its full amount","Dužničko potraživanje, ustupljeno za puni iznos"
+cdc-18-0053,sale,land,170,lp,33,unreviewed,librarum centum septuaginta denariorum paruorum,,
+cdc-18-0072,pledge,estate,100,fl,,unreviewed,per centum florenos auri per modum pignoris optentarum,"An earlier pledge, now redeemed","Raniji zalog, sada otkupljen"
+cdc-18-0080,sale,land,3,fl,,unreviewed,pro tribus florenis puri auri,,
+cdc-18-0085,pledge,land,40,du,,unreviewed,ducatos auri quatraginta,,
+cdc-18-0101,sale,goods,119,du,,unreviewed,pro precio emptionis sex pannorum lane coloratorum,Six coloured woollen cloths; the debt was settled for 68 ducats,Šest obojenih vunenih sukana; dug je podmiren sa 68 dukata
+cdc-18-0108,sale,house,450,du,,unreviewed,ducatorum quatuor centum et quinquaginta auri,,
+cdc-18-0162,sale,land,25,lp,1.5,unreviewed,precio et nomine precii librarum uiginti quinque denariorum,,
+cdc-18-0186,pledge,estate,150,fl,,unreviewed,pro centum et quinquaginta florenis auri boni et iusti ponderis,,
+cdc-18-0204,sale,land,100,lp,,unreviewed,dedit et donavit supradicto Mengulino libre centum denariorum,In form a gift; lands with lakes,U obliku darovanja; zemlje s lokvama
+cdc-18-0222,sale,revenue,160,du,,unreviewed,ducatorum centum et sexaginta auri iusti ponderis,The archbishop's share of the tithes of Pag for a year,Nadbiskupov dio paške desetine za godinu dana
+cdc-18-0230,sale,land,32,fl,,unreviewed,pro triginta duobus florenis auri boni et iusti ponderis,,
+cdc-18-0238,sale,land,100,du,,unreviewed,centum ducatorum auri boni et iusti ponderis,,
+cdc-18-0248,auction,house,400,lp,,unreviewed,libras quadringentas soldorum paruorum,Two shops with dwellings,Dva dućana sa stanovima
+cdc-18-0270,pledge,estate,17000,du,,unreviewed,decem et septem millia ducatorum auri,The castle of Ozalj with its district,Grad Ozalj s kotarom
+cdc-18-0293,pledge,estate,24000,fl,,unreviewed,viginti quatuor millia florenorum auri boni,The castle of Ozalj with its district,Grad Ozalj s kotarom
+cdc-18-0296,sale,land,100,lp,4,unreviewed,centum librarum denariorum paruorum,,
+cdc-18-0303,pledge,estate,2000,fl,,unreviewed,"pro duobus millibus florenis auri, quibus nos eidem nobili domine debitorie obligamur","The district of Rača, handed over for a royal debt","Distrikt Rača, predan za kraljev dug"
+cdc-18-0304,sale,other,100,lp,,unreviewed,centum librarum denariorum paruorum,"Two plots of land, a house, a yard and a garden together","Dva zemljišta, kuća, dvorište i vrt zajedno"
+cdc-18-0307,auction,goods,15,pp,,unreviewed,pro yperperis quindecim,,
+cdc-18-0310,auction,house,300,du,,unreviewed,ducatos trecentos boni et puri auri,With an oil mill,S uljarom
+cdc-18-0318,pledge,estate,320,fl,,unreviewed,pro trecentis et viginti florenis puri auri,The earlier pledge by the late abbot,Raniji zalog pokojnog opata
+cdc-18-0318,pledge,estate,100,fl,,unreviewed,pro centum florenis auri,Added to the earlier 320 florins,Dodano ranijih 320 florena
+cdc-18-0328,sale,revenue,60,du,,unreviewed,sexaginta ducatos auri in auro,Revenues of a village for one year,Prihodi sela za jednu godinu
+cdc-18-0342,sale,land,7,ps,,unreviewed,septem pensas denariorum nouorum,"A share, given up in an exchange with payment","Dio, ustupljen u zamjeni uz isplatu"
+cdc-18-0342,sale,land,4,ps,,unreviewed,quatuor pensas denariorum,"A share, given up in an exchange with payment","Dio, ustupljen u zamjeni uz isplatu"
+cdc-18-0342,sale,land,7,ps,,unreviewed,septem pensas denariorum plenaliter,"A share, given up in an exchange with payment","Dio, ustupljen u zamjeni uz isplatu"
+cdc-18-0353,sale,land,500,du,,unreviewed,quingentorum ducatorum auri,With the right to buy back,S pravom otkupa
+cdc-18-0354,sale,other,1,lp,,unreviewed,solidorum viginti denariorum Venetorum parvorum,20 soldi; a plot called neresium,20 solida; zemljište zvano neresium

@@ -9,6 +9,7 @@ side by side. The whole output is kept in db/build.log; --full prints it too.
 import re
 import subprocess
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -17,9 +18,10 @@ LOG = ROOT / "db" / "build.log"
 
 
 def run(script, log):
+    start = time.time()
     done = subprocess.run([sys.executable, str(ROOT / script)], cwd=ROOT, capture_output=True,
                           encoding="utf-8", errors="replace", env={**__import__("os").environ, "PYTHONUTF8": "1"})
-    log.append(f"===== {script}\n{done.stdout}{done.stderr}")
+    log.append(f"===== {script} ({time.time() - start:.0f} s)\n{done.stdout}{done.stderr}")
     if done.returncode:
         LOG.write_text("\n".join(log), encoding="utf-8")
         print(f"FAILED: {script}\n" + (done.stderr or done.stdout)[-1500:])

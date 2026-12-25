@@ -29,13 +29,21 @@ SWAPPED_PAGES = {10: {168: 169, 169: 168}}
 # XVII p. 54: the errata leaf, bound between printed pp. 46 and 47 (p. 55 is its empty back).
 BLANK_PAGES = {11: {645}, 17: {54, 55}}
 # PDF page minus printed page where it is not the volume's usual one: PDF pages below the first number have the second.
-EARLY_OFFSET = {17: (54, 7)}
+EARLY_OFFSET = {17: (54, 7), 18: (117, 14)}
 # From Vol. XII on, numbers printed at body size are taken when they continue the sequence (see is_number_line);
 # VIII–XI are split without it, so that their corrections (tied to word positions) stay valid.
 SMALL_NUMBERS_FROM = 12
 # Headings on the scan that the text layer lacks: PDF page -> (number, date line), read on the page image.
 # They start a document before the page's first line. XII/102 (p. 155): »102.« and »1352.« are not in the layer.
 LOST_HEADINGS = {12: {155: ("102.", "1352.")}}
+# Printed pages missing from the scan: after this PDF page come these charters, of which only the Summarium speaks:
+# (number, printed page, date line made from the Summarium, its Latin entry). XVIII: printed pp. 103-108 are not in the
+# DiZbi PDF (p. 102 is PDF p. 116, p. 109 is PDF p. 117), so the end of no. 73 and all of 74-76 are lost.
+LOST_PAGES = {18: {116: [
+    (74, 104, "1396. 30. ožujka. U Zagrebu.", "Iohannes episcopus Zagrabiensis litteras Ladislavi, locumtenentis sui dd. 5. ianuarii 1396. quibus Stephano, filio Fabiani et fratribus eiusdem villa Stephanovcz adiudicatur, confirmat."),
+    (75, 104, "1396. 12. travnja. U Zagrebu.", "Martinus Ders vicebanus, litem inter cives civitatis de Lippa et nobiles generationales de Dobra, possessionis Babina Goricha causa motam, iudicat."),
+    (76, 107, "1396. 14. travnja. U Splitu.", "Capitulum ecclesiae Spalatensis ad rogatum Bellotae Maroievich civis Pagensis, litteras privilegiales Ludovici regis 1376., 23. octobris datas libertates civitatis Pagi continentes transcribit."),
+]}}
 # Number and date lines the text layer garbles or lacks, read on the page image: PDF page -> {height of the line: text}.
 # A line within 4 pt of that height is replaced by the reading; "" drops a speck taken for a number.
 READ_LINES = {14: {
@@ -69,6 +77,11 @@ READ_LINES = {14: {
     276: {486: "1382. 3. veljače. U Rimu."},
 }, 17: {
     413: {678: ""},        # a speck read as a footnote
+}, 18: {
+    # nos. 29-32 are headed »1935.« in print, a misprint for 1395 (so the Summarium and the sequence)
+    55: {262: "1395. 10. lipnja. (U Zagrebu).", 415: "1395. 10. lipnja. (U Zagrebu).", 568: "1395. 10. lipnja. (U Zagrebu)."},
+    56: {117: "1395. 10. lipnja. (U Zagrebu)."}, 177: {92: "115."},
+    213: {579: ""}, 256: {42: ""}, 261: {56: ""}, 278: {661: ""}, 281: {51: ""},      # specks
 }}
 # Numbers the print passes over: XIV's last charter is headed »435.« right after 433 (its Summarium lists it as 434).
 SKIPPED_NUMBERS = {14: {434}}
@@ -359,6 +372,9 @@ def share_footnotes(notes, docs, page):
             if re.search(r"(?:[^\W\d_]|[)»«])[.,;:)»«]{0,2}(?: ?[.,;])?" + mark.group() + r"(?![\w.])", here):
                 found = doc
                 break
+        for doc in docs[-6:] if mark and not found else ():     # »(XVII st.)1«: the mark stands in the source note (XVIII/128)
+            if any(l["page"] == page and l["small"] and re.search(r"st\.\)" + mark.group() + r"(?![\w.])", l["text"]) for l in doc["lines"]):
+                found = doc
         owners.append(found or (owners[-1] if owners else None))
     first = next((o for o in owners if o), docs[-1] if docs else None)
     for line, owner in zip(notes, owners):
@@ -547,11 +563,11 @@ NOTE_START = re.compile(r"^\W*(?:I[zs]vorni|Dva [io]|Orig|Ovjer|Prijepis|Prepis|
 # XVII: many source notes have the text's size in the layer, so they are also told by their first words (read without spaces,
 # as names are letterspaced: »L u c i o«) or by their lines standing 9-12 pt apart instead of 13.
 NOTE_START_1981 = re.compile(
-    r"^\W*(?:Or\.?(?:ig|na)|Dva(?:or|iz)|I[zs]vorni|T[rn]an?[a-z]{0,2}m|T[rn]an?s|Rukopis:|Ovdjejedonesen|Bibliothe|Ripp|Prema|Poprij|Prijep|Prepis|Ovj[ei]r|Suvremen|Kopija|Regest|Regist|Iz(?:rukop|ovj|origin|prijep|ispr|potvr|ostav|registr)|"
-    r"Luci[ou]|Laszow|F[ea][j3]er|I?[FT]arlat|Tkal[čc]|Ra[čc]ki|Wenze|Thall|Gelci|Starin|Glasnik|Vjesnik|Cod\.(?:dipl|com)|Codex|Kukulj|Ker[cč]s|Katona|Theiner|Smi[čc]ik|"
+    r"^\W*(?:[it](?=Orig))?(?:Or\.?(?:ig|na)|Dva(?:or|iz)|I[zs]vorni|T[irn]{1,2}an?[a-z]{0,2}m|T[rn]an?s|Rukopis:|Ovdjejedonesen|Bibliothe|Ripp|Prema|Poprij|Prijep|Prepis|Ovj[ei]r|Suvremen|Kopija|Regest|Regist|Iz(?:rukop|ovj|origin|prijep|ispr|potvr|ostav|registr)|"
+    r"(?:[GIJ]\.)*Luci[ou]|Laszow|F[ea][j3]er|I?[FT]arlat|Tkal[čcб]|Rui[ćc]|Maku[šs]|Ljubi|[ŠS]ibenski?[dđ]|Ra[čc]ki|Wenze|Thall|Gelci|Starin|Glasnik|Vjesnik|Cod\.(?:dipl|com)|Codex|Kukulj|Ker[cč]s|Katona|Theiner|Smi[čc]ik|"
     r"Cicc?ar|Bullar|Eubel|Krasi[ćc]|Radoni|[ŠS]i[šs]i[ćc]|Ripoll|Truhel|Teleki|Zichy|Kadlec|Monumenta|Mon\.|Ispod(?:pe[čc]|tek)|Nad?tekst|Na(?:dnu|hrptu|ispravi|pole[đd]|le[đd]|kraju|listini|pli[ck]i)|Nota:|"
     r"Diversa|Sveu[čc]|Arhiv|Histori|Nala[zs]ise|Pe[čc]at|Dokument|Isprava)")
-LOOK_ALIKE = str.maketrans("аеосрхкмтАЕОСРХКМТВНіјЅé1ó", "aeocpxkmtAEOCPXKMTBHijSelo")
+LOOK_ALIKE = str.maketrans("аеосрхкмтАЕОСРХКМТВНіјЅé1óг", "aeocpxkmtAEOCPXKMTBHijSelor")
 
 
 def note_of_1981(lines, first):
@@ -665,6 +681,19 @@ def structure(doc, number, volume, offset):
             "source_note": note, "footnotes": join(footnotes, doubled), "flags": flags}
 
 
+def lost_records(volume, records):
+    """Records for the charters on pages missing from the scan (LOST_PAGES), put in their place in the sequence."""
+    for pdf_page, entries in LOST_PAGES.get(volume, {}).items():
+        for number, printed, date_text, entry in entries:
+            records.append({"id": f"cdc-{volume:02d}-{number:04d}", "volume": volume, "number": number, "pdf_page": pdf_page,
+                            "printed_page": printed, "date_text": date_text, **parse_date(date_text),
+                            "regest_hr": f"[Summarium:] {entry}", "text": "", "source_note": "", "footnotes": "",
+                            "flags": ["page_missing"]})
+        before = max((r for r in records if r["number"] < entries[0][0]), key=lambda r: r["number"])
+        before["flags"].append("page_missing")      # its end stands on the missing pages
+    return sorted(records, key=lambda r: r["number"])
+
+
 def number_documents(docs, skipped=()):
     """Follow the printed sequence; OCR digits only resynchronise after a gap."""
     expected = 1
@@ -698,6 +727,7 @@ def main():
     records = [structure(d, n, volume, offset)
                for n, d in number_documents(split_at_lost_numbers(docs, volume >= SMALL_NUMBERS_FROM),
                                        SKIPPED_NUMBERS.get(volume, ()))]
+    records = lost_records(volume, records)
     out = ROOT / "data" / "documents" / f"cdc_vol{volume:02d}.jsonl"
     out.parent.mkdir(parents=True, exist_ok=True)
     with out.open("w", encoding="utf-8", newline="\n") as f:

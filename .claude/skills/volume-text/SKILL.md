@@ -195,3 +195,12 @@ start in a fresh session. Tell the user to start it with `/clear`.
 - Join the letterspaced names of the source notes by rule before making the `source_note` sheets: it halved them (1,237 to 617 words).
 - Compare the footnote marks in each text with the numbers in its footnotes: a mark without a note means the note is inside the text or the source note, and a lone »?« or `.*` is a lost mark.
 - »Izvana:« also opens an endorsement; search for it with »Na poleđini«, »Na dnu«, »Na hrptu«.
+
+## Problems added by Vol. XVIII
+- Pages can be missing from the scan: compare the printed page numbers with the PDF pages through the whole volume. The numbers on them go in `LOST_PAGES` (text from the Summarium).
+- `join_spaced.py NN [--dry] [--seen]` joins the letterspaced names in the source notes; run it after `ocr_correct.py`, before the sheets.
+- `page.py fix` with a one-letter word matches inside other words: give `--pos` and look at the row it writes.
+- After the sheets: »©« stands for o (»predict©«); a word can be cut after f (»Bonif acii«, »magnif icis«) and single letters stand before dots (»e t . . .«). The joined word must be seen at
+  that place: elsewhere on the page it proves nothing (»rati habitione« is printed so).
+- A remark of more than 300 letters, or one opening »(Ovdje slijedi« or »(Na donjem kraju«, is not taken out by the build: give it a `field_moves.csv` pair.
+- Read all source notes and printed summaries through once at the end (about 25,000 tokens): 50 errors were left that no flag showed.

@@ -7,7 +7,8 @@
 
 DIR is a temporary folder outside the repository. The readers' instructions are in
 .claude/agents/charter-reader.md. Prices and cited documents are not stored automatically: collect
-writes them to DIR/to_check.json. Never run collect on a test set.
+writes them to DIR/to_check.json. Charters printed without a text are not given to the readers: prepare
+lists them in DIR/no_text.txt. Never run collect on a test set.
 """
 import argparse
 import collections
@@ -37,11 +38,13 @@ def prepare(folder, volume, sample):
     script = {r["id"]: r["note"] for r in map(script.row, script.records) if r}
     texts = summaries.texts(con)
     keys = [k for k in texts if k not in newer and (not volume or int(k[4:6]) == volume)]
+    without = [k for k in keys if not texts[k].strip()]
+    keys = [k for k in keys if texts[k].strip()]
     if sample:
         keys = [k for k in keys if k not in script]
         keys = [keys[int(i * len(keys) / sample)] for i in range(sample)]
-    todo = []
-    for key in keys:
+    todo, by_hand = [], []
+    for key in keys + (without if not sample else []):
         note, foot, date_line = con.execute(
             "SELECT source_note, footnotes, date_text FROM document WHERE document_id=?", (key,)).fetchone()
         regest = con.execute("SELECT body FROM text WHERE document_id=? AND kind='regest_hr'", (key,)).fetchone()
@@ -55,7 +58,10 @@ def prepare(folder, volume, sample):
                   for n, r in enumerate(old.get(key, []), 1)]
         editor = "\n".join([f"=== {key}", summaries.wrap("DATE LINE", date_line),
                             summaries.wrap("EDITOR'S SUMMARY", (regest or [""])[0])])
-        todo.append(("\n".join(block) + "\n\n", editor + "\n\n"))
+        if key in without:
+            by_hand.append("\n".join([editor, *block[1:]]) + "\n\n")
+        else:
+            todo.append(("\n".join(block) + "\n\n", editor + "\n\n"))
     folder.mkdir(parents=True, exist_ok=True)
     (folder / "old.json").write_text(json.dumps(old, ensure_ascii=False), encoding="utf-8")
     if sample:
@@ -66,6 +72,9 @@ def prepare(folder, volume, sample):
             (folder / f"editor_{number:02d}{letter}.txt").write_text("".join(i[1] for i in part), encoding="utf-8")
         print(f"batch {number:02d}: {len(batch)} charters, parts {''.join(p[0] for p in parts)}, "
               f"{sum(len(i[0]) + len(i[1]) for i in batch) // 1000}k characters")
+    if by_hand:
+        (folder / "no_text.txt").write_text("".join(by_hand), encoding="utf-8")
+        print(f"{len(by_hand)} charters printed without a text, summaries by hand from the editor's: {folder / 'no_text.txt'}")
     skipped = sorted(k for k in newer if not volume or int(k[4:6]) == volume)
     print(f"{len(todo)} charters; from newer editions, to do by hand: {skipped}")
 

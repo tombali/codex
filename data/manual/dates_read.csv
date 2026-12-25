@@ -823,3 +823,57 @@ cdc-17-0344,agrees,1392-11-11: III id. November 1392. The program misreads the c
 cdc-17-0345,agrees,1392-11-11: III id. November 1392. The program misreads the clause.
 cdc-17-0347,agrees,1392-12-08: VI id. December 1392. The program misreads the clause.
 cdc-10-0362,agrees,"1339-08-15: Assumption 1339; the second part is of Wednesday before St Scholastica 1340 (9 February), as in the heading. The program sees only the second date."
+cdc-18-0004,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-18-0044,agrees,"Kalends, nones or ides counted by hand; day and year match."
+cdc-18-0055,agrees,St Elizabeth = 19 November; the year only as »anno supradicto«.
+cdc-18-0057,no_date_in_text,A report without its dating clause; rests on the edition.
+cdc-18-0058,no_date_in_text,A report without its dating clause; rests on the edition.
+cdc-18-0060,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-18-0073,no_date_in_text,"The end of the text stood on printed pp. 103–108, which are missing from the scan."
+cdc-18-0081,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-18-0086,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-18-0087,differs,"The text has »millesimo IIIc, L XXXXV, indictione III« (1395), the heading 1396; the seventh year of Boniface IX fits 10 June 1396. For stage 2."
+cdc-18-0088,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-18-0093,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-18-0094,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-18-0126,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-18-0127,day_agrees,Vigil of St Matthias = 23 February; no year in the clause.
+cdc-18-0128,agrees,Vigil of St Matthias = 23 February; the year as »anno supradicto«.
+cdc-18-0129,agrees,"Kalends, nones or ides counted by hand; day and year match."
+cdc-18-0130,agrees,"Kalends, nones or ides counted by hand; day and year match."
+cdc-18-0132,agrees,"Kalends, nones or ides counted by hand; day and year match."
+cdc-18-0142,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-18-0172,day_agrees,"20 August, indiction 5 (1397); no year."
+cdc-18-0178,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-18-0179,no_date_in_text,"»Datum quinto die inquisitionis«: the day of the inquiry stands only in the inserted letter, which the edition leaves out; the heading marks the day with (?)."
+cdc-18-0192,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-18-0215,agrees,"Kalends, nones or ides counted by hand; day and year match."
+cdc-18-0221,agrees,"Kalends, nones or ides counted by hand; day and year match."
+cdc-18-0222,day_agrees,6 April; no year in the text.
+cdc-18-0226,agrees,"Kalends, nones or ides counted by hand; day and year match."
+cdc-18-0229,agrees,Fourth day from Saturday before the Ascension 1398 (11 May) = 14 May.
+cdc-18-0233,agrees,Fourth day of St Urban (25 May) = 28 May; the year as »anno supradicto«.
+cdc-18-0234,agrees,Fourth day of St Urban (25 May) = 28 May; the year as »anno supradicto«.
+cdc-18-0240,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-18-0249,agrees,"Kalends, nones or ides counted by hand; day and year match."
+cdc-18-0250,agrees,"Kalends, nones or ides counted by hand; day and year match."
+cdc-18-0265,agrees,"Kalends, nones or ides counted by hand; day and year match."
+cdc-18-0276,agrees,"Counted by hand: 1398-12-03, as the edition. »ante« is a slip for »post« (see date_checks.csv)."
+cdc-18-0292,agrees,"Kalends, nones or ides counted by hand; day and year match."
+cdc-18-0297,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-18-0319,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-18-0327,agrees,Division of the Apostles = 15 July; the year as »anno supradicto«.
+cdc-18-0330,differs,"The text has »mensis iunii 1399«, the heading July; no day. For stage 2."
+cdc-18-0337,agrees,Fourth day from Monday after the Exaltation of the Cross 1399 (15 September) = 18 September; the print leaves out the hundreds of the year.
+cdc-18-0339,agrees,"Kalends, nones or ides counted by hand; day and year match."
+cdc-18-0347,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
+cdc-18-0350,agrees,St Elizabeth = 19 November 1399.
+cdc-18-0003,agrees,"Counted by hand: 1395-01-22, as the edition. The 1397 date in the text belongs to a later note."
+cdc-18-0009,agrees,"Counted by hand: 1395-03-02, as the edition."
+cdc-18-0038,agrees,"Counted by hand: 1395-07-25, as the edition."
+cdc-18-0259,agrees,"Counted by hand: 1398-10-06, as the edition."
+cdc-18-0260,agrees,"Counted by hand: 1398-10-10, as the edition."
+cdc-18-0264,agrees,"Counted by hand: 1398-10-13, as the edition."
+cdc-18-0344,agrees,"Counted by hand: 1399-10-15, as the edition."
+cdc-18-0351,agrees,"Counted by hand: 1399-11-22, as the edition."
+cdc-18-0077,agrees,"Counted by hand: 1396-04-13, the 30th day of the octave (15 March) of Mid-Lent (Wednesday 8 March)."

@@ -3,6 +3,19 @@
 Newest first.
 
 ## 2026-12-25
+- Vol. XVIII stage 5: in the site (4,807 charters); README counts; flags of XVIII/73 and XVIII/83 closed.
+- Website: summaries of charters on missing pages say they come from the volume's list of charters (EN, HR); no double full stop after notes. `build.py`: seconds per step in `db/build.log`.
+- Vol. XVIII stage 4: blind second reading of 64 charters; 17 summaries corrected (EN, HR), five acts, source of 150, Bács (pl-0026) in 57 and 58, 4 links.
+- Six summaries of XI, XIII–XVI: the chapter's man is a prebendary, not a canon.
+- `charter-reader`: told to keep canons and prebendaries, and feasts and their octaves, apart.
+- `classify.py`: the misprint »Orginal« counts as an original (XVIII/45, XVIII/51).
+- Vol. XVIII stage 3: 358 summaries (EN, HR), 964 place mentions (522 linked), places pl-1560 to pl-1625, 34 sums, 25 links, acts and issuers, 65 places of writing.
+- `reading.py`: charters without a text are listed in `no_text.txt`, not given to readers. `gazetteer.py`: uses a local copy of the populus place list when that repo is not beside this one.
+- Vol. XVIII stage 2: 9 dates corrected, 7 doubtful, 3 confirmed; 80 links between charters, 40 Hungaricana records, 7 references (`engeltoth2005`, `ctoth2013`, `stipisic1991`).
+- `docs/review.md`: unchecked leads from Supplementa I–II on the dates of Vols. I–VII.
+- Vol. XVIII stages 0 and 1: 358 charters split and corrected (56 printed without a text, 3 on pages missing from the scan), 17 passages moved, 12 date lines, 45 hand-read dates.
+- `01_split.py`: rules for XVIII and lost pages (`LOST_PAGES`, flag `page_missing`); the site says when a text is on a missing page (EN, HR).
+- `join_spaced.py`: joins letterspaced author names in source notes. `check_dates.py`: reads XC in years. `text_checks.py`: more words of the editor's remarks.
 - Vol. XVII stage 5: in the site (4,449 charters); README counts.
 - `check_dates.py`: a hand reading in `dates_read.csv` that agrees and names the stored date overrules a misread clause; 24 false date doubts (X, XV–XVII) and 10 settled year flags closed.
 - Vol. XVII stage 4: blind second reading of 50 charters; 15 summaries corrected (EN, HR), acts of 120 and 364, archive of 151, Siena (pl-1559) in 178.

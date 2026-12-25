@@ -29,6 +29,9 @@ from show import database
 
 ROOT = Path(__file__).resolve().parent.parent
 POPULUS = ROOT.parent / "populus-early-modern-croatia" / "data" / "clean" / "place_authority.csv"
+# without that repo beside this one: a copy from github.com/tombali/populus-early-modern-croatia
+if not POPULUS.exists():
+    POPULUS = ROOT / "sources" / "secondary" / "populus" / "place_authority.csv"
 
 
 def skeleton(name):

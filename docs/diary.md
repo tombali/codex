@@ -2649,3 +2649,65 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - A date the program misreads gets a row in `dates_read.csv` (»agrees«, with the stored date as YYYY-MM-DD in the note); added to the skill `volume-dates`.
 **Open**
 - Next: Vol. XVIII, stage 0 (`/clear`, then `/new-volume` with the Vol. XVIII file). Stage 6 for XVII waits until all CDC volumes are through stage 5. Nothing committed.
+
+## 2026-12-25 — Vol. XVIII, survey (stage 0) and text (stage 1)
+**Done**
+- 358 charters split, 1,766 doubtful words read on the scan by the main session, all source notes and printed summaries read through, 45 dating clauses judged by hand.
+  Details in `docs/volumes/cdc_vol18_1395-1399.md`, doubts in `docs/review.md`.
+- New script `join_spaced.py`; `check_dates.py` reads XC (only 17-0311 and 17-0379 change among the earlier volumes, their verdicts do not); `text_checks.py` finds more Croatian words,
+  and with them five remarks in VIII, X and XII.
+- Build and checks run without the web part: missing summaries of XVIII (stage 3) and the known XII/495–409.
+**Decided**
+- Nothing new.
+**Open**
+- Printed pp. 103–108 are missing from the DiZbi scan (73–76): on the user's list in `searches.py todo`.
+- Remarks still inside the texts of 08-0136, 08-0161, 08-0442, 10-0291 and 12-0239: found, not moved.
+- The new wording for charters on missing pages was not looked at in a browser: stage 5.
+- Stage 2 (`volume-dates`): start with `/clear`, then `/new-volume cdc_vol18_1395-1399.pdf`. Nothing committed.
+
+## 2026-12-25 — Vol. XVIII, dates and apparatus (stage 2)
+**Done**
+- Dates, links, Hungaricana, itinerary, office-holders and newer editions; details in `docs/volumes/cdc_vol18_1395-1399.md`, doubts in `docs/review.md`.
+- 40 and 173 are one privilege printed twice under two years; both moved to 24 August 1398 by the royal itinerary (project's own conclusion).
+- Supplementa I–II searched for corrections of dates in earlier volumes: no list of them, eight leads for Vols. II, III, VI and VII, and one of them is probably wrong.
+- Build and checks run without the web part: missing summaries of XVIII (stage 3) and the known XII/495–409.
+**Decided**
+- The Supplementa's datings are only leads: saved in `docs/review.md`, to be checked when each volume comes to stage 2 (user).
+**Open**
+- Stage 3 (`volume-read`): start with `/clear`, then `/new-volume cdc_vol18_1395-1399.pdf`. Places of issue to correct there: 185, 171, 66, 168, 169. Nothing committed.
+
+## 2026-12-25 — Vol. XVIII, readings (stage 3)
+**Done**
+- 358 summaries (299 read by five agents, 59 from the editor's summary), corrected in both languages; places, acts, issuers, 34 sums and 25 links. Details in
+  `docs/volumes/cdc_vol18_1395-1399.md`, doubts in `docs/review.md`.
+- `reading.py` keeps charters printed without a text out of the batches.
+- The populus place list was missing on this computer, so `gazetteer.py suggest` had silently left it out; fetched from GitHub into `sources/secondary/populus/` (local only).
+- Build and checks run without the web part: only the known XII/495–409.
+**Decided**
+- Coordinates of Croatian places may be taken from github.com/tombali/populus-early-modern-croatia (user).
+**Open**
+- Volumes read while the populus list was missing may have names it could identify; from when it was missing is not known.
+- Stage 4 (`volume-verify`): start with `/clear`, then `/new-volume cdc_vol18_1395-1399.pdf`. Nothing committed.
+
+## 2026-12-25 — Vol. XVIII, stage 4 (verification)
+**Done**
+- Blind second reading of 64 charters (one agent, about 0.18M tokens), compared and settled against the Latin; table and decisions in `docs/review.md`.
+- 17 summaries of XVIII corrected in both languages, and six in XI, XIII–XVI that also made a canon of a prebendary; five acts, three sources, four links.
+- `classify.py` reads the misprint »Orginal«; only XVIII/45 and 51 change. Build and checks run without the web part: only the known XII/495–409.
+**Decided**
+- Nothing new.
+**Open**
+- Vice-bans as issuers are »Ban or magnate« in XI and XII, »County or court official« in XVI and XVIII, mixed in XVII: a rule to settle once for all volumes.
+- Stage 5 (`volume-publish`): start with `/clear`, then `/new-volume cdc_vol18_1395-1399.pdf`. Rights and editors of XVIII must be in `VOLUMES`; the wording for charters on missing pages
+  has not been seen in a browser. Nothing committed.
+
+## 2026-12-25 — Vol. XVIII, stage 5 (publication)
+**Done**
+- `build.py`: 4,807 charters in the site, all 358 of Vol. XVIII; only the known XII/495–409 on the problem list. README counts.
+- Six charter pages and the list looked at in the browser, among them the new wording for charters on missing pages. Two faults put right: 74–76 said their summary came
+  from the charter's text, and notes ending in a full stop got a second one (all volumes).
+- Stale flags of XVIII/83 (date read on the scan) and XVIII/73 (source note on the missing pages) closed.
+**Decided**
+- Nothing new.
+**Open**
+- Stages 1–5 are done for VIII–XVIII. Next by the order of 24 December: Vols. I–VII and Supplementa I–II, each from stage 0; stage 6 waits for them. Nothing committed.

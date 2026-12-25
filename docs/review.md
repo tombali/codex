@@ -2489,3 +2489,91 @@ were compared with Subsidia 5, 9 and 11, except those listed as not looked up be
 - **Not looked up:** X/425 (provost Nicholas, 14 February 1341: he would be the Nicholas of Vásár before the pages read); the custodes in XII/310 and 314; Dominic of St Thomas
   (XII/206); the canons in VIII/120 and XVI/206; Bač archdeacon Mike (VIII/216) and lector Thomas (IX/62).
 - False finds or no office-holder of the books: XII/277 (a Pécs charter), IX/31 (Buda), XII/369 (no name), XII/443 (only the bishop of Nitra).
+
+## Vol. XVIII, stage 1: text (2026-12-25)
+- **Printed pp. 103–108 are missing from the scan** (HAZU DiZbi, record 197014): 73 breaks off, 74–76 have only their Summarium entry, shown as such. Flag `page_missing`.
+- 29–32: the headings print 1935 for 1395; corrected in `document_overrides.csv`.
+- 87, 276, 330: the text and the heading disagree on the date (`dates_read.csv`); 179: the edition doubts its day. For stage 2, with the 13 dates the program finds different.
+- 334: the page of Codex Blagay is printed 107, probably 197 (our own guess, from 318 and 338).
+- About 5,200 words with weak flags were not looked at.
+
+## Vol. XVIII, stage 2: dates and apparatus (2026-12-25)
+Doubtful, the edition's date kept (`date_checks.csv`): 87 (text 1395 and indiction 3, papal year 1396); 96 (indiction 5 fits 1397); 100 (7 or 21 September); 179; 184 (day missing in the text);
+286 (undated, »c. 1398« does not fit the palatine); 330 (July in the heading, June in the text).
+- **40 and 173** are moved to 24 August 1398 on the royal itinerary alone; **6, 105, 113, 288** on our own count, without a second witness.
+- 40 and 173: the two archive records (DL 106213, DF 258501) agree in date and issuer only; the content was not compared.
+- 194: the edition's 13 December 1376 is taken as a misprint for 1366 (XIII/423, whose own note names this copy). 232: the king's letter it names is probably 223.
+- 171 »Maroth«: Aranyosmarót rather than Morović, our own guess from the itinerary.
+
+## Leads from the Supplementa on the dates of Vols. I–VII (2026-12-25; NOT checked, NOT applied)
+Supplementa I–II were searched by program for remarks on dates and on earlier volumes; pages without a text layer were not looked at. They have no list of corrections. They say nothing on
+Vol. XVIII (Suppl. II ends in 1309). **Check each one against the text when that volume is in stage 2; do not take it over as it is** (user, 2026-12-25).
+
+| CDC | Supplementa | What they say | Our first look |
+|---|---|---|---|
+| II/133 | I no. 8, PDF p. 73 | 15 Nov. 1175, by indiction 8 | **probably wrong**: in Zadar the indiction changed on 24 September, so 15 Nov. 1174 already has 8, as the CDC |
+| II/301 | I, PDF p. 84 | printed again for errors of transcription | a better text, no other date |
+| III/44, III/365 | I, PDF p. 87 | the agreement printed there is not simply that of May 1205 | only the beginning is the same; compare the texts |
+| VI/339 | II no. 188, PDF p. 300 | 1282 | the CDC has 1281; not looked into |
+| VI/502 | II no. 94, PDF pp. 181–182 | 29 Aug. 1287, not 3 Aug. | »die tertio exeunte Augusto«, indiction 15: the count supports it |
+| VII/77 | II no. 151, PDF p. 259 | 27 June 1292, from Lucius | the CDC has 23 June from the Angevin registers: perhaps two orders |
+| VII/103 | II no. 149, PDF p. 258 | Pentecost, 25 May 1292, full text | the CDC has only 1292 |
+| VII/371 | II no. 204, PDF p. 313 | c. 1300, »clearer dating« | compare |
+
+The same date or only a fuller text: I/41, V/921, VI/298, VI/367.
+For the Supplementa's own stage 2: Suppl. I PDF p. 92 (1208: indiction 11 also fits 1283); dated only by indiction or by an archive finding aid: Suppl. I PDF pp. 80, 122, 136, 147, 179;
+Suppl. II PDF pp. 147, 156, 266.
+
+## Vol. XVIII, stage 3: readings (2026-12-25)
+- **Places of writing not identified:** 26 (a Püspöki, 5 June 1395; which one), 66, 168 and 169 (Újvár, Vyhel), 177 (Keresztúr), 283 (Banya). No place is given in 44, 129, 130,
+  132, 156, 215, 221, 226, 249, 250, 262, 265, 270, 292, 332, 339.
+- **Identifications, doubtful:** Kerstyna = Krstinja by Vojnić (1, 6); Plaunicha = Gornje Plavnice, by Streza (52, 181, 189, 191; earlier volumes link this spelling to Glavnica);
+  Camarcha = Novigrad Podravski (182, 183, 325; Engel has two); Rywcheuar and Kereztwr = Rovišće (171, 202, 209); Zelna = Sveti Ivan Zelina (213); Iazenye = Gornje Jesenje (299).
+- **From the populus list, doubtful** (many are »somewhere near« there too): Hedrihouch, Miletinch, Clokochouch, Bakwa, Kozsolowch, Prezechna, Orehouch, Clenouch, Gregorianch,
+  Zredissche, Gorbonokfew, Rogozna, Kopozouch, Lippa (205), Thomaseuch, Poclechane.
+- **Orboch** (169, 224, 234, 249) is Vrbovec castle by Klenovec Humski (Orbolc in Engel), not the town Vrbovec; the editor's »Vrbovec« fits.
+- **Left open on purpose:** Zerdahel, home of Martin Ders (several places of the name); Zenthberthalam (Engel's candidates are in other counties or uncertain); Topolouch and Thapolouch
+  (244, 245, 247: Topolovac or Topolovec); Novigradum in 297 (between Senj and Bakar, perhaps Novi Vinodolski); »Almissia« in 296 (on Pašman, not Omiš); Budche (287) and Budcho (357), one merchant's
+  home, not certainly Budva.
+- **Links:** 193, 194, 196, 200, 299 and 348 are given the act of the charter they seem to transcribe; the copied texts are not printed there. 187 and 315 follow the editor's note.
+
+### Blind second reading, Vol. XVIII (2026-12-25)
+64 charters of Vol. XVIII (`second_reading.py prepare --volume 18 --also` with the 17 stage 3 left to be checked; 3 of them were drawn anyway), read by a fresh agent from the Latin and
+the source notes only (about 181k tokens). The 59 charters without a printed text are not drawn. Agreement between two machine readings, **not** accuracy. The counts are from before the
+corrections below.
+
+| Field | Same | Differed | Second reader gave none |
+|---|---|---|---|
+| date | 56 | 3 | 5 |
+| issuer | 57 | 7 | 0 |
+| action | 53 | 11 | 0 |
+| form | 64 | 0 | 0 |
+| text rests on | 62 | 2 | 0 |
+| archive | 62 | 2 | 0 |
+| prices | 3 charters | 1 | 0 |
+
+Summaries, places of writing, places named and links were compared by eye. The Latin was read again in full for 27 of the 64 and in part for 14 more; the other 23 only where the two readings
+were set side by side.
+
+Settled against the text:
+- **Summaries** corrected in both languages. Wrong: 145 and 257 (the chapter's man is a prebendary, not a canon), 177 (Michael is the son of John, not of George), 184 (the letter goes to one commune,
+  not to all the towns), 58 (»terra Silvana« is not Slavonia but probably Transylvania), 206 and 219 (the Monday after the *octave*), 346 (the estates pass to the archbishop *and* his brothers),
+  174 (redemption only if the valuation is refused), 201 (two reports, the first without a writer's name), 280 (will of February 1396, not 1395). Unclear or incomplete: 3, 73, 195, 269, 307.
+- **Beyond the sample:** the canon who is a prebendary also in XI/67, XI/409, XIII/257, XIV/39, XV/125, XVI/117 (every volume searched for the word); the dropped octave also in 252 (every volume
+  searched by its wording only).
+- **Act:** 178 to Order or mandate, as other instructions to envoys; 257 to Letter, report or note, as other reports of a summons; 300 and 337 to Boundaries or possession, as other introductions into
+  an estate; 307 to Sale or purchase, as other auctions for debt.
+- **Source:** the misprint »Orginal« was not read as »Original« (`classify.py`, every volume: 45 and 51 change); 150 rests on the same manuscript book as 128, 157, 161 and 170.
+- **Place:** »Noginbaz« in 57 and 58 is probably Bács (Bač, Nagybács): the king was there on 5–14 November 1395 (Engel–C. Tóth 2005, p. 71). Our own conclusion, doubtful.
+- **Links** added: 268 quotes 257, 294 quotes 292, 91 quotes letters of King Louis of 1358 and 1372; the will quoted in 280 is dated 3 February 1396 (indiction 4, Zadar year).
+- **The points of stage 3:** the second reader, who did not see the editor's summaries, sides with us against the editor wherever our summary notes a disagreement. 3, 174, 195, 206 and 257 were
+  corrected on other points.
+
+Kept as they were (judgement calls):
+- **Dates:** 214: »quinto die octauarum« is counted from the octave day (7 March), as 261 and 262 of the same bishop; the other reader has 28 February. 58, 73, 184, 197, 201, 276, 286: the text lacks the
+  year or the day, ours follow the edition. 257: the text still calls Michaelmas »coming« on 30 September; 268 names the same term and supports the date.
+- **Issuer:** 15 (a mutual promise), 58 and 201 (private writers), 83 (a count under Duke Hrvoje), 91 (a bishop and a ban together), 266 and 269 (a vice-ban counts as a court official in this volume;
+  not so in XI and XII, and mixed in XVII: to settle once for all volumes).
+- **Act:** 48; 280 (condemned to pay, as 216 and 282); 196, 214, 264, 299 and 348 (the underlying act is known from the charter they copy, whose text the edition leaves out here).
+- **Archive** of 36 and 65: *Monumenta Vaticana* is a printed work, where the originals are is not said. **Sum** of 120: a contribution to redeeming a pledge, not a price.
+- 286: »Zenthberthalam« stays doubtful as Bartolovec: 275 and 337 have another of the name in Virovitica county.

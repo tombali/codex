@@ -66,6 +66,7 @@ Croatian translations. Design: `docs/architecture.md`.
   overwrite a filled field without `--replace` (it shows old and new): merge, don't replace blindly.
 - `python pipeline/page.py show|fix 09-449 WORD [NEW]`: a word on the scan; record the reading.
 - `python pipeline/text_checks.py [--volume 10]`: notes inside texts, cut-off endings, misreadings.
+- `python pipeline/join_spaced.py 18 [--dry] [--seen]`: join letterspaced author names in the source notes.
 - `python pipeline/gazetteer.py open|suggest|osm|add|link|links FILE`: identify place names (`links`: many at once).
 - `python -I pipeline/pdfgrep.py REGEX [--in FOLDER]`: search the local PDFs in `sources/` (text cached).
 - `python pipeline/anjou.py match --volume 10 [--new]` | `show 18 608` | `list`: CDC charters matched to the regests

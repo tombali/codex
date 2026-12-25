@@ -21,7 +21,7 @@
   }
   const DOUBTS = [
     [/^parser:no_text/, "d_no_text"], [/^parser:no_regest/, "d_no_regest"], [/^parser:no_source_note/, "d_no_source"],
-    [/^parser:no_date_line/, "d_no_date"], [/^cyrillic/, "d_cyrillic"], [/^year_differs_from_summarium:(\d+)/, "d_year"],
+    [/^parser:page_missing/, "d_page_missing"], [/^parser:no_date_line/, "d_no_date"], [/^cyrillic/, "d_cyrillic"], [/^year_differs_from_summarium:(\d+)/, "d_year"],
     [/^date_doubtful/, "d_date_doubt"], [/^date_differs/, "d_date_differs"], [/^possible_second/, "d_second"], [/^scan_page_cut_off/, "d_cut"], [/^number_(\d+)_missing/, "d_missing"], [/^place_doubtful/, "d_place"],
   ];
   const doubt = r => {
@@ -29,11 +29,13 @@
     return hit ? t(hit[1], {n: r.match(hit[0])[1]}) : r;
   };
 
-  const unprinted = !v.text && !d.doubts.includes("parser:no_text");   // checked: the edition has only a summary
+  const sentence = s => `${esc(s.replace(/\.$/, ""))}.`;                    // recorded notes end with a full stop or without
+  const lost = !v.text && d.doubts.includes("parser:page_missing");     // its pages are missing from the scan (XVIII/74-76)
+  const unprinted = !v.text && !lost && !d.doubts.includes("parser:no_text");   // checked: the edition has only a summary
   const original = d.regest ? words(d.regest, "regest_hr") : t("none_recognised");
   const text = HR ? d.hr : d.en, query = ((HR ? d.hrDoubt : d.enDoubt) || "").replace(/\.$/, "");
   const summaryHtml = !text ? `<p>${original}</p>`
-    : `<p>${esc(text)}</p><p class="note">${t(d.sumNew ? "sum_edition" : unprinted ? "machine_regest" : "machine")}${query ? ` ${t("translation_doubt")} ${esc(query)}.` : ""}</p>`
+    : `<p>${esc(text)}</p><p class="note">${t(d.sumNew ? "sum_edition" : lost ? "machine_list" : unprinted ? "machine_regest" : "machine")}${query ? ` ${t("translation_doubt")} ${esc(query)}.` : ""}</p>`
       + `<details><summary>${t("show_original")}</summary><p lang="hr">${original}</p></details>`;
   const p = d.place && INDEX.places[d.place];
   const rule = key => `${t(key)} ${t("by_rule")}`;
@@ -54,13 +56,13 @@
 
   const literature = v.lit ? `<h2>${t("literature")}</h2><ul class="lit-list">` + v.lit.map(([citation, url, pages, en, hr]) =>
     `<li>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(citation)}</a>` : esc(citation)}${pages ? ", " + esc(pages) : ""}.`
-    + ` <span class="note">${t("used_for")} ${esc(HR ? hr : en)}.</span></li>`).join("") + "</ul>" : "";
+    + ` <span class="note">${t("used_for")} ${sentence(HR ? hr : en)}</span></li>`).join("") + "</ul>" : "";
   // every edition used for this charter; those the editor lists are named but not consulted by us
   const cdc = t("citation", {v: volumeNo(d), n: d.n, p: d.page});
   const from = v.newer && `${esc(v.newer[0])}, ${esc(HR ? v.newer[3] : v.newer[2])}`;
   const used = `<h2>${t("editions_title")}</h2><ul class="lit-list">`
     + (v.newer ? `<li>${from}. <span class="note">${t("ed_text")}</span></li><li>${esc(cdc)}. <span class="note">${t("ed_replaced")}</span></li>`
-      : `<li>${esc(cdc)}. <span class="note">${t(unprinted ? "ed_no_text" : "ed_all")}</span></li>`) + "</ul>";
+      : `<li>${esc(cdc)}. <span class="note">${t(lost ? "ed_page_missing" : unprinted ? "ed_no_text" : "ed_all")}</span></li>`) + "</ul>";
   const FORMS = {Eredeti: "img_original", "Átírás": "img_copy"};
   const images = v.images ? `<h2>${t("images_title")}</h2><ul class="lit-list">` + v.images.map(([url, dl, date, form, match]) =>
     `<li><a href="${esc(url)}" target="_blank" rel="noopener">${/^D/.test(dl) ? "" : "DL "}${esc(dl)}, ${esc(date)}</a>${FORMS[form] ? ", " + t(FORMS[form]) : ""}`
@@ -68,7 +70,7 @@
     + `</ul><p class="note">${t("images_note")}</p>` : "";
   const priced = d.prices.length ? `<h2>${t("price_title")}</h2><ul class="lit-list">` + d.prices.map(([kind, object, amount, unit, area, certainty, en, hr]) =>
     `<li>${t("pk_" + kind)}, ${t("o_" + object)}: <b>${count(amount, unit)}</b>${area ? ", " + count(area, "gonjaj") : ""}`
-    + `${certainty === "doubtful" ? ` (${t("doubtful")})` : ""}${en ? ` <span class="note">${esc(HR ? hr : en)}.</span>` : ""}</li>`).join("")
+    + `${certainty === "doubtful" ? ` (${t("doubtful")})` : ""}${en ? ` <span class="note">${sentence(HR ? hr : en)}</span>` : ""}</li>`).join("")
     + `</ul><p class="note">${t("price_note")}</p>` : "";
   const day = s => { const [y, m, dd] = (s || "").split("-").map(Number); return y ? dateLabel({y, m, d: dd}) : ""; };
   const related = d.links.length ? `<h2>${t("related")}</h2><ul class="lit-list">` + d.links.map(([kind, dir, other, cited, byEn, byHr, certainty, en, hr]) => {
@@ -76,7 +78,7 @@
     const what = o ? `<a href="${charterLink(o)}">${t("number_short")} ${numberOf(o)}</a>, ${esc(dateLabel(o))}`
       : `${esc([(HR ? byHr : byEn) || "", day(cited)].filter(Boolean).join(", "))} <span class="note">(${t("outside")})</span>`;
     return `<li>${t(dir + "_" + kind)}: ${what}${certainty === "doubtful" ? ` (${t("doubtful")})` : ""}`
-      + `${en ? ` <span class="note">${esc(HR ? hr : en)}.</span>` : ""}</li>`;
+      + `${en ? ` <span class="note">${sentence(HR ? hr : en)}</span>` : ""}</li>`;
   }).join("") + `</ul><p class="note">${t("links_note")}</p>` : "";
   // the whole chain this charter belongs to, oldest first. A charter outside these volumes is a leaf:
   // two citations of "the same" outside charter are not joined, since we cannot tell that they are one.
@@ -120,7 +122,7 @@
   }
 
   const tabs = [["charter", t("tab_charter"), `<h2>${t("summary_title")}</h2>${summaryHtml}${priced}${dossier()}${related}`
-    + `<h2>${t("text_title")}</h2>${v.newer ? `<p class="local">${t("text_from")} ${from}.</p>` : ""}${toggles}${unprinted ? `<p>${t("no_text_printed")}</p>` : `<p class="latin">${v.text ? words(v.text, "text") : t("no_text")}</p>`
+    + `<h2>${t("text_title")}</h2>${v.newer ? `<p class="local">${t("text_from")} ${from}.</p>` : ""}${toggles}${unprinted || lost ? `<p>${t(lost ? "text_page_missing" : "no_text_printed")}</p>` : `<p class="latin">${v.text ? words(v.text, "text") : t("no_text")}</p>`
     + `<p class="note">${t(v.newer ? "edition_note" : "ocr_note")}</p>`}`]];
   if (v.walk) tabs.push(["walk", t("walk_title"), `<p class="note">${t("walk_note")}</p>`
     + `<div class="walk"><div class="walk-side"><svg id="walk" role="img" aria-label="${t("walk_label")}"></svg>`
@@ -139,7 +141,7 @@
 
   $("main").innerHTML = `<h2 style="font-size:20px">${t("col_no")} ${numberOf(d)} &middot; ${esc(dateLabel(d))} &middot; ${esc(placeName(d))}</h2>`
     + `<p class="note">${t("as_printed")} ${esc(d.date || t("not_recognised"))}</p>`
-    + (v.dateCheck ? `<p class="local">${t("date_" + v.dateCheck[0])} ${esc(HR ? v.dateCheck[2] : v.dateCheck[1])}.</p>` : "")
+    + (v.dateCheck ? `<p class="local">${t("date_" + v.dateCheck[0])} ${sentence(HR ? v.dateCheck[2] : v.dateCheck[1])}</p>` : "")
     + (d.doubts.length ? `<p class="local">${t("open_doubts")} ${d.doubts.map(r => esc(doubt(r))).join("; ")}.</p>` : "")
     + `<div class="tabs" role="tablist">${tabs.map(([k, label]) => `<button role="tab" id="tab-${k}" aria-controls="sec-${k}">${esc(label)}</button>`).join("")}</div>`
     + tabs.map(([k, , html]) => `<section role="tabpanel" id="sec-${k}" aria-labelledby="tab-${k}" hidden>${html}</section>`).join("");

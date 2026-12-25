@@ -31,7 +31,7 @@ UNITS = {"prim": 1, "secund": 2, "terti": 3, "terci": 3, "quart": 4, "quint": 5,
          "octogesim": 80, "octuagesim": 80, "octuagessim": 80, "octogessim": 80, "octagesim": 80, "octuagesym": 80,
          "octoagesim": 80, "ottuagesim": 80, "nonagesim": 90, "nonagessim": 90}
 WORD = r"(?:%s)(?:o|a|um|am)(?!s)" % "|".join(sorted(UNITS, key=len, reverse=True))
-ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50}
+ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
 FIXED = {   # feast days, as "month, day"; the more particular name comes first
     r"decoll?a[ct]ionis": (8, 29),               # »decolacionis« (XII/460)
     r"appari[ct]ionis (?:beati|sancti) m[iy]chaelis": (5, 8),
@@ -104,7 +104,7 @@ def number(text):
     text = text.strip(" .⁰°")
     if text.isdigit():
         return int(text)
-    if re.fullmatch(r"[IVXL]+", text):
+    if re.fullmatch(r"(?:XC)?[IVXL]+|XC", text):               # XC: the 1390s
         return roman(text)
     total, rest = 0, text.lower().replace(" ", "")
     while rest:
@@ -133,7 +133,7 @@ def year_of(clause):
         rest, total, words = clean[found.end():], 0, False
         while True:
             # number words in any case: "M°CCC°XXXmo Septimo" (X/236)
-            piece = re.match(r"[\s.,]*(?:mo)?[\s.,0]*(?:([XLVI]+)(?:mo|o|to)?(?![a-z])|((?i:%s)))" % WORD.replace("(?!s)", ""), rest)
+            piece = re.match(r"[\s.,]*(?:mo|om)?[\s.,0]*(?:((?:XC)?[XLVI]+|XC)(?:mo|o|to)?(?![a-z])|((?i:%s)))" % WORD.replace("(?!s)", ""), rest)
             if not piece:
                 break
             value = number(piece.group(1) or piece.group(2))

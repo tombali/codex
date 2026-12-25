@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # name -> (field, pattern, what it usually means)
 PATTERNS = {
-    "croatian": ("original", r"\b(?:[Mm]jesto|[Nn]ema|[Rr]iječ\w*|[Ll]istin\w+|[Rr]ukopis\w*|[Ii]zdanj\w+)\b",
+    "croatian": ("original", r"\b(?:[Mm]jesto|[Nn]ema|[Rr]iječ\w*|[Ll]istin\w+|[Rr]ukopis\w*|[Ii]zdanj\w+|[Ss]lijedi|[Ii]sprav[aeiou]\w*|[Pp]ovelj\w+|[Pp]rijepis\w*|[Pp]oleđin\w*)\b",
                  "editor's note inside the Latin"),
     "apparatus": ("original", r"\b(?:Theiner|Farlat\w*|Mon\. ?Vat|Original u|Na hrptu|Mjesto:)|„ ?„|COD\. ?DIPL",
                   "other editions, ditto marks, sheet marks"),

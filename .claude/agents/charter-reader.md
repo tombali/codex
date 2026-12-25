@@ -71,6 +71,9 @@ A short phrase, only when there is something to say:
   Robert of Naples), Croatian in Croatian (papa Ivan XXII., kralj Karlo, napuljski kralj Robert).
 - Places: today's name where you are sure (Zadar, Trogir, Zagreb, Čazma, Križevci, Székesfehérvár);
   otherwise the form in the text, as written.
+- A chapter's envoy is a canon only where the text says so (*canonicus*, *concanonicus*, *socius*); *prebendarius* or
+  *sacerdos chori* is a prebendary/prebendar.
+- Terms: keep "octave"/"osmina" (*post octavas* is a week later than the feast).
 - Titles: ban/ban, count/knez (Dalmatian town) or župan (county), chapter/kaptol, commune/komuna,
   doge/dužd, notary/bilježnik.
 - Money: pounds/libre, marks/marke, pensae/penze, hyperpers/perperi, grossi/groši, ducats/dukati.

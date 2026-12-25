@@ -49,12 +49,13 @@ YYYY-MM-DD in the note. Without it the public page shows a false doubt.
   1111–1526, **11** Bač, Kalocsa, Titel 1100–1529, **12** Bratislava 1204–1462, **16** Vác 1200–1543. Not for the CDC: 2 (from 1458), 3, 7, 8 (15th c.), 14, 15
   (family archives in Hungary). **For every volume** run `python -I pipeline/officeholders.py --volume NN`, compare the persons it finds with
   the book, cite the book where it fits or corrects (`ctoth2013`, `ctoth2019esztergom`, `ctoth2019kalocsa`, `szocs2014`), and note what does
-  not. VIII–XVII were done 2026-12-25; I–VII, XVIII and the Supplementa come with their stage 2. Read pages in the browser (`?pg=N&layout=s`, page text). Whatever is used is cited.
+  not. VIII–XVIII were done 2026-12-25; I–VII and the Supplementa come with their stage 2. Read pages in the browser (`?pg=N&layout=s`, page text). Whatever is used is cited.
 - **Papal letters give no ordinal number.** Check that a pope of that name could have been at the
   place of issue in that regnal year (VIII/426: John XXIII, 1413, not John XXII, 1319).
 - For Vols. IV and V: Matijević (1937, `matijevic1937`, in `sources/secondary/`) redates IV/198 to
   25 March 1276 (Innocent V), IV/259 to 4 July 1356 (Innocent VI), and holds V/640 (25 June 1259)
   to be a misdated copy of V/675 (1260). Our copy stops at p. 20; pp. 21–26 are missing.
+- **Vols. I–VII:** before stage 2 of each, read »Leads from the Supplementa« in `docs/review.md`: datings that Supplementa I–II give for them. Leads only; check each (user, 2026-12-25).
 - Hungaricana images may not be republished without the National Archives' permission:
   store and show links only.
 
@@ -71,7 +72,7 @@ YYYY-MM-DD in the note. Without it the public page shows a false doubt.
 - `check_dates.py` does not count »N-th day of the term / congregation / octave« (»sedecimo die termini prenotati«): it
   reports only the year. Find the term in the text and count it yourself, the term day being day 1 (XIII/362: 16th day of the
   octave of Epiphany = 28 January, as the edition). The edition miscounted XIII/101, 399 and 419,
-  XIV/96, 197, 300, 319 and 390, XV/16, 165 and 262, XVI/65, 208, 209, 229, 317 and 322, XVII/85. »octaui diei octauarum« is the eighth day of the octave (XVI/317), not the octave. Mid-Lent (»dies medii quadragesime«) is the Wednesday before Laetare, not the Sunday.
+  XIV/96, 197, 300, 319 and 390, XV/16, 165 and 262, XVI/65, 208, 209, 229, 317 and 322, XVII/85, XVIII/6, 77 and 313. »octaui diei octauarum« is the eighth day of the octave (XVI/317), not the octave. Mid-Lent (»dies medii quadragesime«) is the Wednesday before Laetare, not the Sunday.
 - St Thomas »bishop and martyr« is Becket (29 December), not the Apostle (21 December): XVI/201 and 202.
 - St Helen (»Elene regine«) is 22 May, not February (XVII/6), and St Dominic 5 August, not 4 (X/202, XVII/275 and 426): the National Archives agree.
 - An indiction that does not fit the year in a Zadar act: compare who is count of Zadar, or that the post is vacant, with the dated acts around it (XVII/204, 270, 308).

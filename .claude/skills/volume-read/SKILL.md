@@ -52,7 +52,8 @@ Then check `DIR/to_check.json` (sums for `prices.csv`, cited documents for `char
 ## Places and people
 - Where an identification is unsure, also check Engel (table `engel_settlement`; it has no
   coordinates; cite it when used) and the populus place list
-  (`../populus-early-modern-croatia/data/clean/place_authority.csv`).
+  (`sources/secondary/populus/place_authority.csv`, from github.com/tombali/populus-early-modern-croatia;
+  `gazetteer.py suggest` reads it; it also has coordinates).
 - Places named are read from the charter text, not the editor's regest, for every new volume.
 - Places of writing of royal charters 1382–1438: `python -I pipeline/itinerary.py at DATE` (cite `engeltoth2005`).
 - Places of writing the printed form does not settle go in `issue_place_ids.csv`, with certainty and

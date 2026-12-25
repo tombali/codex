@@ -65,6 +65,11 @@ VOLUMES = {
                "https://dizbi.hazu.hr/?pr=i&id=197013",
                "Collected by T. Smičiklas, edited by Stjepan Gunjača; supplemented, with list of charters and indexes, by Jakov Stipišić. Zagreb: JAZU, 1981.",
                "Sabrao T. Smičiklas, uredio Stjepan Gunjača; dopunio, sumarij i indekse izradio Jakov Stipišić. Zagreb: JAZU, 1981."),
+    "cdc-18": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. XVIII (1990)",
+               1395, 1399, "In copyright (HAZU DiZbi: InC)",
+               "https://dizbi.hazu.hr/?pr=i&id=197014",
+               "Collected by T. Smičiklas, edited by Duje Rendić-Miočević; supplemented and prepared by Miljen Šamšalović and Vesna Gamulin, Damir Karbić, Zoran Ladić, Mirjana Matijević-Sokol, Rajka Modrić and Jakov Stipišić. Zagreb: JAZU, 1990.",
+               "Sabrao T. Smičiklas, uredio Duje Rendić-Miočević; dopunili i priredili Miljen Šamšalović i Vesna Gamulin, Damir Karbić, Zoran Ladić, Mirjana Matijević-Sokol, Rajka Modrić, Jakov Stipišić. Zagreb: JAZU, 1990."),
 }
 # "M. O. D. L. no. 1971" = Hungarian National Archives, Diplomatic Archive (DL)
 DL_NUMBER = re.compile(r"[DĐ]\s?[.,=]?\s?[LId£]\s?[.,*=]{0,2}\s*(?:[Nn][or]|br)?\s?\.?\s*(\d{1,3}\.\d{3}|\d{3,6})")
