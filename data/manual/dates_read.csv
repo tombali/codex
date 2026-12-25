@@ -799,3 +799,27 @@ cdc-17-0414,day_agrees,27 May; no year in the text.
 cdc-17-0429,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
 cdc-17-0434,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
 cdc-17-0442,no_date_in_text,Rests on the edition.
+cdc-10-0234,agrees,"1337-03-27: Thursday before Laetare, Easter 20 April 1337. The program misreads the clause."
+cdc-10-0304,agrees,"1338-10-03: written out: 3 October 1338, indiction VII. The program misreads the clause."
+cdc-10-0470,agrees,1342-04-27: Saturday after St George 1342. The program misreads the clause.
+cdc-15-0113,agrees,"1375-10-27: written out: 27 October 1375, indiction XIII. The program misreads the clause."
+cdc-15-0180,agrees,1377-01-27: Tuesday after the Conversion of St Paul 1377. The program misreads the clause.
+cdc-16-0027,agrees,1379-06-28: 28 June stands at the head; 22 February is the date of a later note. The program misreads the clause.
+cdc-16-0323,agrees,"1383-11-26: written out: 26 November 1383, indiction VII. The program misreads the clause."
+cdc-16-0342,agrees,"1384-03-14: 14 March 1383 by the Incarnation, indiction VII. The program misreads the clause."
+cdc-16-0377,agrees,"1385-01-18: written out: 18 January 1385, indiction VIII. The program misreads the clause."
+cdc-17-0049,agrees,"1387-05-06: Monday, St John before the Latin Gate 1387. The program misreads the clause."
+cdc-17-0071,agrees,1387-10-28: V kal. November 1387. The program misreads the clause.
+cdc-17-0102,agrees,1388-04-26: Sunday after St Mark 1388; the century is supplied in the text. The program misreads the clause.
+cdc-17-0164,agrees,1389-09-12: Sunday after the Nativity of the Virgin 1389. The program misreads the clause.
+cdc-17-0167,agrees,1389-09-27: Monday after St Matthew 1389. The program misreads the clause.
+cdc-17-0198,agrees,"1390-04-16: Saturday before Misericordia Domini, Easter 3 April 1390. The program misreads the clause."
+cdc-17-0207,agrees,1390-06-02: Corpus Christi 1390. The program misreads the clause.
+cdc-17-0223,agrees,"1390-08-30: written out: 30 August 1390, indiction XIII. The program misreads the clause."
+cdc-17-0229,agrees,1390-11-14: Monday after St Martin 1390. The program misreads the clause.
+cdc-17-0265,agrees,1391-06-10: fourth day of the installation begun on Wednesday before St Barnabas (7 June) 1391. The program misreads the clause.
+cdc-17-0330,agrees,1392-08-24: St Bartholomew 1392. The program misreads the clause.
+cdc-17-0344,agrees,1392-11-11: III id. November 1392. The program misreads the clause.
+cdc-17-0345,agrees,1392-11-11: III id. November 1392. The program misreads the clause.
+cdc-17-0347,agrees,1392-12-08: VI id. December 1392. The program misreads the clause.
+cdc-10-0362,agrees,"1339-08-15: Assumption 1339; the second part is of Wednesday before St Scholastica 1340 (9 February), as in the heading. The program sees only the second date."

@@ -24,9 +24,10 @@ reviewed by a person, so check it against the printed edition before you quote i
 | XIV | 434 | 1367–1373 | ready for the website |
 | XV | 309 | 1374–1378 | ready for the website |
 | XVI | 430 | 1379–1385 | ready for the website |
+| XVII | 442 | 1386–1394 | ready for the website |
 
-That is 4,007 charters (25 December 2026). Some have been redated and fall outside their volume's years
-(XIV/435 is of 1273), and four in Vol. XIV are undated. The remaining volumes, I–VII, XVII–XVIII and Supplementa I–II, are still
+That is 4,449 charters (25 December 2026). Some have been redated and fall outside their volume's years
+(XIV/435 is of 1273), and four in Vol. XIV are undated. The remaining volumes, I–VII, XVIII and Supplementa I–II, are still
 to come. Each volume goes through five stages: text, dates, summaries and places, a blind second reading of a sample, and
 publication. A search of the literature for each charter has been started for Vols. X and XI and goes on
 when every volume has been through these stages. The state of each volume is in
@@ -44,7 +45,7 @@ when every volume has been through these stages. The state of each volume is in
 All counts describe surviving, edited charters, not past events.
 
 ## Editions used
-- *Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae*, vols. VIII–XVI (4,007 charters). For 39 of them,
+- *Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae*, vols. VIII–XVII (4,449 charters). For 39 of them,
   37 in Vol. XVI, it prints only a summary and the source, without the text.
 - Where a newer edition prints a charter again, its text replaces the CDC's. This is so for 68 charters
   (`data/manual/editions.csv`): Porčić 2017 (42), Popić and Bećir 2022 (13) and 2023 (2), Halász and Miljan 2014
@@ -81,10 +82,10 @@ the commits name a model, Claude Sonnet 5.5, and on later days they disagree wit
 | Model | Work | First – last day | Replies |
 |---|---|---|---|
 | Claude Opus 5.5 | main sessions | 2026-12-08 – 2026-12-24 | 10,081 |
-| Claude Opus 5.6 | main sessions | 2026-12-24 – 2026-12-25 | 778 |
+| Claude Opus 5.6 | main sessions | 2026-12-24 – 2026-12-25 | 812 |
 | Claude Opus 5.5 | other agents | 2026-12-08 – 2026-12-24 | 1,743 |
 | Claude Haiku 5.5 | other agents | 2026-12-24 – 2026-12-25 | 4 |
-| Claude Opus 5.6 | other agents | 2026-12-24 – 2026-12-25 | 284 |
+| Claude Opus 5.6 | other agents | 2026-12-24 – 2026-12-25 | 289 |
 | Claude Sonnet 5.5 | reading the charters (`charter-reader`) | 2026-12-08 – 2026-12-25 | 573 |
 <!-- models:end -->
 

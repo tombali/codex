@@ -6380,7 +6380,7 @@ cdc-17-0114,action,Debt or payment,machine
 cdc-17-0118,action,Boundaries or possession,machine
 cdc-17-0119,action,Boundaries or possession,machine
 cdc-17-0120,issuer,Town or commune,machine
-cdc-17-0120,action,Agreement or oath,machine
+cdc-17-0120,action,Order or mandate,machine
 cdc-17-0121,issuer,Town or commune,machine
 cdc-17-0121,action,Dispute or settlement,machine
 cdc-17-0123,issuer,Ban or magnate,machine
@@ -6664,7 +6664,7 @@ cdc-17-0359,action,Debt or payment,machine
 cdc-17-0361,issuer,Ban or magnate,machine
 cdc-17-0361,action,Order or mandate,machine
 cdc-17-0364,issuer,Town or commune,machine
-cdc-17-0364,action,"Letter, report or note",machine
+cdc-17-0364,action,Order or mandate,machine
 cdc-17-0365,issuer,King or queen,machine
 cdc-17-0367,issuer,Chapter,machine
 cdc-17-0368,issuer,Town or commune,machine
@@ -6791,3 +6791,4 @@ cdc-17-0306,action,Privilege or permission,machine
 cdc-17-0307,action,Privilege or permission,machine
 cdc-17-0353,action,"Family, dowry or will",machine
 cdc-17-0428,action,Order or mandate,machine
+cdc-17-0151,archive,Other,machine

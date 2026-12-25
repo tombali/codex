@@ -3,6 +3,10 @@
 Newest first.
 
 ## 2026-12-25
+- Vol. XVII stage 5: in the site (4,449 charters); README counts.
+- `check_dates.py`: a hand reading in `dates_read.csv` that agrees and names the stored date overrules a misread clause; 24 false date doubts (X, XV–XVII) and 10 settled year flags closed.
+- Vol. XVII stage 4: blind second reading of 50 charters; 15 summaries corrected (EN, HR), acts of 120 and 364, archive of 151, Siena (pl-1559) in 178.
+- `classify.py`: charters printed from Smičiklas's modern copies count under the archive of the original; 5 values changed (XVI/417 and four in XVII).
 - Vols. VIII–XVI: office-holders compared with the Subsidia series; 22 references added (`ctoth2019esztergom`, `ctoth2019kalocsa`, `szocs2014`), date note of IX/435 extended.
 - `officeholders.py`: charters naming provosts, canons and palatines the Subsidia books list. `itinerary.py`: royal itineraries 1382–1438.
 - Vol. XVII stage 3: 442 summaries (EN, HR), 958 place mentions (556 linked), 50 places, 69 sums, 2 links, categories; dates of 276 and 414 corrected.

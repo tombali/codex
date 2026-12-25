@@ -2629,3 +2629,23 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 **Open**
 - The office-holders of VIII–XVI not looked up, listed in `docs/review.md`.
 - Stage 4 (`volume-verify`): start with `/clear`, then `/new-volume cdc_vol17_1386-1394.pdf`. Nothing committed.
+
+## 2026-12-25 — Vol. XVII, stage 4 (verification)
+**Done**
+- Blind second reading of 50 charters (one agent, about 0.16M tokens), compared and settled against the Latin; table and decisions in `docs/review.md`.
+- 15 summaries corrected in both languages, seven of the sample wrong in content (22, 97, 246, 254, 265, 290, 380); acts of 120 and 364; Siena identified in 178.
+- `classify.py`: a charter printed from Smičiklas's modern copy counts under the archive of the original; five values changed, one in XVI, each read. Build and checks run
+  without the web part: only the known XII/495–409.
+**Decided**
+- XVI/417 goes to the Begna archive like the others of its kind (replaces the decision of stage 4 of XVI).
+**Open**
+- Stage 5 (`volume-publish`): start with `/clear`, then `/new-volume cdc_vol17_1386-1394.pdf`. Nothing committed.
+
+## 2026-12-25 — Vol. XVII, stage 5 (publication)
+**Done**
+- `build.py`: 4,449 charters in the site, all 442 of Vol. XVII; only the known XII/495–409 on the problem list. README counts. No website code changed, so no look in the browser.
+- 24 charters (14 in XVII, 4 in X, 2 in XV, 4 in XVI) showed a date doubt that was only the program's misreading; each recomputed and closed. Ten year flags settled earlier closed too.
+**Decided**
+- A date the program misreads gets a row in `dates_read.csv` (»agrees«, with the stored date as YYYY-MM-DD in the note); added to the skill `volume-dates`.
+**Open**
+- Next: Vol. XVIII, stage 0 (`/clear`, then `/new-volume` with the Vol. XVIII file). Stage 6 for XVII waits until all CDC volumes are through stage 5. Nothing committed.

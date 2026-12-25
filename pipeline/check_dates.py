@@ -3,7 +3,8 @@
 Usage: python pipeline/check_dates.py
 Reads db/codex.sqlite (run 02_build_db.py first) and writes data/review/dates_volNN.csv.
 Verdicts: agrees (year and day), year_agrees (no day could be worked out), differs, not_read,
-and by_hand_* for those the program cannot read, taken from data/manual/dates_read.csv.
+and by_hand_* for those the program cannot read, taken from data/manual/dates_read.csv; also for those it
+misreads (»differs«), if the row says »agrees« and its note holds the stored date as YYYY-MM-DD.
 A difference is a question to be settled by a person, not proof that the edition is wrong:
 the OCR may be at fault, or the rule here. 02_build_db.py flags every `differs`.
 """
@@ -337,6 +338,9 @@ def main():
         stored = f"{year}-{month or 0:02d}-{day or 0:02d}"
         if verdict == "not_read" and doc in by_hand:      # what a reading of the whole text found
             verdict, found = "by_hand_" + by_hand[doc]["result"], by_hand[doc]["note"]
+        # the program misread the clause: only while the note names the date stored now, so a later change asks again
+        elif verdict == "differs" and doc in by_hand and by_hand[doc]["result"] == "agrees" and stored in by_hand[doc]["note"]:
+            verdict, found = "by_hand_agrees", by_hand[doc]["note"]
         out.setdefault(doc[4:6], []).append(
             {"id": doc, "stored": stored, "date_line": date_text, "from_text": found,
              "verdict": verdict, "clause": clause.strip()[:220]})

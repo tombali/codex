@@ -387,3 +387,13 @@ cdc-16-0387,document,,parser:no_text,confirmed,,checked on scan: only summary an
 cdc-16-0388,document,,parser:no_text,confirmed,,checked on scan: only summary and source printed
 cdc-16-0392,document,,parser:no_text,confirmed,,"only summary and source printed: so the preface says of charters in Tkalčić, Laszowski and Radonić; PDF text layer read, not the scan"
 cdc-16-0399,document,,parser:no_text,confirmed,,"only summary and source printed: so the preface says of charters in Tkalčić, Laszowski and Radonić; PDF text layer read, not the scan"
+cdc-17-0171,document,,year_differs_from_summarium:1389,fixed,,see date_checks.csv
+cdc-17-0217,document,,year_differs_from_summarium:1390,fixed,,see date_checks.csv
+cdc-17-0311,document,,year_differs_from_summarium:1392,fixed,,see date_checks.csv
+cdc-17-0198,document,,year_differs_from_summarium:1390,fixed,,heading corrected by the edition's errata; see document_overrides.csv
+cdc-17-0239,document,,year_differs_from_summarium:1291,confirmed,,"the text has 1390 by the Incarnation, indiction XIV: 8 March 1391; the Summarium's 1291 is a misprint"
+cdc-17-0280,document,,year_differs_from_summarium:1381,confirmed,,the text has 1391; the Summarium's 1381 is a misprint
+cdc-17-0303,document,,year_differs_from_summarium:1392,confirmed,,the text has 1391; see date_checks.csv
+cdc-17-0180,document,,parser:no_year,fixed,,see date_checks.csv
+cdc-16-0060,document,,year_differs_from_summarium:1380,fixed,,see date_checks.csv
+cdc-13-0322,document,,year_differs_from_summarium:1364,confirmed,,the Summarium's 1364 is a misprint; see date_checks.csv

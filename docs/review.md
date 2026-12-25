@@ -2446,6 +2446,39 @@ Doubtful dates, the edition's kept unless said (`date_checks.csv`): 31 (Dubrovni
   105 and 111: Michael son of Dominic, »formerly provost of Zagreb«, is before the book's list (p. 74, from 1389). Our own observations.
 - **Links:** 163 is given the act of 140 and 353 that of 198, the letters they seem to transcribe; the copied texts are not printed there.
 
+### Blind second reading, Vol. XVII (2026-12-25)
+50 charters of Vol. XVII (`second_reading.py prepare --volume 17`), read by a fresh agent from the Latin and the source notes only (about 157k tokens). Agreement between
+two machine readings, **not** accuracy. The counts are from before the corrections below.
+
+| Field | Same | Differed | Second reader gave none |
+|---|---|---|---|
+| date | 49 | 0 | 1 |
+| issuer | 50 | 0 | 0 |
+| action | 45 | 5 | 0 |
+| form | 49 | 1 | 0 |
+| text rests on | 49 | 1 | 0 |
+| archive | 48 | 2 | 0 |
+| prices | 13 charters | 0 | 0 |
+
+Summaries, places of writing, places named and links were compared by eye; the Latin was read again for 33 of the 50 (190 and 380 only in part), and for 253 and 364 outside the sample.
+
+Settled against the text:
+- **Summaries** corrected in both languages. Wrong: 254 (only one side was to bring more documents; the other declared it had none), 380 (the Tatar side did redeem its half),
+  246 (Stephen is the grandson of Ban Mykch, not his son), 265 (the king's rebels did object), 22 (the witnesses swore before a notary, not before the counts; who did what to the ship),
+  290 (*litterae fassionales* are a declaration, not a »confessional letter«), 97 (the galliot was to be armed by Šibenik, not fitted out for it).
+  Unclear or incomplete: 62 (the envoy did not go), 102, 154, 250, 281, 379, 404 (galliot).
+- **Beyond the sample:** 253 had the same fault as 246. 390 and 394 have the descent right; XIV/41 is about the ban's son himself. No other statution of XVII that we call unopposed has
+  the clause of 265 (searched by its wording only).
+- **Act:** 120 and 364 to Order or mandate, as the other instructions to envoys. XIV/225 stays a letter (»copia littere«).
+- **Source rule (`classify.py`, every volume; 5 values changed, each read):** a charter printed from Smičiklas's modern copy in the Academy counts under the archive that held the original,
+  whatever the order of the words: 16-0417, 17-0128, 17-0269, 17-0322, 17-0427 are now Posedarje (Begna family). This replaces the decision on XVI/417 above. 17-0151 (parish church
+  of Rab) is Other, by hand.
+- **Place:** »Scenis« in 178 is Siena (hospital of Santa Maria della Scala); our own identification.
+
+Kept as they were (judgement calls): 224 (no date in the text; ours follows the edition); the acts of 290, 302 and 428 (the underlying acts are XIV/347, 279 and 386, whose texts the edition
+leaves out here); 289 (making women heirs: a privilege); 132 as a new act (it confirms customs, not an earlier charter); 49 (archive unknown: a private owner named in Laszowski's edition);
+97 (a 17th-century copy).
+
 ## Office-holders in Vols. VIII–XVI against the Subsidia series (2026-12-25)
 `officeholders.py` finds 107 passages: Esztergom 18, Nitra 3, Kalocsa, Bač and Titel 28, Bratislava 2, Vác 0, palatines to 1342 56. About half name no person. The persons named
 were compared with Subsidia 5, 9 and 11, except those listed as not looked up below.

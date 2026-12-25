@@ -67,6 +67,9 @@ EDITIONS = [
 MODERN_COPYIST = r"\bPrepisao (?:D\.|Desz\w+|Ivan|Karlo) \w+(?=.*\b[Oo]riginal(?:a|\b(?! prijepis)))"
 
 
+ACADEMY_COPIES = r"\bu\s+Arhivu\s+(?:Jugoslavenske\s+akademije|JAZU)(?:\s+u\s+Zagrebu)?"
+
+
 def first(rules, text, at_start=False):
     for label, pattern in rules:
         if (re.match if at_start else re.search)(pattern, text, re.I):
@@ -100,7 +103,9 @@ def classify(regest, source_note):
     yield "tradition", (("From a manuscript book" if in_codex else earliest(TRADITIONS, rests_on))
                         or ("From a manuscript book" if lucius_notes else None)
                         or ("From a printed work" if re.search(PRINTED, source_note) else "unknown"))
-    yield "archive", earliest(ARCHIVES, source_note, re.I) or "unknown"
+    # printed from Smičiklas's modern copy: the archive is the one that held the original, not the Academy that keeps the copy
+    held = re.sub(ACADEMY_COPIES, "", source_note) if re.search(r"rijepis\w* .*Smičiklas|Smičiklas\w* prijepis|rijepis iz originala", source_note, re.S) else source_note
+    yield "archive", earliest(ARCHIVES, held, re.I) or earliest(ARCHIVES, source_note, re.I) or "unknown"
     for label, pattern in EDITIONS:
         if re.search(pattern, source_note):
             yield "edition", label

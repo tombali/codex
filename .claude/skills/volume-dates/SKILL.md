@@ -6,6 +6,8 @@ description: Stage 2 of a volume, and ANY time a charter's date is judged or cha
 # Stage 2: dates and apparatus
 Tools: `pipeline/build.py` (rebuild and check), `show.py` (look), `manual.py` (edit tables), `page.py` (scan).
 `python pipeline/check_dates.py` writes `data/review/dates_volNN.csv`.
+A date that is right but that the program misreads (»differs«): recompute it, then a row in `data/manual/dates_read.csv`, result `agrees`, the stored date as
+YYYY-MM-DD in the note. Without it the public page shows a false doubt.
 
 ## Dates
 - **Never trust the edition's date.** Smičiklas's editions can date a charter wrongly. Check every
