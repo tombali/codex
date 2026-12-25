@@ -54,6 +54,7 @@ Then check `DIR/to_check.json` (sums for `prices.csv`, cited documents for `char
   coordinates; cite it when used) and the populus place list
   (`../populus-early-modern-croatia/data/clean/place_authority.csv`).
 - Places named are read from the charter text, not the editor's regest, for every new volume.
+- Places of writing of royal charters 1382–1438: `python -I pipeline/itinerary.py at DATE` (cite `engeltoth2005`).
 - Places of writing the printed form does not settle go in `issue_place_ids.csv`, with certainty and
   the reason. A name match alone is `doubtful`; field names stay unidentified.
 - People (`persons.csv`, `person_mentions.csv`, pilot so far): quote the words of the text; one name is

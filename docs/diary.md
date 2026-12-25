@@ -2617,3 +2617,15 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 **Open**
 - 43 and 45 rest on the edition's text alone. Academy and Dubrovnik charters were not looked for in Hungaricana.
 - Stage 3 (`volume-read`): start with `/clear`, then `/new-volume cdc_vol17_1386-1394.pdf`. Nothing committed.
+
+## 2026-12-25 — Vol. XVII, stage 3 (readings); the Subsidia series
+**Done**
+- 442 summaries in two languages, 958 place mentions (556 linked), 50 places, 69 sums, categories. Details in `docs/volumes/cdc_vol17_1386-1394.md`, doubts in `docs/review.md`.
+- The contents of all 16 Subsidia volumes were looked at: 1, 4 and 6 are directly useful, 5, 9–13 and 16 for office-holders. New: `itinerary.py`, `officeholders.py`.
+- Vols. VIII–XVI checked for office-holders: 21 charters agree with the books and cite them, IX/435 stays doubtful with a better reason; some persons are not looked up yet.
+- Build and checks run without the web part: only the known XII/495–409.
+**Decided**
+- Every volume, past and future, is checked against the Subsidia series (user).
+**Open**
+- The office-holders of VIII–XVI not looked up, listed in `docs/review.md`.
+- Stage 4 (`volume-verify`): start with `/clear`, then `/new-volume cdc_vol17_1386-1394.pdf`. Nothing committed.

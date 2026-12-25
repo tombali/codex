@@ -2433,3 +2433,26 @@ Doubtful dates, the edition's kept unless said (`date_checks.csv`): 31 (Dubrovni
 - **6**: St Helen on 22 May (as XVI/157 and XVII/413); the National Archives agree.
 - **127**: the original is one of five records of the same day (DL 50043–50047); the images were not compared.
 - Links: 419 to XIII/202 or 203; the copied charters of 353 and 362 have two dates in the edition.
+
+## Vol. XVII, stage 3: readings (2026-12-25)
+- **Places of writing not identified or doubtful:** 37, 51, 91, 93, 147, 201, 215 (castle Rog), 217 (Velouici), 283, 289, 290, 302, 335, 343, 344, 345, 347, 378 (Zuchan),
+  405, 442 (Ston, doubtful).
+- **Royal charters whose place differs from the itinerary on the same day:** 71, 107, 208, 339, 385, 409. Probably issued by the chancery in Buda while the king was
+  elsewhere (our own explanation); dates unchanged.
+- **Identifications, doubtful:** Kneginec, Glavnica, Moravče, Čiče, Vugrovec, Rakitovec, Ljubač, Vojnovec Kalnički and Virje (the last two after Engel); Puncte dure = Vir follows the
+  editor. Left open: Konska and Konschicha, Selyn (386), Zaua Zenth-Demeter (369), Velika (283), Gora (214).
+- **Provosts:** 57 names Nicholas, provost of Požega, on 24 July 1387, earlier than the first in C. Tóth 2013, p. 57 (Rogerius, 1390). 82 names John, provost of »ecclesia
+  Albensis«, on 30 November 1387: not among the Transylvanian provosts there (p. 37: Ladislaus to 1386, Nicholas Bebek from 1388); Székesfehérvár was not compared.
+  105 and 111: Michael son of Dominic, »formerly provost of Zagreb«, is before the book's list (p. 74, from 1389). Our own observations.
+- **Links:** 163 is given the act of 140 and 353 that of 198, the letters they seem to transcribe; the copied texts are not printed there.
+
+## Office-holders in Vols. VIII–XVI against the Subsidia series (2026-12-25)
+`officeholders.py` finds 107 passages: Esztergom 18, Nitra 3, Kalocsa, Bač and Titel 28, Bratislava 2, Vác 0, palatines to 1342 56. About half name no person. The persons named
+were compared with Subsidia 5, 9 and 11, except those listed as not looked up below.
+- **Agree with the charter's date, cited on its page:** VIII/64, 139; IX/62, 66, 69, 70, 84, 89, 230; X/20, 28, 50, 111, 314; XI/425, 432; XII/273; XIV/143, 147, 171, 294.
+- **IX/435** (1330): names Philip as palatine, who was dead by August 1327. Still doubtful; the list of dignitaries cannot be of 1330 (our own conclusion).
+- **XIV/143** (27 June 1369) and **XII/273** (Albert, lector of Bač, August 1356) are later than the last dates the book gives for these men.
+- **XI/434** (28 January 1350) names Nicholas on the very day the pope gave his provostship to Thomas of Telegd (p. 23): no conflict.
+- **Not looked up:** X/425 (provost Nicholas, 14 February 1341: he would be the Nicholas of Vásár before the pages read); the custodes in XII/310 and 314; Dominic of St Thomas
+  (XII/206); the canons in VIII/120 and XVI/206; Bač archdeacon Mike (VIII/216) and lector Thomas (IX/62).
+- False finds or no office-holder of the books: XII/277 (a Pécs charter), IX/31 (Buda), XII/369 (no name), XII/443 (only the bishop of Nitra).

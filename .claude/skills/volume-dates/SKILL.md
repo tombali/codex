@@ -35,6 +35,19 @@ Tools: `pipeline/build.py` (rebuild and check), `show.py` (look), `manual.py` (e
 
   The book does not say what the royal chancery, bans or magnates did at Christmas: flag those.
   Also useful: https://en.wikipedia.org/wiki/More_veneto , .../Florentine_calendar , .../Pisan_calendar.
+- **Royal charters 1382–1438:** run `python -I pipeline/itinerary.py check --volume NN` and compare place and day with the royal itinerary
+  (`engeltoth2005`). Read the footnote on the printed page: the authors correct some charters of the CDC. The great chancery could stay in
+  Buda while the king travelled, so a different place alone does not make a date wrong.
+- **Office-holders and itineraries** (user, 2026-12-25): the series *Subsidia ad historiam medii aevi Hungariae inquirendam*,
+  https://library.hungaricana.hu/en/collection/mltk_mol_egyedi_kiadvanyok_sub_ad_hist_medii_aevi_hung_inq/ . Contents of all 16
+  looked at 2026-12-25 (not read through). Use: **1** royal itineraries 1382–1438 (`itinerary.py`); **4** provosts 1387–1437
+  (`ctoth2013`: Zagreb p. 74, Čazma 30, Požega 57, Bosnia/Đakovo 24, Kő 63, Titel 64, Pécs 55; viewer page = printed + 1);
+  **6** land counts of Križevci (local copy, `halaszmiljan2014`). When such a person dates or witnesses a charter: **5** palatines
+  to 1342 (corrections to the list of palatines and deputies, p. 259 on), **9** Esztergom 1100–1543 (corrections in **13**), **10** Nitra
+  1111–1526, **11** Bač, Kalocsa, Titel 1100–1529, **12** Bratislava 1204–1462, **16** Vác 1200–1543. Not for the CDC: 2 (from 1458), 3, 7, 8 (15th c.), 14, 15
+  (family archives in Hungary). **For every volume** run `python -I pipeline/officeholders.py --volume NN`, compare the persons it finds with
+  the book, cite the book where it fits or corrects (`ctoth2013`, `ctoth2019esztergom`, `ctoth2019kalocsa`, `szocs2014`), and note what does
+  not. VIII–XVII were done 2026-12-25; I–VII, XVIII and the Supplementa come with their stage 2. Read pages in the browser (`?pg=N&layout=s`, page text). Whatever is used is cited.
 - **Papal letters give no ordinal number.** Check that a pope of that name could have been at the
   place of issue in that regnal year (VIII/426: John XXIII, 1413, not John XXII, 1319).
 - For Vols. IV and V: Matijević (1937, `matijevic1937`, in `sources/secondary/`) redates IV/198 to

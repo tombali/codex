@@ -18,6 +18,8 @@ Croatian translations. Design: `docs/architecture.md`.
   New extraction, identification or translation steps must record their doubts the same way.
 - **Never trust the edition's date, and the year did not start on 1 January everywhere.** Before judging
   or changing any date, load the `volume-dates` skill. Doubtful dates are flagged, not silently changed.
+- **Check every volume, past and future, against the Subsidia series** (Hungaricana; user, 2026-12-25): itineraries, provosts,
+  palatines, chapter dignitaries, for dates, places and people. Which book covers what: skill `volume-dates`, "Office-holders".
 - **Cite secondary literature.** Whatever is taken from a book or article is recorded in
   `data/manual/literature.csv` and `charter_literature.csv` and shown on the page that uses it.
   Say plainly when a conclusion is the project's own and not the author's.
@@ -69,6 +71,11 @@ Croatian translations. Design: `docs/architecture.md`.
 - `python pipeline/anjou.py match --volume 10 [--new]` | `show 18 608` | `list`: CDC charters matched to the regests
   of the local Anjou-kori oklevéltár PDFs (CDC citation, DL/DF number, date); leads in `data/review/anjou_volNN.csv`.
 - `python -I pipeline/porcic.py list|text 25.1`: Porčić 2017 (Serbian rulers' charters in Dubrovnik): CDC charters in it, decoded texts.
+- `python -I pipeline/itinerary.py at 1394-03-27 | check --volume 17`: where Queen Mary, King Sigismund and their queens were, 1382–1438
+  (Engel–C. Tóth 2005, `engeltoth2005`, local PDF; printed page = PDF page − 2). Use it for every royal charter of those years: place, date
+  and doubtful year (user, 2026-12-25).
+- `python -I pipeline/officeholders.py --volume 17 [--office esztergom]`: charters naming provosts, canons and palatines whom the Subsidia books list
+  (stage 2 of every volume; which book and page: skill `volume-dates`).
 - `python pipeline/searches.py next|log|batch|known|status|blocked|todo|have`: the literature search (skill `volume-search`).
   `have WORDS|URL` before any download: is the work already in `literature.csv`, `sources/` or the search log?
 - `python pipeline/links.py suggest --volume 13 [--all]`: dates a volume's apparatus cites, matched to charters (for `charter_links.csv`).

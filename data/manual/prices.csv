@@ -536,3 +536,72 @@ cdc-16-0425,sale,estate,120,mk,,unreviewed,pro centum et viginti marcis denarior
 cdc-16-0427,sale,house,90,du,,unreviewed,pro pretio et nomine pretii ducatorum nonaginta,,
 cdc-16-0430,sale,vineyard,113,lp,3,unreviewed,librarum centum et tresdecim denariorum paruorum,,
 cdc-16-0001,sale,land,450,fl,,doubtful,florenorum quatuor centum et quinquaginta auri,"The price clause has 150, the receipt 450 florins","U odredbi o cijeni stoji 150, u potvrdi primitka 450 florena"
+cdc-17-0009,auction,house,300,lp,,unreviewed,libras trecentas soldorum paruorum,,
+cdc-17-0014,sale,land,13,pp,,unreviewed,pretio yperperorum XIII,,
+cdc-17-0017,auction,land,150,lp,2,unreviewed,libras centum et quinqueginta soldorum paruorum,,
+cdc-17-0020,sale,land,6,mk,,unreviewed,sex marcis denariorum,,
+cdc-17-0022,sale,boat,550,du,,unreviewed,pretio ducatorum quingentorum et quinquaginta auri,,
+cdc-17-0023,sale,house,900,lp,,unreviewed,librarum noningentarum soldorum paruorum,,
+cdc-17-0031,sale,land,300,pp,,unreviewed,"dedi in venditione dicto Palco, viro meo, pro perperis trecentis",The lands were given back to the seller,Zemlje su vraćene prodavateljici
+cdc-17-0032,sale,house,35,lp,,unreviewed,librarum triginta quinque soldorum paruorum,A third of a house,Trećina kuće
+cdc-17-0035,sale,house,80,lp,,unreviewed,librarum octuaginta soldorum paruorum,,
+cdc-17-0049,sale,land,12,ps,,unreviewed,duodecim pensis denariorum,,
+cdc-17-0074,sale,house,30,du,,unreviewed,ducatos triginta auri,Half of a palace and a quarter of a walled house,Polovica palače i četvrtina zidane kuće
+cdc-17-0077,sale,vineyard,91,lp,,unreviewed,librarum nonaginta unius et soldorum septem paruorum,91 pounds and 7 soldi,91 libra i 7 solida
+cdc-17-0086,sale,land,9,lp,,unreviewed,librarum nouem denariorum paruorum,,
+cdc-17-0092,pledge,estate,5,mk,,unreviewed,pro V marcis denariorum,,
+cdc-17-0100,sale,vineyard,80,lp,1.5,unreviewed,pro precio librarum octuaginta paruorum,,
+cdc-17-0102,sale,land,20,mk,,unreviewed,pro viginti marcis denariorum,,
+cdc-17-0109,sale,land,220,lp,32,unreviewed,librarum ducentarum et uiginti paruorum,,
+cdc-17-0115,pledge,estate,8,mk,,unreviewed,pro octo marcis promptorum denariorum regalium,,
+cdc-17-0128,sale,land,90,lp,,unreviewed,pro precio librarum nonaginta paruorum,,
+cdc-17-0131,auction,estate,1400,lp,,unreviewed,libras mille quadringentas soldorum paruorum,,
+cdc-17-0144,sale,land,7,mk,,unreviewed,pro septem marcis denariorum Weniensium,,
+cdc-17-0145,sale,estate,5,mk,,unreviewed,pro quinque marcis denariorum,,
+cdc-17-0162,auction,house,525,lp,,unreviewed,libras quingentas viginti quinque solidorum paruorum,,
+cdc-17-0167,sale,land,15,fl,,unreviewed,pro quindecim florenis in specie et pro vna marcha denariorum,15 florins and one mark of denarii,15 florena i jedna marka denara
+cdc-17-0170,sale,land,5,lp,,unreviewed,pro pretio librarum quinque paruorum,,
+cdc-17-0171,sale,land,5,lp,,unreviewed,precio et nomine precii librarum quinque soldorum paruorum,,
+cdc-17-0172,sale,land,140,lp,32,unreviewed,pro precio librarum centum et quadraginta paruorum,,
+cdc-17-0179,sale,vineyard,30,lp,,unreviewed,pro pretio et nomine precii librarum triginta paruorum usualis monete,,
+cdc-17-0184,sale,land,130,lp,32,unreviewed,pro precio librarum centum et triginta paruorum,,
+cdc-17-0185,sale,vineyard,50,lp,,unreviewed,hec pro libris quinquaginta paruorum,,
+cdc-17-0186,auction,land,900,lp,100,unreviewed,libras noningentas paruorum,,
+cdc-17-0187,sale,land,100,lp,20,unreviewed,pro precio et nomine precii librarum centum paruorum,,
+cdc-17-0196,sale,house,60,lp,,unreviewed,precio et nomine precii librarum sexaginta paruorum,,
+cdc-17-0200,sale,land,5,lp,,unreviewed,pro pretio librarum quinque soldorum paruorum,,
+cdc-17-0205,sale,land,10,fl,,unreviewed,pro decem florenis in auro,,
+cdc-17-0206,sale,house,1000,lp,,unreviewed,pro precio et nomine precii librarum mille paruorum,,
+cdc-17-0209,sale,vineyard,12,fl,,unreviewed,pro duodecim florenis auri plene,,
+cdc-17-0217,pledge,estate,4000,du,,unreviewed,ducatos quatuor millia boni auri et iusti ponderis,The castle of Slunj with a village,Grad Slunj sa selom
+cdc-17-0227,sale,house,100,lp,,unreviewed,precio et nomine precii librarum centum paruorum,,
+cdc-17-0229,sale,estate,30,fl,,unreviewed,"pro triginta florenis, numis duobus",30 florins and two denarii,30 florena i dva denara
+cdc-17-0231,sale,land,20,fl,,unreviewed,pro viginti florenis auri et viginti bardis,20 florins and 20 bardi,20 florena i 20 barda
+cdc-17-0235,sale,house,500,du,,unreviewed,ducatorum quingentorum boni et puri auri,,
+cdc-17-0261,sale,land,200,lp,,unreviewed,libras ducentas denariorum paruorum,,
+cdc-17-0262,sale,land,80,du,,unreviewed,ducatorum octuaginta auri boni puri,,
+cdc-17-0269,sale,saltpans,550,du,,unreviewed,ducatorum quingentorum quinquaginta boni et puri auri,Sixteen salt pans,Šesnaest solana
+cdc-17-0283,sale,land,40,mk,,unreviewed,vendidisse ymo vendiderunt quadraginta marcis denariorum bonorum pro tempore currencium,Two thirds of the land,Dvije trećine zemlje
+cdc-17-0308,sale,land,12,lp,1,unreviewed,librarum duodecim paruorum,,
+cdc-17-0314,pledge,estate,320,fl,,unreviewed,pro trecentis et viginti florenis auri per spatium viginti septem annorum,"Three villages, pledged for 27 years; 200 florins paid so far","Tri sela, založena na 27 godina; dosad isplaćeno 200 florena"
+cdc-17-0317,sale,land,11.5,du,,unreviewed,ducatorum vndecim cum dimidio auri,,
+cdc-17-0322,auction,saltpans,221,du,,unreviewed,ducatorum ducentorum viginti unius boni auri,The yield of nine and three-quarter salt pans for 22 years,Prihod devet solana i triju četvrtina jedne solane na 22 godine
+cdc-17-0328,sale,vineyard,100,lp,4,unreviewed,librarum centum paruorum,,
+cdc-17-0331,sale,house,45,lp,,unreviewed,librarum quadraginta quinque paruorum,,
+cdc-17-0346,sale,house,600,du,,unreviewed,ducatorum auri boni et iusti ponderis sexcentorum,,
+cdc-17-0367,sale,land,200,du,,unreviewed,pro precio ducatorum ducentorum auri boni puri,,
+cdc-17-0368,auction,land,20,lp,,unreviewed,libras viginti paruorum,,
+cdc-17-0383,sale,land,80,lp,3,unreviewed,pro pretio libarum octuaginta paruorum,,
+cdc-17-0388,auction,land,172,du,3,unreviewed,ducatorum centum septuaginta duorum auri,"Garden of three gonjaji, sold for debt","Vrt od tri gonjaja, prodan zbog duga"
+cdc-17-0397,auction,land,300,lp,,unreviewed,libras trecentas denariorum paruorum,"Four plots with a mill, sold for debt","Četiri ždrijeba s mlinom, prodano zbog duga"
+cdc-17-0406,sale,land,8,pp,,unreviewed,yperperis octo grossorum de Raguxio,,
+cdc-17-0412,sale,saltpans,150,du,,unreviewed,pro pretio centum et quinquaginta ducatorum auri,Nine salt pans,Devet solana
+cdc-17-0413,pledge,estate,10,fl,,unreviewed,decem florenos auri,Added to an earlier pledge of 50 florins,Uz raniji zalog od 50 florena
+cdc-17-0417,sale,land,150,du,24,unreviewed,ducatorum auri centum quinquaginta,,
+cdc-17-0421,sale,estate,8,mk,,unreviewed,pro octo marcis denariorum bonorum,,
+cdc-17-0426,sale,estate,9600,du,,unreviewed,pro nouem milibus et sexcentis ducatis auri puri,"The castle of Ribnik with its districts, villages and tolls","Grad Ribnik s kotarima, selima i daćama"
+cdc-17-0429,auction,other,800,lp,,unreviewed,libras octingentas denariorum paruorum,"Half of the mills and fulling mills, with garden and land",Polovica mlinova i valjaonica s vrtom i zemljom
+cdc-17-0430,auction,land,200,lp,14,unreviewed,pretio ducentarum librarum paruorum,,
+cdc-17-0435,sale,goods,925,lp,,unreviewed,libras noningentas viginti quinjue soldorum paruorum,462.5 modii of wine,"462,5 modija vina"
+cdc-17-0436,pledge,estate,13000,fl,,unreviewed,pro tredecim milibus florenorum auri,The castle of Cheresnek,Grad Cheresnek
+cdc-17-0440,pledge,estate,1000,fl,,unreviewed,pro mille florenis auri,With the church of St Bartholomew,S crkvom sv. Bartola

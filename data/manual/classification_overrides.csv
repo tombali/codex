@@ -6246,3 +6246,548 @@ cdc-16-0386,issuer,King or queen,machine
 cdc-15-0043,form,New act,machine
 cdc-13-0021,form,New act,machine
 cdc-16-0264,form,New act,machine
+cdc-17-0161,tradition,Copy or transcript,machine
+cdc-17-0001,issuer,Private persons,machine
+cdc-17-0001,action,Debt or payment,machine
+cdc-17-0002,action,Privilege or permission,machine
+cdc-17-0004,issuer,County or court official,machine
+cdc-17-0004,action,"Letter, report or note",machine
+cdc-17-0005,issuer,Chapter,machine
+cdc-17-0006,issuer,Chapter,machine
+cdc-17-0006,action,Dispute or settlement,machine
+cdc-17-0007,issuer,Private persons,machine
+cdc-17-0007,action,"Family, dowry or will",machine
+cdc-17-0008,issuer,Chapter,machine
+cdc-17-0009,issuer,Town or commune,machine
+cdc-17-0011,issuer,Private persons,machine
+cdc-17-0012,issuer,Private persons,machine
+cdc-17-0013,issuer,County or court official,machine
+cdc-17-0013,action,Dispute or settlement,machine
+cdc-17-0014,issuer,Private persons,machine
+cdc-17-0015,issuer,Town or commune,machine
+cdc-17-0015,action,Agreement or oath,machine
+cdc-17-0016,issuer,Private persons,machine
+cdc-17-0016,action,Agreement or oath,machine
+cdc-17-0017,issuer,Town or commune,machine
+cdc-17-0018,issuer,Private persons,machine
+cdc-17-0019,issuer,Private persons,machine
+cdc-17-0020,issuer,County or court official,machine
+cdc-17-0021,issuer,Ban or magnate,machine
+cdc-17-0021,action,Privilege or permission,machine
+cdc-17-0022,issuer,Town or commune,machine
+cdc-17-0023,issuer,Private persons,machine
+cdc-17-0024,action,Privilege or permission,machine
+cdc-17-0025,issuer,Pope or papal legate,machine
+cdc-17-0025,action,Privilege or permission,machine
+cdc-17-0026,action,Debt or payment,machine
+cdc-17-0027,issuer,Pope or papal legate,machine
+cdc-17-0027,action,Privilege or permission,machine
+cdc-17-0028,issuer,County or court official,machine
+cdc-17-0029,issuer,Pope or papal legate,machine
+cdc-17-0029,action,Dispute or settlement,machine
+cdc-17-0030,issuer,Monastery or friars,machine
+cdc-17-0030,action,Dispute or settlement,machine
+cdc-17-0031,issuer,Private persons,machine
+cdc-17-0031,action,"Family, dowry or will",machine
+cdc-17-0032,issuer,Private persons,machine
+cdc-17-0033,issuer,King or queen,machine
+cdc-17-0034,action,"Letter, report or note",machine
+cdc-17-0035,issuer,Private persons,machine
+cdc-17-0036,issuer,Private persons,machine
+cdc-17-0037,action,Appointment or election,machine
+cdc-17-0039,issuer,Private persons,machine
+cdc-17-0040,issuer,Ban or magnate,machine
+cdc-17-0042,issuer,Private persons,machine
+cdc-17-0042,action,Debt or payment,machine
+cdc-17-0043,issuer,Private persons,machine
+cdc-17-0043,action,Debt or payment,machine
+cdc-17-0044,issuer,Pope or papal legate,machine
+cdc-17-0044,action,Debt or payment,machine
+cdc-17-0045,action,Debt or payment,machine
+cdc-17-0046,action,Order or mandate,machine
+cdc-17-0047,issuer,County or court official,machine
+cdc-17-0047,action,Dispute or settlement,machine
+cdc-17-0048,issuer,Private persons,machine
+cdc-17-0049,issuer,County or court official,machine
+cdc-17-0050,action,Appointment or election,machine
+cdc-17-0051,action,"Letter, report or note",machine
+cdc-17-0052,issuer,King or queen,machine
+cdc-17-0052,action,Privilege or permission,machine
+cdc-17-0056,issuer,King or queen,machine
+cdc-17-0056,action,Privilege or permission,machine
+cdc-17-0057,action,Agreement or oath,machine
+cdc-17-0058,issuer,King or queen,machine
+cdc-17-0058,action,Privilege or permission,machine
+cdc-17-0059,action,Exchange or division,machine
+cdc-17-0060,action,Boundaries or possession,machine
+cdc-17-0061,action,Boundaries or possession,machine
+cdc-17-0062,issuer,Town or commune,machine
+cdc-17-0062,action,Order or mandate,machine
+cdc-17-0064,issuer,Pope or papal legate,machine
+cdc-17-0065,action,Boundaries or possession,machine
+cdc-17-0066,issuer,Pope or papal legate,machine
+cdc-17-0066,action,Appointment or election,machine
+cdc-17-0067,issuer,King or queen,machine
+cdc-17-0068,issuer,County or court official,machine
+cdc-17-0068,action,Sale or purchase,machine
+cdc-17-0069,issuer,Ban or magnate,machine
+cdc-17-0069,action,"Letter, report or note",machine
+cdc-17-0070,issuer,King or queen,machine
+cdc-17-0070,action,Debt or payment,machine
+cdc-17-0072,issuer,Ban or magnate,machine
+cdc-17-0073,action,Privilege or permission,machine
+cdc-17-0074,issuer,Private persons,machine
+cdc-17-0075,issuer,Private persons,machine
+cdc-17-0076,issuer,Ban or magnate,machine
+cdc-17-0076,action,"Letter, report or note",machine
+cdc-17-0077,issuer,Private persons,machine
+cdc-17-0078,action,Donation or grant,machine
+cdc-17-0080,action,Privilege or permission,machine
+cdc-17-0081,action,Debt or payment,machine
+cdc-17-0082,action,Donation or grant,machine
+cdc-17-0084,issuer,Private persons,machine
+cdc-17-0084,action,"Family, dowry or will",machine
+cdc-17-0085,action,"Letter, report or note",machine
+cdc-17-0086,issuer,Private persons,machine
+cdc-17-0087,issuer,Private persons,machine
+cdc-17-0088,issuer,Private persons,machine
+cdc-17-0088,action,Lease or pledge,machine
+cdc-17-0090,issuer,Town or commune,machine
+cdc-17-0090,action,Order or mandate,machine
+cdc-17-0091,issuer,King or queen,machine
+cdc-17-0092,issuer,County or court official,machine
+cdc-17-0094,issuer,King or queen,machine
+cdc-17-0094,action,Appointment or election,machine
+cdc-17-0095,issuer,King or queen,machine
+cdc-17-0095,action,Privilege or permission,machine
+cdc-17-0096,issuer,King or queen,machine
+cdc-17-0096,action,Privilege or permission,machine
+cdc-17-0097,issuer,King or queen,machine
+cdc-17-0097,action,Privilege or permission,machine
+cdc-17-0099,action,Confirmation or transcript,machine
+cdc-17-0100,issuer,Private persons,machine
+cdc-17-0101,issuer,Ban or magnate,machine
+cdc-17-0101,action,Order or mandate,machine
+cdc-17-0102,issuer,Chapter,machine
+cdc-17-0103,issuer,Private persons,machine
+cdc-17-0106,action,Privilege or permission,machine
+cdc-17-0109,issuer,Chapter,machine
+cdc-17-0111,action,"Letter, report or note",machine
+cdc-17-0112,issuer,Town or commune,machine
+cdc-17-0112,action,Order or mandate,machine
+cdc-17-0113,action,Privilege or permission,machine
+cdc-17-0114,action,Debt or payment,machine
+cdc-17-0118,action,Boundaries or possession,machine
+cdc-17-0119,action,Boundaries or possession,machine
+cdc-17-0120,issuer,Town or commune,machine
+cdc-17-0120,action,Agreement or oath,machine
+cdc-17-0121,issuer,Town or commune,machine
+cdc-17-0121,action,Dispute or settlement,machine
+cdc-17-0123,issuer,Ban or magnate,machine
+cdc-17-0123,action,Exchange or division,machine
+cdc-17-0124,issuer,Town or commune,machine
+cdc-17-0124,action,Donation or grant,machine
+cdc-17-0125,action,Agreement or oath,machine
+cdc-17-0126,issuer,Private persons,machine
+cdc-17-0126,action,Donation or grant,machine
+cdc-17-0128,issuer,Private persons,machine
+cdc-17-0130,issuer,Private persons,machine
+cdc-17-0130,action,Debt or payment,machine
+cdc-17-0131,issuer,Town or commune,machine
+cdc-17-0132,action,Privilege or permission,machine
+cdc-17-0133,issuer,King or queen,machine
+cdc-17-0134,issuer,King or queen,machine
+cdc-17-0135,issuer,King or queen,machine
+cdc-17-0136,issuer,Private persons,machine
+cdc-17-0137,issuer,County or court official,machine
+cdc-17-0137,action,Order or mandate,machine
+cdc-17-0138,issuer,Town or commune,machine
+cdc-17-0139,issuer,County or court official,machine
+cdc-17-0139,action,Exchange or division,machine
+cdc-17-0140,issuer,Ban or magnate,machine
+cdc-17-0140,action,"Letter, report or note",machine
+cdc-17-0141,action,"Letter, report or note",machine
+cdc-17-0142,issuer,Pope or papal legate,machine
+cdc-17-0142,action,Appointment or election,machine
+cdc-17-0143,issuer,King or queen,machine
+cdc-17-0144,issuer,County or court official,machine
+cdc-17-0145,issuer,County or court official,machine
+cdc-17-0146,issuer,Town or commune,machine
+cdc-17-0146,action,Agreement or oath,machine
+cdc-17-0147,issuer,King or queen,machine
+cdc-17-0147,action,Donation or grant,machine
+cdc-17-0148,issuer,Town or commune,machine
+cdc-17-0148,action,Order or mandate,machine
+cdc-17-0149,issuer,Ban or magnate,machine
+cdc-17-0152,issuer,King or queen,machine
+cdc-17-0153,issuer,Private persons,machine
+cdc-17-0153,action,Appointment or election,machine
+cdc-17-0154,action,Order or mandate,machine
+cdc-17-0155,issuer,Chapter,machine
+cdc-17-0155,action,Donation or grant,machine
+cdc-17-0156,issuer,Town or commune,machine
+cdc-17-0156,action,Order or mandate,machine
+cdc-17-0157,issuer,County or court official,machine
+cdc-17-0157,action,Boundaries or possession,machine
+cdc-17-0158,action,"Letter, report or note",machine
+cdc-17-0159,issuer,Bishop or archbishop,machine
+cdc-17-0159,action,Privilege or permission,machine
+cdc-17-0160,issuer,County or court official,machine
+cdc-17-0160,action,Agreement or oath,machine
+cdc-17-0161,issuer,Ban or magnate,machine
+cdc-17-0162,issuer,Town or commune,machine
+cdc-17-0163,issuer,Ban or magnate,machine
+cdc-17-0164,issuer,King or queen,machine
+cdc-17-0164,action,Order or mandate,machine
+cdc-17-0165,issuer,King or queen,machine
+cdc-17-0166,issuer,King or queen,machine
+cdc-17-0167,issuer,County or court official,machine
+cdc-17-0168,issuer,Town or commune,machine
+cdc-17-0168,action,"Letter, report or note",machine
+cdc-17-0169,issuer,Private persons,machine
+cdc-17-0170,issuer,Private persons,machine
+cdc-17-0171,issuer,Private persons,machine
+cdc-17-0173,action,Donation or grant,machine
+cdc-17-0174,action,Order or mandate,machine
+cdc-17-0175,action,Council decision,machine
+cdc-17-0176,action,Privilege or permission,machine
+cdc-17-0177,issuer,Private persons,machine
+cdc-17-0177,action,Debt or payment,machine
+cdc-17-0178,issuer,Private persons,machine
+cdc-17-0179,issuer,Private persons,machine
+cdc-17-0180,issuer,Private persons,machine
+cdc-17-0181,issuer,Private persons,machine
+cdc-17-0182,issuer,Bishop or archbishop,machine
+cdc-17-0182,action,Donation or grant,machine
+cdc-17-0183,issuer,Private persons,machine
+cdc-17-0183,action,Debt or payment,machine
+cdc-17-0185,issuer,Private persons,machine
+cdc-17-0186,issuer,Town or commune,machine
+cdc-17-0187,issuer,Private persons,machine
+cdc-17-0188,issuer,King or queen,machine
+cdc-17-0188,action,"Letter, report or note",machine
+cdc-17-0189,action,Order or mandate,machine
+cdc-17-0190,issuer,County or court official,machine
+cdc-17-0190,action,Dispute or settlement,machine
+cdc-17-0191,issuer,Private persons,machine
+cdc-17-0191,action,Debt or payment,machine
+cdc-17-0192,issuer,Ban or magnate,machine
+cdc-17-0193,issuer,Private persons,machine
+cdc-17-0193,action,Debt or payment,machine
+cdc-17-0194,issuer,Monastery or friars,machine
+cdc-17-0194,action,Lease or pledge,machine
+cdc-17-0195,issuer,Ban or magnate,machine
+cdc-17-0195,action,"Letter, report or note",machine
+cdc-17-0196,issuer,Private persons,machine
+cdc-17-0197,issuer,Chapter,machine
+cdc-17-0198,action,"Family, dowry or will",machine
+cdc-17-0200,issuer,Private persons,machine
+cdc-17-0201,issuer,King or queen,machine
+cdc-17-0202,issuer,Town or commune,machine
+cdc-17-0202,action,Order or mandate,machine
+cdc-17-0203,issuer,Town or commune,machine
+cdc-17-0203,action,Council decision,machine
+cdc-17-0204,issuer,Private persons,machine
+cdc-17-0205,issuer,County or court official,machine
+cdc-17-0206,issuer,Private persons,machine
+cdc-17-0207,action,Boundaries or possession,machine
+cdc-17-0208,action,Appointment or election,machine
+cdc-17-0209,issuer,Chapter,machine
+cdc-17-0210,issuer,King or queen,machine
+cdc-17-0210,action,Privilege or permission,machine
+cdc-17-0211,issuer,Ban or magnate,machine
+cdc-17-0211,action,Privilege or permission,machine
+cdc-17-0212,issuer,Ban or magnate,machine
+cdc-17-0212,action,"Letter, report or note",machine
+cdc-17-0213,action,"Family, dowry or will",machine
+cdc-17-0214,action,Dispute or settlement,machine
+cdc-17-0215,issuer,Private persons,machine
+cdc-17-0216,action,Boundaries or possession,machine
+cdc-17-0217,issuer,Ban or magnate,machine
+cdc-17-0219,action,"Letter, report or note",machine
+cdc-17-0220,action,Debt or payment,machine
+cdc-17-0221,action,Donation or grant,machine
+cdc-17-0222,action,Order or mandate,machine
+cdc-17-0224,issuer,Town or commune,machine
+cdc-17-0224,action,Appointment or election,machine
+cdc-17-0225,action,Boundaries or possession,machine
+cdc-17-0226,issuer,Bishop or archbishop,machine
+cdc-17-0226,action,Dispute or settlement,machine
+cdc-17-0227,issuer,Private persons,machine
+cdc-17-0228,issuer,County or court official,machine
+cdc-17-0228,action,"Letter, report or note",machine
+cdc-17-0229,issuer,County or court official,machine
+cdc-17-0230,issuer,King or queen,machine
+cdc-17-0230,action,Order or mandate,machine
+cdc-17-0231,issuer,Town or commune,machine
+cdc-17-0232,issuer,Ban or magnate,machine
+cdc-17-0232,action,Dispute or settlement,machine
+cdc-17-0233,action,Privilege or permission,machine
+cdc-17-0234,action,Privilege or permission,machine
+cdc-17-0235,issuer,Private persons,machine
+cdc-17-0236,issuer,Private persons,machine
+cdc-17-0237,issuer,King or queen,machine
+cdc-17-0237,action,Order or mandate,machine
+cdc-17-0238,issuer,Town or commune,machine
+cdc-17-0239,issuer,Monastery or friars,machine
+cdc-17-0241,action,Appointment or election,machine
+cdc-17-0242,action,Order or mandate,machine
+cdc-17-0243,issuer,Chapter,machine
+cdc-17-0244,action,Appointment or election,machine
+cdc-17-0245,action,Order or mandate,machine
+cdc-17-0246,action,Order or mandate,machine
+cdc-17-0247,action,Appointment or election,machine
+cdc-17-0248,action,Privilege or permission,machine
+cdc-17-0250,issuer,Ban or magnate,machine
+cdc-17-0250,action,Order or mandate,machine
+cdc-17-0251,action,Debt or payment,machine
+cdc-17-0253,action,Boundaries or possession,machine
+cdc-17-0254,issuer,County or court official,machine
+cdc-17-0254,action,Dispute or settlement,machine
+cdc-17-0255,action,Boundaries or possession,machine
+cdc-17-0256,issuer,County or court official,machine
+cdc-17-0256,action,Order or mandate,machine
+cdc-17-0257,action,Boundaries or possession,machine
+cdc-17-0258,action,"Letter, report or note",machine
+cdc-17-0259,action,Sale or purchase,machine
+cdc-17-0261,issuer,Private persons,machine
+cdc-17-0262,issuer,Chapter,machine
+cdc-17-0263,issuer,Private persons,machine
+cdc-17-0265,action,Boundaries or possession,machine
+cdc-17-0266,action,Donation or grant,machine
+cdc-17-0267,action,Order or mandate,machine
+cdc-17-0268,issuer,Ban or magnate,machine
+cdc-17-0268,action,Debt or payment,machine
+cdc-17-0269,issuer,Private persons,machine
+cdc-17-0270,issuer,Private persons,machine
+cdc-17-0271,issuer,Chapter,machine
+cdc-17-0271,action,"Family, dowry or will",machine
+cdc-17-0273,action,Donation or grant,machine
+cdc-17-0274,action,Appointment or election,machine
+cdc-17-0277,issuer,Private persons,machine
+cdc-17-0277,action,Agreement or oath,machine
+cdc-17-0279,issuer,King or queen,machine
+cdc-17-0279,action,Order or mandate,machine
+cdc-17-0280,action,Order or mandate,machine
+cdc-17-0281,issuer,King or queen,machine
+cdc-17-0281,action,Order or mandate,machine
+cdc-17-0282,issuer,Private persons,machine
+cdc-17-0282,action,Debt or payment,machine
+cdc-17-0283,issuer,County or court official,machine
+cdc-17-0284,action,Agreement or oath,machine
+cdc-17-0285,issuer,Bishop or archbishop,machine
+cdc-17-0285,action,Agreement or oath,machine
+cdc-17-0286,issuer,King or queen,machine
+cdc-17-0286,action,"Letter, report or note",machine
+cdc-17-0287,action,Debt or payment,machine
+cdc-17-0288,action,Debt or payment,machine
+cdc-17-0292,action,Privilege or permission,machine
+cdc-17-0293,issuer,Chapter,machine
+cdc-17-0294,issuer,County or court official,machine
+cdc-17-0295,issuer,Chapter,machine
+cdc-17-0295,action,Exchange or division,machine
+cdc-17-0296,issuer,King or queen,machine
+cdc-17-0296,action,Order or mandate,machine
+cdc-17-0297,issuer,Chapter,machine
+cdc-17-0297,action,Boundaries or possession,machine
+cdc-17-0298,action,Order or mandate,machine
+cdc-17-0299,action,Order or mandate,machine
+cdc-17-0300,action,Privilege or permission,machine
+cdc-17-0301,action,Boundaries or possession,machine
+cdc-17-0302,issuer,Ban or magnate,machine
+cdc-17-0303,issuer,King or queen,machine
+cdc-17-0303,action,Donation or grant,machine
+cdc-17-0308,issuer,Private persons,machine
+cdc-17-0309,action,"Letter, report or note",machine
+cdc-17-0310,action,"Letter, report or note",machine
+cdc-17-0311,action,Lease or pledge,machine
+cdc-17-0312,issuer,Chapter,machine
+cdc-17-0313,action,Donation or grant,machine
+cdc-17-0314,issuer,Ban or magnate,machine
+cdc-17-0315,issuer,King or queen,machine
+cdc-17-0315,action,Privilege or permission,machine
+cdc-17-0316,issuer,Chapter,machine
+cdc-17-0317,issuer,Private persons,machine
+cdc-17-0318,issuer,Ban or magnate,machine
+cdc-17-0318,action,Agreement or oath,machine
+cdc-17-0319,issuer,Ban or magnate,machine
+cdc-17-0319,action,Agreement or oath,machine
+cdc-17-0320,issuer,Chapter,machine
+cdc-17-0320,action,Boundaries or possession,machine
+cdc-17-0321,action,Agreement or oath,machine
+cdc-17-0322,issuer,Town or commune,machine
+cdc-17-0323,issuer,King or queen,machine
+cdc-17-0323,action,"Letter, report or note",machine
+cdc-17-0324,action,"Letter, report or note",machine
+cdc-17-0325,issuer,Private persons,machine
+cdc-17-0326,issuer,Pope or papal legate,machine
+cdc-17-0326,action,Order or mandate,machine
+cdc-17-0327,issuer,Town or commune,machine
+cdc-17-0328,issuer,Private persons,machine
+cdc-17-0329,action,Debt or payment,machine
+cdc-17-0330,issuer,Ban or magnate,machine
+cdc-17-0330,action,Privilege or permission,machine
+cdc-17-0331,issuer,Private persons,machine
+cdc-17-0332,issuer,Private persons,machine
+cdc-17-0332,action,Debt or payment,machine
+cdc-17-0333,issuer,Town or commune,machine
+cdc-17-0333,action,Agreement or oath,machine
+cdc-17-0334,action,Donation or grant,machine
+cdc-17-0335,action,Privilege or permission,machine
+cdc-17-0336,action,Order or mandate,machine
+cdc-17-0337,action,Donation or grant,machine
+cdc-17-0339,action,Privilege or permission,machine
+cdc-17-0340,action,Donation or grant,machine
+cdc-17-0341,issuer,Pope or papal legate,machine
+cdc-17-0341,action,Debt or payment,machine
+cdc-17-0342,issuer,Chapter,machine
+cdc-17-0342,action,Exchange or division,machine
+cdc-17-0343,issuer,County or court official,machine
+cdc-17-0344,action,Privilege or permission,machine
+cdc-17-0348,issuer,Town or commune,machine
+cdc-17-0348,action,Donation or grant,machine
+cdc-17-0349,issuer,Bishop or archbishop,machine
+cdc-17-0350,issuer,County or court official,machine
+cdc-17-0350,action,Dispute or settlement,machine
+cdc-17-0351,issuer,Town or commune,machine
+cdc-17-0352,issuer,Private persons,machine
+cdc-17-0352,action,Debt or payment,machine
+cdc-17-0353,issuer,County or court official,machine
+cdc-17-0354,issuer,Private persons,machine
+cdc-17-0355,action,Debt or payment,machine
+cdc-17-0356,issuer,County or court official,machine
+cdc-17-0356,action,Dispute or settlement,machine
+cdc-17-0357,issuer,Ban or magnate,machine
+cdc-17-0358,issuer,County or court official,machine
+cdc-17-0358,action,"Letter, report or note",machine
+cdc-17-0359,action,Debt or payment,machine
+cdc-17-0361,issuer,Ban or magnate,machine
+cdc-17-0361,action,Order or mandate,machine
+cdc-17-0364,issuer,Town or commune,machine
+cdc-17-0364,action,"Letter, report or note",machine
+cdc-17-0365,issuer,King or queen,machine
+cdc-17-0367,issuer,Chapter,machine
+cdc-17-0368,issuer,Town or commune,machine
+cdc-17-0369,issuer,Chapter,machine
+cdc-17-0369,action,Dispute or settlement,machine
+cdc-17-0370,issuer,Chapter,machine
+cdc-17-0370,action,"Family, dowry or will",machine
+cdc-17-0371,action,Exchange or division,machine
+cdc-17-0373,action,Appointment or election,machine
+cdc-17-0374,action,Sale or purchase,machine
+cdc-17-0376,action,Order or mandate,machine
+cdc-17-0377,action,Donation or grant,machine
+cdc-17-0378,issuer,Ban or magnate,machine
+cdc-17-0378,action,Agreement or oath,machine
+cdc-17-0379,issuer,Bishop or archbishop,machine
+cdc-17-0379,action,Dispute or settlement,machine
+cdc-17-0380,issuer,County or court official,machine
+cdc-17-0381,issuer,Ban or magnate,machine
+cdc-17-0381,action,Dispute or settlement,machine
+cdc-17-0382,action,Order or mandate,machine
+cdc-17-0383,issuer,Private persons,machine
+cdc-17-0384,action,Donation or grant,machine
+cdc-17-0385,issuer,King or queen,machine
+cdc-17-0386,issuer,King or queen,machine
+cdc-17-0387,action,Boundaries or possession,machine
+cdc-17-0388,issuer,Town or commune,machine
+cdc-17-0389,action,Council decision,machine
+cdc-17-0390,issuer,County or court official,machine
+cdc-17-0391,action,Boundaries or possession,machine
+cdc-17-0392,action,"Family, dowry or will",machine
+cdc-17-0393,issuer,County or court official,machine
+cdc-17-0393,action,Dispute or settlement,machine
+cdc-17-0394,action,Boundaries or possession,machine
+cdc-17-0395,action,Donation or grant,machine
+cdc-17-0396,issuer,Chapter,machine
+cdc-17-0396,action,Agreement or oath,machine
+cdc-17-0397,issuer,Town or commune,machine
+cdc-17-0398,issuer,County or court official,machine
+cdc-17-0398,action,Order or mandate,machine
+cdc-17-0399,action,"Letter, report or note",machine
+cdc-17-0400,action,Boundaries or possession,machine
+cdc-17-0402,action,Boundaries or possession,machine
+cdc-17-0403,action,Donation or grant,machine
+cdc-17-0404,issuer,Town or commune,machine
+cdc-17-0404,action,Order or mandate,machine
+cdc-17-0405,issuer,Ban or magnate,machine
+cdc-17-0405,action,Privilege or permission,machine
+cdc-17-0406,issuer,Private persons,machine
+cdc-17-0408,issuer,Private persons,machine
+cdc-17-0409,action,Appointment or election,machine
+cdc-17-0410,issuer,Town or commune,machine
+cdc-17-0410,action,"Letter, report or note",machine
+cdc-17-0411,issuer,County or court official,machine
+cdc-17-0411,action,Boundaries or possession,machine
+cdc-17-0412,issuer,Private persons,machine
+cdc-17-0413,issuer,County or court official,machine
+cdc-17-0414,action,"Letter, report or note",machine
+cdc-17-0415,action,Order or mandate,machine
+cdc-17-0416,issuer,King or queen,machine
+cdc-17-0417,issuer,Private persons,machine
+cdc-17-0420,action,Privilege or permission,machine
+cdc-17-0421,issuer,County or court official,machine
+cdc-17-0422,action,Boundaries or possession,machine
+cdc-17-0423,action,Privilege or permission,machine
+cdc-17-0424,action,Debt or payment,machine
+cdc-17-0425,issuer,Private persons,machine
+cdc-17-0425,action,Debt or payment,machine
+cdc-17-0426,issuer,Chapter,machine
+cdc-17-0427,issuer,Private persons,machine
+cdc-17-0427,action,Debt or payment,machine
+cdc-17-0429,issuer,Town or commune,machine
+cdc-17-0430,issuer,County or court official,machine
+cdc-17-0430,action,Dispute or settlement,machine
+cdc-17-0431,issuer,Pope or papal legate,machine
+cdc-17-0431,action,Debt or payment,machine
+cdc-17-0432,action,Privilege or permission,machine
+cdc-17-0433,issuer,Private persons,machine
+cdc-17-0433,action,Debt or payment,machine
+cdc-17-0434,issuer,Monastery or friars,machine
+cdc-17-0434,action,Debt or payment,machine
+cdc-17-0435,issuer,County or court official,machine
+cdc-17-0435,action,Dispute or settlement,machine
+cdc-17-0436,action,Lease or pledge,machine
+cdc-17-0437,issuer,Town or commune,machine
+cdc-17-0437,action,Debt or payment,machine
+cdc-17-0438,action,Appointment or election,machine
+cdc-17-0439,issuer,County or court official,machine
+cdc-17-0439,action,Exchange or division,machine
+cdc-17-0440,issuer,Chapter,machine
+cdc-17-0440,action,Lease or pledge,machine
+cdc-17-0441,issuer,Private persons,machine
+cdc-17-0441,action,Donation or grant,machine
+cdc-17-0442,issuer,Monastery or friars,machine
+cdc-17-0442,action,"Letter, report or note",machine
+cdc-17-0038,action,Donation or grant,machine
+cdc-17-0071,action,Privilege or permission,machine
+cdc-17-0072,action,Privilege or permission,machine
+cdc-17-0083,action,Donation or grant,machine
+cdc-17-0089,action,Privilege or permission,machine
+cdc-17-0091,action,Privilege or permission,machine
+cdc-17-0093,action,Privilege or permission,machine
+cdc-17-0098,action,Donation or grant,machine
+cdc-17-0110,action,Donation or grant,machine
+cdc-17-0127,action,Privilege or permission,machine
+cdc-17-0161,action,Privilege or permission,machine
+cdc-17-0201,action,Agreement or oath,machine
+cdc-17-0218,action,Privilege or permission,machine
+cdc-17-0223,action,Privilege or permission,machine
+cdc-17-0289,action,Privilege or permission,machine
+cdc-17-0290,action,Exchange or division,machine
+cdc-17-0291,action,Privilege or permission,machine
+cdc-17-0294,action,Boundaries or possession,machine
+cdc-17-0338,action,Donation or grant,machine
+cdc-17-0345,action,Donation or grant,machine
+cdc-17-0347,action,Donation or grant,machine
+cdc-17-0349,action,Dispute or settlement,machine
+cdc-17-0372,action,Donation or grant,machine
+cdc-17-0401,action,Privilege or permission,machine
+cdc-17-0419,action,Privilege or permission,machine
+cdc-17-0129,action,Order or mandate,machine
+cdc-17-0163,action,"Letter, report or note",machine
+cdc-17-0302,action,Order or mandate,machine
+cdc-17-0306,action,Privilege or permission,machine
+cdc-17-0307,action,Privilege or permission,machine
+cdc-17-0353,action,"Family, dowry or will",machine
+cdc-17-0428,action,Order or mandate,machine

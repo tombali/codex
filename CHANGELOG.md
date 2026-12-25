@@ -3,6 +3,10 @@
 Newest first.
 
 ## 2026-12-25
+- Vols. VIII–XVI: office-holders compared with the Subsidia series; 22 references added (`ctoth2019esztergom`, `ctoth2019kalocsa`, `szocs2014`), date note of IX/435 extended.
+- `officeholders.py`: charters naming provosts, canons and palatines the Subsidia books list. `itinerary.py`: royal itineraries 1382–1438.
+- Vol. XVII stage 3: 442 summaries (EN, HR), 958 place mentions (556 linked), 50 places, 69 sums, 2 links, categories; dates of 276 and 414 corrected.
+- `classify.py`: wording of Vol. XVII; of the earlier volumes only the archive of XVI/180 changes (unknown to Vienna).
 - Vol. XVII stage 2: 37 date checks (16 dates corrected, 7 doubtful), 78 links, 22 Hungaricana records.
 - Vol. XVII stage 1: 442 charters split; 2,865 words checked on the scan, 56 dating clauses read by hand, 10 date lines, 18 field moves, the apparatus of 266.
 - `01_split.py`: rules for the layout of 1981 (source notes found by opening words or line pitch, errata leaf inside the volume); VIII–XVI unchanged. `VOLUMES`: XVII.
