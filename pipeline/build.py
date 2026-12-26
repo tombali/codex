@@ -55,6 +55,7 @@ def main():
     problems = []
     if count.get("foreign key errors") != "0":
         problems.append(f"foreign key errors: {count.get('foreign key errors')}")
+    problems += [line for line in built.splitlines() if line.startswith("MISSING DATA")]
     for line in checks.splitlines():
         lost = re.match(r"(.+): \d+ quotations, not found in the text: (\[.+\])", line)
         if lost and lost.group(2) != "[]":
@@ -63,6 +64,8 @@ def main():
             problems.append(line[:500])
         if line.startswith("charter links:") and not line.endswith(
                 "dated before their target: []; double printings with two dates: []"):
+            problems.append(line[:500])
+        if line.startswith(("flags without wording", "flags open on")) and not line.endswith(": []"):
             problems.append(line[:500])
         if re.match(r"\s+(duplicate numbers [1-9]|missing numbers [1-9])", line):
             problems.append(line.strip())

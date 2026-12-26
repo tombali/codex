@@ -46,7 +46,7 @@ cdc-08-0168,1308,7,3,"1308, 3.—8. jula. U Trogiru.",a date range is stored by 
 cdc-08-0182,1308,8,16,"1308, 16. — 23. augusta. U Senju.",a date range is stored by its first day
 cdc-09-0201,1325,6,12,"1325, 12.—15. juna. U Trogiru.",a date range is stored by its first day
 cdc-09-0213,1325,10,10,"1325, 10.—27. oktobra. U Veneciji.",a date range is stored by its first day
-cdc-09-0472,1325,11,5,"1325, 5.—7. novembra. U Čazmi.",a date range is stored by its first day
+cdc-09-0472,1325,11,7,"1325, 5.—7. novembra. U Čazmi.",see date_checks.csv
 cdc-08-0040,1303,5,21,"1303, 21, maja. U Napulju.",day lost by the splitter (punctuation in the date line)
 cdc-08-0093,1305,5,23,"1305, 23; maja. U Zadru;",day lost by the splitter (punctuation in the date line)
 cdc-08-0234,1311,5,28,"1311, 28, maja. U Skradinu.",day lost by the splitter (punctuation in the date line)
@@ -341,3 +341,28 @@ cdc-18-0113,1395,12,30,1396. 30. prosinca. U Splitu.,see date_checks.csv
 cdc-18-0235,1398,5,29,1398. 30. svibnja. U Gorjanima.,see date_checks.csv
 cdc-18-0288,1399,1,12,1399. 13. siječnja. (U Čazmi).,see date_checks.csv
 cdc-18-0313,1399,6,1,1399. 3. lipnja. U Zagrebu.,see date_checks.csv
+cdc-08-0309,1313,12,21,"1314, 21. decembra. U Montili.",see date_checks.csv
+cdc-09-0023,1320,9,24,"1321, 24. septembra. U Barolu.",see date_checks.csv
+cdc-09-0207,1325,7,8,"1325, prije 14. jula. U Višegradu.",see date_checks.csv
+cdc-09-0266,1328,1,20,"1327, 20. januara, U Florenciji.",see date_checks.csv
+cdc-09-0408,1300,2,15,"1330, 15. februara. (U Napulju).",see date_checks.csv
+cdc-09-0415,1330,5,29,"1330, 29. marta — 29. maja.",see date_checks.csv
+cdc-11-0220,1346,4,10,"1346, 11. aprila. U Višegradu.",see date_checks.csv
+cdc-11-0370,1348,10,9,"1348, 3. oktobra. U Zagrebu.",see date_checks.csv
+cdc-10-0407,1339,9,28,"1340,* 28. septembra. U Ml jet cima.",see date_checks.csv
+cdc-10-0245,1337,5,2,"1337, 5. maja. U Napulju,",see date_checks.csv
+cdc-13-0285,1379,8,16,1364. 16. augusta. U Rimu. (Rome).,see date_checks.csv
+cdc-12-0084,1352,9,14,"1352, prije 24. septembra. U Zadru.",see date_checks.csv
+cdc-12-0094,1352,11,3,"1352, 5. novembra. U Svetom Ivanu.",see date_checks.csv
+cdc-12-0146,1353,9,18,"1353, 19. septembra. U Kninu.",see date_checks.csv
+cdc-12-0167,1354,2,1,"1354, 3. februara. U Zagrebu.",see date_checks.csv
+cdc-12-0210,1355,3,8,"1355, 1. marta. U Zagrebu.",see date_checks.csv
+cdc-12-0223,1355,7,22,"1355, 22. . jula. U Dubrovniku.",see date_checks.csv
+cdc-12-0291,1357,1,18,"1357, 18. februara.",see date_checks.csv
+cdc-12-0308,1357,6,11,"1357, 12. maja. U Zagrebu.",see date_checks.csv
+cdc-12-0405,1358,12,13,"1358, 13. deceembra. U Trogiru.",see date_checks.csv
+cdc-12-0408,1358,1,24,"1358, 24. decembra. U Zagrebu.",see date_checks.csv
+cdc-15-0309,1378,8,31,1378. U Pakracu. (In ecclesia b. virginis de Pukur).,"day of the inquiry it records, Tuesday after the Beheading of St John"
+cdc-14-0111,1368,1,20,1368. 13. oktobra. U Zagrebu. (Zagrabie).,see date_checks.csv
+cdc-14-0271,1371,7,26,1371. nekoliko dana poslije 25. jula. U Križevcima. (Crisii).,first day of the range; see date_checks.csv
+cdc-12-0120,1353,5,13,"1353, 14. maja. U Zagrebu.",see date_checks.csv

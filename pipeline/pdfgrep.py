@@ -99,6 +99,10 @@ def main():
     files = sorted(SOURCES.rglob("*.pdf"))
     if a.where:
         files = [f for f in files if any(w.lower() in str(f.relative_to(SOURCES)).lower() for w in a.where)]
+    if not files:
+        raise SystemExit("no PDF to search: is sources/ there, and the --in folder spelled right?")
+    if not a.no_ocr and not Path(TESSERACT).exists():
+        print(f"!! no Tesseract at {TESSERACT}: pages without a text layer are not searched", file=sys.stderr)
     shown = 0
     for pdf in files:
         texts, ocred = pages(pdf, ocr=not a.no_ocr)

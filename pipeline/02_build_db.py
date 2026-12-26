@@ -221,8 +221,8 @@ def rearrange(d, moves, texts, where):
 
 def table(name):
     path = ROOT / "data" / "manual" / name
-    if not path.exists():
-        return []
+    if not path.exists():       # an empty list instead would drop the corrections without a word
+        raise SystemExit(f"missing: {path}")
     with path.open(encoding="utf-8-sig", newline="") as f:
         return list(csv.DictReader(f))
 

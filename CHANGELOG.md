@@ -2,7 +2,20 @@
 
 Newest first.
 
+## 2026-12-26
+- Second reading of 1,170 riskier charters of VIII–XV: 100 summaries corrected (EN, HR), dates (among them IX/408 to 1300, XIII/285 to 1379), places of issue, labels, eight sums.
+- »Vterinus« is a full brother: eight more summaries of XIII–XVIII. XII/120 is 13 May 1353.
+- New places Sorgues, Óbuda, Daksa.
+- `classify.py`: »Lib. stat.« is a manuscript book; Neapolitan »Arche«, Florentine »Missive«, »tabularium Zagrabiense« and »originalni notarski prijepis« are read.
+
 ## 2026-12-25
+- Second reading of 288 riskier charters of XVI–XVIII: 16 summaries corrected (EN, HR), labels of XVI/168, XVII/147, XVIII/26 and 55; reference `depalma2013molfetta` (XVII/29).
+- Vice-bans are »Ban or magnate« in all volumes (53 issuers); *iobagiones castri* are »castle warriors« (74 summaries, VIII–XVIII).
+- `second_reading.py`: `--risky`, and a list of what was read twice (`data/manual/second_readings.csv`). `classify.py`: »splitska biskupija« is Split, »Donationes, fol.« a manuscript book.
+- Missing local data is no longer passed over: `gazetteer.py suggest`, `pdfgrep.py`, `anjou.py`, `join_spaced.py` and the build stop, or the build lists it under PROBLEMS.
+- `engel.py`: coordinates come from the populus place list; 591 of 4,431 Engel settlements have them again (none had, the file it read was missing).
+- `validate.py`, `build.py`: list open flags without wording on the site and flags left open on what is settled; eight such flags on date lines closed (X/304, XI/418, XII/189, XV/17).
+- Skills: lessons of XVI–XVIII (riskier charters in the second reading, a look in the browser for every volume, layout survey, two rules to settle).
 - Vol. XVIII stage 5: in the site (4,807 charters); README counts; flags of XVIII/73 and XVIII/83 closed.
 - Website: summaries of charters on missing pages say they come from the volume's list of charters (EN, HR); no double full stop after notes. `build.py`: seconds per step in `db/build.log`.
 - Vol. XVIII stage 4: blind second reading of 64 charters; 17 summaries corrected (EN, HR), five acts, source of 150, Bács (pl-0026) in 57 and 58, 4 links.

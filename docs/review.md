@@ -2421,7 +2421,7 @@ Kept as they were (judgement calls): 26 and 122 (no date in the text; ours follo
 22 May; no. 168 cites the charter so); the acts of 293 and 309; 416's issuer (courts of a count and his judges are »County or court official« in every volume;
 XV/206 is the exception); 417's archive (the copy is in Zagreb, the original lost); 239 and 332 (copies whose original had an NRA number: where it is now is
 not said, archive unknown); 317's sums (older sales, recited).
-- »iobagiones castri« are called castle serfs in all volumes (330 and about 20 others); »castle warriors« would be nearer. Not changed.
+- »iobagiones castri« are called castle serfs in all volumes (330 and about 20 others); »castle warriors« would be nearer. Changed in all volumes on 25 December 2026 (user).
 
 ## Vol. XVII, stage 2: dates and apparatus (2026-12-25)
 Doubtful dates, the edition's kept unless said (`date_checks.csv`): 31 (Dubrovnik, 29 December »1387«: 1386 or 1387); 180 (Queen Maria and Ban Emeric Bubek: 1382 or
@@ -2572,8 +2572,93 @@ Settled against the text:
 Kept as they were (judgement calls):
 - **Dates:** 214: »quinto die octauarum« is counted from the octave day (7 March), as 261 and 262 of the same bishop; the other reader has 28 February. 58, 73, 184, 197, 201, 276, 286: the text lacks the
   year or the day, ours follow the edition. 257: the text still calls Michaelmas »coming« on 30 September; 268 names the same term and supports the date.
-- **Issuer:** 15 (a mutual promise), 58 and 201 (private writers), 83 (a count under Duke Hrvoje), 91 (a bishop and a ban together), 266 and 269 (a vice-ban counts as a court official in this volume;
+- **Issuer:** 15 (a mutual promise), 58 and 201 (private writers), 83 (a count under Duke Hrvoje), 91 (a bishop and a ban together), 266 and 269 (a vice-ban counted as a court official in this volume, and since the user's decision of the same day as »Ban or magnate« in all;
   not so in XI and XII, and mixed in XVII: to settle once for all volumes).
 - **Act:** 48; 280 (condemned to pay, as 216 and 282); 196, 214, 264, 299 and 348 (the underlying act is known from the charter they copy, whose text the edition leaves out here).
 - **Archive** of 36 and 65: *Monumenta Vaticana* is a printed work, where the originals are is not said. **Sum** of 120: a contribution to redeeming a pledge, not a price.
 - 286: »Zenthberthalam« stays doubtful as Bartolovec: 275 and 337 have another of the name in Virovitica county.
+
+## Second reading of the riskier charters, Vols. XVI–XVIII (2026-12-25)
+288 charters not read twice before: those with a doubt about the summary, disputes and settlements, and the longest tenth of each volume
+(`second_reading.py prepare --risky`). Six fresh agents read only the Latin and the source notes (about 1.09M tokens). They are a chosen group, so the figures
+below must not be added to those of the random samples. They show how far two machine readings agree, not how far either is right.
+
+| Field | Same | Differ | Second reader gave none |
+|---|---|---|---|
+| Date | 260 | 10 | 18 |
+| Issuer | 279 | 9 | 0 |
+| Act | 239 | 49 | 0 |
+| Form | 284 | 4 | 0 |
+| Source | 277 | 11 | 0 |
+| Archive | 281 | 6 | 1 |
+| Sums (where either has one) | 22 | 10 | 0 |
+
+Every pair of summaries was compared; the Latin was opened for about 50 charters where they disagreed on a fact. Differences of detail or emphasis were not followed up.
+- **Summaries wrong, corrected (EN, HR):** XVI/132 (whose grandfather Marin was), 327 (the nun Marica is not the testator's daughter), 345 (provost of Valva, not Vác);
+  XVII/29 (Molfetta, not Melfi), 108 (the abbot gives the oil, not the islanders); XVIII/61 (the village goes to Stephen first), 100 (three men did the three deeds).
+  English only: XVII/226 (deputy of the vicar), 275 (»Stephen's kinsmen« was not in the text).
+- **Unclear or incomplete, corrected (EN, HR):** XVI/29 (octave of Michaelmas), 83 (bishop »Croatensis«, before given as Krbava), 100 (privilege on liberties); XVII/90 (transfer of the
+  archbishop), 364 (a Hungarian in Ban John's place); XVIII/127 (lands go to the royal castles; now with a doubt), 303 (Iugo).
+- **Labels:** XVI/168 form; XVII/147 source and archive; XVIII/55 archive (Split); XVIII/26 and 55 source, by the rule in `classify.py`.
+- **Molfetta (XVII/29):** the text has Melfitensis and Malfetensis. Simone Alopa was bishop of Molfetta 1386–1401 (`depalma2013molfetta`); that he is this Simon is the project's own conclusion.
+- **Dates:** none changed. The ten that differ are cases already settled or flagged in stage 2 (XVI/338, XVII/353 and others) or years the text does not give. XVII/423 stays at 11 July:
+  the king was at Đakovo 5–12 July 1394 (`engeltoth2005`), so St Margaret is 13 July.
+- **Left as they are:** the other differing acts, mostly transcripts whose inserted act is not printed (the editor's summary names it, which the second reader could not see) and prohibitions or
+  protests; sources »copy« against »original« for Smičiklas's transcripts of originals; vicecomites, governors and town judges as issuers; earlier prices, instalments and pledges only mentioned.
+
+## Second reading of the riskier charters, Vols. VIII–XI (2026-12-26)
+644 charters not read twice before, chosen as for XVI–XVIII (above): 361 of VIII–IX, 283 of X–XI. Ten fresh agents read only the Latin and the source notes (about 1.80M tokens);
+three more compared the summaries of VIII, IX and XI and opened the Latin where they disagreed (about 0.63M); Vol. X was compared in the main session. Each fault had to be shown by the
+Latin. A chosen group: do not add the figures to those of the random samples. They show how far two machine readings agree, before any correction, not how far either is right.
+
+| Field | VIII–IX same / differ / none | X–XI same / differ / none |
+|---|---|---|
+| Date | 304 / 24 / 33 | 240 / 22 / 21 |
+| Issuer | 337 / 24 / 0 | 262 / 21 / 0 |
+| Act | 263 / 98 / 0 | 245 / 38 / 0 |
+| Form | 345 / 16 / 0 | 268 / 15 / 0 |
+| Source | 340 / 20 / 1 | 271 / 12 / 0 |
+| Archive | 350 / 8 / 3 | 277 / 4 / 2 |
+| Sums (where either has one) | 26 / 32 / 0 | 26 / 12 / 0 |
+
+- **Summaries wrong, corrected (EN, HR):** IX/23 (matting for the grain, not ship's fittings), 189 (those put out came back in); X/134 (five war horses), 314 (provost of Titel, not Tihany),
+  357 (the 1,000 hyperpers complete the 2,000), 382 (grandson, not nephew), 390 (arrears paid, not forgiven); XI/142 (Dobre sells, not the count and judges), 193 (abbot of St Mary in
+  Zagreb, not of Topusko), 199 (Caravello, podestà, not Corner, count), 258 (year; who gets the rest), 309 (English only), 398 (octave of Pentecost), 437, 451, 453, 469.
+- **»In iudicio remanere«** (XI/437, 451, 453, 469) is to be left liable to the court fine for default, not to lose the case. Searched in all volumes: no others. X/312 (»conuictum et remansisse«) stays.
+- **Unclear, corrected:** VIII/324; IX/417; X/326, 353; XI/138, 236, 251, 318, 427, 441, 460.
+- **Dates corrected** (reasons in `date_checks.csv`): VIII/309 (1313), IX/23 (1320), 207 (8 July), 266 (1328, probable), 408 (1300, from a register of Charles II), 415 (29 May), 472 (7 November),
+  X/245 (2 May), 407 (1339), XI/220 (10 April), 370 (9 October). Doubtful: X/474 (year), XI/112 (day). Confirmed: XI/110, 346.
+- **Places:** VIII/339 Želin, IX/37 Čiovo, 233 Parma, 295 Zagreb. VIII/104 is probably of Senj (the notary and the dating point there); the edition's guess, Krk, is kept.
+- **Labels:** by rule in `classify.py`, »Lib. stat. capit.« is a manuscript book (14 charters), the Neapolitan »Arche«, the Florentine »Missive« and »originalni notarski prijepis« are read; the rest one by one.
+- **Sums added:** VIII/466, IX/58, 377 (doubtful), 472. The others the second reader named are earlier deals, debts, fines or dowries.
+- **Left as they are:** most differing acts (transcripts whose inserted act is not printed, mandates, protests), arbiters and town judges as issuers, date ranges stored by their first day (VIII/161, 172, 391).
+  IX/23 »Francus notarius Guillelmi« is undecided.
+
+## Second reading of the riskier charters, Vols. XII–XV (2026-12-26)
+526 charters, chosen and read as above: 268 of XII–XIII, 258 of XIV–XV. Nine readers (about 1.59M tokens), four comparers, one a volume (about 0.99M). Agreement before any correction:
+
+| Field | XII–XIII same / differ / none | XIV–XV same / differ / none |
+|---|---|---|
+| Date | 230 / 23 / 15 | 219 / 14 / 25 |
+| Issuer | 249 / 19 / 0 | 238 / 20 / 0 |
+| Act | 223 / 45 / 0 | 215 / 43 / 0 |
+| Form | 257 / 11 / 0 | 250 / 8 / 0 |
+| Source | 248 / 20 / 0 | 240 / 18 / 0 |
+| Archive | 261 / 6 / 1 | 253 / 5 / 0 |
+| Sums (where either has one) | 29 / 5 / 0 | 12 / 14 / 0 |
+
+- **Summaries wrong, corrected (EN, HR):** XII/18, 60, 118, 144, 173, 263, 283, 309, 360, 385, 457; XIII/27 (English only), 30, 204, 233, 278, 285, 362, 396, 399, 416;
+  XIV/11, 47, 77, 109, 112, 157, 310 (English only), 317, 356, 360; XV/16, 24, 77, 107, 116, 118, 168, 173, 186, 199, 209 (who gives the estate to whom was reversed), 220, 253, 263, 268, 297.
+- **Unclear, corrected:** XII/46, 141, 205, 219, 288, 344, 414; XIII/8, 327, 334 (Croatian only); XIV/24, 70, 81, 84, 95, 108, 155, 208, 220, 409; XV/17, 43, 93, 134, 141.
+- **Cyrillic:** the print is clear on the scan where the OCR is garbled. XIV/24, 70, 84, 95, 108, 155, 208 and XV/17, 77, 116, 168 now rest on the scan (two of them, XIV/24 and 208, looked at again in the
+  main session). XII/46, 205, 219, 288 and 344 were made out from the OCR only and keep their doubt.
+- **Dates corrected** (reasons in `date_checks.csv`): XII/84, 94, 146, 167, 210, 291, 308, 408; XIII/285 (1379, Urban VI, not 1364, Urban V; the project's conclusion); XIV/111 (20 January 1368). Days the
+  splitter had lost: XII/223, 405; day of the inquiry: XV/309. Doubtful: XII/205, 412, XIV/271, XV/116.
+- **Places:** XII/253 Split, 310 Villeneuve-lès-Avignon; XIV/66 Zalavár, 89 Daksa, 144 Óbuda. Sorgues has its own place now (X/205, XII/307, XIV/391, XV/42; before on Avignon).
+- **Labels:** judges of the town court of Zadar are »Town or commune« (also XVI/385, 395, XVII/47); the rest one by one.
+- **Searched in all volumes:** »(f)rater vterinus« is a full brother in these charters (XV/186, XVI/5 and XVIII/79 name the same father): eight more summaries said half-brother or uterine brother
+  (XIII/115, XIV/87, 197, XV/88, XVI/3, 5, XVIII/44, 79). Dates »on the N-th day of the term«, not counted in VIII–XII before: 41 without a record were found by program and counted from the feast;
+  one was wrong (XII/120, 13 May). For X/464, XII/206 and 248 the day of the term was not found. The program finds only clauses at the end of the text.
+- **Sums added:** XII/426, XIII/396 (doubtful), XIV/23, 128. XV/141 is the same sale as XV/134 and is not counted twice. XIV/208 (700 perpers) was an earlier sale.
+- **Undecided:** XIII/101 (whose mother Helen is), 136 (whether the 280 florins are the value of the lead); the issuer of XIV/5 and the place of XIV/84.
+- **Over all 1,170 charters of VIII–XV:** 64 summaries wrong in fact, 17 of 644 in VIII–XI and 47 of 526 in XII–XV. Each volume had its own comparer, so the two shares are not strictly comparable.

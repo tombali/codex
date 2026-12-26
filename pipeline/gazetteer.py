@@ -26,12 +26,9 @@ from pathlib import Path
 
 from manual import Table, charter_id
 from show import database
+from engel import POPULUS
 
 ROOT = Path(__file__).resolve().parent.parent
-POPULUS = ROOT.parent / "populus-early-modern-croatia" / "data" / "clean" / "place_authority.csv"
-# without that repo beside this one: a copy from github.com/tombali/populus-early-modern-croatia
-if not POPULUS.exists():
-    POPULUS = ROOT / "sources" / "secondary" / "populus" / "place_authority.csv"
 
 
 def skeleton(name):
@@ -57,17 +54,22 @@ def unidentified(volume):
 def sources():
     """(source, name as the source has it, what to show) for every candidate."""
     con = database()
+    # a list that is not there must stop the search: a name missing from the answer would look unidentifiable
+    if not POPULUS.exists():
+        raise SystemExit(f"the populus place list is missing: {POPULUS}\n"
+                         "fetch data/clean/place_authority.csv from github.com/tombali/populus-early-modern-croatia")
+    if not con.execute("SELECT 1 FROM engel_settlement LIMIT 1").fetchone():
+        raise SystemExit("the database has no Engel settlements: is sources/secondary/engel/telepulesek.csv there? Then rebuild")
     for pid, name, hr in con.execute("SELECT place_id, name, name_hr FROM place"):
         yield "ours", name, f"{name} {pid}"
     for medieval, modern, county, kind in con.execute(
             "SELECT medieval_name, modern_name, county, kind FROM engel_settlement"):
         yield "engel", medieval, f"{medieval} = {modern or '?'} ({county} {kind})"
-    if POPULUS.exists():
-        with POPULUS.open(encoding="utf-8-sig", newline="") as f:
-            for r in csv.DictReader(f):
-                spot = f" {float(r['lat']):.3f} {float(r['lon']):.3f}" if r["lat"] else ""
-                review = " needs review" if r["needs_review"] == "1" else ""
-                yield "populus", r["canonical_name"], f"{r['canonical_name']} = {r['modern_place'] or '?'}{spot}{review}"
+    with POPULUS.open(encoding="utf-8-sig", newline="") as f:
+        for r in csv.DictReader(f):
+            spot = f" {float(r['lat']):.3f} {float(r['lon']):.3f}" if r["lat"] else ""
+            review = " needs review" if r["needs_review"] == "1" else ""
+            yield "populus", r["canonical_name"], f"{r['canonical_name']} = {r['modern_place'] or '?'}{spot}{review}"
 
 
 def suggest(names, per_source=3, cutoff=0.75):

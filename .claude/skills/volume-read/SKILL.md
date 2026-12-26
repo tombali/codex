@@ -18,7 +18,7 @@ Then check `DIR/to_check.json` (sums for `prices.csv`, cited documents for `char
 
 ## Identifying the new names
 `python pipeline/gazetteer.py open|suggest --volume NN`, then `osm`, `add`, `link` (`--engel` cites him) or
-`links FILE` for many at once.
+`links FILE` for many at once. `suggest` stops if the populus list or Engel's settlements are missing: fetch them, do not work round it.
 
 ## Categories
 - The `issuer` and `action` rules in `classify.py` are only a first guess. `reading.py collect` records the
@@ -28,6 +28,9 @@ Then check `DIR/to_check.json` (sums for `prices.csv`, cited documents for `char
   summary: values `collect` reports as not listed, charters the readers left "unclassified", charters taken
   from newer editions, and acts that disagree with `prices.csv`.
 - When changing a rule, match word stems from the start of the word (one once read "biskupu" as a purchase).
+
+- Settled for all volumes (user, 2026-12-25): a vice-ban as issuer is »Ban or magnate«, also when he sits as count with the noble judges; *iobagiones castri* are
+  »castle warriors« / »gradski jobagioni«, not serfs.
 
 ## Categories and translations
 - For every new volume: check what `classify.py` makes of the source notes (unknowns), read the

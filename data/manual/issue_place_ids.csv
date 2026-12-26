@@ -161,7 +161,7 @@ cdc-12-0444,pl-1370,doubtful,U Cesonu
 cdc-12-0471,pl-1370,unreviewed,U Cesenu
 cdc-12-0472,pl-1370,unreviewed,U Cesenu
 cdc-12-0488,pl-1375,unreviewed,U Gyulafehérvár-u
-cdc-12-0307,pl-0005,doubtful,"Kod mosta »Sorgiae« u Avignonu: Pont-de-Sorgues, near Avignon"
+cdc-12-0307,pl-1626,unreviewed,"apud pontem Sorgie, diocese of Avignon; the edition prints Avignon"
 cdc-12-0250,pl-1295,doubtful,U Neretvi: perhaps the market of Drijeva
 cdc-12-0032,pl-0026,doubtful,"in loco antedicto: dated at the Srijem congregation, whose place is not named; the date line says Bač"
 cdc-12-0102,pl-0022,unreviewed,Datum in Crisyo (not in the date line)
@@ -243,7 +243,7 @@ cdc-15-0038,pl-1419,unreviewed,in Gyosgewr
 cdc-15-0176,pl-1419,unreviewed,Diosgeor
 cdc-15-0245,pl-1419,unreviewed,in Diosgear
 cdc-15-0041,pl-1463,unreviewed,in domo nostra de Chorgo
-cdc-15-0042,pl-0005,unreviewed,"apud Pontemsorgie: Sorgues in the diocese of Avignon, mapped on Avignon as in earlier volumes"
+cdc-15-0042,pl-1626,unreviewed,"apud Pontemsorgie, diocese of Avignon; the edition prints Avignon"
 cdc-15-0047,pl-0001,doubtful,"council of Zadar, as XV/31 and 59 from the same source; the note does not name the town"
 cdc-15-0057,pl-0001,doubtful,"council of Zadar, as XV/31 and 59 from the same source; the note does not name the town"
 cdc-15-0055,pl-0006,unreviewed,"prope Spaletum: near Split, mapped on the town"
@@ -495,3 +495,14 @@ cdc-18-0340,pl-1104,unreviewed,U Dubravi
 cdc-18-0342,pl-1019,doubtful,"»Breztowicza«, by the castellan of Veliki Kalnik; taken as the Brezovica of no. 80 (same family and land count)"
 cdc-18-0345,pl-1172,unreviewed,the chapter of Várad
 cdc-18-0346,pl-1567,doubtful,"Zokolcha: Szakolca (Skalica), where the king was from 15 October 1399 (Engel–C. Tóth 2005), not Sokolac"
+cdc-08-0339,pl-1624,unreviewed,"Castro Selyn: Želin on the Sava, not Zelina (Kekez 2011)"
+cdc-09-0037,pl-1089,unreviewed,in the church of St Cyprian on Čiovo; the edition prints Trogir
+cdc-09-0233,pl-0064,unreviewed,Datum Parmae; not in the edition's heading
+cdc-09-0295,pl-0004,unreviewed,in the church of St Stephen the King (Zagreb cathedral)
+cdc-12-0253,pl-0006,unreviewed,in the house of the archbishop of Split; the edition prints Trogir
+cdc-12-0310,pl-1377,unreviewed,apud Villamnouam Auinionensis diocesis; the edition prints Avignon
+cdc-14-0391,pl-1626,unreviewed,apud Pontemsorgie Avinionensis diocesis; the edition prints Avignon
+cdc-10-0205,pl-1626,unreviewed,apud Pontemsorgie; see the text
+cdc-14-0144,pl-1627,unreviewed,Datum Bude Veteri
+cdc-14-0089,pl-1628,unreviewed,in the church of the Franciscans of Daksa; the edition gives Dubrovnik in brackets
+cdc-14-0066,pl-0061,unreviewed,before the convent of St Adrian of Zala

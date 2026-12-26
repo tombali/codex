@@ -29,7 +29,7 @@ use null (or "unknown" where listed) rather than inventing.
  "place": "modern name of the place where it was written, or the form in the text; null if not stated",
  "issuer": one of ["Ban or magnate","Bishop or archbishop","Chapter","County or court official",
      "King or queen","Monastery or friars","Pope or papal legate","Private persons","Town or commune",
-     "unclassified"],
+     "unclassified"],   // a vice-ban is "Ban or magnate", also with the noble judges of a county
  "action": the main legal act, one of ["Agreement or oath","Appointment or election",
      "Boundaries or possession","Confirmation or transcript","Council decision","Debt or payment",
      "Dispute or settlement","Donation or grant","Exchange or division","Family, dowry or will",

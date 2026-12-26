@@ -26,7 +26,7 @@ For each part write `DIR/out_NNx.json` with every id of the part:
 
 `issuer`: one of "Ban or magnate", "Bishop or archbishop", "Chapter", "County or court official",
 "King or queen", "Monastery or friars", "Pope or papal legate", "Private persons", "Town or commune",
-"unclassified".
+"unclassified". A vice-ban is "Ban or magnate", also when he is count of Križevci or Zagreb and sits with the noble judges.
 `action`, the main legal act (for a confirmation or transcript give the underlying act if shown): one of
 "Agreement or oath", "Appointment or election", "Boundaries or possession", "Confirmation or transcript",
 "Council decision", "Debt or payment", "Dispute or settlement", "Donation or grant",
@@ -74,6 +74,8 @@ A short phrase, only when there is something to say:
 - A chapter's envoy is a canon only where the text says so (*canonicus*, *concanonicus*, *socius*); *prebendarius* or
   *sacerdos chori* is a prebendary/prebendar.
 - Terms: keep "octave"/"osmina" (*post octavas* is a week later than the feast).
+- *Iobagio castri* (*iobagio castrensis*, *nobilis iobagio castri*) is a castle warrior/gradski jobagion, never a serf; *iobagionatus castri* the status of
+  castle warrior/jobagionat grada. A plain *iobagio* is a serf/kmet; *castrenses* are castle folk/gradski ljudi.
 - Titles: ban/ban, count/knez (Dalmatian town) or župan (county), chapter/kaptol, commune/komuna,
   doge/dužd, notary/bilježnik.
 - Money: pounds/libre, marks/marke, pensae/penze, hyperpers/perperi, grossi/groši, ducats/dukati.

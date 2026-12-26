@@ -2,13 +2,17 @@
 
     python pipeline/second_reading.py prepare DIR [--volume 10 [--also 196,232]]   writes DIR/charters.txt
     (an agent follows docs/second_reading.md and writes DIR/reading.json)
+    python pipeline/second_reading.py prepare DIR --volume 16 17 --risky [--parts 6]   DIR/1 to DIR/6, one agent each
     python pipeline/second_reading.py compare DIR                 lists where the two readings differ
 
 DIR is a temporary folder outside the repository. Without --volume the charters are those of the
 accuracy sample. --also adds charters of the volume that an earlier stage left to be checked; charters
-printed without their text are never drawn. The result is agreement between two machine readings, not measured accuracy.
+printed without their text are never drawn. --risky takes instead every charter with a doubt in its summary,
+every dispute and the longest tenth of each volume, but not those in data/manual/second_readings.csv, which lists
+what was read twice: `compare` adds to it. The result is agreement between two machine readings, not measured accuracy.
 """
 import collections
+import datetime
 import json
 import random
 import sqlite3
@@ -16,6 +20,7 @@ import sys
 from pathlib import Path
 
 import sample
+from manual import Table
 
 ROOT = Path(__file__).resolve().parent.parent
 FIELDS = ("issuer", "action", "form", "tradition", "archive")
@@ -23,6 +28,35 @@ FIELDS = ("issuer", "action", "form", "tradition", "archive")
 
 def database():
     return sqlite3.connect(f"file:{(ROOT / 'db' / 'codex.sqlite').as_posix()}?mode=ro", uri=True)
+
+
+def risky(con, volumes):
+    """The charters most likely to be wrong that had one reading only."""
+    table = Table("second_readings")
+    done = {table.row(r)["document_id"] for r in table.records if r}
+    doubted = {r[0] for r in con.execute("SELECT document_id FROM text_flag WHERE reason='summary_doubt'")}
+    disputes = {r[0] for r in con.execute(
+        "SELECT document_id FROM classification WHERE kind='action' AND value='Dispute or settlement'")}
+    chosen = {}
+    for volume in volumes:
+        lengths = dict(con.execute(
+            "SELECT document_id, length(body) FROM document JOIN text USING (document_id) WHERE volume_id=? "
+            "AND kind='original' AND trim(body)<>''", (f"cdc-{volume:02d}",)))
+        longest = set(sorted(lengths, key=lengths.get)[-(len(lengths) // 10):])
+        chosen.update({k: n for k, n in lengths.items() if k not in done and k in doubted | disputes | longest})
+    return chosen
+
+
+def prepare_risky(folder, volumes, parts):
+    con = database()
+    chosen = risky(con, volumes)
+    shares = [[0, []] for _ in range(parts)]
+    for key in sorted(chosen, key=chosen.get, reverse=True):      # each agent gets about the same amount of text
+        share = min(shares, key=lambda s: s[0])
+        share[0] += chosen[key]
+        share[1].append(key)
+    for number, (_, keys) in enumerate(shares, 1):
+        write(con, folder / str(number), sorted(keys))
 
 
 def prepare(folder, volume, also=()):
@@ -38,6 +72,10 @@ def prepare(folder, volume, also=()):
         keys = sorted(set(keys) | set(added))
     else:
         keys = sample.ids(con)
+    write(con, folder, keys)
+
+
+def write(con, folder, keys):
     folder.mkdir(parents=True, exist_ok=True)
     with (folder / "charters.txt").open("w", encoding="utf-8") as out:
         for key in keys:                      # only the text and the source note: none of our readings
@@ -89,6 +127,11 @@ def compare(folder):
         print(f"{field:10} same {same:3}  differ {differ:3}  second reader had none {none:3}")
     for field, found in lines.items():
         print(f"\n## {field}", *found, sep="\n  ")
+    table = Table("second_readings")
+    for key in sorted(readings):
+        if not table.find({"document_id": key}):
+            table.upsert({"document_id": key, "read_on": datetime.date.today().isoformat()}, ["document_id"])
+    table.save()
     (folder / "side_by_side.txt").write_text("\n".join(beside), encoding="utf-8")
     print(f"\nRead {folder / 'side_by_side.txt'}: summaries, places of writing, places named, links.")
 
@@ -99,6 +142,14 @@ def main():
     folder = Path(sys.argv[2])
     if sys.argv[1] == "compare":
         compare(folder)
+    elif "--risky" in sys.argv:
+        at = sys.argv.index("--volume") + 1
+        volumes = []
+        while at < len(sys.argv) and sys.argv[at].isdigit():
+            volumes.append(int(sys.argv[at]))
+            at += 1
+        parts = int(sys.argv[sys.argv.index("--parts") + 1]) if "--parts" in sys.argv else 1
+        prepare_risky(folder, volumes, parts)
     else:
         volume = int(sys.argv[sys.argv.index("--volume") + 1]) if "--volume" in sys.argv else None
         also = sys.argv[sys.argv.index("--also") + 1].split(",") if "--also" in sys.argv else ()

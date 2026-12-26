@@ -16,6 +16,8 @@ which one. The book's state is in `docs/volumes/<file name without .pdf>.md`.
 Look at the title pages, contents, index and a spread of ordinary pages (render a few as images). Record:
 - title, editor, year, rights as the holding library marks them, where it came from;
 - languages and scripts, and whether the PDF has a text layer (`ocr_check.py` applies to every book);
+- the layout: type sizes of text, notes and headings on several pages against the last volume done. XV, XVI and XVII each needed splitter
+  rules of their own; say so in the survey, with the cost;
 - how documents are numbered and headed, and what surrounds them (summary, date line, notes, footnotes);
 - whether it prints charters we already have (then it is a newer edition: see `volume-dates`);
 - the ID prefix. IDs never change once published, so agree it with the user.

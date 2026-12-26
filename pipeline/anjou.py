@@ -50,6 +50,8 @@ ROMAN = {"VIII": 8, "IX": 9, "X": 10, "XI": 11, "VII": 7}
 
 
 def anjou_files():
+    if not any(part in p.name for p in (SOURCES / "secondary").rglob("*.pdf") for part in FILES):
+        raise SystemExit("no Anjou-kori oklevéltár PDF in sources/secondary: nothing to match")
     for pdf in sorted((SOURCES / "secondary").rglob("*.pdf")):
         for part, (key, vol, step) in FILES.items():
             if part in pdf.name:

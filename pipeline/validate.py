@@ -87,6 +87,37 @@ def check_quotes():
     con.close()
 
 
+def check_flags():
+    """Open document flags the site cannot put in words, and flags left open on what is settled."""
+    db = ROOT / "db" / "codex.sqlite"
+    if not db.exists():
+        return
+    con = sqlite3.connect(db)
+    script = (ROOT / "web" / "js" / "charter.js").read_text(encoding="utf-8")
+    worded = [re.compile(p) for p in re.findall(r'\[/(\^[^/]+)/, "d_\w+"\]', script)]
+    if not worded:
+        raise SystemExit("no wordings of doubts found in web/js/charter.js (DOUBTS): the check reads them there")
+    flags = con.execute("SELECT document_id, reason FROM text_flag WHERE field='document' AND status='open'").fetchall()
+    wordless = [(k[4:], reason) for k, reason in flags if not any(p.match(reason) for p in worded)]
+    print(f"flags without wording on the site: {wordless}")
+    # what a flag says is missing is there now, or the date it doubts was judged in date_checks.csv
+    stale = con.execute("""SELECT substr(f.document_id, 5), f.field, f.reason FROM text_flag f
+        JOIN document d ON d.document_id = f.document_id LEFT JOIN date_check c ON c.document_id = f.document_id
+        WHERE f.status = 'open' AND (
+            f.reason = 'parser:no_year' AND d.year IS NOT NULL
+            OR f.reason = 'parser:no_date_line' AND IFNULL(d.date_text, '') <> ''
+            OR f.reason = 'parser:no_source_note' AND IFNULL(d.source_note, '') <> ''
+            OR f.reason = 'parser:no_regest' AND EXISTS (SELECT 1 FROM text t WHERE t.document_id = d.document_id
+                                                         AND t.kind = 'regest_hr' AND t.body <> '')
+            OR f.reason LIKE 'year_differs%' AND c.status IN ('corrected', 'confirmed'))""").fetchall()
+    dated = {r["id"] for r in csv.DictReader(open(ROOT / "data" / "manual" / "document_overrides.csv", encoding="utf-8"))
+             if r["date_text"]}
+    stale += [(k[4:], "date_text", reason) for k, reason in con.execute(
+        "SELECT DISTINCT document_id, reason FROM text_flag WHERE field='date_text' AND status='open'") if k in dated]
+    print(f"flags open on what is settled: {stale}")
+    con.close()
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     # the slow part is reading the PDFs, one per volume and independent of each other
@@ -120,6 +151,7 @@ def main():
                   f"{len(both) - len(differ)} with the same year; differ: {differ}")
         print("  longest:", [(d["number"], d["pdf_page"], len(d["text"])) for d in longest])
     check_quotes()
+    check_flags()
 
 
 if __name__ == "__main__":

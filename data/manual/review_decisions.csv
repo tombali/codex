@@ -455,3 +455,11 @@ cdc-18-0340,document,,parser:no_text,confirmed,,"only summary and source printed
 cdc-18-0345,document,,parser:no_text,confirmed,,"only summary and source printed: so the preface says of charters in Tkalčić, Laszowski, Ljubić and the Šibenski diplomatarij; PDF text layer read, not the scan"
 cdc-18-0083,document,,parser:no_year,fixed,,date checked on scan; see document_overrides.csv
 cdc-18-0073,document,,parser:no_source_note,confirmed,,"the source note stood on printed pp. 103–108, which are missing from the scan (flag page_missing)"
+cdc-10-0304,date_text,0,readings_disagree,confirmed,,the date line is set by hand in document_overrides.csv
+cdc-10-0304,date_text,1,readings_disagree,confirmed,,the date line is set by hand in document_overrides.csv
+cdc-10-0304,date_text,2,readings_disagree,confirmed,,the date line is set by hand in document_overrides.csv
+cdc-10-0304,date_text,3,readings_disagree,confirmed,,the date line is set by hand in document_overrides.csv
+cdc-10-0304,date_text,4,readings_disagree,confirmed,,the date line is set by hand in document_overrides.csv
+cdc-11-0418,date_text,0,readings_disagree,confirmed,,the date line is set by hand in document_overrides.csv
+cdc-12-0189,text,0,one_reading_disagrees,confirmed,,the date line is set by hand in document_overrides.csv
+cdc-15-0017,date_text,7,readings_disagree,confirmed,,the date line is set by hand in document_overrides.csv

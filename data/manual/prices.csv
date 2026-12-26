@@ -639,3 +639,11 @@ cdc-18-0342,sale,land,4,ps,,unreviewed,quatuor pensas denariorum,"A share, given
 cdc-18-0342,sale,land,7,ps,,unreviewed,septem pensas denariorum plenaliter,"A share, given up in an exchange with payment","Dio, ustupljen u zamjeni uz isplatu"
 cdc-18-0353,sale,land,500,du,,unreviewed,quingentorum ducatorum auri,With the right to buy back,S pravom otkupa
 cdc-18-0354,sale,other,1,lp,,unreviewed,solidorum viginti denariorum Venetorum parvorum,20 soldi; a plot called neresium,20 solida; zemljište zvano neresium
+cdc-08-0466,auction,revenue,1950,lp,,unreviewed,mille noningentis et quinquaginta,the commune's claim to the Pag salt duty,potraživanje općine od paške solarine
+cdc-09-0058,sale,goods,5,lg,,unreviewed,librarum quinque grossorum,goods taken on credit,roba uzeta na dug
+cdc-09-0377,sale,estate,42,mk,,doubtful,pro quadraginta duabus marcis,binding promise to transfer a part of Lezkowycha,obveza prijenosa dijela posjeda Lezkowycha
+cdc-09-0472,sale,land,15,mk,,unreviewed,vendidimus pro quindecim marcis,"two parcels, sold in the inserted charter","dvije čestice, prodane u uvrštenoj ispravi"
+cdc-13-0396,sale,estate,150,mk,,doubtful,pro centum et quinquaginta marcis,called a repayment of costs; the note on the back calls it a purchase,u ispravi naknada troškova; bilješka na poleđini zove je kupnjom
+cdc-12-0426,sale,other,5,du,,unreviewed,ducatorum quinque auri,"half the pasture rights at Boxaua for three years, price per year","polovica prava paše u Boxaui na tri godine, cijena za godinu"
+cdc-14-0023,sale,other,55,du,,unreviewed,quinquaginta quinque ducatorum auri,a debt claim of 50 gold ducats,potraživanje od 50 zlatnih dukata
+cdc-14-0128,sale,estate,52,mk,,unreviewed,pro quinquaginta duabus marcis,estate Glynicha,posjed Glynicha

@@ -46,6 +46,8 @@ def main():
                 pages[n] = bare(file.read_text(encoding="utf-8")) if file.exists() else ""
         return any(bare(name) in pages[n] for n in range(first, first + 11))
 
+    if not any((ROOT / "sources" / "ocr" / f"vol{volume:02d}").glob("p*.txt")):
+        raise SystemExit(f"no Tesseract pages in sources/ocr/vol{volume:02d}: run ocr_check.py first")
     seen, joined, left, rules = "--seen" in sys.argv, {}, [], {}
     for d in docs:
         tokens = d["source_note"].split()

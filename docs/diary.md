@@ -2711,3 +2711,44 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - Nothing new.
 **Open**
 - Stages 1–5 are done for VIII–XVIII. Next by the order of 24 December: Vols. I–VII and Supplementa I–II, each from stage 0; stage 6 waits for them. Nothing committed.
+
+## 2026-12-25 — Lessons of XVI–XVIII put into scripts and skills
+**Done**
+- Scripts stop or say so when a local source is missing. Found on the way: Engel's settlements had no coordinates in the database, because `engel.py` read a populus file that is not
+  on this computer; it now reads the place list (591 of 4,431 located). Nothing on the site uses them.
+- The build lists open flags the site cannot word and flags left open on what is settled. It found eight, all on date lines set by hand; closed. Tried on a copy of the database with two
+  flags opened again: both are found.
+- Skills `volume-verify`, `volume-publish`, `volume-read` and `new-volume` amended.
+**Decided**
+- The second reading also takes the riskier charters, and a few pages of every volume are looked at in the browser (user).
+**Open**
+- To settle for all volumes before I–VII are read: vice-bans as issuers, and »castle serfs« for *iobagiones castri*.
+- About 970 charters of XVI–XVIII with a text had one reading only; a second one of all would cost about 2.7M tokens. Not decided.
+- Names in earlier volumes that the populus list could identify were not looked for again. Nothing committed.
+
+## 2026-12-25 — Vice-bans, castle warriors, second reading of the riskier charters
+**Done**
+- Vice-bans count as »Ban or magnate« in all volumes (rule in `classify.py`; 53 issuers changed).
+- *Iobagiones castri* are »castle warriors« in 74 summaries of VIII–XVIII, and in the instructions for readers.
+- Second reading of the 288 riskier charters of XVI–XVIII (six agents, about 1.09M tokens): 16 summaries corrected, nine of them wrong in fact; six labels. Figures and decisions in `docs/review.md`.
+- `second_reading.py`: `--risky`, and `data/manual/second_readings.csv` keeps what has been read twice (454 charters of XVI–XVIII).
+- Site rebuilt with all changes; only the known XII/495–409. Not looked at again in the browser: data changed, no website code.
+**Decided** (user)
+- Vice-bans are »Ban or magnate«; *iobagiones castri* are »castle warriors«; only the riskier charters get a second reading outside the samples.
+**Open**
+- The other charters of XVI–XVIII have had one reading only, by that decision. VIII–XV have had no reading of riskier charters.
+- Who Bishop Henry of Wildenstein »Croatensis« was (XVI/83), and his see, is not looked up. Nothing committed.
+
+## 2026-12-26 — Second reading of the riskier charters, Vols. VIII–XV
+**Done**
+- 1,170 charters read blind by 19 agents and compared with our readings (seven comparers, Vol. X in the main session); every fault settled by the Latin. About 5.0M tokens, more than the 3.5–4M announced.
+- 100 summaries corrected, 64 of them wrong in fact; dates, places of issue, labels and eight sums. Lists and figures in `docs/review.md`.
+- Followed up in all volumes: »in iudicio remanere«, »vterinus« (eight more summaries), dates counted from a term (one more, XII/120).
+- Eleven Cyrillic letters of XIV–XV read on the scan, where the print is clear though the OCR is not.
+- `classify.py` reads five more kinds of source note. Site rebuilt; only the known XII/495–409. Not looked at again in the browser: data changed, no website code.
+**Decided**
+- Nothing new by the user. Sorgues is a place of its own, no longer mapped on Avignon.
+**Open**
+- XII/46, 205, 219, 288 and 344 (Cyrillic) should be read on the scan too. Other Cyrillic charters outside the riskier group were not checked for this.
+- The charters outside the samples and the riskier group have had one reading only, by the user's decision. Undecided points are in `docs/review.md`.
+- Next by the standing order: Vols. I–VII and Supplementa I–II, from stage 0. Nothing committed.

@@ -55,6 +55,8 @@ A short phrase, only when there is something to say:
   Robert of Naples), Croatian in Croatian (papa Ivan XXII., kralj Karlo, napuljski kralj Robert).
 - Places: today's name where you are sure (Zadar, Trogir, Zagreb, Čazma, Križevci, Székesfehérvár);
   otherwise the form in the text, as written.
+- *Iobagio castri* (*iobagio castrensis*, *nobilis iobagio castri*) is a castle warrior/gradski jobagion, never a serf; *iobagionatus castri* the status of
+  castle warrior/jobagionat grada. A plain *iobagio* is a serf/kmet; *castrenses* are castle folk/gradski ljudi.
 - Titles: ban/ban, count/knez (Dalmatian town) or župan (county), chapter/kaptol, commune/komuna,
   doge/dužd, notary/bilježnik.
 - Money: pounds/libre, marks/marke, pensae/penze, hyperpers/perperi, grossi/groši, ducats/dukati.

@@ -72,7 +72,7 @@ YYYY-MM-DD in the note. Without it the public page shows a false doubt.
 - `check_dates.py` does not count »N-th day of the term / congregation / octave« (»sedecimo die termini prenotati«): it
   reports only the year. Find the term in the text and count it yourself, the term day being day 1 (XIII/362: 16th day of the
   octave of Epiphany = 28 January, as the edition). The edition miscounted XIII/101, 399 and 419,
-  XIV/96, 197, 300, 319 and 390, XV/16, 165 and 262, XVI/65, 208, 209, 229, 317 and 322, XVII/85, XVIII/6, 77 and 313. »octaui diei octauarum« is the eighth day of the octave (XVI/317), not the octave. Mid-Lent (»dies medii quadragesime«) is the Wednesday before Laetare, not the Sunday.
+  XI/220, XII/94, 120, 146, 167, 210, 308 and 408, XIV/96, 111, 197, 300, 319 and 390, XV/16, 165 and 262, XVI/65, 208, 209, 229, 317 and 322, XVII/85, XVIII/6, 77 and 313. »octaui diei octauarum« is the eighth day of the octave (XVI/317), not the octave. Mid-Lent (»dies medii quadragesime«) is the Wednesday before Laetare, not the Sunday.
 - St Thomas »bishop and martyr« is Becket (29 December), not the Apostle (21 December): XVI/201 and 202.
 - St Helen (»Elene regine«) is 22 May, not February (XVII/6), and St Dominic 5 August, not 4 (X/202, XVII/275 and 426): the National Archives agree.
 - An indiction that does not fit the year in a Zadar act: compare who is count of Zadar, or that the post is vacant, with the dated acts around it (XVII/204, 270, 308).
