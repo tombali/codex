@@ -75,7 +75,12 @@ def differing(layer, second):
 
 
 FIELDS_FROM_TESSERACT = {15}     # its Croatian fields are the general reading itself (see 01_split.SET_OF_1934)
-BY_DOCUMENT_FROM = 15       # earlier volumes were aligned as one stream; their stored results are not to change
+BY_DOCUMENT_FROM = 15       # VIII-XIV were aligned as one stream; their stored results are not to change
+
+
+def by_document(volume):
+    """Aligned charter by charter (seconds instead of minutes): from XV, and I-VII, which were done after XVIII."""
+    return volume >= BY_DOCUMENT_FROM or volume < 8
 
 
 def spans(docs, layer):
@@ -117,7 +122,7 @@ def main():
                 layer.append(word)
                 owner.append((d, field))
 
-    if volume >= BY_DOCUMENT_FROM:              # charter by charter, in parallel: seconds instead of minutes
+    if by_document(volume):              # charter by charter, in parallel: seconds instead of minutes
         parts = list(spans(docs, [{"id": d["id"]} for d, _ in owner]))
         on_page = {n: words(second[n]) for n in pages}
         with ProcessPoolExecutor() as pool:

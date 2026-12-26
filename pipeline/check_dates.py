@@ -65,6 +65,7 @@ MOVABLE = {  # days from Easter Sunday
 }
 FERIA = {"secunda": 0, "tercia": 1, "tertia": 1, "quarta": 2, "quinta": 3, "sexta": 4}   # Monday = 0
 # coronations, from which regnal years are counted
+EARLIER_POPES = {"Nicholas IV": datetime.date(1288, 2, 22), "Celestine V": datetime.date(1294, 8, 29)}   # only for charters before 1301
 POPES = {"Boniface VIII": datetime.date(1295, 1, 23), "Benedict XI": datetime.date(1303, 10, 27),
          "Clement V": datetime.date(1305, 11, 14), "John XXII": datetime.date(1316, 9, 5),
          "Benedict XII": datetime.date(1335, 1, 8), "Clement VI": datetime.date(1342, 5, 19),
@@ -122,13 +123,19 @@ def month_of(word):
     return next((i for i, pattern in enumerate(MONTHS, 1) if re.match(pattern, word.lower())), None)
 
 
-def year_of(clause):
+def year_of(clause, stored=None):
+    """The year in the clause; the 1200s are looked for only where the stored year is not later than 1300, so that
+    an older charter quoted in a clause does not count."""
     clean = re.sub(r"\(!\)|[\[\]]", "", clause)                    # "trige[simo quinto]"
     clean = re.sub(r"(?<=[CX])[0-9⁰°º^()]+", " ", clean)           # superscript o read as a figure
     clean = re.sub(r"[⁰°º\"*'\[\]|^]+", " ", clean).replace("-", "").replace("G", "C")
     clean = re.sub(r"(?<=[VI])L\b", "I", clean)                  # OCR: "VIIL" for "VIII" (XL is 40)
     found = re.search(r"(?:\bM(?:mo)?[\s.,]{0,3}CCC|millesimo\W+(?:trecentess?imo|tricentesimo|CCC)|\bM\.?\s+trecentesimo"
                       r"|\banno ab incarnatione eiusdem trecentesimo)", clean)
+    century = 1300
+    if not found and stored and stored <= 1300:
+        found = re.search(r"\bM(?:mo)?[\s.,]{0,3}CC(?!C)|millesimo\W+(?:duc+entess?imo|CC(?!C))|\banno\W+(?:\w+\W+){0,3}ducentess?imo", clean)
+        century = 1200
     if found:
         rest, total, words = clean[found.end():], 0, False
         while True:
@@ -146,7 +153,7 @@ def year_of(clause):
             if value is None or (total % 10 and not teen):
                 break
             total, words, rest = total + value, bool(piece.group(2)), rest[piece.end():]
-        return 1300 + total
+        return century + total
     found = re.search(r"\banno(?: domini| dominice incarnationis)?\W+(1[23]\d\d)\b|\b(13\d\d)\.?$", clean)
     return int(found.group(1) or found.group(2)) if found else None
 
@@ -254,7 +261,7 @@ def clause_of(text):
 
 def judge(text, year, month, day, ranged=False):
     clause = clause_of(text)
-    read = year_of(clause)
+    read = year_of(clause, year)
     # "pontificatus nostri anno nono"; a letter dated at the curia may say only "anno sexto"
     pope = re.search(r"pontificatus[^,]{0,45}? anno (\w+(?: \w+)?)", clause)
     if not pope and re.match(r"Dat\w* (?:Av|Au|Later|Anagn|Pictav|apud)", clause):
@@ -267,7 +274,7 @@ def judge(text, year, month, day, ranged=False):
         when = day_of(clause, year)
         if count and when:
             stored = datetime.date(year, *when)
-            starts = [start for start in POPES.values()
+            starts = [start for start in [*POPES.values(), *(EARLIER_POPES.values() if year <= 1300 else ())]
                       if start.replace(year=start.year + count - 1) <= stored < start.replace(year=start.year + count)]
             if not starts:
                 return "differs", f"regnal year {count} does not fit {year}", clause

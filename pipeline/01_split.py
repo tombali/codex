@@ -27,12 +27,17 @@ ROOT = Path(__file__).resolve().parent.parent
 SWAPPED_PAGES = {10: {168: 169, 169: 168}}
 # Blank on the scan, but the text layer repeats another page (XI p. 645: the end of no. 417).
 # XVII p. 54: the errata leaf, bound between printed pp. 46 and 47 (p. 55 is its empty back).
-BLANK_PAGES = {11: {645}, 17: {54, 55}}
+# VII p. 421: the title of the additions (»DODATAK. Naknadno nadjene listine …«).
+BLANK_PAGES = {7: {421}, 11: {645}, 17: {54, 55}}
 # PDF page minus printed page where it is not the volume's usual one: PDF pages below the first number have the second.
 EARLY_OFFSET = {17: (54, 7), 18: (117, 14)}
 # From Vol. XII on, numbers printed at body size are taken when they continue the sequence (see is_number_line);
 # VIII–XI are split without it, so that their corrections (tied to word positions) stay valid.
 SMALL_NUMBERS_FROM = 12
+# Vol. VII is printed like VIII, but the text layer gives half its pages body text of 9.0 pt: with the fixed 9.5 pt limit
+# the lower part of those pages goes to the footnotes (20,000 words). It takes the rules of XII and XIII for small print,
+# leaves the printer's sheet marks out, and gives a last line »(Signum not.)« above the source note back to the text.
+RELATIVE_SMALL_PRINT = {7}
 # Headings on the scan that the text layer lacks: PDF page -> (number, date line), read on the page image.
 # They start a document before the page's first line. XII/102 (p. 155): »102.« and »1352.« are not in the layer.
 LOST_HEADINGS = {12: {155: ("102.", "1352.")}}
@@ -46,7 +51,7 @@ LOST_PAGES = {18: {116: [
 ]}}
 # Number and date lines the text layer garbles or lacks, read on the page image: PDF page -> {height of the line: text}.
 # A line within 4 pt of that height is replaced by the reading; "" drops a speck taken for a number.
-READ_LINES = {14: {
+READ_LINES = {7: {114: {64: "prestamus assensum dictasque concessionem, donationem et confirma-"}}, 14: {
     15: {177: "2."}, 34: {443: "11."},      # printed »12.«, twice (pp. 22 and 24); the sequence and the Summarium have 11
     87: {221: "47."}, 92: {84: "51."}, 109: {64: "58."},
     115: {161: "61.", 190: "1367. 24. novembra. U Rimu. (Rome)."},
@@ -171,7 +176,7 @@ def read_lines(page_lines, readings, width):
     page_lines.sort(key=lambda l: l["y"])
 
 
-SHEET_MARK = re.compile(r"C\s*O\s*D\s*\.\s*D\s*I\s*P\s*L|^\W*Codex\s+Dip\w+\W+[XVI]+", re.I)   # printer's sheet mark »COD. DIPL. XII. 26«
+SHEET_MARK = re.compile(r"[CG]\s*O\s*D\s*\.\s*D\s*I\s*P\s*L|^\W*Codex\s+Dip\w+\W+[XVI]+", re.I)   # printer's sheet mark »COD. DIPL. XII. 26«
 
 
 def is_sheet_mark(text):
@@ -394,7 +399,7 @@ def running_head(page_lines, width):
 
 
 def read_documents(pdf, swapped=None, blank=(), small_numbers=False, lost=None, footnote_marks=False,
-                   readings=None, head_by_shape=False, set_of_1934=False, boxes=None, set_of_1976=False, swapped_lines=None, own_small_print=False):
+                   readings=None, head_by_shape=False, set_of_1934=False, boxes=None, set_of_1976=False, swapped_lines=None, own_small_print=False, relative=False):
     """`swapped` maps PDF pages bound out of order to the page that should be read in their place;
     `blank` pages are skipped."""
     docs, current, offsets = [], None, Counter()
@@ -458,7 +463,7 @@ def read_documents(pdf, swapped=None, blank=(), small_numbers=False, lost=None, 
                     page_lines[tail_from - 1]["size"] < small_limit
                                  or is_sheet_mark(page_lines[tail_from - 1]["text"])):
                 tail_from -= 1
-        while set_of_1934 and 0 < tail_from < len(page_lines) and not (       # a body line in small OCR size (XV/205)
+        while (set_of_1934 or relative) and 0 < tail_from < len(page_lines) and not (       # a body line in small OCR size (XV/205)
                 page_lines[tail_from]["y"] - page_lines[tail_from - 1]["y"] >= 16
                 or re.match(r"\W*[\d*'!г]{1,2}\)?\s+\S", page_lines[tail_from]["text"])):
             tail_from += 1
@@ -484,7 +489,7 @@ def read_documents(pdf, swapped=None, blank=(), small_numbers=False, lost=None, 
             text = line["text"].strip()
             line["page"] = index + 1
             # SUMMARIUM (OCR varies: »SUAAARIU/n.« in XII, at 15.7 pt there)
-            if line["size"] > 15 and re.match(r"(?i)su[\w/]{4,}", text):
+            if line["size"] > 15 and re.match(r"(?i)su[\w/^]{4,}", text):
                 return docs, offsets
             top = any(line is l for l in head) if head_by_shape else line["y"] < 65
             if not line.get("read") and top or (line["y"] < 90 and re.fullmatch(r"[—-]\s*\S{1,4}\s*[—-]", text)):
@@ -505,8 +510,10 @@ def read_documents(pdf, swapped=None, blank=(), small_numbers=False, lost=None, 
                 return docs, offsets
             if re.match(r"^DODATAK\b", text) and line["size"] > 11.5:
                 continue  # heading of the additions (XI 485-487): their numbers go on in sequence
-            if small_numbers and position >= tail_from and line["y"] > height * 0.6 and is_sheet_mark(text):
-                current["footnotes"].append(line)       # the sheet mark at the page foot, whatever its size
+            if small_numbers and position >= tail_from and line["y"] > height * 0.6 and (
+                    is_sheet_mark(text) or relative and re.match(r"\W*[CG]OD\.", text)):
+                if not relative:
+                    current["footnotes"].append(line)       # the sheet mark at the page foot, whatever its size
             elif position >= marked_from:
                 current["footnotes"].append(line)
             elif line["size"] < small_limit and line["y"] > height * 0.6 and (not small_numbers or position >= tail_from):
@@ -620,7 +627,7 @@ def structure(doc, number, volume, offset):
     date_text = ""
     while doubled and len(lines) > 1 and len(lines[0]["text"].strip()) < 4:
         lines = lines[1:]       # a speck between the number and the date line
-    if lines and (not lines[0]["italic"] or doubled and re.match(r"\W*1[34]\d\d\W", lines[0]["text"])) and re.search(r"1[0-4]\d\d|^Bez|^138 ?\.", lines[0]["text"]):
+    if lines and (not lines[0]["italic"] or doubled and re.match(r"\W*1[34]\d\d\W", lines[0]["text"])) and re.search(r"1[0-4]\d\d|^Bez|^138 ?\.|^12\(9\d\)", lines[0]["text"]):
         date_text, start = lines[0]["text"].strip(), 1
     else:
         flags.append("no_date_line")
@@ -632,6 +639,9 @@ def structure(doc, number, volume, offset):
     end_text = len(lines)
     while end_text > end_regest and lines[end_text - 1]["italic"]:
         end_text -= 1
+    if volume in RELATIVE_SMALL_PRINT and end_text < len(lines) and len(lines[end_text]["text"].strip()) <= 24 and re.search(
+            r"n\W?o\W?[tf]", lines[end_text]["text"]):
+        end_text += 1
     if volume >= SET_OF_1976_FROM:
         end_regest, end_text = bounds_of_1976(lines, start)
     if volume >= OWN_SMALL_PRINT_FROM:
@@ -711,6 +721,8 @@ def number_documents(docs, skipped=()):
 
 def main():
     volume, path = int(sys.argv[1]), Path(sys.argv[2])
+    small_numbers = volume >= SMALL_NUMBERS_FROM or volume in RELATIVE_SMALL_PRINT
+    footnote_marks = volume >= FOOTNOTE_MARKS_FROM or volume in RELATIVE_SMALL_PRINT
     with fitz.open(path) as pdf:
         boxes = None
         if volume in SET_OF_1934:
@@ -718,14 +730,14 @@ def main():
             with ThreadPoolExecutor(os.cpu_count()) as pool:
                 boxes = dict(zip(numbers, pool.map(lambda n: word_boxes(path, n), numbers)))
         docs, offsets = read_documents(pdf, SWAPPED_PAGES.get(volume), BLANK_PAGES.get(volume, ()),
-                                       volume >= SMALL_NUMBERS_FROM, LOST_HEADINGS.get(volume),
-                                       volume >= FOOTNOTE_MARKS_FROM, READ_LINES.get(volume),
+                                       small_numbers, LOST_HEADINGS.get(volume),
+                                       footnote_marks, READ_LINES.get(volume),
                                        volume >= HEAD_BY_SHAPE_FROM, volume in SET_OF_1934, boxes,
                                        volume >= SET_OF_1976_FROM, SWAPPED_LINES.get(volume),
-                                       volume >= OWN_SMALL_PRINT_FROM)
+                                       volume >= OWN_SMALL_PRINT_FROM, volume in RELATIVE_SMALL_PRINT)
     offset = offsets.most_common(1)[0][0]  # PDF page minus printed page
     records = [structure(d, n, volume, offset)
-               for n, d in number_documents(split_at_lost_numbers(docs, volume >= SMALL_NUMBERS_FROM),
+               for n, d in number_documents(split_at_lost_numbers(docs, small_numbers),
                                        SKIPPED_NUMBERS.get(volume, ()))]
     records = lost_records(volume, records)
     out = ROOT / "data" / "documents" / f"cdc_vol{volume:02d}.jsonl"

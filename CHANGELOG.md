@@ -3,6 +3,17 @@
 Newest first.
 
 ## 2026-12-26
+- Vol. VII: Fritz 2011 and Ančić 1997 (*Putanja klatna*) on 64, 85, 86, 94, 167, 306, 308; Nicolini 1935 and 1955 added to the literature; 271 linked with 306 and the year of 306 flagged.
+- Vol. VII: 167 redated to 1 September 1293 and linked with 130 (the same letter); Kekez 2011 and *Registri* XLVII added to 130, 159 and 167.
+- Vol. VII: 85 and 86 placed at Brignoles (Provence); Krstić 2016, Dinić 1955, Kiesewetter 1999, Hóman, Ćorović, Ćirković 1981, Stanojević 1936 and Fostikov–Isailović 2018 on 85 and 86.
+- Vol. VII: V. Klaić 1897, Antoljak 1972 and N. Klaić 1974–75 added to the literature of 86 and 144.
+- Vol. VII: 107 and 108 redated to 1278, 187 to 1280 (Ricci 2017); 332 and 344 placed at Barletta; Schipa, *Syllabus* II/2, *Registri* XLIV/2 and Ricci added to the literature.
+- Vol. VII: full texts from other editions for 67, 85, 126, 130, 271, 347; 126 redated to 1294; ten dates flagged; four double printings linked; 11 works added to the literature.
+- Site wording: a text can come from a »newer or fuller« edition (EN, HR).
+- Vol. VII: 376 charters added (`cdc-07-NNNN`), text cleaned: 3,720 word corrections, summaries, notes and footnotes read on the scan, 138 printed gaps put back. No summaries yet, not on the site.
+- `01_split.py`: small print told relative to the body for VII; VIII–XVIII split again, unchanged. `02_build_db.py`: a transcribed footnote field keeps the editor's remarks taken out of the text.
+- New `pipeline/print_checks.py`: lost rows of dots, footnote marks against footnotes, divided words.
+- `check_dates.py`, `ocr_check.py`, `ocr_correct.py`, `flag_uncertain.py`, `validate.py`, `searches.py` know Vol. VII.
 - Second reading of 1,170 riskier charters of VIII–XV: 100 summaries corrected (EN, HR), dates (among them IX/408 to 1300, XIII/285 to 1379), places of issue, labels, eight sums.
 - »Vterinus« is a full brother: eight more summaries of XIII–XVIII. XII/120 is 13 May 1353.
 - New places Sorgues, Óbuda, Daksa.

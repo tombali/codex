@@ -2752,3 +2752,82 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - XII/46, 205, 219, 288 and 344 (Cyrillic) should be read on the scan too. Other Cyrillic charters outside the riskier group were not checked for this.
 - The charters outside the samples and the riskier group have had one reading only, by the user's decision. Undecided points are in `docs/review.md`.
 - Next by the standing order: Vols. I–VII and Supplementa I–II, from stage 0. Nothing committed.
+
+## 2026-12-26 — Vol. VII, stages 0 and 1 (survey, text)
+**Done**
+- Survey: 376 charters, none skipped, no page missing. The splitter needed rules of its own, because the text layer gives half the pages smaller type; VIII–XVIII split again without any change.
+- Text: summaries, source notes, footnotes and date lines read on the scan, about 1,950 doubtful words looked at, 289 transcribed. Details in `docs/volumes/cdc_vol07_1290-1300.md`.
+- Found late: the text layer drops the rows of dots by which the edition marks gaps, so texts read as if whole. 138 put back in VII; new `print_checks.py` finds them.
+- The same check on VIII–XVIII lists 1,526 such places in published texts (`docs/review.md`). Not looked at on the scan, nothing changed there.
+- Build and checks run without the web part: Vol. VII has no summaries yet (stage 3); otherwise only the known XII/495–409.
+**Decided**
+- Nothing new by the user. Misprints of the edition stay as printed.
+**Open**
+- Whether and when to put the lost gaps back in VIII–XVIII, and to check their footnote marks: the user's decision.
+- About 3,200 weakly flagged words of VII were not looked at; 20 dates and other points wait for stage 2.
+- Stage 2 (`volume-dates`): start with `/clear`, then `/new-volume cdc_vol07_1290-1300.pdf`. Nothing committed.
+
+## 2026-12-26 — Vol. VII: full texts for the charters from the Naples registers (user's request)
+**Done**
+- Makušev's book found online and read for all the notices: he too gives only Latin extracts in a Russian account, so the CDC's notices are his, put into Croatian. Rački likewise.
+- Six cut texts replaced by full ones: 67, 126, 130, 271 (Wenzel 1874), 85 (*Registri* XXXIX, from a microfilm of the lost register), 347 (Minieri Riccio). Each compared with the page image and by program with the OCR.
+- 126 redated from 1293 to 8 July 1294. Ten other dates flagged as doubtful. Double printings linked: 57/101, 82/122, 315/317, perhaps 46/138.
+- The site's wording »newer edition« now says »newer or fuller«, because Wenzel is older than the CDC.
+**Decided**
+- 86 not replaced: the Italian edition has another version of the same day, not a better text of ours.
+**Open**
+- 30 notices have no full text anywhere looked at. What was not looked at: `docs/review.md`.
+
+## 2026-12-26 — Vol. VII: the remaining Naples sources; Ricci 2017 (user's request)
+**Done**
+- Schipa's *Carlo Martello*, the *Syllabus* II/2 (1845, the CDC's »T. III«) and Óváry's list of copies looked at. No new full text: the 30 notices stay notices. Where copies may still be: `docs/review.md`.
+- 332 and 344: issued at Barletta, not Naples. 82/122: Schipa's date, 23 June 1292, added to the date notes.
+- The user gave Ricci 2017 (`sources/secondary/ricci2017/`). With it 107 and 108 redated from 1293 to 18 January 1278, and 187 from 1295 to 31 August 1280 (the same document as CDC VI/302).
+**Decided**
+- Nothing new by the user.
+**Open**
+- When Vol. VI is processed: link VI/302 with VII/187, and check its Wenzel charters for wrong indiction cycles.
+- Ricci cites charters of other volumes too (II, III, V, VI, VIII); only what concerns the Naples charters of VII was recorded. Nothing committed.
+
+## 2026-12-26 — Vol. VII: what the literature says of the grant to the Šubići of 1292 (user's request)
+**Done**
+- Found online and read on the grant: V. Klaić 1897, Antoljak 1972, N. Klaić 1974–75. N. Klaić 1976 (p. 417) and Hóman 1938 (p. 89) only in Google's snippets.
+- Correction: the direct grant by Charles II is not unknown to the literature. V. Klaić translated it in 1897; later works use the confirmation (no. 86). None of those read says there are two. Details: `docs/review.md`.
+- 144 (Andrew III, 1293): Antoljak holds it a forgery, N. Klaić uses it as genuine; recorded.
+**Decided**
+- Nothing new by the user.
+**Open**
+- Hóman 1938 and N. Klaić 1976 to be read in full (`searches.py todo`). Whether 144 gets an authenticity flag: stage 2. Nothing committed.
+
+## 2026-12-26 — Vol. VII: the grants to Vladislav of 1292 (user's request)
+**Done**
+- Searched the database *Mezzogiorno medievale*: no new full text. The Accademia Pontaniana's database returned nothing; the printed *Registri* end with vol. L.
+- Literature on the grants of 19 August 1292 to Vladislav; Brignoles as place of issue of 85 and 86. Details: `docs/review.md`.
+- Dinić 1955 (Scribd) and Kiesewetter 1999 (Google Books snippets) checked: neither separates the two versions.
+- Hóman 1936 and 1938, Ćorović, Kristó–Makk 1988 and Fostikov–Isailović 2018 checked online: none does either. Szűcs 1993 and Hardi 2007 not read (`searches.py todo`).
+- Ćirković 1981, p. 450, read on the user's scan: grant by Andrew III, confirmed by Charles II; cites only Stanojević 1929 and 1934.
+- Stanojević 1923 (Hrčak) and 1934 (Internet Archive) read: nothing on Slavonia, so no source for a grant by Andrew III. His *Kralj Dragutin* 1936 (Wikisource) has the title in 1291 from the Angevin side, no document named. Not read: Stanojević 1929.
+**Decided**
+- Nothing new by the user.
+**Open**
+- Kiesewetter 1999, pp. 370–382, to be read in full (`searches.py todo`). 233's place of issue: stage 2. Nothing committed.
+
+## 2026-12-26 — Vol. VII: Angevin grants in the Registri, 1289–1295 (user's request)
+**Done**
+- 19 volumes of the *Registri* searched for grants to Hungarian, Croatian and Serbian recipients and for the eastern Adriatic; the texts of 19 August 1292 set side by side. Results: `docs/review.md`; in full in the user's new folder `D:/anzuvinci-13th`, with copies of the literature.
+- 167 redated from 1294 to 1 September 1293; it is the same letter as 130 (linked).
+- Correction: Fritz 2011 was never read (the saved file is a login page).
+**Decided**
+- Nothing new by the user.
+**Open**
+- Fritz 2011, Ančić (*Putanja klatna*, p. 84) and Nicolini's *Codice diplomatico* to be read before anything is called overlooked. Nothing committed.
+
+## 2026-12-26 — Vol. VII: Fritz, Ančić, Nicolini; the Fascicoli (user's request)
+**Done**
+- Fritz 2011 (new CEU repository), Ančić 1997 (Academia.edu), Nicolini 1935 and 1955 (Polo Digitale Napoli) found, read on 1292–1299 and recorded for 64, 85, 86, 94, 167, 306, 308.
+- 271 and 306 recognised as probably one charter; 306 flagged for its year.
+- *I fascicoli della cancelleria angioina* I–III and Palmieri's inventory searched: nothing for the CDC, one lead (the queen's account of summer 1292). Results: `docs/review.md`; copies in `D:/anzuvinci-13th`.
+**Decided**
+- Nothing new by the user.
+**Open**
+- Stage 2: the year of 271/306. Not read: N. Klaić 1976 (349, 417), Kiesewetter 370–382, Szűcs, Hardi 2007. Nothing committed.

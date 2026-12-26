@@ -20,7 +20,7 @@ import sys
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
-from ocr_check import BY_DOCUMENT_FROM, FIELDS_FROM_TESSERACT, ROOT, mixed_script, reading_order, run_tesseract, spans, words
+from ocr_check import by_document, FIELDS_FROM_TESSERACT, ROOT, mixed_script, reading_order, run_tesseract, spans, words
 from ocr_correct import MIN_ATTESTED, earlier_words
 import fitz
 
@@ -112,7 +112,7 @@ def main():
     cache = ROOT / "sources" / "ocr"
     readings = [read_pages(pdf_path, pages, cache / f"vol{volume:02d}", "hrv+eng"),
                 read_pages(pdf_path, pages, cache / f"vol{volume:02d}_lat", "lat")]
-    if volume >= BY_DOCUMENT_FROM:              # charter by charter: seconds instead of minutes
+    if by_document(volume):              # charter by charter: seconds instead of minutes
         parts = list(spans(docs, layer))
         general, latin = [], []
         with ProcessPoolExecutor() as pool:

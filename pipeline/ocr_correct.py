@@ -28,10 +28,10 @@ from collections import Counter
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
-from ocr_check import BY_DOCUMENT_FROM, ROOT, mixed_script, run_tesseract, spans, words
+from ocr_check import ROOT, by_document, mixed_script, run_tesseract, spans, words
 
 MIN_ATTESTED = 3
-ATTESTED_FROM = 15
+ATTESTED_FROM = 15          # and in I-VII, against the volumes done before them (VIII-XVIII)
 KNOWN_MISREADINGS = {"nee", "ilia", "ilium", "ilios", "earn", "turn", "tarn", "quern", "decern", "donee", "hue", "vei", "uei",
                      "haram", "piano", "saltern"}
 JUNK = re.compile(r"[•^~*=\\€$«»'|_{}]")
@@ -95,14 +95,15 @@ def decide(word, latin, general, lexicon, cyrillic_nearby):
 
 
 def earlier_words(volume):
-    """Word counts of the volumes before this one, from the built database: (Latin texts, Croatian fields)."""
+    """Word counts of the volumes done before this one, from the built database: (Latin texts, Croatian fields)."""
     latin, croatian = Counter(), Counter()
     con = sqlite3.connect(ROOT / "db" / "codex.sqlite")
     before = f"cdc-{volume:02d}"
-    for body, in con.execute("SELECT body FROM text WHERE kind='original' AND document_id < ?", (before,)):
+    order = "<" if volume >= 8 else ">= 'cdc-08' AND document_id <>"       # I-VII were done after XVIII
+    for body, in con.execute(f"SELECT body FROM text WHERE kind='original' AND document_id {order} ?", (before,)):
         latin.update(k for k, _ in words(body or ""))
-    for body, in con.execute("SELECT body FROM text WHERE kind='regest_hr' AND document_id < ? UNION ALL "
-                             "SELECT source_note FROM document WHERE document_id < ?", (before, before)):
+    for body, in con.execute(f"SELECT body FROM text WHERE kind='regest_hr' AND document_id {order} ? UNION ALL "
+                             f"SELECT source_note FROM document WHERE document_id {order} ?", (before, before)):
         croatian.update(k for k, _ in words(body or ""))
     con.close()
     return latin, croatian
@@ -160,6 +161,7 @@ def attested(word, general, latin_words, accented):
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     volume, pdf_path = int(sys.argv[1]), Path(sys.argv[2])
+    uses_attested = volume >= ATTESTED_FROM or volume < 8
     path = ROOT / "data" / "documents" / f"cdc_vol{volume:02d}.jsonl"
     docs = [json.loads(line) for line in path.open(encoding="utf-8")]
     pages = range(docs[0]["pdf_page"], max(d["pdf_page"] for d in docs) + 2)
@@ -180,7 +182,7 @@ def main():
                 for key, _ in words(token):
                     layer.append({"id": d["id"], "field": field, "position": position,
                                   "token": token, "key": key})
-    if volume >= BY_DOCUMENT_FROM:              # charter by charter: seconds instead of minutes
+    if by_document(volume):              # charter by charter: seconds instead of minutes
         parts = list(spans(docs, layer))
         latin, general = {}, {}
         with ProcessPoolExecutor() as pool:
@@ -198,7 +200,7 @@ def main():
     lexicon = Counter(w["key"] for i, w in enumerate(layer)
                       if w["field"] == "text" and i in latin and latin[i][0] == w["key"])
 
-    if volume >= ATTESTED_FROM:
+    if uses_attested:
         latin_words, croatian = earlier_words(volume)
         forms = {}
         for key, n in croatian.items():
@@ -217,7 +219,7 @@ def main():
         around = layer[max(0, i - 4):i] + layer[i + 1:i + 5]
         cyrillic_nearby = sum(mixed_script(w["token"]) for w in around) > 1
         found = decide(word, latin.get(i), general.get(i), lexicon, cyrillic_nearby)
-        if volume >= ATTESTED_FROM and not found and not cyrillic_nearby:
+        if uses_attested and not found and not cyrillic_nearby:
             found = attested(word, general.get(i), latin_words, accented)
         if found and found[0] != word["token"]:
             rows.append({"id": word["id"], "field": word["field"], "position": word["position"],

@@ -463,3 +463,13 @@ cdc-10-0304,date_text,4,readings_disagree,confirmed,,the date line is set by han
 cdc-11-0418,date_text,0,readings_disagree,confirmed,,the date line is set by hand in document_overrides.csv
 cdc-12-0189,text,0,one_reading_disagrees,confirmed,,the date line is set by hand in document_overrides.csv
 cdc-15-0017,date_text,7,readings_disagree,confirmed,,the date line is set by hand in document_overrides.csv
+cdc-07-0202,document,,parser:no_year,fixed,,date checked on scan; see document_overrides.csv
+cdc-07-0232,document,,parser:no_year,fixed,,date checked on scan; see document_overrides.csv
+cdc-07-0173,document,,parser:no_source_note,fixed,,source note read on the scan; see field_text.csv
+cdc-07-0180,document,,parser:no_source_note,fixed,,source note read on the scan; see field_text.csv
+cdc-07-0289,document,,parser:no_source_note,fixed,,source note read on the scan; see field_text.csv
+cdc-07-0336,document,,parser:no_source_note,fixed,,source note read on the scan; see field_text.csv
+cdc-07-0360,document,,parser:no_source_note,fixed,,source note read on the scan; see field_text.csv
+cdc-07-0365,document,,parser:no_source_note,fixed,,source note read on the scan; see field_text.csv
+cdc-07-0180,document,,parser:no_text,fixed,,text read on the scan; see field_text.csv
+cdc-07-0366,document,,parser:no_source_note,confirmed,,only a Croatian notice is printed; it has no source note

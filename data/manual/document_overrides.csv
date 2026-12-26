@@ -366,3 +366,15 @@ cdc-15-0309,1378,8,31,1378. U Pakracu. (In ecclesia b. virginis de Pukur).,"day 
 cdc-14-0111,1368,1,20,1368. 13. oktobra. U Zagrebu. (Zagrabie).,see date_checks.csv
 cdc-14-0271,1371,7,26,1371. nekoliko dana poslije 25. jula. U Križevcima. (Crisii).,first day of the range; see date_checks.csv
 cdc-12-0120,1353,5,13,"1353, 14. maja. U Zagrebu.",see date_checks.csv
+cdc-07-0202,1296,2,,"12(96), u drugoj polovini mjeseca februara. U Zadru.",checked on scan
+cdc-07-0232,1297,3,3,"1297, 3. marta. U Zadru.",checked on scan
+cdc-07-0162,1294,8,4,"1294, 4. augusta. U Aquili.",checked on scan
+cdc-07-0219,1296,8,11,"1296, 11. augusta. U Anagni.",checked on scan
+cdc-07-0309,1299,9,29,"1299, 29. septembra. U Napulju.",checked on scan
+cdc-07-0339,1300,5,6,"1300, 6. maja. U Napulju.",checked on scan
+cdc-07-0358,1300,10,8,"1300, 8. oktobra. U Zadru.",checked on scan
+cdc-07-0126,1294,7,8,"1293, 8. jula. U Melfiji.","year, indiction and regnal years in the full text (Wenzel no. 142)"
+cdc-07-0107,1278,1,18,"1293, 18 januara. U Napulju.","register of Charles I (Wenzel no. 126); Ricci 2017, 109"
+cdc-07-0108,1278,1,18,"1293, 18. januara. U Viterbi.","register of Charles I (Wenzel no. 125); Ricci 2017, 109"
+cdc-07-0187,1280,8,31,"1295, 31. augusta. Kod jezera Pensilskoga.","same document as CDC VI 302; Ricci 2017, 99"
+cdc-07-0167,1293,9,1,"1294, 1. septembra. U Napulju.",7th indiction and second year of Charles Martel; the same letter as VII 130; see date_checks.csv

@@ -1336,3 +1336,22 @@ cdc-18-0260,text,(Na donjem kraju,footnotes,,the editor's remark stood inside th
 cdc-18-0260,text,Nos Eberhardus,text,,text resumes
 cdc-18-0160,text,(Ovdje slijedi,footnotes,,the editor's remark stood inside the text
 cdc-18-0160,text,Nos autem iustis,text,,text resumes
+cdc-07-0012,text,1. Prijepis od,source_note,,"the edition's account of the four copies, with their opening and closing words"
+cdc-07-0119,text,Kralj veli u,footnotes,,footnote inside a word divided by the page break
+cdc-07-0119,text,ciam caram,text,join,text resumes
+cdc-07-0173,text,Original u kr.,drop,,source note was left at the end of the text; its text is in field_text.csv
+cdc-07-0282,text,Izvana:,drop,,"endorsement; its text is in field_text.csv, source_note"
+cdc-07-0336,text,Iz prijepisa kralja,drop,,source note was left at the end of the text; its text is in field_text.csv
+cdc-07-0360,text,Iz listine kaptola,drop,,source note was left at the end of the text; its text is in field_text.csv
+cdc-07-0365,text,Original s,drop,,source note was left at the end of the text; its text is in field_text.csv
+cdc-07-0024,text,Original u gubernijalnom arkivu,drop,,"source note of the first copy, inside the text; it is in field_text.csv, source_note"
+cdc-07-0024,text,II. Kasnije ovjerovljenje.,text,,text resumes
+cdc-07-0212,text,(Slijede posjedi,footnotes,,the editor's remark
+cdc-07-0212,text,Actum anno domini,text,,text resumes
+cdc-07-0290,text,Mjesto reddere,footnotes,,footnote stood in the text
+cdc-07-0290,text,Ego Johannes Qualis,text,,text resumes
+cdc-07-0368,text,Na hrptu:,drop,,"endorsement; it is in field_text.csv, source_note"
+cdc-07-0370,text,(vidi g.,footnotes,,the editor's remark
+cdc-07-0370,text,Nos . .,text,,text resumes
+cdc-07-0080,text,(Slijedi povelja,footnotes,,the editor's remark
+cdc-07-0080,text,Nos itaque consideratis,text,,text resumes

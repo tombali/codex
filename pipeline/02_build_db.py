@@ -15,6 +15,11 @@ ROOT = Path(__file__).resolve().parent.parent
 DB = ROOT / "db" / "codex.sqlite"
 # title, first and last year, rights as marked by the library, address, editors as on the title page (en, hr)
 VOLUMES = {
+    "cdc-07": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. VII (1909)",
+               1290, 1300, "Public Domain Mark (HAZU DiZbi)",
+               "https://dizbi.hazu.hr/?pr=i&id=197003",
+               "Collected and edited by T. Smičiklas.",
+               "Sabrao i uredio T. Smičiklas."),
     "cdc-08": ("Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae, vol. VIII (1910)",
                1301, 1320, "Public Domain Mark (HAZU DiZbi)",
                "https://dizbi.hazu.hr/?pr=i&id=197004",
@@ -201,7 +206,8 @@ def rearrange(d, moves, texts, where):
             words[f][i - 1] = (words[f][i - 1][0], words[f][i - 1][1].rstrip("-") + words[f][i][1])
             del words[f][i]
             where[(d["id"], *origin)] = None
-    words["footnotes"] += take_remarks(words["text"], d["volume"])
+    remarks = take_remarks(words["text"], d["volume"])
+    words["footnotes"] += remarks
     for f in FIELD_ORDER:
         for i, (origin, _) in enumerate(words[f]):
             if origin != (f, i) and origin[0] is not None:   # (None, None): an anchor added by take_remarks
@@ -211,6 +217,9 @@ def rearrange(d, moves, texts, where):
         old = {(d["id"], *origin): None for origin, _ in words[r["field"]]}
         where.update(old)
         d[r["field"]] = r["body"]
+        if r["field"] == "footnotes" and remarks and "rukopis" not in r["body"] and "(S" not in r["body"]:
+            # the remarks taken out of the text are not in the printed footnotes: keep them after the transcription
+            d["footnotes"] = f"{r['body']} {' '.join(w for _, w in remarks)}".strip()
         if r["field"] == "text":    # a transcribed text gets the same treatment of the editor's remarks
             read = [((None, None), w) for w in d["text"].split()]
             notes = take_remarks(read, d["volume"])

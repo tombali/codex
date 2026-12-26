@@ -73,5 +73,14 @@ on condition that the edition is referenced. Cite the edition whenever a text is
 | `cdc-10-0438.txt` | the same edition, doc. 50, pp. 153–155 |
 | `cdc-10-0239.txt` | Emil Jakubovich and Dezső Pais, eds., *Ó-magyar olvasókönyv* (Pécs: Danubia, 1929), no. XXXI, pp. 149–153 (long s given as s; the editors' line marks left out) |
 | `cdc-10-0236.txt` | the same edition, no. XXXI, pp. 149–150 (the mandate as inserted in X/239) |
+| `cdc-07-0067.txt` | Gusztáv Wenzel, ed., *Magyar diplomacziai emlékek az Anjou-korból* I (Budapest, 1874), no. 104, pp. 87–88 |
+| `cdc-07-0085.txt` | *I registri della cancelleria angioina* XXXIX, ed. Jole Mazzoleni (Naples: Accademia Pontaniana, 1992), no. 54, pp. 101–102 |
+| `cdc-07-0126.txt` | Wenzel 1874, no. 142, p. 119 |
+| `cdc-07-0130.txt` | Wenzel 1874, no. 143, p. 120 |
+| `cdc-07-0271.txt` | Wenzel 1874, no. 163, pp. 134–135 |
+| `cdc-07-0347.txt` | Camillo Minieri Riccio, *Saggio di codice diplomatico. Supplemento*, parte seconda, no. VII, p. 8 |
+
+The Vol. VII texts were taken from fuller editions because the CDC prints only extracts or notices; most of these are older than the CDC
+and out of copyright.
 
 The files hold the text only; the editors' readings and notes are in `../editions.csv`.

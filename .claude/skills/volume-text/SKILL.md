@@ -179,6 +179,16 @@ In this order, after splitting and before anything is built on the text:
 Write the result and what is still open under "Text" in the book's file in `docs/volumes/`, so the next stage can
 start in a fresh session. Tell the user to start it with `/clear`.
 
+## Problems added by Vol. VII
+- **Rows of dots are lost.** The edition prints gaps as dots; the text layer often has nothing there, and the text reads on as if whole. Run `print_checks.py dots NN` after the build, look at the
+  lines, put the dots in with the word before them. Give the position of that word, not of the phrase searched for; run it again afterwards. A gap at the start of a text goes before word 0.
+- **Footnotes go to the wrong charter** when a page holds two: the splitter gives them to the one that begins there. `print_checks.py marks NN` shows a note without a mark next to a mark without a note.
+- `print_checks.py split NN` lists words cut in two and rare words one slip from a common one. Most of the latter are misprints of the edition: enlarge before changing.
+- The size of the small print can differ from page to page: tell it relative to the body (`RELATIVE_SMALL_PRINT`). Try I–VI with this first.
+- Faint italic: summaries and source notes read whole as line strips (about 700 pieces on 8 sheets) instead of some 4,000 word cells. Record the fields that were right as well, or their flags stay open.
+- A footnote field given in `field_text.csv` keeps the remarks the build takes out of the text (»(Drugi rukopis)«); do not type them in.
+- Letterspaced date lines lose month and day: look for charters with a month in `date_text` and none in the database.
+
 ## Problems added by Vol. XVI
 - A volume can come in a new layout (1934, 1976): give it rules of its own, tied to that volume, and split the older volumes again to see that nothing changes.
 - The splitter mends numerals with superscripts (»CGCm0« -> CCCmo); the scan sheets cannot find these words. Look at them on a contact sheet at the end.

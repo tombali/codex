@@ -27,7 +27,7 @@ def summarium(pdf_path):
     with fitz.open(pdf_path) as pdf:
         for page in pdf:
             text = page.get_text()
-            inside = inside or bool(re.search(r"(?m)^(?:S ?U(?: ?[\w/]){4,}|su/\S{4,})[ .]*$", text))
+            inside = inside or bool(re.search(r"(?m)^(?:S ?U(?: ?[\w/]){4,}|su/\S{4,}|SU/\S{4,})[ .]*$", text))
             if inside:
                 for n, year in re.findall(r"(?m)^(\d{1,3})[.\-] ?(1[23]\d\d)\b", text):
                     # the list runs in order, so a jump is a misread figure (164 read as 464)

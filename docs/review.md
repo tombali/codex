@@ -2662,3 +2662,74 @@ Latin. A chosen group: do not add the figures to those of the random samples. Th
 - **Sums added:** XII/426, XIII/396 (doubtful), XIV/23, 128. XV/141 is the same sale as XV/134 and is not counted twice. XIV/208 (700 perpers) was an earlier sale.
 - **Undecided:** XIII/101 (whose mother Helen is), 136 (whether the 280 florins are the value of the lead); the issuer of XIV/5 and the place of XIV/84.
 - **Over all 1,170 charters of VIII–XV:** 64 summaries wrong in fact, 17 of 644 in VIII–XI and 47 of 526 in XII–XV. Each volume had its own comparer, so the two shares are not strictly comparable.
+
+## Vol. VII, stage 1: text (2026-12-26)
+- 191: the broken word before »octubris« is read »mensi«; unsure.
+- 267 ends »octauo,« and 252 »mediante . . . . .« in print: unfinished in the edition. 234 is printed in pieces with dots.
+- About 3,200 weakly flagged words were not looked at. 375 and 376 (Cyrillic) are not usable as text.
+- For stage 2, nothing changed yet: the 20 dates in `data/review/dates_vol07.csv`. Headings printed so, though the neighbours or the text have another year: 109 (1292, indiction 6), 177 (1293, text 1295),
+  216 (1295, text 1296). 280 (text 1280, the edition's note: read »nonagesimo«), 359 (text 1305). 289: indiction 7. 336, 360, 361, 365 perhaps 1299 (the edition's own note on 360 and 361).
+  315: Makušev has 1308. 36: the edition thinks of 1292. 52 and 53: before 11 August, by its note. 202 and 232: year read on the scan; 232 has 1296 in the text with indiction 10.
+- VII/28 and VIII/109 share 65% of their wording: the same act? The summary of 247 is corrected in the Summarium. 301: »ep. 149« is printed, perhaps 249.
+- Leads from the Supplementa for 77, 103 and 371 are in the table above.
+
+### Vol. VII, charters from the Naples registers: other editions (2026-12-26)
+Looked at: Makušev 1871 (Zapiski XIX, supplements 3 and 4), Rački (Arkiv VII, Rad XVIII), Wenzel (*Acta extera* I), *I registri della cancelleria angioina* XXXVI, XXXVIII–L (reach 1295), Minieri Riccio
+(*Saggio* I–III and Supplemento I–II), the *Syllabus membranarum* (two volumes). Found by word search on OCR text, so a badly read page can have been missed.
+- **Applied:** full texts for 67, 85, 126, 130, 271 and 347 (`editions.csv`); 126 redated to 8 July 1294.
+- **No full text found for 30 notices:** 49, 75, 81, 82, 125, 131, 138, 141, 154, 155, 162, 172, 180, 197, 227, 233, 257, 287, 295, 314, 320, 321, 322, 327, 332, 344, 350, 351, 353, 354. Makušev and Rački give extracts too;
+  the registers were destroyed in 1943. 315 is the notice of 317, 76 is complete as printed.
+- **Dates doubted** (`date_checks.csv`), mostly because the indiction in Makušev does not fit the edition's year: 49, 82, 122, 131, 138, 172, 257, 271, 327, 353. For stage 2 to settle.
+- **Printed twice:** 57 and 101, 82 and 122, 315 and 317; perhaps 46 and 138.
+- **86:** *Registri* XXXIX no. 50 (from Perrat's microfilm) and Wenzel no. 117 have another version of the same day, a direct grant by Charles II. Our text (after Rački) confirms his son's grant. Not replaced.
+- Also fuller or slightly different in Minieri Riccio, not compared word by word: 158, 159, 184, 342.
+- **Checked afterwards (user's request):** Schipa (word search in the OCR text): notices and register folios, no new full text; he dates 82/122 to 23 June 1292. *Syllabus* II/2 (1845), the CDC's »T. III«: 332 and 344 are summaries
+  of parchments issued at **Barletta**, not Naples (place of issue corrected). The list of 30 without full text stands.
+- **Where a text could still be:** the State Archive of Naples, office for the reconstruction of the Angevin chancery: Perrat's films (made from 1932, given to the office) and its card file, which by the preface of *Registri* L (2010) holds transcripts for the years after 1294–95.
+  L only begins the 8th indiction, so of the 28 notices taken from registers the 17 from December 1294 on (172 to 354 without 332 and 344) are outside the printed series. Budapest, Hungarian Academy: Óváry's copies, bundle 4 of the Historical Committee (309 pages for 1268–1300; Óváry 1890, p. 2).
+  Neither was seen; whether they hold any of the 30, or where the Budapest bundle is today, is not known.
+- **Three charters are a reign too late:** 107 and 108 are of January 1278, not 1293 (Wenzel took them from a register of Charles I); 187 is CDC VI/302 again, of 1280, not 1295. Shown by Ricci 2017, checked against Wenzel's source line and VI/302.
+  Karbić (2000, 62 and 345) uses 107 and 108 as evidence for 1293. A program search for other VII charters taken by Wenzel from registers of Charles I found no more; OCR of his source lines is poor.
+- **Outside the CDC, but already used in the literature:** wheat for the Templars of Vrana (»in Avarna«), September 1278 (*Registri* XLIV/2, p. 593 no. 198; Ricci 2017, 98–99); Charles Martel's embassy of April 1292 and the Zadar ships that carried it (Wenzel nos. 103–107; Ricci 111–112).
+- **The two grants to the Šubići of 19 August 1292 (project conclusion):** both versions have been used, but none of the works read sets them side by side. The direct grant (Wenzel no. 117, *Registri* XXXIX no. 50) is what V. Klaić translates (*Bribirski knezovi* 1897, 57–58; again in *Povijest Hrvata* I);
+  he cites no source there, but his wording and the spelling »Suczanmy« are Wenzel's. The confirmation (no. 86) is what N. Klaić 1974–75, 416–417 and 1994, 161, Karbić 2000 and 2004 and M. Granić (Radovi Zavoda HAZU u Zadru 36 (1994), 43) use.
+  Antoljak 1972, 10 and 44–46, cites no. 86 and Klaić's translation together, as one grant. The CDC cites Wenzel 95–96 under no. 86 and the *Registri* cite no. 86 under no. 50, as if one text.
+  N. Klaić 1976, 417 seen only in Google's snippets: it follows no. 86; its »new grant« is the second clause of the same text. Hóman 1938 not read (snippets of p. 89 do not reach the Šubići); Karbić 2000 was not reread for Wenzel's text.
+- **144** (Andrew III gives the Šubići the maritime banate, 1293): authenticity disputed. The edition calls the text suspect; Antoljak 1972, 10–13 and 46, a forgery; N. Klaić 1974–75, 418–419, uses it as genuine. For stage 2.
+- An order of 1277 for timber from Slavonia for the castles of Brindisi, Bari and Barletta (*Registri* L, additions, no. 781) was also not found in the works read (Karbić 2000 and 2004, Ricci 2017).
+- **The grants to Vladislav of 19 August 1292 (85):** the *Registri* XXXIX have both a direct grant by Charles II (no. 52) and the confirmation of Charles Martel's grant (no. 54), each also under the queen's seal (53, 55); so had the Šubići (50, 51, and 86 with a queen's copy).
+  The direct grant to Vladislav excepts the counts of Krk only as long as they stay loyal; the confirmation has no such condition. Wenzel's headings (nos. 115, 116) already tell the two apart. Krstić 2016 (p. 39), Fritz 2011
+  use or mention the confirmation only or say nothing of two versions; Csukovits 2012 (pp. 54–55) treats Charles Martel's charters in general. Not read: Szűcs 1993 and Hardi 2007 (not found online). The comparison is the project's own.
+- **Dinić 1955** (pp. 51–52, 57, 66; a scan on Scribd, not every page read) cites only CDC VII 103: a confirmation; no second version.
+- **Kiesewetter 1999** (about p. 377; Google Books snippets only) knew the *Registri*, but cites all four entries for Vladislav (52–55) together as one enfeoffment, and for the Šubići equates *Registri* 50–51, Wenzel 117 and CDC VII/86, which are two different texts.
+  He has Charles II himself grant the land around Drežnik and confirm his son's grant of the coast. Neither text says that: no. 50 grants both parts, VII/86 confirms both (project conclusion, from the two texts). His footnotes may say more than the snippets show.
+- **Found online afterwards (2026-12-26, user's request):** Hóman 1938 (about p. 88, snippets) and 1936 (*Magyar történet* II, in full in the Hungarian Electronic Library): Charles Martel gave Slavonia to Vladislav and Queen Maria all Croatia to the Šubići; no grant by Charles II.
+  Ćorović, *Historija Bosne* (1940; snippets) and *Istorija srpskog naroda* (Rastko): one grant, 19 August 1292. Kristó–Makk 1988 (snippets): nothing found on these grants. Fostikov–Isailović 2018, 17–18 n. 34: dated 18 August; a confirmation, the son's own charter undated;
+  they question S. Ćirković's view that Vladislav first had the title from Andrew III. **Ćirković 1981, 450** (read on the user's scan): Andrew III gave Slavonia as a hereditary possession in 1292, Charles II »confirmed« it; no charter cited, his n. 3 names only Stanojević 1929 and 1934. Stanojević 1934 (110–112, Internet Archive) and its first version (*Narodna starina* 2/4, 1923, 69–70, Hrčak) have only the marriage contract of 24 August 1293 and nothing on Slavonia; the version of 1929 (*Raška* 1) is not read. His *Kralj Dragutin* (1936; read on Wikisource, which shows no notes) has Vladislav made duke of Slavonia in 1291 as a reward for loyalty to the **Angevins**: no document named, nothing on Andrew III. So no source for a grant by Andrew III has been found in the works read. Neither text of 19 August names Andrew III (project's reading). None names two versions.
+- V. Klaić's date of 18 August for a grant by Charles Martel seems to rest on Wenzel's no. 115 (XVIII for XVIIII): project conclusion.
+- **Comparison with other recipients (2026-12-26, user's request):** *Registri* XXX, XXXII, XXXIII, XXXV, XXXVI, XXXVIII–L searched by words for 1289–1295, not read through. The full set (direct grant and confirmation, each also under the queen's seal) was found only for Vladislav and the Šubići.
+  For John Kőszegi the mother granted while queen and the son confirmed afterwards (67; licence for war 58, repeated by Charles Martel in April 1292). In 59 (6 January 1292) Maria transfers Hungary with »omneque dominium directum et utile« and reserves nothing, yet both parents grant and confirm there on 19 August.
+  Nearest parallel: 184 (1295), where Charles II consents, ratifies and himself grants Paul the banate »quantum in nobis est«. Project's own conclusions.
+- **86 and the direct grant** (*Registri* XXXIX no. 50) use »confirm« only for Dyesnich, Suczanny and Pset, not for Croatia and Dalmatia (project's reading). If Dyesnich is Drežnik, Andrew III had given it to Stephen Babonić on 27 February 1292 (64).
+- **130 and 167 are one letter, of 1 September 1293**, not 1294 (7th indiction, second year of Charles Martel). Kekez 2011, 74 n. 318, following Ančić, decides for 1294. 167 redated.
+- **Fritz 2011, Ančić 1997 and Nicolini 1935, 1955 read afterwards** (2026-12-26; Ančić only pp. 80–89 closely, the rest by poor OCR). Fritz (26, 31, 33) and Ančić (81, 86–89) know only the confirmations. Ančić 86–87 already sets the two gifts of Drežnik in 1292 (64 and 86) side by side.
+  For 130/167 the literature has 1293 (N. Klaić, as Ančić reports), 1294 (Ančić 84 n. 8, Kekez) and 1295 (Fritz 27); the indiction gives 1293. »Ladislai bani« in the *Registri* agrees with 311, which also calls the late Radoslav »Ladislaus«.
+- **271 and 306 are probably one charter:** Makušev's extract and Wenzel's full text (which we also gave to 271). 11th indiction = 1298, the year in 306 is 1299. Linked as doubtful; for stage 2.
+- The robbery of 1292 at Spinarizza is printed in Nicolini 1955, 96–97 (24 May, 5th indiction), the embassies between Venice and Charles Martel in Nicolini 1935, 270. Nicolini's *Codice diplomatico* (1267–1278) was not found online.
+- ***I fascicoli della cancelleria angioina* I–III** (Accademia Pontaniana, free) searched by words: nothing for the CDC. Palmieri's inventory (2018), p. 96, describes the account of Queen Maria's treasurer for June–August 1292 (bundle 62); no text found.
+  Useful later for Vol. VI and VII only as background: the grain official Henry de Herville of 297 and 307 has an account of 1298–1300 there (bundle 69).
+- **Not in the CDC and not found in the local literature** (word search only): Marino Rosabet of Trogir, 1292 (*Registri* XXXVI, no. 276); men of Dubrovnik robbed in the bay of Spinarizza by Vincencius Cornu of Trani, 1292 (XXXVI no. 264, after Nicolini); embassy to Venice over Hungary, 1292 (XLII no. 12).
+  The full lists and the texts side by side are in the user's folder `D:/anzuvinci-13th` (outside the repository).
+- **Place of issue of 85 and 86:** »Brinonie« is Brignoles in Provence (*Registri* XXXIX, index; Charles II was in Provence), not Brignano near Salerno (`issue_place_ids.csv`, unreviewed).
+- **233, for stage 2:** »in maritima Tortoni de pertinenciis Alexine« (near Lesina) is where the grain was loaded, not the place of issue; the CDC's »U Tortoni« looks wrong.
+- **Database *Mezzogiorno medievale*** (Univ. of Naples, 2026) searched for 1291–1301 by 28 names and by the day of 31 dates: no full text of any of the 30. Notices only: 82 (*Registri* XXXVI p. 71 no. 294), 141 (XLVII p. 22 no. 87) and 46 (XLIV, from the CDC itself; perhaps the same act as 138).
+  Names are spelled in many ways, so a miss is possible. The *Registri* are not known to have used Makušev for these acts; they cite Makušev at least once (XLIV/2, add. no. 634).
+- The Accademia Pontaniana's database ricostruzioneangioina.thearchivescloud.org returned nothing for any search on 26 Dec 2026. The printed *Registri* on the Academy's page end with vol. L.
+- Not looked at: Acta Albaniae; Nicolini's *Codice diplomatico*; Monti 1936; de Regibus 1934; Hóman 1938.
+
+## Printed gaps and footnote marks in Vols. VIII–XVIII (2026-12-26; NOT looked at on the scan, NOT applied)
+`print_checks.py`, made for Vol. VII, was run on the published volumes. The program's lists, not checked one by one:
+- **1,526 places where the edition prints a row of dots and our text shows no gap** (VIII 157, IX 106, X 249, XI 193, XII 151, XIII 199, XIV 140, XV 44, XVI 73, XVII 159, XVIII 55). In VII, 12 of 158 such
+  hits were left after the work and are specks or OCR spellings, so most of these should be real.
+- 669 charters where footnote marks and footnotes do not agree in number (VIII 110, IX 59, X 95, XI 86, XII 94, XIII 85, XIV 59, XV 48, XVI 18, XVII 10, XVIII 5). Many will be harmless (`*`, lost marks);
+  in VII, 12 charters had lost a note to their neighbour.
