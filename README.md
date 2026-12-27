@@ -84,11 +84,11 @@ the commits name a model, Claude Sonnet 5.5, and on later days they disagree wit
 | Model | Work | First – last day | Replies |
 |---|---|---|---|
 | Claude Opus 5.5 | main sessions | 2026-12-08 – 2026-12-24 | 10,081 |
-| Claude Opus 5.6 | main sessions | 2026-12-24 – 2026-12-26 | 1,437 |
+| Claude Opus 5.6 | main sessions | 2026-12-24 – 2026-12-27 | 1,574 |
 | Claude Opus 5.5 | other agents | 2026-12-08 – 2026-12-24 | 1,743 |
 | Claude Haiku 5.5 | other agents | 2026-12-24 – 2026-12-26 | 11 |
 | Claude Opus 5.6 | other agents | 2026-12-24 – 2026-12-26 | 542 |
-| Claude Sonnet 5.5 | reading the charters (`charter-reader`) | 2026-12-08 – 2026-12-25 | 632 |
+| Claude Sonnet 5.5 | reading the charters (`charter-reader`) | 2026-12-08 – 2026-12-26 | 676 |
 <!-- models:end -->
 
 The table is written by `python pipeline/models_used.py`, from `data/manual/models_used.csv`.

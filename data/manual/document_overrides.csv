@@ -370,7 +370,7 @@ cdc-07-0202,1296,2,,"12(96), u drugoj polovini mjeseca februara. U Zadru.",check
 cdc-07-0232,1297,3,3,"1297, 3. marta. U Zadru.",checked on scan
 cdc-07-0162,1294,8,4,"1294, 4. augusta. U Aquili.",checked on scan
 cdc-07-0219,1296,8,11,"1296, 11. augusta. U Anagni.",checked on scan
-cdc-07-0309,1299,9,29,"1299, 29. septembra. U Napulju.",checked on scan
+cdc-07-0309,1298,9,29,"1299, 29. septembra. U Napulju.",see date_checks.csv
 cdc-07-0339,1300,5,6,"1300, 6. maja. U Napulju.",checked on scan
 cdc-07-0358,1300,10,8,"1300, 8. oktobra. U Zadru.",checked on scan
 cdc-07-0126,1294,7,8,"1293, 8. jula. U Melfiji.","year, indiction and regnal years in the full text (Wenzel no. 142)"
@@ -378,3 +378,26 @@ cdc-07-0107,1278,1,18,"1293, 18 januara. U Napulju.","register of Charles I (Wen
 cdc-07-0108,1278,1,18,"1293, 18. januara. U Viterbi.","register of Charles I (Wenzel no. 125); Ricci 2017, 109"
 cdc-07-0187,1280,8,31,"1295, 31. augusta. Kod jezera Pensilskoga.","same document as CDC VI 302; Ricci 2017, 99"
 cdc-07-0167,1293,9,1,"1294, 1. septembra. U Napulju.",7th indiction and second year of Charles Martel; the same letter as VII 130; see date_checks.csv
+cdc-07-0017,1292,3,1,"1291, 1. marta. U Dubrovniku.",see date_checks.csv
+cdc-07-0093,1293,11,30,"1292, 30. novembra. U Zadru.",see date_checks.csv
+cdc-07-0109,1293,1,18,"1292, 18. januara. U Zadru.",see date_checks.csv
+cdc-07-0169,1294,10,15,"1294, 16. oktobra. U Zagrebu.",see date_checks.csv
+cdc-07-0177,1295,1,13,"1293, 13. januara. U Zrinu.",see date_checks.csv
+cdc-07-0201,1296,2,27,"1296, 26. februara.",see date_checks.csv
+cdc-07-0216,1296,5,23,"1295, 23. maja. U Zagrebu.",see date_checks.csv
+cdc-07-0103,1292,5,25,1292. (U Požegi?).,see date_checks.csv
+cdc-07-0082,1292,6,23,"1292, 23. jula. (U Napulju.)",see date_checks.csv
+cdc-07-0122,1292,6,23,"1293, 23. juna. U Nuceriji.",see date_checks.csv
+cdc-07-0172,1293,12,30,"1294, 30. decembra. (U Napulju.)",see date_checks.csv
+cdc-07-0310,1298,11,19,"1299, 19. novembra. (U Napulju).",see date_checks.csv
+cdc-07-0311,1298,11,26,"1299, 26. novembra. U Napulju.",see date_checks.csv
+cdc-07-0360,1299,11,8,"1300,* 8. novembra. U Požegi.",see date_checks.csv
+cdc-07-0361,1299,11,13,"1300,* 13. novembra. U Požegi.",see date_checks.csv
+cdc-17-0395,1293,,,1393. U Čazmi.,see date_checks.csv
+cdc-07-0013,1291,1,22,"1291, 22. januara. U Dubrovniku.","day in the date line, lost by the splitter"
+cdc-07-0036,1291,8,17,"1291,¹ 17. augusta. U Spljetu.","day in the date line, lost by the splitter"
+cdc-07-0286,1299,3,11,"1299, 11. marta. U Zadru.","day in the date line, lost by the splitter"
+cdc-07-0215,1296,5,20,"1296, [20.] maja. U Zadru.",day supplied by the edition in brackets
+cdc-07-0307,1299,9,4,"1299, 4. i 5. septembra. U Napulju.","two letters, 4 and 5 September: the first day is stored"
+cdc-07-0057,1292,7,17,1291—1292. U Napulju.,see date_checks.csv
+cdc-07-0101,1292,7,17,1292. (U Napulju ?).,see date_checks.csv

@@ -473,3 +473,7 @@ cdc-07-0360,document,,parser:no_source_note,fixed,,source note read on the scan;
 cdc-07-0365,document,,parser:no_source_note,fixed,,source note read on the scan; see field_text.csv
 cdc-07-0180,document,,parser:no_text,fixed,,text read on the scan; see field_text.csv
 cdc-07-0366,document,,parser:no_source_note,confirmed,,only a Croatian notice is printed; it has no source note
+cdc-07-0177,document,,year_differs_from_summarium:1295,fixed,,see date_checks.csv
+cdc-07-0216,document,,year_differs_from_summarium:1296,fixed,,see date_checks.csv
+cdc-07-0360,document,,year_differs_from_summarium:1299,fixed,,see date_checks.csv
+cdc-07-0361,document,,year_differs_from_summarium:1299,fixed,,see date_checks.csv

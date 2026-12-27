@@ -792,7 +792,7 @@ cdc-17-0357,day_agrees,Monday after George and Mark 1393 = 28 April; the year is
 cdc-17-0364,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
 cdc-17-0388,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
 cdc-17-0389,agrees,"Date written out at the head or end of the text; day, month, year and (where given) indiction match."
-cdc-17-0395,year_agrees,»Millesimo ducentesimo(!) nonagesimo tertio«: the edition's note reads trecentesimo; no day.
+cdc-17-0395,year_agrees,"»Millesimo ducentesimo(!) nonagesimo tertio«: 1293, as in VII/145; no day."
 cdc-17-0397,agrees,"1 February 1393 by the Incarnation = 1394, indiction 2, a Sunday as the text says."
 cdc-17-0399,agrees,Saturday before Cathedra Petri 1394 = 21 February.
 cdc-17-0414,day_agrees,27 May; no year in the text.
@@ -877,3 +877,133 @@ cdc-18-0264,agrees,"Counted by hand: 1398-10-13, as the edition."
 cdc-18-0344,agrees,"Counted by hand: 1399-10-15, as the edition."
 cdc-18-0351,agrees,"Counted by hand: 1399-11-22, as the edition."
 cdc-18-0077,agrees,"Counted by hand: 1396-04-13, the 30th day of the octave (15 March) of Mid-Lent (Wednesday 8 March)."
+cdc-07-0015,agrees,1291-02-10
+cdc-07-0016,agrees,1291-02-10
+cdc-07-0280,agrees,1298-00-00; the text prints octuagesimo for nonagesimo
+cdc-07-0319,agrees,1300-02-07
+cdc-07-0356,agrees,1300-10-08
+cdc-07-0109,agrees,1293-01-18
+cdc-07-0307,agrees,1299-09-04
+cdc-07-0018,agrees,1291-03-09
+cdc-07-0035,agrees,1291-08-12
+cdc-07-0039,agrees,1291-10-03
+cdc-07-0059,agrees,1292-01-06
+cdc-07-0066,agrees,1292-03-13
+cdc-07-0070,agrees,1292-05-10
+cdc-07-0105,agrees,1293-01-13
+cdc-07-0121,agrees,1293-06-21
+cdc-07-0143,agrees,1293-12-15
+cdc-07-0152,agrees,1294-04-07
+cdc-07-0153,agrees,1294-04-09
+cdc-07-0181,agrees,1295-05-24
+cdc-07-0189,agrees,1295-10-02
+cdc-07-0194,agrees,1295-12-20
+cdc-07-0256,agrees,1298-02-11
+cdc-07-0276,agrees,1298-11-07
+cdc-07-0293,agrees,1299-06-13
+cdc-07-0330,agrees,1300-03-31
+cdc-07-0367,agrees,1237-01-24
+cdc-07-0044,day_agrees,
+cdc-07-0045,day_agrees,
+cdc-07-0107,day_agrees,
+cdc-07-0108,day_agrees,
+cdc-07-0118,day_agrees,
+cdc-07-0182,day_agrees,
+cdc-07-0185,day_agrees,
+cdc-07-0187,day_agrees,
+cdc-07-0296,day_agrees,
+cdc-07-0310,day_agrees,
+cdc-07-0311,day_agrees,
+cdc-07-0316,day_agrees,
+cdc-07-0317,day_agrees,
+cdc-07-0318,day_agrees,
+cdc-07-0324,day_agrees,
+cdc-07-0333,day_agrees,
+cdc-07-0334,day_agrees,
+cdc-07-0339,day_agrees,
+cdc-07-0345,day_agrees,
+cdc-07-0346,day_agrees,
+cdc-07-0348,day_agrees,
+cdc-07-0360,day_agrees,
+cdc-07-0364,year_agrees,
+cdc-07-0007,no_date_in_text,rests on the edition
+cdc-07-0011,no_date_in_text,rests on the edition
+cdc-07-0025,no_date_in_text,rests on the edition
+cdc-07-0038,no_date_in_text,rests on the edition
+cdc-07-0041,no_date_in_text,rests on the edition
+cdc-07-0046,no_date_in_text,rests on the edition
+cdc-07-0047,no_date_in_text,rests on the edition
+cdc-07-0048,no_date_in_text,rests on the edition
+cdc-07-0049,no_date_in_text,rests on the edition
+cdc-07-0051,no_date_in_text,rests on the edition
+cdc-07-0052,no_date_in_text,rests on the edition
+cdc-07-0053,no_date_in_text,rests on the edition
+cdc-07-0057,no_date_in_text,rests on the edition
+cdc-07-0075,no_date_in_text,rests on the edition
+cdc-07-0077,no_date_in_text,rests on the edition
+cdc-07-0081,no_date_in_text,rests on the edition
+cdc-07-0082,no_date_in_text,rests on the edition
+cdc-07-0101,no_date_in_text,rests on the edition
+cdc-07-0103,no_date_in_text,rests on the edition
+cdc-07-0104,no_date_in_text,rests on the edition
+cdc-07-0122,no_date_in_text,rests on the edition
+cdc-07-0123,no_date_in_text,rests on the edition
+cdc-07-0124,no_date_in_text,rests on the edition
+cdc-07-0125,no_date_in_text,rests on the edition
+cdc-07-0131,no_date_in_text,rests on the edition
+cdc-07-0138,no_date_in_text,rests on the edition
+cdc-07-0139,no_date_in_text,rests on the edition
+cdc-07-0141,no_date_in_text,rests on the edition
+cdc-07-0154,no_date_in_text,rests on the edition
+cdc-07-0155,no_date_in_text,rests on the edition
+cdc-07-0172,no_date_in_text,rests on the edition
+cdc-07-0174,year_agrees,
+cdc-07-0180,no_date_in_text,rests on the edition
+cdc-07-0197,no_date_in_text,rests on the edition
+cdc-07-0198,no_date_in_text,rests on the edition
+cdc-07-0202,no_date_in_text,rests on the edition
+cdc-07-0227,no_date_in_text,rests on the edition
+cdc-07-0233,no_date_in_text,rests on the edition
+cdc-07-0235,no_date_in_text,rests on the edition
+cdc-07-0251,no_date_in_text,rests on the edition
+cdc-07-0252,no_date_in_text,rests on the edition
+cdc-07-0257,no_date_in_text,rests on the edition
+cdc-07-0265,no_date_in_text,rests on the edition
+cdc-07-0281,no_date_in_text,rests on the edition
+cdc-07-0287,no_date_in_text,rests on the edition
+cdc-07-0295,no_date_in_text,rests on the edition
+cdc-07-0314,no_date_in_text,rests on the edition
+cdc-07-0315,no_date_in_text,rests on the edition
+cdc-07-0320,no_date_in_text,rests on the edition
+cdc-07-0321,no_date_in_text,rests on the edition
+cdc-07-0322,no_date_in_text,rests on the edition
+cdc-07-0327,no_date_in_text,rests on the edition
+cdc-07-0332,no_date_in_text,rests on the edition
+cdc-07-0344,no_date_in_text,rests on the edition
+cdc-07-0350,no_date_in_text,rests on the edition
+cdc-07-0351,no_date_in_text,rests on the edition
+cdc-07-0353,no_date_in_text,rests on the edition
+cdc-07-0354,no_date_in_text,rests on the edition
+cdc-07-0366,no_date_in_text,rests on the edition
+cdc-07-0371,no_date_in_text,rests on the edition
+cdc-07-0372,no_date_in_text,rests on the edition
+cdc-07-0373,no_date_in_text,rests on the edition
+cdc-07-0374,no_date_in_text,rests on the edition
+cdc-07-0102,year_agrees,
+cdc-07-0309,day_agrees,
+cdc-07-0375,not_readable,Cyrillic text
+cdc-07-0376,not_readable,Cyrillic text
+cdc-07-0032,differs,see date_checks.csv
+cdc-07-0036,differs,see date_checks.csv
+cdc-07-0037,differs,see date_checks.csv
+cdc-07-0278,differs,see date_checks.csv
+cdc-07-0289,differs,see date_checks.csv
+cdc-07-0359,differs,see date_checks.csv
+cdc-07-0271,differs,see date_checks.csv
+cdc-07-0306,differs,see date_checks.csv
+cdc-07-0017,agrees,1292-03-01
+cdc-07-0093,agrees,1293-11-30
+cdc-07-0169,agrees,1294-10-15
+cdc-07-0177,agrees,1295-01-13
+cdc-07-0201,agrees,1296-02-27
+cdc-07-0216,agrees,1296-05-23

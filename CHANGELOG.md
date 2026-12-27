@@ -3,6 +3,9 @@
 Newest first.
 
 ## 2026-12-26
+- Vol. VII, stage 3: 376 summaries in English and Croatian, 705 place names, issuers, acts and archives; 35 places added; papal letters dated »u Cittavecchii« placed at Orvieto; three links, one price.
+- Vol. VII, stage 2: dates checked (corrections and doubts in `date_checks.csv`), links, 47 prices, 54 Hungaricana records; 104 has the text of Popić and Bećir 2022; Szőcs 2012 added to the literature.
+- XVII/395 redated from 1393 to 1293 and linked with VII/145 (the same charter); 23 links of Vols. VIII–XVII now point to charters of VII.
 - Vol. VII: Fritz 2011 and Ančić 1997 (*Putanja klatna*) on 64, 85, 86, 94, 167, 306, 308; Nicolini 1935 and 1955 added to the literature; 271 linked with 306 and the year of 306 flagged.
 - Vol. VII: 167 redated to 1 September 1293 and linked with 130 (the same letter); Kekez 2011 and *Registri* XLVII added to 130, 159 and 167.
 - Vol. VII: 85 and 86 placed at Brignoles (Provence); Krstić 2016, Dinić 1955, Kiesewetter 1999, Hóman, Ćorović, Ćirković 1981, Stanojević 1936 and Fostikov–Isailović 2018 on 85 and 86.

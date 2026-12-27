@@ -1398,7 +1398,7 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 - An attempt to load pdf.js from a CDN into the FHS PDF page was refused by the permission check; not retried.
 - Nothing committed.
 
-## 2026-12-21: Secondary literature in the user's folder »D:\Knjige s harda«
+## 2026-12-21: Secondary literature from local copies
 **Done**
 - Listed the folder (1,231 PDFs, DjVu, EPUB, RAR and ZIP files; about 6,500 TIF/JPG scan pages) and read the opening
   pages of the likely items (text layer or OCR). Most of it is late antique, Byzantine and early medieval Europe.
@@ -2814,7 +2814,7 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 
 ## 2026-12-26 — Vol. VII: Angevin grants in the Registri, 1289–1295 (user's request)
 **Done**
-- 19 volumes of the *Registri* searched for grants to Hungarian, Croatian and Serbian recipients and for the eastern Adriatic; the texts of 19 August 1292 set side by side. Results: `docs/review.md`; in full in the user's new folder `D:/anzuvinci-13th`, with copies of the literature.
+- 19 volumes of the *Registri* searched for grants to Hungarian, Croatian and Serbian recipients and for the eastern Adriatic; the texts of 19 August 1292 set side by side. Results: `docs/review.md`.
 - 167 redated from 1294 to 1 September 1293; it is the same letter as 130 (linked).
 - Correction: Fritz 2011 was never read (the saved file is a login page).
 **Decided**
@@ -2826,8 +2826,40 @@ Oldest first. One entry per working session: **Done / Decided / Open**.
 **Done**
 - Fritz 2011 (new CEU repository), Ančić 1997 (Academia.edu), Nicolini 1935 and 1955 (Polo Digitale Napoli) found, read on 1292–1299 and recorded for 64, 85, 86, 94, 167, 306, 308.
 - 271 and 306 recognised as probably one charter; 306 flagged for its year.
-- *I fascicoli della cancelleria angioina* I–III and Palmieri's inventory searched: nothing for the CDC, one lead (the queen's account of summer 1292). Results: `docs/review.md`; copies in `D:/anzuvinci-13th`.
+- *I fascicoli della cancelleria angioina* I–III and Palmieri's inventory searched: nothing for the CDC, one lead (the queen's account of summer 1292). Results: `docs/review.md`.
 **Decided**
 - Nothing new by the user.
 **Open**
 - Stage 2: the year of 271/306. Not read: N. Klaić 1976 (349, 417), Kiesewetter 370–382, Szűcs, Hardi 2007. Nothing committed.
+
+## 2026-12-26 — Vol. VII, stage 2: dates and apparatus
+**Done**
+- All 376 dates compared with their clauses; 18 corrected (3 of them flagged before), 13 more flagged as doubtful, 3 confirmed; the day of 13, 36, 215 and 286, lost by the splitter, put back. XVII/395 found to be VII/145 printed again and moved from 1393 to 1293.
+- Links (also for older rows that cited 1290–1300), 47 prices, 54 Hungaricana records, the text of 104 from Popić and Bećir 2022, office-holders for 44, 45 and 250. Details: `docs/volumes/cdc_vol07_1290-1300.md`.
+- Build and checks run; what they still list are open double datings and the missing summaries of VII (stage 3).
+**Decided**
+- Nothing new by the user.
+**Open**
+- `docs/review.md`, »Vol. VII, stage 2«: above all 10, 55, 78/119 and 371. Next: stage 3 (readings). Nothing committed.
+
+## 2026-12-26 — Vol. VII, stage 3: readings
+**Done**
+- 376 charters read once: 369 by four agents (about 0.85M tokens; 0.75–0.9M announced), seven by the main session from newer or fuller editions. Summaries, places, issuers, acts, archives, places of writing.
+- The readers' corrections of the editor compared with the Latin. Set right: *Barolum* is Barletta, not Bari; *paratinea* is a plot, not a boat shed; the kings of the redated Naples charters.
+- The edition's »Cittavecchia« is Orvieto, »Aqui« Aix-en-Provence. 35 places added to the gazetteer.
+- Build and checks run without the web part: no summary is missing; the double printings with two dates remain (XII/495–409 and three of VII).
+**Decided**
+- Nothing new by the user. English first names in VII as in Vols. X–XVIII, against the readers' instructions, until the user decides.
+**Open**
+- `docs/review.md`, »Vol. VII, stage 3«: above all the form of first names, and the date of 11.
+- The Croatian summaries were not read through. Stage 4 (`volume-verify`) next: `/clear`, then `/new-volume cdc_vol07_1290-1300.pdf`. Nothing committed.
+
+## 2026-12-27 — *Mezzogiorno medievale* searched for Croatia, Dalmatia and Slavonia
+**Done**
+- Database searched in Chrome by about 40 name forms (1,874 documents, about 550 passages looked at) and compared by word search with CDC II–VII and Supplementa I–II. All were already in `sources/primary/`; nothing had to be downloaded.
+- About 25 leads not found there, listed in `docs/review.md`, »*Mezzogiorno medievale* against the CDC«. Nothing entered in the database.
+- Checking again took one lead off (1335, »Elena banissa«: it is X/151).
+**Decided**
+- By the user: the check covers the CDC volumes of the 12th and 13th centuries and the Supplementa.
+**Open**
+- The leads against the other literature; the Ragusa and Cattaro hits; the 14th century. CDC IV/125 is of 1225, not 1241 (stage 2 of Vol. IV).

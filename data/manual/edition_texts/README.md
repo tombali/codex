@@ -51,6 +51,7 @@ on condition that the edition is referenced. Cite the edition whenever a text is
 | `cdc-12-0303.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 82, text #82.1, pp. 263–264 (#82.2 and #82.3, not in the CDC, are not given) |
 | `cdc-12-0304.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 83, pp. 267–268 |
 | `cdc-13-0180.txt` | Porčić 2017 (as for `cdc-10-0337.txt`), no. 90, pp. 280–282 |
+| `cdc-07-0104.txt` | Popić and Bećir 2022 (as for `cdc-10-0387.txt`), doc. 12, pp. 102–103 |
 | `cdc-13-0125.txt` | Popić and Bećir 2022 (as for `cdc-10-0387.txt`), doc. 57, pp. 171–172 |
 | `cdc-13-0130.txt` | Popić and Bećir 2022 (as for `cdc-10-0387.txt`), doc. 58, pp. 173–174 |
 | `cdc-13-0145.txt` | Halász and Miljan 2014 (as for `cdc-09-0421.txt`), no. 11, pp. 160–161 |

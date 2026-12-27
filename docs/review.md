@@ -1322,7 +1322,7 @@ after about a minute (18 charters `blocked`).
     Povijesni prilozi (2020) (X/297, 318?).
   - The Anjou XXII p. 137 note cites É. B. Halász, *Szlavón* … no. 69 (X/287) — not identified in `literature.csv`.
 
-## Literature found in the user's book folder »D:\Knjige s harda« (2026-12-21)
+## Literature found in local copies (2026-12-21)
 Copied to `sources/secondary/` (local only); none is cited yet and none was read against charters.
 - `nekic2015_thesis`: Antun Nekić, *Oligarchs, King and Local Society: Medieval Slavonia 1301–1343* (MA thesis, CEU,
   2015), 98 pp. This is the thesis wanted for X/308 and X/351 (batch 6, above); still to be read for them.
@@ -2719,7 +2719,6 @@ Looked at: Makušev 1871 (Zapiski XIX, supplements 3 and 4), Rački (Arkiv VII, 
 - ***I fascicoli della cancelleria angioina* I–III** (Accademia Pontaniana, free) searched by words: nothing for the CDC. Palmieri's inventory (2018), p. 96, describes the account of Queen Maria's treasurer for June–August 1292 (bundle 62); no text found.
   Useful later for Vol. VI and VII only as background: the grain official Henry de Herville of 297 and 307 has an account of 1298–1300 there (bundle 69).
 - **Not in the CDC and not found in the local literature** (word search only): Marino Rosabet of Trogir, 1292 (*Registri* XXXVI, no. 276); men of Dubrovnik robbed in the bay of Spinarizza by Vincencius Cornu of Trani, 1292 (XXXVI no. 264, after Nicolini); embassy to Venice over Hungary, 1292 (XLII no. 12).
-  The full lists and the texts side by side are in the user's folder `D:/anzuvinci-13th` (outside the repository).
 - **Place of issue of 85 and 86:** »Brinonie« is Brignoles in Provence (*Registri* XXXIX, index; Charles II was in Provence), not Brignano near Salerno (`issue_place_ids.csv`, unreviewed).
 - **233, for stage 2:** »in maritima Tortoni de pertinenciis Alexine« (near Lesina) is where the grain was loaded, not the place of issue; the CDC's »U Tortoni« looks wrong.
 - **Database *Mezzogiorno medievale*** (Univ. of Naples, 2026) searched for 1291–1301 by 28 names and by the day of 31 dates: no full text of any of the 30. Notices only: 82 (*Registri* XXXVI p. 71 no. 294), 141 (XLVII p. 22 no. 87) and 46 (XLIV, from the CDC itself; perhaps the same act as 138).
@@ -2733,3 +2732,55 @@ Looked at: Makušev 1871 (Zapiski XIX, supplements 3 and 4), Rački (Arkiv VII, 
   hits were left after the work and are specks or OCR spellings, so most of these should be real.
 - 669 charters where footnote marks and footnotes do not agree in number (VIII 110, IX 59, X 95, XI 86, XII 94, XIII 85, XIV 59, XV 48, XVI 18, XVII 10, XVIII 5). Many will be harmless (`*`, lost marks);
   in VII, 12 charters had lost a note to their neighbour.
+
+## Vol. VII, stage 2: dates and apparatus (2026-12-26)
+Reasons for each date in `date_checks.csv`; result and counts in `docs/volumes/cdc_vol07_1290-1300.md`. The leads from the Supplementa were checked: 103 taken over, 77 and 371 noted as doubts.
+- [ ] VII/10: year 1290 in the text, 1299 in the National Archives (DL 34092): read on the picture.
+- [ ] VII/11: no year in the text; the National Archives have 9 June 1295. Their reason is not known.
+- [ ] VII/55: DL 32892 is another charter in the archive; find the right number.
+- [ ] VII/78 and 119: 26 June or 29 May 1292 for the grant; it decides whether 119 is of 1292 or 1293.
+- [ ] VII/309–311: 1298 after the indiction (project conclusion); Kekez 2011 has 26 November 1299 for 311.
+- [ ] VII/360 and 361: only »before 30 April 1300« is certain; 1299 is the edition's.
+- [ ] VII/371: ban of Severin, 1275–1280 (National Archives), or Paul Šubić, 1300 (edition): not dated anew.
+- [ ] Double printings with two dates, left so because one of the dates is open: 46/138, 48/139, 271/306.
+- Links left out: 9/341 as a transcript of 12 and XIV/307 as the source of 213 (another letter of the same day).
+- VIII/295 cites the bull VII/261 as of 1299; the regnal year gives 1298 (noted on the link).
+- Prices left out: 166 (no sum), 208 and 312 (money alongside an exchange), 177, 258 and 289 (earlier deals), 336 (valuation), 270 and 290 (debts), 367 (ransom of a slave), 87 (rent), 247 and 356 (leave for the sales in 220 and 357).
+
+## Vol. VII, stage 3: readings (2026-12-26)
+- [ ] **First names in the English summaries:** the readers' instructions ask for Croatian forms (Ivan, Pavao); Vols. X–XVIII mostly have English ones (John, Paul), VIII–IX mostly Croatian. VII follows X–XVIII. The user should decide which holds.
+- [ ] VII/11 orders that Oguz be put in possession of Lusuna and Orihoch; VII/92 (26 November 1292) grants Ogyoz the same villages. So 11 is probably later than 92, which agrees with the archive's 9 June 1295 (project conclusion). Date not changed.
+- [ ] VII/36 names both Egidius and »Madius« as captain; that its sentence is VII/35 rests on the same parties and objects.
+- [ ] VII/250: »Paulus filius eiusdem« is the son of Thomas or of Peter.
+- [ ] VII/326, 331, 336: the convent »Waradiensis« is Pécsvárad (National Archives) or Oradea; left without a place.
+- [ ] Florence is in the gazetteer twice (pl-0065, pl-1285), an older fault: merge.
+- The editor's »hrvatski ban« for a ban of Slavonia, and »Hrvatska« for *Sclavonia*, are his usual wording; noted as a doubt only for bans and dukes.
+
+## *Mezzogiorno medievale* against the CDC (2026-12-27; leads, nothing entered in the database)
+https://mezzogiornomedievale.unina.it (ed. R. Delle Donne, FedOAPress 2026; texts CC BY-NC-SA). Searched by about 40 name forms: 1,874 documents matched, reduced by keywords to about 550 passages.
+Compared by word search with the text layers of CDC II–VII and Supplementa I–II. »Not found« means not found that way: OCR errors can hide a match, and other literature was not checked.
+Not looked at: most hits for Ragusa and Cattaro, the 14th century beyond a few dates. RCA = *I registri della Cancelleria angioina*.
+
+**Not found in CDC II–VII or Supplementa I–II**
+- 1172, Alexander III to the archbishop of Bari: the dispute with Dubrovnik over the see of Kotor (*Cod. dipl. barese* I no. 52). March 1223, Frederick II: citizens of Kotor free of anchorage and tolls in Bari, repeating a grant of 1195 (Huillard-Bréholles II/1, 342).
+- 1240, Frederick II to the admiral Nicolino Spinola, two letters: outlaw »tota Sclavonia« for piracy; Dubrovnik, Split, »Dalmatia« and Zadar first to give surety (ib. V/2, 687 and 782; the second 29 February).
+- 9 August 1240, Gregory IX calls the bishop of Zagreb and Duke Coloman to the council (MGH Epp. saec. XIII, I no. 781). 12 December 1240: the letter on Marcellinus of Arezzo that CDC IV/194 (1244) refers to (no. 795).
+- 17 April 1247, Innocent IV to the archbishops of Split, Zadar and Dubrovnik: receive the legate Octavian (ib. II no. 323). 18 July 1254: Philip of Zagreb and friar Ecce as envoys of Béla IV about Bohemia (ib. III no. 297; CDC IV/492 is another letter of that day).
+- September 1257 and July 1259, Manfred's treaties with Venice: men of Zadar (1259 also Dubrovnik) treated like Venetians in the kingdom (MGH D Manf. 79; Capasso no. 266).
+- 22 October 1269, Michael Zadulin of Zadar: lent money for the voyage of the abbot of Monte Cassino to Hungary, and sent as an inquirer through the Regno (RCA VII p. 271 no. 14; V p. 112 no. 60, printed »Iandulinus«).
+- 2 February 1270, Lampredius de Nicola, Nicolaus de Burzito and Grisogonus de Rainerio of Zadar: their ship *Sanctus Crisoganus*, chartered for Acre, held at Trani (RCA III p. 248 no. 761).
+- 16 June 1270, Charles I asks the count and commune of Zadar for three armed galleys (RCA V p. 83 no. 353).
+- 18 April 1273, Petrus de Vico of Zadar sold another man's grain at Syracuse on the way to Tunis and fled (RCA X p. 47 no. 172).
+- 30 March 1275, fleet against the Dalmatian pirates to gather at Vieste; 10 April 1275, John, provost of »Glogona«, sent to Hungary and Slavonia (RCA XV p. 102 nos. 139–140; summaries only).
+- 21 April [1277, 5th indiction], safe conduct for two years for Domaldus and Jacobus Cedulini of Zadar (RCA XVI p. 46 no. 152). The king owed Domaldus 204½ ounces (XII p. 257 no. 345; cf. Nicolini 1935).
+- 1 May 1277, 200 salme of grain for the bishop of Trogir (RCA XV p. 13 no. 51). 13 September 1277, ship with 1,400 salme for Trogir, and 200 Saracen archers of Lucera made ready (XVIII p. 253 no. 534).
+- 1277–1280, timber »de Sclavonia« for the castles of Apulia, paid with salt (RCA XVI p. 76 no. 291; Sthamer I no. 504 and II/1 nos. 573, 591–592).
+- 28 January 1278, letter to Ban Paul, count of Bribir and Split, on Hungarian affairs (RCA XIX p. 154 no. 215). It belongs with VII/107–108.
+- 3 September 1278, grain for the Templars of Vrana, preceptor Francus (RCA XLIV/2 p. 593 no. 198; used by Ricci 2017). 1280, ships of Matheus Mergelis, George, »Lisionus« and Tonni of Zadar (ib. pp. 623–630).
+- Before summer 1292, passage of Charles Martel's envoys to »Sclavonia«, the bishop of Ravello and the Templar Hugo de Monterotundo among them, on the ship of »Andreas banus« of Zadar (RCA XLV p. 82 no. 33; »banus« may be a misreading). Day not given. The embassy is in Vol. VII and Karbić 2000; only the payment for the ships was not found.
+- After 1300, leads only: 15 June 1307, pirates from Dalmatia »cui preest Paulus banus Croatorum« (Caggese I p. 81). No document of that day in Vol. VIII. (The 200 florins of 1335 to »Elena banissa«, listed here at first, are X/151.)
+
+**In the CDC already, so not new:** the treaties of 1274 against Omiš (VI, PDF pp. 82–84, 96–97; Suppl. II, PDF p. 80); pirates of 1271 (V, additions, 35); Desa of Trogir and Mattafarro 1280, hostages at Trani 1279, Pontius de Fay 1276 (VI);
+grain and safe conduct for Paul's men (VII/107–108); Manfred for Split 1259 (V); Trisulti 1234 (III).
+- [ ] CDC IV/125, Frederick II for Trogir: 29 December **1225** in MGH D F II no. 1151 (so already Ficker, whom the CDC cites), not 1241. For stage 2 of Vol. IV.
+- [ ] The site dates Frederick's letter on piracy 14 March 1251, after his death: it is CDC IV/195, 1244, to the men of Omiš (»Dalmasii«), not of Dalmatia.
