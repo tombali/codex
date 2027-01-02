@@ -1,7 +1,7 @@
 # codex
 
 Medieval charters from the *Codex diplomaticus regni Croatiae, Dalmatiae et Slavoniae* (ed.
-T. Smičiklas and others) turned into a database and a website with maps, charts and charter pages,
+T. Smičiklas and others) and other editions turned into a database and a website with maps, charts and charter pages,
 in Croatian and English.
 
 The aim is the whole Middle Ages: every volume of the *Codex diplomaticus* and the other editions of
